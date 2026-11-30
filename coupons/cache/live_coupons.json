@@ -696,5 +696,35 @@
     "logo": "https://media.go2speed.org/brand/files/dcm/1937/thumbnails_100/images.png",
     "updated_at": "2026-11-30T18:31:57.829Z",
     "campaign_id": 1604
+  },
+  {
+    "store_name": "Florose",
+    "store_key": "florose",
+    "code": "FL21",
+    "desc": "Get 15% off Sitewide",
+    "terms": "",
+    "countries": [
+      "American Samoa(USA)",
+      "Saudi Arabia"
+    ],
+    "end_date": null,
+    "logo": "https://media.go2speed.org/brand/files/dcm/2000/thumbnails_100/florose_logo.jpg",
+    "updated_at": "2026-11-30T18:30:46.592Z",
+    "campaign_id": 1640
+  },
+  {
+    "store_name": "Cartlow",
+    "store_key": "cartlow",
+    "code": "ZZ92",
+    "desc": "Get 15% off sitewide",
+    "terms": "code can be used once per user",
+    "countries": [
+      "Saudi Arabia",
+      "United Arab Emirates"
+    ],
+    "end_date": null,
+    "logo": "https://media.go2speed.org/brand/files/dcm/2001/thumbnails_100/unnamed.jpg",
+    "updated_at": "2026-11-30T18:30:32.435Z",
+    "campaign_id": 1641
   }
 ]
