@@ -653,6 +653,13 @@
       "store_key": null,
       "message_id": 1822,
       "ts": "2026-11-30T22:20:06+03:00"
+    },
+    "2026-11-30T22:25": {
+      "kind": "coupon",
+      "asin": null,
+      "store_key": "noon-now",
+      "message_id": 1823,
+      "ts": "2026-11-30T22:25:06+03:00"
     }
   }
 }
