@@ -64,6 +64,13 @@
       "store_key": "sun-and-sand-sports",
       "message_id": 1737,
       "ts": "2026-11-30T10:33:01+03:00"
+    },
+    "2026-11-30T10:40": {
+      "kind": "amazon",
+      "asin": "B08BKV14JQ",
+      "store_key": null,
+      "message_id": 1738,
+      "ts": "2026-11-30T10:40:06+03:00"
     }
   }
 }
