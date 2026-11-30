@@ -62,18 +62,25 @@
       "discount_percent": 39,
       "name": "كرسي ألعاب من إيفوماو للمكتب والألعاب والعمل إرجونومي",
       "url": "https://www.amazon.sa/dp/B0F4QW53ZQ?tag=pmme06-21"
+    },
+    {
+      "asin": "B09B8MMZ4P",
+      "ts": "2026-11-30T09:20:06+00:00",
+      "discount_percent": 59,
+      "name": "Echo Dot",
+      "url": "https://www.amazon.sa/dp/B09B8MMZ4P?tag=pmme06-21"
     }
   ],
   "last_draft": {
-    "asin": "B0F4QW53ZQ",
-    "template": 2,
+    "asin": "B09B8MMZ4P",
+    "template": 3,
     "cta": null,
-    "product_type": "CHAIR",
-    "discount_percent": 39,
-    "name": "كرسي ألعاب من إيفوماو للمكتب والألعاب والعمل إرجونومي",
-    "url": "https://www.amazon.sa/dp/B0F4QW53ZQ?tag=pmme06-21",
-    "ts": "2026-11-30T09:00:05+00:00"
+    "product_type": "DIGITAL_DEVICE_3",
+    "discount_percent": 59,
+    "name": "Echo Dot",
+    "url": "https://www.amazon.sa/dp/B09B8MMZ4P?tag=pmme06-21",
+    "ts": "2026-11-30T09:20:05+00:00"
   },
-  "last_template": 2,
-  "last_type": "CHAIR"
+  "last_template": 3,
+  "last_type": "DIGITAL_DEVICE_3"
 }
