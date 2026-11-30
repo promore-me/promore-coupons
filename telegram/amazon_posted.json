@@ -360,20 +360,29 @@
       "url": "https://www.amazon.sa/dp/B0949SDHQP?tag=pmme06-21",
       "price": 38.99,
       "was_price": 122.0
+    },
+    {
+      "asin": "B0882QLRT2",
+      "ts": "2026-11-30T19:20:07+00:00",
+      "discount_percent": 57,
+      "name": "كلينكس مناديل وجه نايلون فائق القوة طبقتان حزمة",
+      "url": "https://www.amazon.sa/dp/B0882QLRT2?tag=pmme06-21",
+      "price": 14.5,
+      "was_price": 33.95
     }
   ],
   "last_draft": {
-    "asin": "B0949SDHQP",
-    "template": 5,
+    "asin": "B0882QLRT2",
+    "template": 0,
     "cta": null,
-    "product_type": null,
-    "discount_percent": 68,
-    "name": "غسول فم كول مينت من ليسترين للعناية كاملة",
-    "url": "https://www.amazon.sa/dp/B0949SDHQP?tag=pmme06-21",
-    "ts": "2026-11-30T19:10:06+00:00",
-    "price": 38.99,
-    "was_price": 122.0
+    "product_type": "FACIAL_TISSUE",
+    "discount_percent": 57,
+    "name": "كلينكس مناديل وجه نايلون فائق القوة طبقتان حزمة",
+    "url": "https://www.amazon.sa/dp/B0882QLRT2?tag=pmme06-21",
+    "ts": "2026-11-30T19:20:06+00:00",
+    "price": 14.5,
+    "was_price": 33.95
   },
-  "last_template": 5,
-  "last_type": null
+  "last_template": 0,
+  "last_type": "FACIAL_TISSUE"
 }

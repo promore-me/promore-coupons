@@ -646,6 +646,13 @@
       "store_key": "osma",
       "message_id": 1821,
       "ts": "2026-11-30T22:15:06+03:00"
+    },
+    "2026-11-30T22:20": {
+      "kind": "amazon",
+      "asin": "B0882QLRT2",
+      "store_key": null,
+      "message_id": 1822,
+      "ts": "2026-11-30T22:20:06+03:00"
     }
   }
 }
