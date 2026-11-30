@@ -1,5 +1,12 @@
 {
- "days": {},
+ "days": {
+  "2026-11-30": {
+   "joined": {
+    "username/search": 2
+   },
+   "left": 0
+  }
+ },
  "member_count": {
   "2026-11-30": 51
  },
@@ -7,5 +14,5 @@
   "count": 51,
   "date": "2026-11-30"
  },
- "offset": 30449356
+ "offset": 30449358
 }
