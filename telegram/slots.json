@@ -793,6 +793,13 @@
       "store_key": null,
       "message_id": 1843,
       "ts": "2026-12-01T00:30:06+03:00"
+    },
+    "2026-12-01T00:50": {
+      "kind": "coupon",
+      "asin": null,
+      "store_key": "new-balance",
+      "message_id": 1844,
+      "ts": "2026-12-01T00:50:06+03:00"
     }
   }
 }
