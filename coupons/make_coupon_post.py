@@ -68,7 +68,7 @@ API_URL = (
     f"?widget_id_laraval={WIDGET_ID}&page={{page}}&search_key="
 )
 PAGE_LINK = "https://www.promore.me/p/discount-codes.html"
-TG_CHANNEL_LINK = "https://t.me/promoredotme"
+TG_CHANNEL_LINK = "https://t.me/+TM1JdLhG35kzN2Y8"  # named invite link "x-posts" (join-source tracking); same card as t.me/promoredotme
 X_PROFILE_LINK = "https://x.com/ProMore_Me"
 # Appended to every X coupon post (body is shortened so this still fits).
 TG_CTA_VARIANTS = [

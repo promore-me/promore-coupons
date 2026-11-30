@@ -39,6 +39,8 @@ APP_ROOT = Path(os.environ.get("TG_APP_ROOT") or Path(__file__).resolve().parent
 HOURLY = APP_ROOT / "telegram" / "hourly.py"
 DIGEST = APP_ROOT / "telegram" / "digest.py"
 PIN = APP_ROOT / "telegram" / "channel_meta.py"
+SHARE = APP_ROOT / "telegram" / "share_post.py"
+JOINS = APP_ROOT / "telegram" / "joins.py"
 OPS_PATH = STATE_ROOT / "telegram" / "ops.json"
 PYTHON = sys.executable or "/usr/bin/python3"
 
@@ -232,6 +234,15 @@ def maybe_digest_or_pin(now: datetime) -> str | None:
             digest[day] = {"ts": now.isoformat(timespec="seconds"), "exit": rc}
             save_ops(ops)
             return "digest"
+    # Daily "share the channel" post: first slot between 19:00 and 21:29 Riyadh.
+    if now.hour in (19, 20) or (now.hour == 21 and now.minute < 30):
+        share = ops.setdefault("share", {})
+        if day not in share:
+            log("running daily share post")
+            rc = run_py(SHARE)
+            share[day] = {"ts": now.isoformat(timespec="seconds"), "exit": rc}
+            save_ops(ops)
+            return "share"
     # Friday pin: 09:02 Riyadh (weekday() == 4).
     if now.weekday() == 4 and (now.hour > 9 or (now.hour == 9 and now.minute >= 2)):
         pin = ops.setdefault("pin", {})
@@ -280,6 +291,11 @@ def main() -> int:
             continue
 
         pull_state()
+        # Join-source counts (chat_member updates); never blocks posting.
+        try:
+            run_py(JOINS)
+        except Exception as exc:
+            log(f"warn: joins.py: {exc}")
         now = now_riyadh()
         kind = maybe_digest_or_pin(now)
         if kind:

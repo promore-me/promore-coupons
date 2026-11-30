@@ -39,7 +39,7 @@ TELEGRAM_OWN_SKIP_HOURS = 24
 TELEGRAM_HARD_SKIP_HOURS = 12
 TELEGRAM_CROSS_SKIP_HOURS = 24
 
-TG_CHANNEL_LINK = "https://t.me/promoredotme"
+TG_CHANNEL_LINK = "https://t.me/+TM1JdLhG35kzN2Y8"  # named invite link "x-posts" (join-source tracking); same card as t.me/promoredotme
 X_PROFILE_LINK = "https://x.com/ProMore_Me"
 # Always appended to X posts, immediately before the Amazon product URL.
 TG_CTA_VARIANTS = [
