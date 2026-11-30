@@ -306,20 +306,29 @@
       "url": "https://www.amazon.sa/dp/B07BQQPQMJ?tag=pmme06-21",
       "price": 70.6,
       "was_price": 137.0
+    },
+    {
+      "asin": "B07NF841XT",
+      "ts": "2026-11-30T18:15:07+00:00",
+      "discount_percent": 34,
+      "name": "زيت نباتي من نخلتين",
+      "url": "https://www.amazon.sa/dp/B07NF841XT?tag=pmme06-21",
+      "price": 15.93,
+      "was_price": 24.24
     }
   ],
   "last_draft": {
-    "asin": "B07BQQPQMJ",
-    "template": 1,
+    "asin": "B07NF841XT",
+    "template": 3,
     "cta": null,
-    "product_type": null,
-    "discount_percent": 48,
-    "name": "حفاضات دايموند مضغوطة بحشوة ماسية مقاس 3 ميديوم",
-    "url": "https://www.amazon.sa/dp/B07BQQPQMJ?tag=pmme06-21",
-    "ts": "2026-11-30T18:05:06+00:00",
-    "price": 70.6,
-    "was_price": 137.0
+    "product_type": "EDIBLE_OIL_VEGETABLE",
+    "discount_percent": 34,
+    "name": "زيت نباتي من نخلتين",
+    "url": "https://www.amazon.sa/dp/B07NF841XT?tag=pmme06-21",
+    "ts": "2026-11-30T18:15:06+00:00",
+    "price": 15.93,
+    "was_price": 24.24
   },
-  "last_template": 1,
-  "last_type": null
+  "last_template": 3,
+  "last_type": "EDIBLE_OIL_VEGETABLE"
 }
