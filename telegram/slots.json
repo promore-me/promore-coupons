@@ -92,6 +92,13 @@
       "store_key": "estaie",
       "message_id": 1741,
       "ts": "2026-11-30T11:10:05+03:00"
+    },
+    "2026-11-30T11:20": {
+      "kind": "amazon",
+      "asin": "B09TZZLLJK",
+      "store_key": null,
+      "message_id": 1742,
+      "ts": "2026-11-30T11:20:05+03:00"
     }
   }
 }
