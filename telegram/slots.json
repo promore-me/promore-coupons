@@ -565,6 +565,13 @@
       "store_key": null,
       "message_id": 1809,
       "ts": "2026-11-30T21:15:06+03:00"
+    },
+    "2026-11-30T21:20": {
+      "kind": "coupon",
+      "asin": null,
+      "store_key": "ezhire",
+      "message_id": 1810,
+      "ts": "2026-11-30T21:20:06+03:00"
     }
   }
 }
