@@ -43,6 +43,13 @@
       "message_id": 1734,
       "ts": "2026-11-30T09:50:03+03:00",
       "source": "box-cron-seed"
+    },
+    "2026-11-30T10:00": {
+      "kind": "amazon",
+      "asin": "B0F5X68JNV",
+      "store_key": null,
+      "message_id": 1735,
+      "ts": "2026-11-30T10:00:40+03:00"
     }
   }
 }
