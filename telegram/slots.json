@@ -800,6 +800,13 @@
       "store_key": "new-balance",
       "message_id": 1844,
       "ts": "2026-12-01T00:50:06+03:00"
+    },
+    "2026-12-01T01:10": {
+      "kind": "amazon",
+      "asin": "B0GLGKCVYD",
+      "store_key": null,
+      "message_id": 1845,
+      "ts": "2026-12-01T01:10:06+03:00"
     }
   }
 }

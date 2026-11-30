@@ -459,24 +459,33 @@
       "url": "https://www.amazon.sa/dp/B0FQG9CR3N?tag=pmme06-21",
       "price": 5430.0,
       "was_price": 6699.0
+    },
+    {
+      "asin": "B0GLGKCVYD",
+      "ts": "2026-11-30T22:10:27+00:00",
+      "discount_percent": 35,
+      "name": "مكنسة روبوت دريمي X60 Ultra Complete",
+      "url": "https://www.amazon.sa/dp/B0GLGKCVYD?tag=pmme06-21",
+      "price": 5197.0,
+      "was_price": 7999.0
     }
   ],
   "last_draft": {
-    "asin": "B0FQG9CR3N",
-    "template": 5,
+    "asin": "B0GLGKCVYD",
+    "template": 0,
     "cta": null,
-    "product_type": "CELLULAR_PHONE",
-    "discount_percent": 19,
-    "name": "جوال ابل يفون 17 برو ماكس 512 جيجابايت",
-    "url": "https://www.amazon.sa/dp/B0FQG9CR3N?tag=pmme06-21",
-    "fee_bucket": "electronics_pc_wireless_camera_video_games_giftcard",
-    "fee_rate": 0.02,
-    "estimated_commission": 108.6,
-    "ts": "2026-11-30T21:30:06+00:00",
-    "price": 5430.0,
-    "was_price": 6699.0
+    "product_type": "ROBOTIC_VACUUM_CLEANER",
+    "discount_percent": 35,
+    "name": "مكنسة روبوت دريمي X60 Ultra Complete",
+    "url": "https://www.amazon.sa/dp/B0GLGKCVYD?tag=pmme06-21",
+    "fee_bucket": "home_grocery_outdoor_appliances_pets_toys",
+    "fee_rate": 0.04,
+    "estimated_commission": 207.88,
+    "ts": "2026-11-30T22:10:27+00:00",
+    "price": 5197.0,
+    "was_price": 7999.0
   },
-  "last_template": 5,
-  "last_type": "CELLULAR_PHONE",
-  "last_fee_bucket": "electronics_pc_wireless_camera_video_games_giftcard"
+  "last_template": 0,
+  "last_type": "ROBOTIC_VACUUM_CLEANER",
+  "last_fee_bucket": "home_grocery_outdoor_appliances_pets_toys"
 }
