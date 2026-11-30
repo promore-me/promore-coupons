@@ -369,20 +369,29 @@
       "url": "https://www.amazon.sa/dp/B0882QLRT2?tag=pmme06-21",
       "price": 14.5,
       "was_price": 33.95
+    },
+    {
+      "asin": "B0FN7QV838",
+      "ts": "2026-11-30T19:30:07+00:00",
+      "discount_percent": 41,
+      "name": "فيليبس ماكينة تشذيب وحلاقة للجسم BG7470/15",
+      "url": "https://www.amazon.sa/dp/B0FN7QV838?tag=pmme06-21",
+      "price": 258.77,
+      "was_price": 438.0
     }
   ],
   "last_draft": {
-    "asin": "B0882QLRT2",
-    "template": 0,
+    "asin": "B0FN7QV838",
+    "template": 4,
     "cta": null,
-    "product_type": "FACIAL_TISSUE",
-    "discount_percent": 57,
-    "name": "كلينكس مناديل وجه نايلون فائق القوة طبقتان حزمة",
-    "url": "https://www.amazon.sa/dp/B0882QLRT2?tag=pmme06-21",
-    "ts": "2026-11-30T19:20:06+00:00",
-    "price": 14.5,
-    "was_price": 33.95
+    "product_type": "ELECTRIC_SHAVER",
+    "discount_percent": 41,
+    "name": "فيليبس ماكينة تشذيب وحلاقة للجسم BG7470/15",
+    "url": "https://www.amazon.sa/dp/B0FN7QV838?tag=pmme06-21",
+    "ts": "2026-11-30T19:30:06+00:00",
+    "price": 258.77,
+    "was_price": 438.0
   },
-  "last_template": 0,
-  "last_type": "FACIAL_TISSUE"
+  "last_template": 4,
+  "last_type": "ELECTRIC_SHAVER"
 }
