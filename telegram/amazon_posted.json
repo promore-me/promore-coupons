@@ -198,20 +198,29 @@
       "url": "https://www.amazon.sa/dp/B0BY5G7Z6H?tag=pmme06-21",
       "price": 77.5,
       "was_price": 139.0
+    },
+    {
+      "asin": "B089G8RQWQ",
+      "ts": "2026-11-30T15:20:07+00:00",
+      "discount_percent": 15,
+      "name": "سكر ناعم من الاسرة 5 كغم",
+      "url": "https://www.amazon.sa/dp/B089G8RQWQ?tag=pmme06-21",
+      "price": 21.99,
+      "was_price": 26.0
     }
   ],
   "last_draft": {
-    "asin": "B0BY5G7Z6H",
-    "template": 3,
+    "asin": "B089G8RQWQ",
+    "template": 5,
     "cta": null,
-    "product_type": "ELECTRIC_SHAVER",
-    "discount_percent": 44,
-    "name": "فيليبس ماكينة OneBlade QP1424/10",
-    "url": "https://www.amazon.sa/dp/B0BY5G7Z6H?tag=pmme06-21",
-    "ts": "2026-11-30T15:00:08+00:00",
-    "price": 77.5,
-    "was_price": 139.0
+    "product_type": "SUGAR",
+    "discount_percent": 15,
+    "name": "سكر ناعم من الاسرة 5 كغم",
+    "url": "https://www.amazon.sa/dp/B089G8RQWQ?tag=pmme06-21",
+    "ts": "2026-11-30T15:20:06+00:00",
+    "price": 21.99,
+    "was_price": 26.0
   },
-  "last_template": 3,
-  "last_type": "ELECTRIC_SHAVER"
+  "last_template": 5,
+  "last_type": "SUGAR"
 }
