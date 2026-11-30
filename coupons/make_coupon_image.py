@@ -25,7 +25,12 @@ from PIL import Image, ImageChops, ImageDraw, ImageFilter, ImageFont, features
 
 W_DEFAULT, H_DEFAULT = 1600, 900
 
-# Preferred fonts (Noto for Arabic joining via raqm)
+# Bundled first so the GitHub runner and the box render identically.
+# Cairo covers Arabic, Latin, digits, and the ASCII percent sign; Noto Kufi
+# (the previous runner fallback) does not include U+0025 "%".
+FONT_DIR = Path(__file__).resolve().parent / "brand" / "fonts"
+BUNDLED_CAIRO = FONT_DIR / "Cairo-VariableFont_slnt,wght.ttf"
+
 def _find_font(*candidates):
     import glob
     for c in candidates:
@@ -37,6 +42,11 @@ def _find_font(*candidates):
                 return hits[0]
     return candidates[0] if candidates else ""
 
+CAIRO_VAR = _find_font(
+    str(BUNDLED_CAIRO),
+    "/usr/share/fonts/truetype/sand-box/google/Cairo/Cairo-VariableFont_slnt,wght.ttf",
+)
+# System faces are fallbacks only, after the bundled Cairo.
 NASKH_BOLD = _find_font(
     "/usr/share/fonts/truetype/noto/NotoNaskhArabic-Bold.ttf",
     "/usr/share/fonts/truetype/noto/NotoNaskhArabic-SemiBold.ttf",
@@ -47,18 +57,6 @@ NASKH_REG = _find_font(
     "/usr/share/fonts/truetype/noto/NotoNaskhArabic-Regular.ttf",
     "/usr/share/fonts/truetype/noto/NotoSansArabic-Regular.ttf",
     "/usr/share/fonts/truetype/amiri/Amiri-Regular.ttf",
-)
-KUFI_EXTRABOLD = _find_font(
-    "/usr/share/fonts/truetype/noto/NotoKufiArabic-ExtraBold.ttf",
-    "/usr/share/fonts/truetype/noto/NotoKufiArabic-Bold.ttf",
-    NASKH_BOLD,
-)
-KUFI_BOLD = _find_font(
-    "/usr/share/fonts/truetype/noto/NotoKufiArabic-Bold.ttf",
-    NASKH_BOLD,
-)
-CAIRO_VAR = _find_font(
-    "/usr/share/fonts/truetype/sand-box/google/Cairo/Cairo-VariableFont_slnt,wght.ttf",
 )
 SANS_BOLD = _find_font(
     "/usr/share/fonts/truetype/dejavu/DejaVuSans-Bold.ttf",
@@ -87,21 +85,218 @@ HAS_RAQM = bool(features.check("raqm"))
 PROMORE_LOGO = Path(__file__).resolve().parent / "brand" / "promore_logo.png"
 PROMORE_LOGO_FRACTION = 0.13
 
-def _headline_font(size: int) -> ImageFont.FreeTypeFont:
-    """Cairo ExtraBold covers Arabic plus the ASCII percent sign."""
-    if os.path.isfile(CAIRO_VAR):
-        font = ImageFont.truetype(CAIRO_VAR, size=size)
+def _cairo_font(size: int, weight: str = "ExtraBold") -> ImageFont.FreeTypeFont:
+    """Load the bundled Cairo variable font at the given named weight."""
+    path = CAIRO_VAR
+    if not path or not os.path.isfile(path):
+        raise RuntimeError(
+            f"Bundled Cairo font is missing (looked for {BUNDLED_CAIRO}). "
+            "Refusing to draw coupon text with a face that may lack '%'."
+        )
+    font = ImageFont.truetype(path, size=size)
+    try:
+        font.set_variation_by_name(weight)
+    except OSError:
+        axes = {"ExtraBold": 800, "Bold": 700, "SemiBold": 600, "Medium": 500, "Regular": 400}
         try:
-            font.set_variation_by_name("ExtraBold")
+            font.set_variation_by_axes([axes.get(weight, 800), 0])  # Weight, Slant
         except OSError:
-            try:
-                font.set_variation_by_axes([800, 0])  # Weight, Slant
-            except OSError:
-                pass
-        return font
-    if os.path.isfile(KUFI_EXTRABOLD):
-        return ImageFont.truetype(KUFI_EXTRABOLD, size=size)
-    return _font(SANS_BOLD, size)
+            print(f"Warning: could not set Cairo weight {weight!r}; using default.", file=sys.stderr)
+    # Keep the path on the object so glyph checks know which file was used.
+    try:
+        font.path = path  # type: ignore[attr-defined]
+    except Exception:
+        pass
+    return font
+
+
+def _headline_font(size: int) -> ImageFont.FreeTypeFont:
+    """Headline face: bundled Cairo ExtraBold (Arabic + Latin + digits + %)."""
+    return _cairo_font(size, "ExtraBold")
+
+
+_CMAP_CACHE: dict[str, frozenset[int]] = {}
+
+
+def _ttf_cmap(path: str) -> frozenset[int]:
+    """Read Unicode codepoints from a TTF/OTF cmap (formats 4 and 12)."""
+    if path in _CMAP_CACHE:
+        return _CMAP_CACHE[path]
+    data = Path(path).read_bytes()
+    if len(data) < 12:
+        _CMAP_CACHE[path] = frozenset()
+        return _CMAP_CACHE[path]
+    import struct
+    scaler, num_tables, _, _, _ = struct.unpack(">IHHHH", data[:12])
+    cmap_off = None
+    for i in range(num_tables):
+        rec = 12 + i * 16
+        tag = data[rec:rec + 4]
+        off = struct.unpack(">I", data[rec + 8:rec + 12])[0]
+        if tag == b"cmap":
+            cmap_off = off
+            break
+    cps: set[int] = set()
+    if cmap_off is None or cmap_off + 4 > len(data):
+        _CMAP_CACHE[path] = frozenset()
+        return _CMAP_CACHE[path]
+    _ver, nsub = struct.unpack(">HH", data[cmap_off:cmap_off + 4])
+    records = []
+    for i in range(nsub):
+        plat, enc, off = struct.unpack(">HHI", data[cmap_off + 4 + i * 8:cmap_off + 12 + i * 8])
+        records.append((plat, enc, cmap_off + off))
+    for plat, enc, off in records:
+        if off + 2 > len(data):
+            continue
+        fmt = struct.unpack(">H", data[off:off + 2])[0]
+        if fmt == 4 and off + 14 <= len(data):
+            _f, length, _lang, seg_count_x2, _, _, _ = struct.unpack(">HHHHHHH", data[off:off + 14])
+            seg_count = seg_count_x2 // 2
+            end_off = off + 14
+            start_off = end_off + 2 + seg_count * 2  # + reservedPad
+            delta_off = start_off + seg_count * 2
+            range_off = delta_off + seg_count * 2
+            if range_off + seg_count * 2 > len(data):
+                continue
+            ends = struct.unpack(">" + "H" * seg_count, data[end_off:end_off + seg_count * 2])
+            starts = struct.unpack(">" + "H" * seg_count, data[start_off:start_off + seg_count * 2])
+            deltas = struct.unpack(">" + "h" * seg_count, data[delta_off:delta_off + seg_count * 2])
+            range_offs = struct.unpack(">" + "H" * seg_count, data[range_off:range_off + seg_count * 2])
+            for i in range(seg_count):
+                start, end = starts[i], ends[i]
+                if start == 0xFFFF and end == 0xFFFF:
+                    continue
+                if range_offs[i] == 0:
+                    for cp in range(start, end + 1):
+                        glyph = (cp + deltas[i]) & 0xFFFF
+                        if glyph:
+                            cps.add(cp)
+                else:
+                    for j, cp in enumerate(range(start, end + 1)):
+                        ro = range_off + i * 2 + range_offs[i] + j * 2
+                        if ro + 2 > len(data):
+                            break
+                        glyph_id = struct.unpack(">H", data[ro:ro + 2])[0]
+                        if glyph_id:
+                            glyph = (glyph_id + deltas[i]) & 0xFFFF
+                            if glyph:
+                                cps.add(cp)
+        elif fmt == 12 and off + 16 <= len(data):
+            # reserved, length, language, nGroups
+            _f, _res, length, _lang, ng = struct.unpack(">HHIII", data[off:off + 16])
+            for i in range(ng):
+                rec = off + 16 + i * 12
+                if rec + 12 > len(data):
+                    break
+                start, end, glyph = struct.unpack(">III", data[rec:rec + 12])
+                for cp in range(start, end + 1):
+                    if glyph or cp == start:
+                        # glyph 0 at the start of a group may still be .notdef
+                        gid = glyph + (cp - start)
+                        if gid:
+                            cps.add(cp)
+                    elif glyph + (cp - start):
+                        cps.add(cp)
+    _CMAP_CACHE[path] = frozenset(cps)
+    return _CMAP_CACHE[path]
+
+
+def _font_path_of(font) -> str:
+    path = getattr(font, "path", None) or CAIRO_VAR
+    return path if path and os.path.isfile(path) else CAIRO_VAR
+
+
+def _is_non_painting(ch: str) -> bool:
+    o = ord(ch)
+    if ch.isspace():
+        return True
+    # Bidirectional isolates we insert, ZW*, format, variation selectors, tag chars.
+    if 0x200B <= o <= 0x200F or 0x202A <= o <= 0x202E or 0x2060 <= o <= 0x206F:
+        return True
+    if 0xFE00 <= o <= 0xFE0F or o == 0x034F:
+        return True
+    import unicodedata
+    return unicodedata.category(ch) in {"Cc", "Cf", "Zl", "Zp"}
+
+
+def _is_optional_pictograph(ch: str) -> bool:
+    """Emoji and similar symbols we would rather drop than draw as tofu."""
+    if _is_non_painting(ch):
+        return False
+    o = ord(ch)
+    if 0x1F000 <= o <= 0x1FAFF or 0x1F300 <= o <= 0x1F9FF:
+        return True
+    if 0x2600 <= o <= 0x27BF or 0x2300 <= o <= 0x23FF:
+        return True
+    if o in {0x200D, 0xFE0F, 0x20E3}:
+        return True
+    import unicodedata
+    return unicodedata.category(ch) == "So" and o >= 0x2000
+
+
+def _missing_required(path: str, text: str) -> list[str]:
+    if not text:
+        return []
+    cmap = _ttf_cmap(path)
+    missing = []
+    for ch in text:
+        if _is_non_painting(ch) or _is_optional_pictograph(ch):
+            continue
+        if ord(ch) not in cmap:
+            missing.append(ch)
+    return missing
+
+
+def _strip_unrenderable(path: str, text: str, label: str) -> str:
+    """Drop optional pictographs the font lacks; fail loudly on required gaps."""
+    if not text:
+        return text
+    cmap = _ttf_cmap(path)
+    kept: list[str] = []
+    stripped: list[str] = []
+    required_missing: list[str] = []
+    for ch in text:
+        if _is_non_painting(ch) or ord(ch) in cmap:
+            kept.append(ch)
+            continue
+        if _is_optional_pictograph(ch):
+            stripped.append(ch)
+            continue
+        required_missing.append(ch)
+    if stripped:
+        shown = " ".join(f"U+{ord(c):04X}" for c in stripped)
+        print(f"coupon image: stripped unrenderable symbols from {label}: {shown}", file=sys.stderr)
+    if required_missing:
+        shown = ", ".join(f"{c!r} (U+{ord(c):04X})" for c in required_missing)
+        msg = (
+            f"coupon image: font {Path(path).name} is missing required glyphs "
+            f"in {label}: {shown}. Refusing to draw tofu boxes."
+        )
+        print(msg, file=sys.stderr)
+        raise RuntimeError(msg)
+    return "".join(kept)
+
+
+def _fallback_paths() -> list[str]:
+    paths = []
+    for p in (CAIRO_VAR, SANS_BOLD, SANS_REG, NASKH_BOLD, NASKH_REG):
+        if p and os.path.isfile(p) and p not in paths:
+            paths.append(p)
+    return paths
+
+
+def _covering_font_path(text: str, label: str) -> str:
+    """Pick a font that covers every required character in text."""
+    cleaned_candidates = []
+    for path in _fallback_paths():
+        try:
+            cleaned = _strip_unrenderable(path, text, label)
+        except RuntimeError:
+            continue
+        return path
+    # Re-run on the primary so the error message is raised.
+    _strip_unrenderable(CAIRO_VAR, text, label)
+    return CAIRO_VAR
 
 
 def _isolate_ltr_runs(text: str) -> str:
@@ -318,6 +513,9 @@ def make_coupon_image(store: str, logo_source: str, discount: str, code: str, ou
             file=sys.stderr,
         )
 
+    # Fail early (and strip emoji) for every string that might be drawn.
+    store = _strip_unrenderable(CAIRO_VAR, store or "", "store")
+
     img = Image.new("RGB", (width, height), BG)
     draw = ImageDraw.Draw(img)
 
@@ -373,6 +571,8 @@ def make_coupon_image(store: str, logo_source: str, discount: str, code: str, ou
         draw.polygon([(cx, rule_y - 5), (cx + 5, rule_y), (cx, rule_y + 5), (cx - 5, rule_y)], fill=GOLD)
 
     # Large Arabic discount. Isolate digits+% so they stay "80%" not "%80".
+    # Validate/strip against the bundled Cairo face before drawing anything.
+    discount = _strip_unrenderable(CAIRO_VAR, discount, "discount")
     discount_draw = _isolate_ltr_runs(discount)
     discount_font_size = 110
     dfont = _headline_font(discount_font_size)
@@ -388,8 +588,8 @@ def make_coupon_image(store: str, logo_source: str, discount: str, code: str, ou
     _draw_centered_text(draw, (width // 2, discount_y), discount_draw, dfont, INK)
 
     # Code box — leave a clear gap under the headline for the "الكود" label
-    code_text = (code or "").strip()
-    code_font = _font(SANS_BOLD, 64)
+    code_text = _strip_unrenderable(CAIRO_VAR, (code or "").strip(), "code")
+    code_font = _cairo_font(64, "Bold")
     cbbox = ImageDraw.Draw(Image.new("RGB", (1, 1))).textbbox((0, 0), code_text, font=code_font)
     cw, ch = cbbox[2] - cbbox[0], cbbox[3] - cbbox[1]
     box_w = max(440, cw + 140)
@@ -421,8 +621,8 @@ def make_coupon_image(store: str, logo_source: str, discount: str, code: str, ou
     _dashed_rounded_rect(draw, box, radius=16, fill=CODE_BOX_BG, outline=DASH, width=4, dash=16, gap=10)
 
     # Small Arabic label "الكود" clearly above the dashed box (no overlap)
-    label_font = _headline_font(28) if os.path.isfile(CAIRO_VAR) else _font(NASKH_REG, 28)
-    label = "الكود"
+    label = _strip_unrenderable(CAIRO_VAR, "الكود", "label")
+    label_font = _headline_font(28)
     _draw_centered_text(draw, (box_cx, box[1] - 28), label, label_font, GOLD)
 
     # Code itself (LTR, centered)
@@ -439,8 +639,9 @@ def make_coupon_image(store: str, logo_source: str, discount: str, code: str, ou
         img.paste(promo, (px, py), promo)
         draw = ImageDraw.Draw(img)
     else:
-        footer_font = _font(SANS_REG, 26)
-        draw.text((width // 2, ty1 - 38), "promore.me", font=footer_font, fill=FOOTER, anchor="mm")
+        footer = _strip_unrenderable(CAIRO_VAR, "promore.me", "footer")
+        footer_font = _cairo_font(26, "Regular")
+        draw.text((width // 2, ty1 - 38), footer, font=footer_font, fill=FOOTER, anchor="mm")
 
     out_path = Path(output)
     out_path.parent.mkdir(parents=True, exist_ok=True)
