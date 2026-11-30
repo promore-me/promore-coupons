@@ -569,6 +569,7 @@ def pick_coupon(
     demand: dict | None = None,
     hard_blocked: set[str] | None = None,
     posted: dict | None = None,
+    allow_relax: bool = True,
 ) -> dict:
     hard_blocked = hard_blocked or set()
     eligible = [
@@ -576,6 +577,10 @@ def pick_coupon(
         if c["store_key"] not in blocked and c["store_key"] not in hard_blocked
     ]
     relaxed = False
+    if not eligible and not allow_relax:
+        # Telegram: never repeat a store inside its cooldown; the caller skips
+        # the coupon or posts an Amazon deal instead.
+        raise RuntimeError("all coupon stores are within the cooldown")
     if not eligible:
         # Don't stall a recurring job if every store is in the soft cooldown.
         # hard_blocked (the other channel's marks) is never relaxed.
@@ -987,7 +992,10 @@ def cmd_generate(state_path: Path | None = None) -> int:
     if not demand:
         log("demand.json missing or empty; falling back to priority weights only")
     try:
-        coupon = pick_coupon(grouped, blocked, demand, hard_blocked=hard_blocked, posted=posted)
+        coupon = pick_coupon(
+            grouped, blocked, demand, hard_blocked=hard_blocked, posted=posted,
+            allow_relax=not is_telegram_state(state_path),
+        )
     except RuntimeError:
         if is_telegram_state(state_path):
             raise

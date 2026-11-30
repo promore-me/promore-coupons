@@ -1,7 +1,10 @@
 #!/usr/bin/env python3
 """Long-running Telegram slot runner for GitHub Actions.
 
-Posts each due 10-minute slot via hourly.py (slots.json ledger), pushes
+Wakes at each scheduled slot from schedule.json (peak-aware, 5-30 minute
+gaps, no slots in stop windows) and posts it via hourly.py (slots.json
+ledger). In stop windows it just sleeps (waking at most every 30 minutes
+for join counts), and still re-dispatches its successor on time. Pushes
 tg-state after every change, and also runs the daily digest and Friday
 pin at their times. After about 5h40m it exits so the workflow can
 stay under the 6h job limit; a successor is dispatched ~15 minutes
@@ -42,6 +45,10 @@ PIN = APP_ROOT / "telegram" / "channel_meta.py"
 SHARE = APP_ROOT / "telegram" / "share_post.py"
 JOINS = APP_ROOT / "telegram" / "joins.py"
 OPS_PATH = STATE_ROOT / "telegram" / "ops.json"
+SLOTS_PATH = STATE_ROOT / "telegram" / "slots.json"
+MAX_IDLE_SLEEP_SEC = int(os.environ.get("MAX_IDLE_SLEEP_SEC", "1800"))
+sys.path.insert(0, str(Path(__file__).resolve().parent))
+import schedule as sched  # noqa: E402
 PYTHON = sys.executable or "/usr/bin/python3"
 
 
@@ -221,6 +228,38 @@ def run_py(script: Path, extra: list[str] | None = None) -> int:
     return proc.returncode
 
 
+def open_slot_key(now: datetime) -> str | None:
+    """Key of the due, still-unfilled schedule slot (digest/share take one so
+    they never land within the 5-minute gap of a deal post)."""
+    try:
+        due = sched.due_slot(sched.load_config(), now)
+    except Exception as exc:
+        log(f"warn: schedule: {exc}")
+        return None
+    if not due:
+        return None
+    key = due[0].strftime("%Y-%m-%dT%H:%M")
+    try:
+        ledger = json.loads(SLOTS_PATH.read_text(encoding="utf-8"))
+    except (OSError, json.JSONDecodeError):
+        ledger = {}
+    if key in (ledger.get("posted_slots") or {}):
+        return None
+    return key
+
+
+def record_slot(key: str, kind: str, now: datetime) -> None:
+    try:
+        ledger = json.loads(SLOTS_PATH.read_text(encoding="utf-8"))
+    except (OSError, json.JSONDecodeError):
+        ledger = {}
+    ledger.setdefault("posted_slots", {})[key] = {"kind": kind, "ts": now.isoformat(timespec="seconds")}
+    SLOTS_PATH.parent.mkdir(parents=True, exist_ok=True)
+    tmp = SLOTS_PATH.with_suffix(".json.tmp")
+    tmp.write_text(json.dumps(ledger, ensure_ascii=False, indent=2) + "\n", encoding="utf-8")
+    tmp.replace(SLOTS_PATH)
+
+
 def maybe_digest_or_pin(now: datetime) -> str | None:
     """Run digest/pin when due. Returns a short label if something ran."""
     ops = load_ops()
@@ -228,20 +267,26 @@ def maybe_digest_or_pin(now: datetime) -> str | None:
     # Digest: 21:32 Riyadh.
     if now.hour > 21 or (now.hour == 21 and now.minute >= 32):
         digest = ops.setdefault("digest", {})
-        if day not in digest:
-            log("running daily digest")
+        slot = open_slot_key(now)
+        if day not in digest and slot:
+            log(f"running daily digest in slot {slot}")
             rc = run_py(DIGEST)
             digest[day] = {"ts": now.isoformat(timespec="seconds"), "exit": rc}
             save_ops(ops)
+            if rc == 0:
+                record_slot(slot, "digest", now)
             return "digest"
     # Daily "share the channel" post: first slot between 19:00 and 21:29 Riyadh.
     if now.hour in (19, 20) or (now.hour == 21 and now.minute < 30):
         share = ops.setdefault("share", {})
-        if day not in share:
-            log("running daily share post")
+        slot = open_slot_key(now)
+        if day not in share and slot:
+            log(f"running daily share post in slot {slot}")
             rc = run_py(SHARE)
             share[day] = {"ts": now.isoformat(timespec="seconds"), "exit": rc}
             save_ops(ops)
+            if rc == 0:
+                record_slot(slot, "share", now)
             return "share"
     # Friday pin: 09:02 Riyadh (weekday() == 4).
     if now.weekday() == 4 and (now.hour > 9 or (now.hour == 9 and now.minute >= 2)):
@@ -255,11 +300,29 @@ def maybe_digest_or_pin(now: datetime) -> str | None:
     return None
 
 
-def seconds_until_next_wake(now: datetime) -> float:
-    minute = (now.minute // 10) * 10
-    slot = now.replace(minute=minute, second=0, microsecond=0)
-    nxt = slot + timedelta(minutes=10, seconds=WAKE_GRACE_SEC)
-    return max(1.0, (nxt - now).total_seconds())
+def seconds_until_next_wake(now: datetime) -> tuple[float, str]:
+    """Seconds to the next schedule slot (or Friday 09:02 pin), capped at 30m."""
+    targets: list[tuple[datetime, str]] = []
+    try:
+        nxt = sched.next_slot(sched.load_config(), now)
+        if nxt:
+            targets.append((nxt[0] + timedelta(seconds=WAKE_GRACE_SEC), f"slot {nxt[0].strftime('%a %H:%M')} (every {nxt[1]}m)"))
+    except Exception as exc:
+        log(f"warn: schedule: {exc}; falling back to 10-minute wakes")
+        minute = (now.minute // 10) * 10
+        slot = now.replace(minute=minute, second=0, microsecond=0)
+        targets.append((slot + timedelta(minutes=10, seconds=WAKE_GRACE_SEC), "fallback 10m"))
+    if now.weekday() == 4:
+        pin_at = now.replace(hour=9, minute=2, second=0, microsecond=0)
+        if now < pin_at:
+            targets.append((pin_at, "Friday pin"))
+    if not targets:
+        return float(MAX_IDLE_SLEEP_SEC), "idle"
+    when, label = min(targets)
+    secs = (when - now).total_seconds()
+    if secs > MAX_IDLE_SLEEP_SEC:
+        return float(MAX_IDLE_SLEEP_SEC), f"idle check (next {label})"
+    return max(1.0, secs), label
 
 
 def configure_git() -> None:
@@ -311,8 +374,14 @@ def main() -> int:
             break
         if not redispatched and remaining <= REDISPATCH_REMAINING_MIN * 60:
             redispatched = dispatch_successor()
-        wake = min(seconds_until_next_wake(now_riyadh()), remaining)
-        log(f"sleep {int(wake)}s until next slot")
+        wake, label = seconds_until_next_wake(now_riyadh())
+        if not redispatched:
+            # Wake in time to dispatch the successor even across a long stop window.
+            until_redispatch = remaining - REDISPATCH_REMAINING_MIN * 60
+            if until_redispatch > 0 and until_redispatch < wake:
+                wake, label = until_redispatch, "successor dispatch"
+        wake = max(1.0, min(wake, remaining))
+        log(f"sleep {int(wake)}s until {label}")
         time.sleep(wake)
 
     if not redispatched:

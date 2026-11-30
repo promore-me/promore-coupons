@@ -1,13 +1,18 @@
 #!/usr/bin/env python3
-"""Telegram posts to @promoredotme every 10 minutes, 24/7 (Asia/Riyadh).
+"""Telegram posts to @promoredotme on a peak-aware schedule (Asia/Riyadh).
 
-Slots (1:1):
-  :00 :20 :40  Amazon deal (text + affiliate link; product URL first)
-  :10 :30 :50  Coupon (generated image + coupon-page link)
+Slot times come from schedule.json (see schedule.py): every 5 minutes at peak,
+tapering to 10/15/20/30 and stopping off-peak, with separate weekday,
+Thursday, Friday and Saturday profiles.
 
-No quiet hours. A late run posts only the most recently due slot, and never
-posts the same slot twice (slots.json ledger). If nothing qualifies, skip
-rather than post a near-duplicate.
+Mix is 1:1: each post alternates Amazon deal / coupon (from the ledger's last
+kind). If the wanted kind has nothing fresh (coupon stores all inside their 6h
+cooldown, or no unposted Amazon deal), the other kind is used; if neither has
+anything, the slot is skipped rather than reposting a duplicate.
+
+A late run posts only the most recently due slot (and only while still inside
+that slot's interval), never posts the same slot twice (slots.json ledger),
+and never posts within min_gap_minutes of the previous post.
 
 Usage:
   python3 hourly.py
@@ -43,11 +48,8 @@ AMAZON_TG_STATE = STATE_DIR / "amazon_posted.json"
 COUPON_TG_STATE = STATE_DIR / "coupon_posted.json"
 
 RIYADH = timezone(timedelta(hours=3))
-# 1:1 grid: even tens = Amazon, odd = coupon (144/day, 72 of each).
-SLOT_KIND_1_1 = {0: "amazon", 10: "coupon", 20: "amazon", 30: "coupon", 40: "amazon", 50: "coupon"}
-# Fallback 2:1 when the coupon store pool cannot sustain 72 unique posts/day
-# under the 6h per-store cooldown (capacity = stores * 4).
-SLOT_KIND_2_1 = {0: "amazon", 10: "amazon", 20: "coupon", 30: "amazon", 40: "amazon", 50: "coupon"}
+sys.path.insert(0, str(CODE_DIR))
+import schedule as sched  # noqa: E402
 PYTHON = sys.executable or "/usr/bin/python3"
 
 
@@ -119,54 +121,18 @@ def save_json(path: Path, data) -> None:
     tmp.replace(path)
 
 
-def due_slot(now: datetime) -> datetime:
-    """Most recently due 10-minute slot at or before now (Riyadh)."""
-    minute = (now.minute // 10) * 10
-    return now.replace(minute=minute, second=0, microsecond=0)
-
-
-def coupon_daily_capacity() -> int:
-    """Unique coupon posts/day the 6h store cooldown can support."""
-    state = Path(os.environ.get("COUPONS_STATE_DIR", "/workspace/coupons")).resolve()
-    candidates = [
-        state / "demand.json",
-        state / "cache" / "live_coupons.json",
-        COUPONS_CODE / "demand.json",
-        COUPONS_CODE / "coupons.json",
-    ]
-    stores: set[str] = set()
-    for path in candidates:
-        if not path.is_file():
+def last_post(slots: dict) -> tuple[datetime | None, str | None]:
+    best_ts, best_kind = None, None
+    for entry in (slots.get("posted_slots") or {}).values():
+        if not isinstance(entry, dict) or not entry.get("ts"):
             continue
         try:
-            data = json.loads(path.read_text(encoding="utf-8"))
-        except (OSError, json.JSONDecodeError):
+            ts = datetime.fromisoformat(entry["ts"])
+        except ValueError:
             continue
-        if isinstance(data, dict):
-            if "coupons" in data and isinstance(data["coupons"], list):
-                for row in data["coupons"]:
-                    if isinstance(row, dict) and row.get("store_key"):
-                        stores.add(row["store_key"])
-            else:
-                stores.update(str(k) for k in data.keys() if k not in {"updated_at", "fetched_at"})
-        elif isinstance(data, list):
-            for row in data:
-                if isinstance(row, dict) and row.get("store_key"):
-                    stores.add(row["store_key"])
-        if stores:
-            break
-    return len(stores) * 4  # 6-hour cooldown
-
-
-def active_grid() -> dict:
-    capacity = coupon_daily_capacity()
-    if capacity < 72:
-        return SLOT_KIND_2_1
-    return SLOT_KIND_1_1
-
-
-def kind_for(slot: datetime) -> str:
-    return active_grid()[slot.minute]
+        if best_ts is None or ts > best_ts:
+            best_ts, best_kind = ts, entry.get("kind")
+    return best_ts, best_kind
 
 
 def slot_key(slot: datetime) -> str:
@@ -266,7 +232,7 @@ def publish(kind: str, item: dict) -> dict:
 
 
 def main(argv=None) -> int:
-    parser = argparse.ArgumentParser(description="10-minute Telegram Amazon/coupon poster")
+    parser = argparse.ArgumentParser(description="Peak-aware Telegram Amazon/coupon poster")
     parser.add_argument("--dry-run", action="store_true")
     parser.add_argument("--ignore-schedule", action="store_true", help="Post even if this slot was already filled")
     parser.add_argument("--kind", choices=("amazon", "coupon"), help="Force kind (still uses the due slot key unless --ignore-schedule)")
@@ -280,23 +246,37 @@ def main(argv=None) -> int:
 
     try:
         now = now_riyadh()
-        slot = due_slot(now)
-        grid = active_grid()
-        kind = args.kind or grid[slot.minute]
+        cfg = sched.load_config()
+        due = sched.due_slot(cfg, now)
+        if due is None:
+            if not args.ignore_schedule:
+                log("skip: no slot due (stop window or between slots)")
+                return 0
+            due = (now.replace(second=0, microsecond=0), cfg.get("min_gap_minutes", 5))
+        slot, every = due
         key = slot_key(slot)
-        if grid is SLOT_KIND_2_1:
-            log(f"grid=2:1 coupon daily capacity {coupon_daily_capacity()} < 72")
         slots = load_slots()
         if slot_already_posted(slots, key) and not args.ignore_schedule:
             log(f"skip: slot {key} already posted")
             return 0
+        last_ts, last_kind = last_post(slots)
+        min_gap = timedelta(minutes=int(cfg.get("min_gap_minutes", 5))) - timedelta(seconds=30)
+        if last_ts is not None and now - last_ts < min_gap and not args.ignore_schedule:
+            log(f"skip: slot {key} last post {last_ts.isoformat(timespec='seconds')} is under the min gap")
+            return 0
+        kind = args.kind or ("coupon" if last_kind == "amazon" else "amazon")
         if not args.dry_run and not os.environ.get("TG_BOT_TOKEN"):
             log("error: TG_BOT_TOKEN is missing (env and .env)")
             return 1
 
         result = try_kind(kind)
+        if not result["ok"] and not args.kind:
+            other = "amazon" if kind == "coupon" else "coupon"
+            log(f"{kind} has nothing fresh for {key} ({result['error']}); trying {other}")
+            result = try_kind(other)
+            kind = other
         if not result["ok"]:
-            log(f"skip: nothing qualifies for {key} {kind} ({result['error']})")
+            log(f"skip: nothing fresh for {key} ({result['error']})")
             return 0
 
         item = result["item"]
@@ -306,6 +286,7 @@ def main(argv=None) -> int:
                 "dry_run": True,
                 "kind": kind,
                 "slot": key,
+                "every_min": every,
                 "text": item.get("text"),
                 "asin": item.get("asin"),
                 "discount_percent": item.get("discount_percent"),

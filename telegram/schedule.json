@@ -1,0 +1,65 @@
+{
+  "_doc": [
+    "Telegram posting cadence for @promoredotme. All times Asia/Riyadh.",
+    "Each profile lists windows as [start, end, every_minutes]. Times are measured from",
+    "that profile's own midnight; times past 24:00 (e.g. 25:30 = 01:30 next day) belong",
+    "to the previous evening's profile. Gaps between windows = no posting (stop).",
+    "Slots fall at start + k*every inside each window. Keep every >= min_gap_minutes."
+  ],
+  "timezone": "Asia/Riyadh",
+  "utc_offset_hours": 3,
+  "min_gap_minutes": 5,
+  "days": {
+    "sun": "weekday",
+    "mon": "weekday",
+    "tue": "weekday",
+    "wed": "weekday",
+    "thu": "thursday",
+    "fri": "friday",
+    "sat": "saturday"
+  },
+  "profiles": {
+    "weekday": [
+      ["07:00", "09:00", 30],
+      ["09:00", "12:00", 20],
+      ["12:00", "14:00", 10],
+      ["14:00", "17:00", 20],
+      ["17:00", "20:00", 10],
+      ["20:00", "23:30", 5],
+      ["23:30", "24:30", 10],
+      ["24:30", "25:30", 20]
+    ],
+    "thursday": [
+      ["07:00", "09:00", 30],
+      ["09:00", "12:00", 20],
+      ["12:00", "14:00", 10],
+      ["14:00", "17:00", 20],
+      ["17:00", "20:00", 10],
+      ["20:00", "25:00", 5],
+      ["25:00", "26:00", 10],
+      ["26:00", "27:00", 20]
+    ],
+    "friday": [
+      ["10:00", "11:30", 20],
+      ["11:30", "13:30", 30],
+      ["13:30", "17:00", 15],
+      ["17:00", "20:00", 10],
+      ["20:00", "24:30", 5],
+      ["24:30", "25:30", 10],
+      ["25:30", "26:30", 20]
+    ],
+    "saturday": [
+      ["10:00", "13:00", 20],
+      ["13:00", "17:00", 15],
+      ["17:00", "20:00", 10],
+      ["20:00", "24:00", 5],
+      ["24:00", "25:00", 10],
+      ["25:00", "25:30", 20]
+    ]
+  },
+  "health": {
+    "_doc": "Overdue when 2+ scheduled slots, each older than grace_minutes, passed since the last post. Stop windows have no slots, so never overdue there.",
+    "grace_minutes": 15,
+    "missed_slots_allowed": 1
+  }
+}
