@@ -97,18 +97,25 @@
       "discount_percent": 53,
       "name": "من فينيش عبوة من 4 قطع من منظف",
       "url": "https://www.amazon.sa/dp/B0B2YYLLP4?tag=pmme06-21"
+    },
+    {
+      "asin": "B08ZTKQ9HQ",
+      "ts": "2026-11-30T11:00:06+00:00",
+      "discount_percent": 37,
+      "name": "سائل ديتول المطهر والمضاد للبكتيريا لحماية فعالة",
+      "url": "https://www.amazon.sa/dp/B08ZTKQ9HQ?tag=pmme06-21"
     }
   ],
   "last_draft": {
-    "asin": "B0B2YYLLP4",
-    "template": 0,
+    "asin": "B08ZTKQ9HQ",
+    "template": 6,
     "cta": null,
-    "product_type": "DISHWASHER_DETERGENT",
-    "discount_percent": 53,
-    "name": "من فينيش عبوة من 4 قطع من منظف",
-    "url": "https://www.amazon.sa/dp/B0B2YYLLP4?tag=pmme06-21",
-    "ts": "2026-11-30T10:40:05+00:00"
+    "product_type": "CLEANING_AGENT",
+    "discount_percent": 37,
+    "name": "سائل ديتول المطهر والمضاد للبكتيريا لحماية فعالة",
+    "url": "https://www.amazon.sa/dp/B08ZTKQ9HQ?tag=pmme06-21",
+    "ts": "2026-11-30T11:00:05+00:00"
   },
-  "last_template": 0,
-  "last_type": "DISHWASHER_DETERGENT"
+  "last_template": 6,
+  "last_type": "CLEANING_AGENT"
 }
