@@ -1,0 +1,53 @@
+#!/bin/bash
+# Push X marks (amazon-deals/posted.json, coupons/posted.json) and the Amazon
+# pool cache to the tg-state branch of promore-me/promore-coupons.
+# Safe to run after an X --mark or a pool refresh. Never prints tokens.
+# Skips itself when running inside GitHub Actions.
+set -euo pipefail
+
+if [ "${GITHUB_ACTIONS:-}" = "true" ]; then
+  exit 0
+fi
+if [ -z "${GH_TOKEN:-}" ]; then
+  echo "sync_to_github.sh: GH_TOKEN not set, skip" >&2
+  exit 0
+fi
+
+REPO="${TG_STATE_REPO:-promore-me/promore-coupons}"
+BRANCH="${TG_STATE_BRANCH:-tg-state}"
+AMAZON_SRC="${AMAZON_STATE_DIR:-/workspace/amazon-deals}"
+COUPONS_SRC="${COUPONS_STATE_DIR:-/workspace/coupons}"
+WORKDIR=$(mktemp -d)
+cleanup() { rm -rf "$WORKDIR"; }
+trap cleanup EXIT
+
+export GIT_TERMINAL_PROMPT=0
+# Use gh so the token never appears in a remote URL in logs.
+if ! gh repo clone "$REPO" "$WORKDIR" -- --branch "$BRANCH" --depth 1 --quiet >/dev/null 2>&1; then
+  echo "sync_to_github.sh: could not clone $REPO@$BRANCH" >&2
+  exit 0
+fi
+
+mkdir -p "$WORKDIR/amazon-deals" "$WORKDIR/coupons"
+copy_if() {
+  local src="$1" dest="$2"
+  if [ -f "$src" ]; then
+    mkdir -p "$(dirname "$dest")"
+    cp -f "$src" "$dest"
+  fi
+}
+copy_if "$AMAZON_SRC/posted.json" "$WORKDIR/amazon-deals/posted.json"
+copy_if "$AMAZON_SRC/pool_cache.json" "$WORKDIR/amazon-deals/pool_cache.json"
+copy_if "$COUPONS_SRC/posted.json" "$WORKDIR/coupons/posted.json"
+copy_if "$COUPONS_SRC/demand.json" "$WORKDIR/coupons/demand.json"
+
+cd "$WORKDIR"
+git config user.name "ProMore sync"
+git config user.email "promore-me@users.noreply.github.com"
+git add amazon-deals/posted.json amazon-deals/pool_cache.json coupons/posted.json coupons/demand.json 2>/dev/null || true
+if git diff --cached --quiet; then
+  exit 0
+fi
+git commit -m "sync: X marks and pool cache from box $(date -u +%Y-%m-%dT%H:%MZ)" >/dev/null
+git push origin "$BRANCH" >/dev/null
+echo "sync_to_github.sh: pushed X marks / pool cache to $BRANCH"

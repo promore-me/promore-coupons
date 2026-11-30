@@ -1,0 +1,97 @@
+name: Telegram post
+
+on:
+  schedule:
+    # Every 10 minutes. Minutes align in UTC and Asia/Riyadh.
+    - cron: "*/10 * * * *"
+    # Daily digest: 21:32 Riyadh (18:32 UTC), off the 10-minute grid.
+    - cron: "32 18 * * *"
+    # Weekly welcome refresh: Friday 09:02 Riyadh (06:02 UTC).
+    - cron: "2 6 * * 5"
+  workflow_dispatch:
+    inputs:
+      job:
+        description: Which job to run
+        type: choice
+        options:
+          - post
+          - digest
+          - pin
+        default: post
+
+concurrency:
+  group: telegram-post
+  cancel-in-progress: false
+
+permissions:
+  contents: write
+
+jobs:
+  run:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - name: Checkout scripts (main)
+        uses: actions/checkout@v4
+        with:
+          ref: main
+          path: app
+
+      - name: Checkout state (tg-state)
+        uses: actions/checkout@v4
+        with:
+          ref: tg-state
+          path: state
+
+      - name: Install fonts and Pillow
+        run: |
+          sudo apt-get update -qq
+          sudo DEBIAN_FRONTEND=noninteractive apt-get install -y -qq \
+            fonts-noto-core fonts-noto-ui-core fonts-noto-extra fonts-dejavu-core fonts-hosny-amiri \
+            python3-pil python3-pip libraqm0
+          python3 -c "from PIL import Image, ImageFont, features; print('pil', Image.__version__, 'raqm', features.check('raqm'))"
+
+      - name: Run job
+        env:
+          TG_BOT_TOKEN: ${{ secrets.TG_BOT_TOKEN }}
+          TELEGRAM_STATE_DIR: ${{ github.workspace }}/state/telegram
+          AMAZON_STATE_DIR: ${{ github.workspace }}/state/amazon-deals
+          COUPONS_STATE_DIR: ${{ github.workspace }}/state/coupons
+          AMAZON_CODE_DIR: ${{ github.workspace }}/app/amazon-deals
+          COUPONS_CODE_DIR: ${{ github.workspace }}/app/coupons
+          TELEGRAM_LOG: ${{ github.workspace }}/state/telegram/hourly.log
+          TZ: Asia/Riyadh
+          PYTHONPATH: ${{ github.workspace }}/app/amazon-deals:${{ github.workspace }}/app/coupons
+        run: |
+          set -euo pipefail
+          mkdir -p "$TELEGRAM_STATE_DIR" "$AMAZON_STATE_DIR" "$COUPONS_STATE_DIR"
+          JOB="post"
+          if [ "${{ github.event_name }}" = "workflow_dispatch" ]; then
+            JOB="${{ github.event.inputs.job }}"
+          elif [ "${{ github.event_name }}" = "schedule" ]; then
+            case "${{ github.event.schedule }}" in
+              "32 18 * * *") JOB="digest" ;;
+              "2 6 * * 5") JOB="pin" ;;
+              *) JOB="post" ;;
+            esac
+          fi
+          echo "Running job=$JOB at $(date '+%Y-%m-%d %H:%M:%S %z')"
+          case "$JOB" in
+            digest) python3 app/telegram/digest.py ;;
+            pin) python3 app/telegram/channel_meta.py --refresh-pin ;;
+            *) python3 app/telegram/hourly.py ;;
+          esac
+
+      - name: Commit state back to tg-state
+        working-directory: state
+        run: |
+          set -euo pipefail
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add -A
+          if git diff --cached --quiet; then
+            echo "No state changes"
+            exit 0
+          fi
+          git commit -m "chore(state): telegram run $(date -u +%Y-%m-%dT%H:%MZ)"
+          git push origin HEAD:tg-state

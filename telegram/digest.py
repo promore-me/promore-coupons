@@ -1,0 +1,192 @@
+#!/usr/bin/env python3
+"""Daily 'best deals of the day' recap for @promoredotme, around 21:30 Asia/Riyadh.
+
+Prefers Amazon deals already posted to Telegram today (no new overlap).
+If fewer than 3 are on record, fills from the cached live pool (skipping X's
+7-day marks and today's Telegram posts) and marks any fillers used.
+
+Usage:
+  python3 /workspace/telegram/digest.py
+  python3 /workspace/telegram/digest.py --dry-run
+"""
+from __future__ import annotations
+
+import argparse
+import json
+import os
+import sys
+from datetime import datetime, timedelta, timezone
+from pathlib import Path
+
+CODE_DIR = Path(__file__).resolve().parent
+STATE_DIR = Path(os.environ.get("TELEGRAM_STATE_DIR", "/workspace/telegram")).resolve()
+sys.path.insert(0, os.environ.get("AMAZON_CODE_DIR", "/workspace/amazon-deals"))
+import fetch_deals  # noqa: E402
+import make_post  # noqa: E402
+
+RIYADH = timezone(timedelta(hours=3))
+TAG = "pmme06-21"
+PAGE_LINK = "https://www.promore.me/p/discount-codes.html"
+ENV_FILE = STATE_DIR / ".env"
+LOG = Path(os.environ.get("TELEGRAM_LOG", str(STATE_DIR / "hourly.log")))
+AMAZON_TG_STATE = STATE_DIR / "amazon_posted.json"
+TOP_N = 5
+
+
+def now_riyadh() -> datetime:
+    return datetime.now(RIYADH)
+
+
+def load_dotenv() -> None:
+    if os.environ.get("TG_BOT_TOKEN"):
+        return
+    env_file = ENV_FILE if ENV_FILE.is_file() else Path("/workspace/telegram/.env")
+    if not env_file.is_file():
+        return
+    for line in env_file.read_text(encoding="utf-8").splitlines():
+        if line.startswith("TG_BOT_TOKEN="):
+            os.environ["TG_BOT_TOKEN"] = line.split("=", 1)[1].strip().strip("'").strip('"')
+            return
+
+
+def log(msg: str) -> None:
+    stamp = now_riyadh().strftime("%Y-%m-%d %H:%M:%S %z")
+    line = f"{stamp} digest: {msg}"
+    try:
+        LOG.open("a", encoding="utf-8").write(line + "\n")
+    except OSError:
+        pass
+    if sys.stderr.isatty():
+        print(line, file=sys.stderr, flush=True)
+
+
+def html_escape(s: str) -> str:
+    return (s or "").replace("&", "&amp;").replace("<", "&lt;").replace(">", "&gt;")
+
+
+def todays_posts(state: dict, today) -> list[dict]:
+    out = []
+    for row in state.get("posted") or []:
+        try:
+            ts = datetime.fromisoformat(row["ts"])
+            if ts.tzinfo is None:
+                ts = ts.replace(tzinfo=timezone.utc)
+            if ts.astimezone(RIYADH).date() == today:
+                out.append(row)
+        except Exception:
+            continue
+    return out
+
+
+def enrich_from_pool(rows: list[dict], deals_by_asin: dict) -> list[dict]:
+    filled = []
+    for row in rows:
+        deal = deals_by_asin.get(row["asin"]) or {}
+        filled.append({
+            "asin": row["asin"],
+            "discount_percent": row.get("discount_percent") or deal.get("discount_percent") or 0,
+            "name": row.get("name") or make_post.clean_name(deal.get("title"), deal.get("product_type")),
+            "url": row.get("url") or f"https://www.amazon.sa/dp/{row['asin']}?tag={TAG}",
+        })
+    return filled
+
+
+def fill_from_pool(already: list[dict], deals: list[dict], needed: int) -> list[dict]:
+    used = {r["asin"] for r in already}
+    x_skip = make_post.asins_from_state_file(make_post.DEFAULT_STATE, days=make_post.REPOST_DAYS)
+    cands = make_post._qualifying(deals, used | x_skip)
+    cands.sort(key=lambda d: d.get("discount_percent") or 0, reverse=True)
+    added = []
+    for d in cands:
+        if len(already) + len(added) >= needed:
+            break
+        added.append({
+            "asin": d["asin"],
+            "discount_percent": d["discount_percent"],
+            "name": make_post.clean_name(d.get("title"), d.get("product_type")),
+            "url": f"https://www.amazon.sa/dp/{d['asin']}?tag={TAG}",
+            "filler": True,
+        })
+    return added
+
+
+def build_text(items: list[dict], today) -> str:
+    date_ar = today.strftime("%Y-%m-%d")
+    lines = [f"🌙 <b>أفضل عروض اليوم على أمازون</b>", f"<i>{date_ar}</i>", ""]
+    for i, it in enumerate(items, 1):
+        name = html_escape(it.get("name") or it["asin"])
+        pct = int(it.get("discount_percent") or 0)
+        lines.append(f"{i}. 🔥 <b>خصم {pct}%</b> — {name}")
+        lines.append(it["url"])
+        lines.append("")
+    lines.append("عروض جديدة كل ربع ساعة على القناة، وكوبونات المتاجر من هنا 👇")
+    lines.append(PAGE_LINK)
+    lines.append("")
+    lines.append("#أمازون #عروض_السعودية")
+    return "\n".join(lines)
+
+
+def main(argv=None) -> int:
+    parser = argparse.ArgumentParser()
+    parser.add_argument("--dry-run", action="store_true")
+    args = parser.parse_args(argv)
+    load_dotenv()
+    today = now_riyadh().date()
+    state = make_post.load_state(str(AMAZON_TG_STATE))
+    cache = fetch_deals.load_pool(tag=TAG)
+    deals = cache.get("deals") or []
+    deals_by = {d["asin"]: d for d in deals}
+    items = enrich_from_pool(todays_posts(state, today), deals_by)
+    items.sort(key=lambda r: r.get("discount_percent") or 0, reverse=True)
+    # unique ASINs, keep highest first
+    seen = set()
+    uniq = []
+    for it in items:
+        if it["asin"] in seen:
+            continue
+        seen.add(it["asin"])
+        uniq.append(it)
+    items = uniq
+    fillers = []
+    if len(items) < 3:
+        fillers = fill_from_pool(items, deals, TOP_N)
+        items = items + fillers
+    items = items[:TOP_N]
+    if not items:
+        log("skip: no deals to recap")
+        return 0
+    text = build_text(items, today)
+    if args.dry_run:
+        print(json.dumps({
+            "dry_run": True,
+            "kind": "digest",
+            "count": len(items),
+            "asins": [i["asin"] for i in items],
+            "text": text,
+        }, ensure_ascii=False, indent=2))
+        log(f"dry-run would post digest of {len(items)} deals")
+        return 0
+    if not os.environ.get("TG_BOT_TOKEN"):
+        log("error: TG_BOT_TOKEN missing")
+        return 1
+    import subprocess
+    proc = subprocess.run(
+        [sys.executable, str(CODE_DIR / "tg_post.py"), "--html", "--text", text],
+        capture_output=True, text=True, timeout=120,
+    )
+    raw = (proc.stdout or "").strip()
+    try:
+        result = json.loads(raw) if raw else {"error": proc.stderr}
+    except json.JSONDecodeError:
+        result = {"error": raw or proc.stderr}
+    if not result.get("ok"):
+        log(f"error posting digest: {result}")
+        return 1
+    for it in fillers:
+        make_post.mark(str(AMAZON_TG_STATE), it["asin"])
+    log(f"posted digest n={len(items)} message_id={result.get('message_id')}")
+    return 0
+
+
+if __name__ == "__main__":
+    raise SystemExit(main())
