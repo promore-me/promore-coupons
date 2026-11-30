@@ -65,6 +65,36 @@ PEAK_MIN_DISCOUNT = 30
 def html_escape(s):
     return (s or "").replace("&", "&amp;").replace("<", "&lt;").replace(">", "&gt;")
 
+def format_sar(amount):
+    """Format a riyal amount for display, or None if it is missing/invalid."""
+    try:
+        val = float(amount)
+    except (TypeError, ValueError):
+        return None
+    if val <= 0:
+        return None
+    if abs(val - round(val)) < 0.005:
+        return f"{int(round(val))} ر.س"
+    return f"{val:.2f} ر.س"
+
+def telegram_price_html(price, was_price=None, compact=False):
+    """HTML price lines for Telegram. Never invents a was-price."""
+    current = format_sar(price)
+    if not current:
+        return ""
+    was = format_sar(was_price)
+    show_was = False
+    if was:
+        try:
+            show_was = float(was_price) > float(price)
+        except (TypeError, ValueError):
+            show_was = False
+    if show_was:
+        if compact:
+            return f"السعر قبل: <s>{was}</s> — بعد الخصم: <b>{current}</b>"
+        return f"السعر قبل: <s>{was}</s>\nبعد الخصم: <b>{current}</b>"
+    return f"السعر: <b>{current}</b>"
+
 TG_BODY_TEMPLATES = [
     "🔥 <b>خصم {pct}%</b> على <b>{name}</b> من أمازون\nلفترة محدودة 👇",
     "🛒 عرض جديد: <b>{name}</b>\nخصم <b>{pct}%</b> لفترة محدودة على أمازون 👇",
@@ -243,6 +273,10 @@ def mark(state_path, asin):
             entry["name"] = d.get("name")
         if d.get("url"):
             entry["url"] = d.get("url")
+        if d.get("price") is not None:
+            entry["price"] = d.get("price")
+        if d.get("was_price") is not None:
+            entry["was_price"] = d.get("was_price")
     s["posted"].append(entry)
     cutoff = now_utc() - datetime.timedelta(days=30)
     s["posted"] = [p for p in s["posted"] if datetime.datetime.fromisoformat(p["ts"]) >= cutoff]
@@ -252,11 +286,15 @@ def mark(state_path, asin):
     print(json.dumps({"marked": asin, "posted_count": len(s["posted"])}, ensure_ascii=False))
 
 
-def build_telegram_text(name, pct, url, follow=False):
-    """HTML body for Telegram: product link first (preview), then coupon-page CTA."""
+def build_telegram_text(name, pct, url, follow=False, price=None, was_price=None):
+    """HTML body for Telegram: offer, before/after prices, product link, then coupon-page CTA."""
     safe = html_escape(name)
     body = random.choice(TG_BODY_TEMPLATES).format(name=safe, pct=int(pct))
-    parts = [body, url, "", "كوبونات خصم للمزيد من المتاجر 👇", COUPON_PAGE_LINK]
+    parts = [body]
+    prices = telegram_price_html(price, was_price)
+    if prices:
+        parts.append(prices)
+    parts.extend([url, "", "كوبونات خصم للمزيد من المتاجر 👇", COUPON_PAGE_LINK])
     if follow:
         parts.extend(["", random.choice(X_FOLLOW_CTA_VARIANTS)])
     parts.extend(["", "#أمازون #عروض_السعودية"])
@@ -353,7 +391,10 @@ def draft(state_path):
     cta_i = None
     if using_telegram:
         follow = random.random() < 0.3
-        text = build_telegram_text(name, pick["discount_percent"], url, follow=follow)
+        text = build_telegram_text(
+            name, pick["discount_percent"], url, follow=follow,
+            price=pick.get("price"), was_price=pick.get("was_price"),
+        )
     else:
         avoid_cta = {s.get("last_cta"), (s.get("last_draft") or {}).get("cta")}
         cta_choices = [i for i in range(len(TG_CTA_VARIANTS)) if i not in avoid_cta] or list(range(len(TG_CTA_VARIANTS)))
@@ -369,6 +410,11 @@ def draft(state_path):
         "url": url,
         "ts": now_utc().isoformat(timespec="seconds"),
     }
+    if using_telegram:
+        if pick.get("price") is not None:
+            s["last_draft"]["price"] = pick.get("price")
+        if pick.get("was_price") is not None:
+            s["last_draft"]["was_price"] = pick.get("was_price")
     save_state(state_path, s)
     return {
         "asin": pick["asin"],

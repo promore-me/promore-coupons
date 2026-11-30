@@ -98,6 +98,8 @@ def enrich_from_pool(rows: list[dict], deals_by_asin: dict) -> list[dict]:
             "discount_percent": row.get("discount_percent") or deal.get("discount_percent") or 0,
             "name": row.get("name") or make_post.clean_name(deal.get("title"), deal.get("product_type")),
             "url": row.get("url") or f"https://www.amazon.sa/dp/{row['asin']}?tag={TAG}",
+            "price": deal["price"] if deal.get("price") is not None else row.get("price"),
+            "was_price": deal["was_price"] if deal.get("was_price") is not None else row.get("was_price"),
         })
     return filled
 
@@ -116,6 +118,8 @@ def fill_from_pool(already: list[dict], deals: list[dict], needed: int) -> list[
             "discount_percent": d["discount_percent"],
             "name": make_post.clean_name(d.get("title"), d.get("product_type")),
             "url": f"https://www.amazon.sa/dp/{d['asin']}?tag={TAG}",
+            "price": d.get("price"),
+            "was_price": d.get("was_price"),
             "filler": True,
         })
     return added
@@ -128,6 +132,9 @@ def build_text(items: list[dict], today) -> str:
         name = html_escape(it.get("name") or it["asin"])
         pct = int(it.get("discount_percent") or 0)
         lines.append(f"{i}. 🔥 <b>خصم {pct}%</b> — {name}")
+        prices = make_post.telegram_price_html(it.get("price"), it.get("was_price"), compact=True)
+        if prices:
+            lines.append(prices)
         lines.append(it["url"])
         lines.append("")
     lines.append("عروض جديدة كل ربع ساعة على القناة، وكوبونات المتاجر من هنا 👇")
