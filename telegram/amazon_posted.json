@@ -153,18 +153,29 @@
       "discount_percent": 19,
       "name": "رغوة للشعر 5% مينوكسيدل للرجال من ريجين",
       "url": "https://www.amazon.sa/dp/B0CP46F1DX?tag=pmme06-21"
+    },
+    {
+      "asin": "B08CN3G4N9",
+      "ts": "2026-11-30T13:40:47+00:00",
+      "discount_percent": 45,
+      "name": "قلاية هوائية مقلاة هوائية رقمية مزدوجة المناطق فودي",
+      "url": "https://www.amazon.sa/dp/B08CN3G4N9?tag=pmme06-21",
+      "price": 599.0,
+      "was_price": 1099.0
     }
   ],
   "last_draft": {
-    "asin": "B0CP46F1DX",
-    "template": 0,
+    "asin": "B08CN3G4N9",
+    "template": 3,
     "cta": null,
-    "product_type": "TOPICAL_HAIR_REGROWTH_TREATMENT",
-    "discount_percent": 19,
-    "name": "رغوة للشعر 5% مينوكسيدل للرجال من ريجين",
-    "url": "https://www.amazon.sa/dp/B0CP46F1DX?tag=pmme06-21",
-    "ts": "2026-11-30T13:20:05+00:00"
+    "product_type": "AIR_FRYER",
+    "discount_percent": 45,
+    "name": "قلاية هوائية مقلاة هوائية رقمية مزدوجة المناطق فودي",
+    "url": "https://www.amazon.sa/dp/B08CN3G4N9?tag=pmme06-21",
+    "ts": "2026-11-30T13:40:46+00:00",
+    "price": 599.0,
+    "was_price": 1099.0
   },
-  "last_template": 0,
-  "last_type": "TOPICAL_HAIR_REGROWTH_TREATMENT"
+  "last_template": 3,
+  "last_type": "AIR_FRYER"
 }
