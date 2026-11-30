@@ -83,18 +83,25 @@
       "discount_percent": 64,
       "name": "كريم مرطب لطيف لبشرة الأطفال الحساسة لا يسبب",
       "url": "https://www.amazon.sa/dp/B087PZ3XV6?tag=pmme06-21"
+    },
+    {
+      "asin": "B08WQSWF36",
+      "ts": "2026-11-30T10:20:44+00:00",
+      "discount_percent": 48,
+      "name": "حفاضات أطفال من سانيتا بامبي",
+      "url": "https://www.amazon.sa/dp/B08WQSWF36?tag=pmme06-21"
     }
   ],
   "last_draft": {
-    "asin": "B087PZ3XV6",
-    "template": 3,
+    "asin": "B08WQSWF36",
+    "template": 2,
     "cta": null,
     "product_type": null,
-    "discount_percent": 64,
-    "name": "كريم مرطب لطيف لبشرة الأطفال الحساسة لا يسبب",
-    "url": "https://www.amazon.sa/dp/B087PZ3XV6?tag=pmme06-21",
-    "ts": "2026-11-30T10:00:05+00:00"
+    "discount_percent": 48,
+    "name": "حفاضات أطفال من سانيتا بامبي",
+    "url": "https://www.amazon.sa/dp/B08WQSWF36?tag=pmme06-21",
+    "ts": "2026-11-30T10:20:44+00:00"
   },
-  "last_template": 3,
+  "last_template": 2,
   "last_type": null
 }
