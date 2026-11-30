@@ -502,6 +502,13 @@
       "store_key": "vogacloset",
       "message_id": 1800,
       "ts": "2026-11-30T20:30:06+03:00"
+    },
+    "2026-11-30T20:35": {
+      "kind": "amazon",
+      "asin": "B0DJL1YLPM",
+      "store_key": null,
+      "message_id": 1801,
+      "ts": "2026-11-30T20:35:06+03:00"
     }
   }
 }

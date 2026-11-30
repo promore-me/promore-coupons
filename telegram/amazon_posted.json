@@ -270,20 +270,29 @@
       "url": "https://www.amazon.sa/dp/B0F844LMG3?tag=pmme06-21",
       "price": 369.0,
       "was_price": 599.0
+    },
+    {
+      "asin": "B0DJL1YLPM",
+      "ts": "2026-11-30T17:35:07+00:00",
+      "discount_percent": 49,
+      "name": "ماكينة قهوة صانعة القهوة بالتقطير من فيليبس",
+      "url": "https://www.amazon.sa/dp/B0DJL1YLPM?tag=pmme06-21",
+      "price": 117.0,
+      "was_price": 229.0
     }
   ],
   "last_draft": {
-    "asin": "B0F844LMG3",
-    "template": 1,
+    "asin": "B0DJL1YLPM",
+    "template": 3,
     "cta": null,
-    "product_type": "HEADPHONES",
-    "discount_percent": 38,
-    "name": "سماعة رأس لاسلكية HyperX Cloud III S",
-    "url": "https://www.amazon.sa/dp/B0F844LMG3?tag=pmme06-21",
-    "ts": "2026-11-30T17:25:06+00:00",
-    "price": 369.0,
-    "was_price": 599.0
+    "product_type": "COFFEE_MAKER",
+    "discount_percent": 49,
+    "name": "ماكينة قهوة صانعة القهوة بالتقطير من فيليبس",
+    "url": "https://www.amazon.sa/dp/B0DJL1YLPM?tag=pmme06-21",
+    "ts": "2026-11-30T17:35:06+00:00",
+    "price": 117.0,
+    "was_price": 229.0
   },
-  "last_template": 1,
-  "last_type": "HEADPHONES"
+  "last_template": 3,
+  "last_type": "COFFEE_MAKER"
 }
