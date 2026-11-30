@@ -400,6 +400,13 @@
       "store_key": "new-balance",
       "message_id": 1785,
       "ts": "2026-11-30T18:30:06+03:00"
+    },
+    "2026-11-30T18:40": {
+      "kind": "amazon",
+      "asin": "B0CWH7BHDP",
+      "store_key": null,
+      "message_id": 1786,
+      "ts": "2026-11-30T18:40:07+03:00"
     }
   }
 }

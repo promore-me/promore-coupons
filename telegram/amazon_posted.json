@@ -207,20 +207,29 @@
       "url": "https://www.amazon.sa/dp/B089G8RQWQ?tag=pmme06-21",
       "price": 21.99,
       "was_price": 26.0
+    },
+    {
+      "asin": "B0CWH7BHDP",
+      "ts": "2026-11-30T15:40:07+00:00",
+      "discount_percent": 27,
+      "name": "مکنسة كروس ويف هايدرو ستريم بيت",
+      "url": "https://www.amazon.sa/dp/B0CWH7BHDP?tag=pmme06-21",
+      "price": 1.0,
+      "was_price": 1.0
     }
   ],
   "last_draft": {
-    "asin": "B089G8RQWQ",
-    "template": 5,
+    "asin": "B0CWH7BHDP",
+    "template": 4,
     "cta": null,
-    "product_type": "SUGAR",
-    "discount_percent": 15,
-    "name": "سكر ناعم من الاسرة 5 كغم",
-    "url": "https://www.amazon.sa/dp/B089G8RQWQ?tag=pmme06-21",
-    "ts": "2026-11-30T15:20:06+00:00",
-    "price": 21.99,
-    "was_price": 26.0
+    "product_type": null,
+    "discount_percent": 27,
+    "name": "مکنسة كروس ويف هايدرو ستريم بيت",
+    "url": "https://www.amazon.sa/dp/B0CWH7BHDP?tag=pmme06-21",
+    "ts": "2026-11-30T15:40:07+00:00",
+    "price": 1.0,
+    "was_price": 1.0
   },
-  "last_template": 5,
-  "last_type": "SUGAR"
+  "last_template": 4,
+  "last_type": null
 }
