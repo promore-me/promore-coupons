@@ -441,20 +441,33 @@
       "url": "https://www.amazon.sa/dp/B08S8RDNWS?tag=pmme06-21",
       "price": 42.95,
       "was_price": 62.0
+    },
+    {
+      "asin": "B0D31VCKL6",
+      "ts": "2026-11-30T21:10:07+00:00",
+      "discount_percent": 20,
+      "name": "حذاء ركض كلاود 6 للنساء من اون",
+      "url": "https://www.amazon.sa/dp/B0D31VCKL6?tag=pmme06-21",
+      "price": 529.0,
+      "was_price": 657.67
     }
   ],
   "last_draft": {
-    "asin": "B08S8RDNWS",
-    "template": 0,
+    "asin": "B0D31VCKL6",
+    "template": 6,
     "cta": null,
     "product_type": null,
-    "discount_percent": 31,
-    "name": "منظف ملابس مناسب للبشرة الحساسة وملابس الأطفال",
-    "url": "https://www.amazon.sa/dp/B08S8RDNWS?tag=pmme06-21",
-    "ts": "2026-11-30T20:50:06+00:00",
-    "price": 42.95,
-    "was_price": 62.0
+    "discount_percent": 20,
+    "name": "حذاء ركض كلاود 6 للنساء من اون",
+    "url": "https://www.amazon.sa/dp/B0D31VCKL6?tag=pmme06-21",
+    "fee_bucket": "luggage_apparel_shoes",
+    "fee_rate": 0.09,
+    "estimated_commission": 47.61,
+    "ts": "2026-11-30T21:10:06+00:00",
+    "price": 529.0,
+    "was_price": 657.67
   },
-  "last_template": 0,
-  "last_type": null
+  "last_template": 6,
+  "last_type": null,
+  "last_fee_bucket": "luggage_apparel_shoes"
 }

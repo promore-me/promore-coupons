@@ -772,6 +772,13 @@
       "store_key": "maje",
       "message_id": 1840,
       "ts": "2026-12-01T00:00:07+03:00"
+    },
+    "2026-12-01T00:10": {
+      "kind": "amazon",
+      "asin": "B0D31VCKL6",
+      "store_key": null,
+      "message_id": 1841,
+      "ts": "2026-12-01T00:10:06+03:00"
     }
   }
 }
