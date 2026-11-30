@@ -432,20 +432,29 @@
       "url": "https://www.amazon.sa/dp/B0F3PQHWTZ?tag=pmme06-21",
       "price": 1129.0,
       "was_price": 1699.0
+    },
+    {
+      "asin": "B08S8RDNWS",
+      "ts": "2026-11-30T20:50:07+00:00",
+      "discount_percent": 31,
+      "name": "منظف ملابس مناسب للبشرة الحساسة وملابس الأطفال",
+      "url": "https://www.amazon.sa/dp/B08S8RDNWS?tag=pmme06-21",
+      "price": 42.95,
+      "was_price": 62.0
     }
   ],
   "last_draft": {
-    "asin": "B0F3PQHWTZ",
-    "template": 1,
+    "asin": "B08S8RDNWS",
+    "template": 0,
     "cta": null,
-    "product_type": "HEADPHONES",
-    "discount_percent": 34,
-    "name": "سماعة سماعات رأس لاسلكية WH-1000XM6 بخاصية إلغاء الضوضاء",
-    "url": "https://www.amazon.sa/dp/B0F3PQHWTZ?tag=pmme06-21",
-    "ts": "2026-11-30T20:30:06+00:00",
-    "price": 1129.0,
-    "was_price": 1699.0
+    "product_type": null,
+    "discount_percent": 31,
+    "name": "منظف ملابس مناسب للبشرة الحساسة وملابس الأطفال",
+    "url": "https://www.amazon.sa/dp/B08S8RDNWS?tag=pmme06-21",
+    "ts": "2026-11-30T20:50:06+00:00",
+    "price": 42.95,
+    "was_price": 62.0
   },
-  "last_template": 1,
-  "last_type": "HEADPHONES"
+  "last_template": 0,
+  "last_type": null
 }
