@@ -18,19 +18,26 @@
       "discount_percent": 60,
       "name": "فيشي مزيل العرق ملطف للبشرة الحساسة يدوم لمدة",
       "url": "https://www.amazon.sa/dp/B000O7JOT2?tag=pmme06-21"
+    },
+    {
+      "asin": "B0CJ5GW8RY",
+      "ts": "2026-11-30T07:15:08+00:00",
+      "discount_percent": 56,
+      "name": "ماسكارا بانوراما من لوريال باريس",
+      "url": "https://www.amazon.sa/dp/B0CJ5GW8RY?tag=pmme06-21"
     }
   ],
   "last_draft": {
-    "asin": "B000O7JOT2",
-    "template": 1,
-    "cta": 4,
-    "product_type": "BODY_DEODORANT",
-    "discount_percent": 60,
-    "name": "فيشي مزيل العرق ملطف للبشرة الحساسة يدوم لمدة",
-    "url": "https://www.amazon.sa/dp/B000O7JOT2?tag=pmme06-21",
-    "ts": "2026-11-30T05:14:52+00:00"
+    "asin": "B0CJ5GW8RY",
+    "template": 4,
+    "cta": 2,
+    "product_type": "MASCARA",
+    "discount_percent": 56,
+    "name": "ماسكارا بانوراما من لوريال باريس",
+    "url": "https://www.amazon.sa/dp/B0CJ5GW8RY?tag=pmme06-21",
+    "ts": "2026-11-30T07:15:04+00:00"
   },
-  "last_template": 1,
-  "last_type": "BODY_DEODORANT",
-  "last_cta": 4
+  "last_template": 4,
+  "last_type": "MASCARA",
+  "last_cta": 2
 }
