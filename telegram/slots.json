@@ -232,6 +232,13 @@
       "store_key": "vogacloset",
       "message_id": 1761,
       "ts": "2026-11-30T14:30:05+03:00"
+    },
+    "2026-11-30T14:40": {
+      "kind": "amazon",
+      "asin": "B0GHPW99V2",
+      "store_key": null,
+      "message_id": 1762,
+      "ts": "2026-11-30T14:40:05+03:00"
     }
   }
 }

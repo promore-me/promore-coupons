@@ -111,18 +111,25 @@
       "discount_percent": 22,
       "name": "ماكينة تحضير اسبرسو نصف اوتوماتيكية SES880BSS مع لمسة",
       "url": "https://www.amazon.sa/dp/B079GV6RX7?tag=pmme06-21"
+    },
+    {
+      "asin": "B0GHPW99V2",
+      "ts": "2026-11-30T11:40:06+00:00",
+      "discount_percent": 29,
+      "name": "جهاز جلام لتصفيف الشعر وتجفيفه بالهواء من السيراميك",
+      "url": "https://www.amazon.sa/dp/B0GHPW99V2?tag=pmme06-21"
     }
   ],
   "last_draft": {
-    "asin": "B079GV6RX7",
-    "template": 0,
+    "asin": "B0GHPW99V2",
+    "template": 3,
     "cta": null,
-    "product_type": "COFFEE_MAKER",
-    "discount_percent": 22,
-    "name": "ماكينة تحضير اسبرسو نصف اوتوماتيكية SES880BSS مع لمسة",
-    "url": "https://www.amazon.sa/dp/B079GV6RX7?tag=pmme06-21",
-    "ts": "2026-11-30T11:20:05+00:00"
+    "product_type": null,
+    "discount_percent": 29,
+    "name": "جهاز جلام لتصفيف الشعر وتجفيفه بالهواء من السيراميك",
+    "url": "https://www.amazon.sa/dp/B0GHPW99V2?tag=pmme06-21",
+    "ts": "2026-11-30T11:40:05+00:00"
   },
-  "last_template": 0,
-  "last_type": "COFFEE_MAKER"
+  "last_template": 3,
+  "last_type": null
 }
