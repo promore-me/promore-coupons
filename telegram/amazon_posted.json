@@ -450,24 +450,33 @@
       "url": "https://www.amazon.sa/dp/B0D31VCKL6?tag=pmme06-21",
       "price": 529.0,
       "was_price": 657.67
+    },
+    {
+      "asin": "B0FQG9CR3N",
+      "ts": "2026-11-30T21:30:07+00:00",
+      "discount_percent": 19,
+      "name": "جوال ابل يفون 17 برو ماكس 512 جيجابايت",
+      "url": "https://www.amazon.sa/dp/B0FQG9CR3N?tag=pmme06-21",
+      "price": 5430.0,
+      "was_price": 6699.0
     }
   ],
   "last_draft": {
-    "asin": "B0D31VCKL6",
-    "template": 6,
+    "asin": "B0FQG9CR3N",
+    "template": 5,
     "cta": null,
-    "product_type": null,
-    "discount_percent": 20,
-    "name": "حذاء ركض كلاود 6 للنساء من اون",
-    "url": "https://www.amazon.sa/dp/B0D31VCKL6?tag=pmme06-21",
-    "fee_bucket": "luggage_apparel_shoes",
-    "fee_rate": 0.09,
-    "estimated_commission": 47.61,
-    "ts": "2026-11-30T21:10:06+00:00",
-    "price": 529.0,
-    "was_price": 657.67
+    "product_type": "CELLULAR_PHONE",
+    "discount_percent": 19,
+    "name": "جوال ابل يفون 17 برو ماكس 512 جيجابايت",
+    "url": "https://www.amazon.sa/dp/B0FQG9CR3N?tag=pmme06-21",
+    "fee_bucket": "electronics_pc_wireless_camera_video_games_giftcard",
+    "fee_rate": 0.02,
+    "estimated_commission": 108.6,
+    "ts": "2026-11-30T21:30:06+00:00",
+    "price": 5430.0,
+    "was_price": 6699.0
   },
-  "last_template": 6,
-  "last_type": null,
-  "last_fee_bucket": "luggage_apparel_shoes"
+  "last_template": 5,
+  "last_type": "CELLULAR_PHONE",
+  "last_fee_bucket": "electronics_pc_wireless_camera_video_games_giftcard"
 }
