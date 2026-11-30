@@ -189,20 +189,29 @@
       "url": "https://www.amazon.sa/dp/B081MDK8JQ?tag=pmme06-21",
       "price": 32.03,
       "was_price": 52.95
+    },
+    {
+      "asin": "B0BY5G7Z6H",
+      "ts": "2026-11-30T15:00:09+00:00",
+      "discount_percent": 44,
+      "name": "فيليبس ماكينة OneBlade QP1424/10",
+      "url": "https://www.amazon.sa/dp/B0BY5G7Z6H?tag=pmme06-21",
+      "price": 77.5,
+      "was_price": 139.0
     }
   ],
   "last_draft": {
-    "asin": "B081MDK8JQ",
-    "template": 4,
+    "asin": "B0BY5G7Z6H",
+    "template": 3,
     "cta": null,
-    "product_type": null,
-    "discount_percent": 40,
-    "name": "كلينكس مناديل حمام رول فائقة الجفاف 3 طبقات",
-    "url": "https://www.amazon.sa/dp/B081MDK8JQ?tag=pmme06-21",
-    "ts": "2026-11-30T14:40:06+00:00",
-    "price": 32.03,
-    "was_price": 52.95
+    "product_type": "ELECTRIC_SHAVER",
+    "discount_percent": 44,
+    "name": "فيليبس ماكينة OneBlade QP1424/10",
+    "url": "https://www.amazon.sa/dp/B0BY5G7Z6H?tag=pmme06-21",
+    "ts": "2026-11-30T15:00:08+00:00",
+    "price": 77.5,
+    "was_price": 139.0
   },
-  "last_template": 4,
-  "last_type": null
+  "last_template": 3,
+  "last_type": "ELECTRIC_SHAVER"
 }
