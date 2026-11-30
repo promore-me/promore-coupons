@@ -396,20 +396,29 @@
       "url": "https://www.amazon.sa/dp/B0098YQH2O?tag=pmme06-21",
       "price": 52.0,
       "was_price": 158.7
+    },
+    {
+      "asin": "B00SQIG03Y",
+      "ts": "2026-11-30T20:00:07+00:00",
+      "discount_percent": 56,
+      "name": "شاي أسود قوي للغاية من ربيع 100 كيس",
+      "url": "https://www.amazon.sa/dp/B00SQIG03Y?tag=pmme06-21",
+      "price": 7.87,
+      "was_price": 17.8
     }
   ],
   "last_draft": {
-    "asin": "B0098YQH2O",
-    "template": 3,
+    "asin": "B00SQIG03Y",
+    "template": 1,
     "cta": null,
-    "product_type": "SKIN_MOISTURIZER",
-    "discount_percent": 67,
-    "name": "مرطب لوشن يوريا ريبير بزيادة حجم 10% من يوسيرن",
-    "url": "https://www.amazon.sa/dp/B0098YQH2O?tag=pmme06-21",
-    "ts": "2026-11-30T19:50:06+00:00",
-    "price": 52.0,
-    "was_price": 158.7
+    "product_type": "TEA",
+    "discount_percent": 56,
+    "name": "شاي أسود قوي للغاية من ربيع 100 كيس",
+    "url": "https://www.amazon.sa/dp/B00SQIG03Y?tag=pmme06-21",
+    "ts": "2026-11-30T20:00:06+00:00",
+    "price": 7.87,
+    "was_price": 17.8
   },
-  "last_template": 3,
-  "last_type": "SKIN_MOISTURIZER"
+  "last_template": 1,
+  "last_type": "TEA"
 }
