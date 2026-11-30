@@ -625,6 +625,13 @@
       "store_key": null,
       "message_id": 1818,
       "ts": "2026-11-30T22:00:06+03:00"
+    },
+    "2026-11-30T22:05": {
+      "kind": "coupon",
+      "asin": null,
+      "store_key": "squatwolf",
+      "message_id": 1819,
+      "ts": "2026-11-30T22:05:06+03:00"
     }
   }
 }
