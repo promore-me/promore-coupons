@@ -1,5 +1,5 @@
 {
-  "last_template_id": 4,
+  "last_template_id": 0,
   "history": [
     {
       "store_key": "vogacloset",
@@ -132,6 +132,12 @@
       "posted_at": "2026-11-30T16:10:07+0300",
       "template_id": 4,
       "code": "GRR2"
+    },
+    {
+      "store_key": "charlotte-tilbury",
+      "posted_at": "2026-11-30T16:30:09+0300",
+      "template_id": 0,
+      "code": "TT8L"
     }
   ]
 }
