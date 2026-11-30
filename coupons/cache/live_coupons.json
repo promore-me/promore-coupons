@@ -1,0 +1,685 @@
+[
+  {
+    "store_name": "UBUY",
+    "store_key": "ubuy",
+    "code": "UBUD425",
+    "desc": "Get Up to 5% OFF Sitewide",
+    "terms": "",
+    "countries": [
+      "Bahrain",
+      "Egypt",
+      "Kuwait",
+      "Oman",
+      "Qatar",
+      "Saudi Arabia",
+      "United Arab Emirates"
+    ],
+    "end_date": null,
+    "logo": "https://media.go2speed.org/brand/files/dcm/1253/thumbnails_100/images (1).png",
+    "updated_at": "2026-09-11T05:54:34.049Z",
+    "campaign_id": 1103
+  },
+  {
+    "store_name": "Vogacloset",
+    "store_key": "vogacloset",
+    "code": "FRB",
+    "desc": "Enjoy Up to 80% Off On Everything",
+    "terms": "",
+    "countries": [
+      "Bahrain",
+      "Iraq",
+      "Jordan",
+      "Kuwait",
+      "Oman",
+      "Qatar",
+      "Saudi Arabia",
+      "United Arab Emirates"
+    ],
+    "end_date": null,
+    "logo": "https://media.go2speed.org/brand/files/dcm/1234/thumbnails_100/Vogacloset_1.jpg",
+    "updated_at": "2026-10-02T13:16:25.283Z",
+    "campaign_id": 1076
+  },
+  {
+    "store_name": "Namshi",
+    "store_key": "namshi",
+    "code": "NM553",
+    "desc": "Get 5% Cashback Sitewide",
+    "terms": "- 5% cashback - Max cashback is AED / SAR 10",
+    "countries": [
+      "Saudi Arabia",
+      "United Arab Emirates"
+    ],
+    "end_date": null,
+    "logo": "https://media.go2speed.org/brand/files/dcm/1276/thumbnails_100/Screenshot 2024-05-08 141142.png",
+    "updated_at": "2026-09-11T06:00:06.301Z",
+    "campaign_id": 1150
+  },
+  {
+    "store_name": "Maje",
+    "store_key": "maje",
+    "code": "MA9",
+    "desc": "Get 15% Off on Full Price Items",
+    "terms": "- 15% off on full price items - Code does not work on discounted items",
+    "countries": [
+      "Kuwait",
+      "Qatar",
+      "Saudi Arabia",
+      "United Arab Emirates"
+    ],
+    "end_date": "2026-12-30T20:00:00.000Z",
+    "logo": "https://media.go2speed.org/brand/files/dcm/1486/thumbnails_100/Maje.png",
+    "updated_at": "2026-10-18T07:05:20.487Z",
+    "campaign_id": 1351
+  },
+  {
+    "store_name": "Mothercare",
+    "store_key": "mothercare",
+    "code": "DWCPI",
+    "desc": "Extra 5% Off for New User",
+    "terms": "-Valid for New Users only",
+    "countries": [
+      "Bahrain",
+      "Kuwait",
+      "Qatar",
+      "Saudi Arabia"
+    ],
+    "end_date": null,
+    "logo": "https://media.go2speed.org/brand/files/dcm/154/thumbnails_100/Mothercare-Emblem.png",
+    "updated_at": "2026-09-14T04:54:33.371Z",
+    "campaign_id": 1064
+  },
+  {
+    "store_name": "New Balance",
+    "store_key": "new-balance",
+    "code": "D1NV",
+    "desc": "Get 10% Off Sitewide",
+    "terms": "",
+    "countries": [
+      "Kuwait",
+      "Saudi Arabia"
+    ],
+    "end_date": null,
+    "logo": "https://media.go2speed.org/brand/files/dcm/1500/thumbnails_100/New_Balance.png",
+    "updated_at": "2026-09-11T06:14:31.696Z",
+    "campaign_id": 1367
+  },
+  {
+    "store_name": "Right Bite UAE",
+    "store_key": "right-bite-uae",
+    "code": "RSAE95",
+    "desc": "Get 15% Off on all Plan",
+    "terms": "-All Meal Plans, applicable only on 20, 40 &amp; 60 Duration excludes Lunch Only Plans and 5 Day meal plans.",
+    "countries": [
+      "United Arab Emirates"
+    ],
+    "end_date": null,
+    "logo": "https://media.go2speed.org/brand/files/dcm/1532/thumbnails_100/1200x630wa.png",
+    "updated_at": "2026-11-22T13:14:38.241Z",
+    "campaign_id": 1392
+  },
+  {
+    "store_name": "Right Bite KSA",
+    "store_key": "right-bite-ksa",
+    "code": "RSA94",
+    "desc": "Get 15% Off on all Plan",
+    "terms": "-All Meal Plans, applicable only on 20, 40 &amp; 60 Duration excludes Lunch Only Plans and 5 Day meal plans.",
+    "countries": [
+      "Saudi Arabia"
+    ],
+    "end_date": "2028-10-30T20:00:00.000Z",
+    "logo": "https://media.go2speed.org/brand/files/dcm/1533/thumbnails_100/1200x630wa.png",
+    "updated_at": "2026-11-22T13:15:04.453Z",
+    "campaign_id": 1393
+  },
+  {
+    "store_name": "Under Armour",
+    "store_key": "under-armour",
+    "code": "BH54",
+    "desc": "Get flat 20% off sitewide",
+    "terms": "Under Armour - UAE - Minimum cart value: AED 300 - Discount: Flat 20% - Applicable sitewide Under Armour - KSA - Minimum cart value: SAR 100 - Discount: Flat 20% - Applicable sitewide",
+    "countries": [
+      "Saudi Arabia",
+      "United Arab Emirates"
+    ],
+    "end_date": null,
+    "logo": "https://media.go2speed.org/brand/files/dcm/1436/thumbnails_100/Under_Armour-Logo.wine.png",
+    "updated_at": "2026-09-11T06:09:57.744Z",
+    "campaign_id": 1320
+  },
+  {
+    "store_name": "Watsons",
+    "store_key": "watsons",
+    "code": "WA93",
+    "desc": "Get 10% Off Sitewide",
+    "terms": "- Flat 10% discount - Valid on orders above AED 150 - Offer valid only on full priced items - Offer cannot be combined with any other discount - Offer can be used once per customer",
+    "countries": [
+      "Saudi Arabia",
+      "United Arab Emirates"
+    ],
+    "end_date": "2026-12-30T20:00:00.000Z",
+    "logo": "https://media.go2speed.org/brand/files/dcm/1309/thumbnails_100/watsons logo.png",
+    "updated_at": "2026-09-30T14:28:32.132Z",
+    "campaign_id": 1203
+  },
+  {
+    "store_name": "Noon UAE KSA",
+    "store_key": "noon",
+    "code": "NDC50",
+    "desc": "Get Up to 10% Cashback",
+    "terms": "Valid on All Products New Users: 10% cashback up to AED/SAR 75 Old User: 5% cashback up to AED/SAR 10 Max 2 user per user month for old users Valid on orders above AED/SAR 40 Discount is given as cashback to the wallet Cashback is valid for 60 days",
+    "countries": [
+      "Saudi Arabia",
+      "United Arab Emirates"
+    ],
+    "end_date": null,
+    "logo": "https://media.go2speed.org/brand/files/dcm/1496/thumbnails_100/download (51).png",
+    "updated_at": "2026-09-11T06:14:07.618Z",
+    "campaign_id": 1362
+  },
+  {
+    "store_name": "Noon UAE KSA",
+    "store_key": "noon",
+    "code": "NDX13",
+    "desc": "Get Up to 10% Cashback",
+    "terms": "Valid on All Products New Users: 10% cashback up to AED/SAR 75 Old User: 5% cashback up to AED/SAR 10 Max 2 user per user month for old users Valid on orders above AED/SAR 40 Discount is given as cashback to the wallet Cashback is valid for 60 days",
+    "countries": [
+      "Saudi Arabia",
+      "United Arab Emirates"
+    ],
+    "end_date": null,
+    "logo": "https://media.go2speed.org/brand/files/dcm/1496/thumbnails_100/download (51).png",
+    "updated_at": "2026-09-11T06:14:09.982Z",
+    "campaign_id": 1362
+  },
+  {
+    "store_name": "Sun & Sand Sports",
+    "store_key": "sun-and-sand-sports",
+    "code": "GFD40",
+    "desc": "Get up to 20% Off",
+    "terms": "- Discount now works on full priced as well as discounted products - 20% discount (capped at AED/SAR 130) on full price items - 10% discount (capped at AED/SAR 100) on discounted items - The codes will not work on the products where an onsite coupon code is auto-applied. - ASICS and ON brands are fully excluded. - No minimum cart value required anymore",
+    "countries": [
+      "Kuwait",
+      "Saudi Arabia",
+      "United Arab Emirates"
+    ],
+    "end_date": null,
+    "logo": "https://media.go2speed.org/brand/files/dcm/1433/thumbnails_100/SSSLogo.png",
+    "updated_at": "2026-09-11T06:04:46.987Z",
+    "campaign_id": 1317
+  },
+  {
+    "store_name": "Victoria's Secret",
+    "store_key": "victorias-secret",
+    "code": "DTCJ",
+    "desc": "Get 10% Off On Full Price Items",
+    "terms": "",
+    "countries": [
+      "Kuwait",
+      "Qatar",
+      "Saudi Arabia",
+      "United Arab Emirates"
+    ],
+    "end_date": null,
+    "logo": "https://media.go2speed.org/brand/files/dcm/1545/thumbnails_100/Screenshot 2023-09-26 122002.png",
+    "updated_at": "2026-10-15T05:25:35.466Z",
+    "campaign_id": 1402
+  },
+  {
+    "store_name": "Crocs",
+    "store_key": "crocs",
+    "code": "RN",
+    "desc": "Get 5% Off Sitewide",
+    "terms": "-5% Off Discounted Items -10% Off Full-Priced Items",
+    "countries": [
+      "Andorra",
+      "Bahrain",
+      "Oman",
+      "Qatar",
+      "Saudi Arabia",
+      "United Arab Emirates"
+    ],
+    "end_date": null,
+    "logo": "https://media.go2speed.org/brand/files/dcm/1669/thumbnails_100/images.jpg",
+    "updated_at": "2026-11-21T19:08:12.296Z",
+    "campaign_id": 1463
+  },
+  {
+    "store_name": "Metro Brazil",
+    "store_key": "metro-brazil",
+    "code": "DCM43",
+    "desc": "Get 10% Off Everything",
+    "terms": "",
+    "countries": [
+      "Bahrain",
+      "Kuwait",
+      "Oman",
+      "Qatar",
+      "Saudi Arabia",
+      "United Arab Emirates"
+    ],
+    "end_date": null,
+    "logo": "https://media.go2speed.org/brand/files/dcm/1884/thumbnails_100/download.png",
+    "updated_at": "2026-09-14T05:30:34.164Z",
+    "campaign_id": 1575
+  },
+  {
+    "store_name": "ToYou",
+    "store_key": "toyou",
+    "code": "G206",
+    "desc": "Get 10 SAR Off on Delivery",
+    "terms": "-10 SAR off on delivery fees -Minimum Order Value: 35SAR Important Note: Coupon is applicable to be used only ONCE per user",
+    "countries": [
+      "Saudi Arabia"
+    ],
+    "end_date": null,
+    "logo": "https://media.go2speed.org/brand/files/dcm/1794/thumbnails_100/download (13) (1).png",
+    "updated_at": "2026-11-21T19:08:49.941Z",
+    "campaign_id": 1523
+  },
+  {
+    "store_name": "SquatWolf",
+    "store_key": "squatwolf",
+    "code": "kt38",
+    "desc": "Get 15% Off Everything",
+    "terms": "",
+    "countries": [
+      "Bahrain",
+      "Kuwait",
+      "Oman",
+      "Qatar",
+      "Saudi Arabia",
+      "United Arab Emirates"
+    ],
+    "end_date": null,
+    "logo": "https://media.go2speed.org/brand/files/dcm/1908/thumbnails_100/images.jpeg",
+    "updated_at": "2026-11-21T19:05:46.062Z",
+    "campaign_id": 1594
+  },
+  {
+    "store_name": "Muji",
+    "store_key": "muji",
+    "code": "D2096",
+    "desc": "Get 10% Off on Full Priced Items",
+    "terms": "-Valid for New Customers only",
+    "countries": [
+      "Kuwait",
+      "Qatar",
+      "Saudi Arabia",
+      "United Arab Emirates"
+    ],
+    "end_date": null,
+    "logo": "https://media.go2speed.org/brand/files/dcm/1916/thumbnails_100/images (28).png",
+    "updated_at": "2026-06-29T17:43:59.312Z",
+    "campaign_id": 1598
+  },
+  {
+    "store_name": "TicketsToDo",
+    "store_key": "ticketstodo",
+    "code": "TTD58451",
+    "desc": "Get Up to 5% Off Sitewide",
+    "terms": "-Valid on selected products only -Maximum discount is AED 50",
+    "countries": [
+      "Global"
+    ],
+    "end_date": null,
+    "logo": "https://media.go2speed.org/brand/files/dcm/1230/thumbnails_100/ttdlogo.png",
+    "updated_at": "2026-09-11T05:45:51.432Z",
+    "campaign_id": 1074
+  },
+  {
+    "store_name": "Noon Now Now - UAE KSA",
+    "store_key": "noon-now",
+    "code": "TAKE15",
+    "desc": "Get 10% Off & Free Delivery",
+    "terms": "- 10% Off &amp; FREE delivery - Codes are only available on Noon NowNow App - Eligible Departments: Bakeries, Butcheries, Florists, Lifestyle Stores, Mini Marts, Organic Stores, Pet Stores, Pharmacies, Specialty, and Specialty Coffee - Codes will not work on groceries.",
+    "countries": [
+      "Saudi Arabia",
+      "United Arab Emirates"
+    ],
+    "end_date": null,
+    "logo": "https://media.go2speed.org/brand/files/dcm/1937/thumbnails_100/images.png",
+    "updated_at": "2026-09-14T05:49:20.603Z",
+    "campaign_id": 1604
+  },
+  {
+    "store_name": "Fashion.sa",
+    "store_key": "fashion-sa",
+    "code": "DEXU",
+    "desc": "Get 15% Off Sitewide",
+    "terms": "- 15% discount sitewide - Valid for new &amp; returning users - Applicable on Web &amp; App",
+    "countries": [
+      "Saudi Arabia"
+    ],
+    "end_date": null,
+    "logo": "https://media.go2speed.org/brand/files/dcm/1940/thumbnails_100/fashion.sa logo.png",
+    "updated_at": "2026-09-14T05:52:22.942Z",
+    "campaign_id": 1607
+  },
+  {
+    "store_name": "Yola",
+    "store_key": "yola",
+    "code": "DENQ",
+    "desc": "Get 15% Off Sitewide",
+    "terms": "- 15% discount sitewide - Valid for new &amp; returning users - Applicable on Web only (no app)",
+    "countries": [
+      "Saudi Arabia"
+    ],
+    "end_date": null,
+    "logo": "https://media.go2speed.org/brand/files/dcm/1941/thumbnails_100/Yola_en_Logo.png",
+    "updated_at": "2026-09-14T05:54:08.325Z",
+    "campaign_id": 1608
+  },
+  {
+    "store_name": "Charlotte Tilbury",
+    "store_key": "charlotte-tilbury",
+    "code": "TT8L",
+    "desc": "Get 15% Off Full priced items",
+    "terms": "-Users need to be signed in to apply code",
+    "countries": [
+      "Kuwait",
+      "Qatar",
+      "Saudi Arabia",
+      "United Arab Emirates"
+    ],
+    "end_date": null,
+    "logo": "https://media.go2speed.org/brand/files/dcm/1880/thumbnails_100/charlotte_tilbury_cosmetics-logo_brandlogos.net_kht5f.png",
+    "updated_at": "2026-10-30T04:39:45.943Z",
+    "campaign_id": 1574
+  },
+  {
+    "store_name": "H&M",
+    "store_key": "hm",
+    "code": "DBLA",
+    "desc": "Get 10% off full price items",
+    "terms": "- 10% off full priced items",
+    "countries": [
+      "Bahrain",
+      "Kuwait",
+      "Saudi Arabia",
+      "United Arab Emirates"
+    ],
+    "end_date": null,
+    "logo": "https://media.go2speed.org/brand/files/dcm/158/thumbnails_100/images (1).png",
+    "updated_at": "2026-09-14T04:58:09.566Z",
+    "campaign_id": 1059
+  },
+  {
+    "store_name": "H&M",
+    "store_key": "hm",
+    "code": "DHGT",
+    "desc": "Get 10% off full price items",
+    "terms": "- 10% off full priced items",
+    "countries": [
+      "Bahrain",
+      "Kuwait",
+      "Saudi Arabia",
+      "United Arab Emirates"
+    ],
+    "end_date": null,
+    "logo": "https://media.go2speed.org/brand/files/dcm/158/thumbnails_100/images (1).png",
+    "updated_at": "2026-09-14T04:58:09.557Z",
+    "campaign_id": 1059
+  },
+  {
+    "store_name": "H&M",
+    "store_key": "hm",
+    "code": "DWMX",
+    "desc": "Get 10% off full price items",
+    "terms": "- 10% off full priced items",
+    "countries": [
+      "Bahrain",
+      "Kuwait",
+      "Saudi Arabia",
+      "United Arab Emirates"
+    ],
+    "end_date": null,
+    "logo": "https://media.go2speed.org/brand/files/dcm/158/thumbnails_100/images (1).png",
+    "updated_at": "2026-09-14T04:58:09.550Z",
+    "campaign_id": 1059
+  },
+  {
+    "store_name": "H&M",
+    "store_key": "hm",
+    "code": "DAGK",
+    "desc": "Get 10% off full price items",
+    "terms": "- 10% off full priced items",
+    "countries": [
+      "Bahrain",
+      "Kuwait",
+      "Saudi Arabia",
+      "United Arab Emirates"
+    ],
+    "end_date": null,
+    "logo": "https://media.go2speed.org/brand/files/dcm/158/thumbnails_100/images (1).png",
+    "updated_at": "2026-09-14T04:58:09.541Z",
+    "campaign_id": 1059
+  },
+  {
+    "store_name": "H&M",
+    "store_key": "hm",
+    "code": "DIP7",
+    "desc": "Get 10% off full price items",
+    "terms": "- 10% off full priced items",
+    "countries": [
+      "Bahrain",
+      "Kuwait",
+      "Saudi Arabia",
+      "United Arab Emirates"
+    ],
+    "end_date": null,
+    "logo": "https://media.go2speed.org/brand/files/dcm/158/thumbnails_100/images (1).png",
+    "updated_at": "2026-09-14T04:58:09.533Z",
+    "campaign_id": 1059
+  },
+  {
+    "store_name": "H&M",
+    "store_key": "hm",
+    "code": "DW21",
+    "desc": "Get 5% off all Items",
+    "terms": "Get 5% off all Items",
+    "countries": [
+      "Bahrain",
+      "Kuwait",
+      "Saudi Arabia",
+      "United Arab Emirates"
+    ],
+    "end_date": null,
+    "logo": "https://media.go2speed.org/brand/files/dcm/1966/thumbnails_100/h&m.png",
+    "updated_at": "2026-09-14T06:00:18.315Z",
+    "campaign_id": 1615
+  },
+  {
+    "store_name": "H&M",
+    "store_key": "hm",
+    "code": "DFX5",
+    "desc": "Get 5% off all Items",
+    "terms": "Get 5% off all Items",
+    "countries": [
+      "Bahrain",
+      "Kuwait",
+      "Saudi Arabia",
+      "United Arab Emirates"
+    ],
+    "end_date": null,
+    "logo": "https://media.go2speed.org/brand/files/dcm/1966/thumbnails_100/h&m.png",
+    "updated_at": "2026-09-14T06:00:18.322Z",
+    "campaign_id": 1615
+  },
+  {
+    "store_name": "H&M",
+    "store_key": "hm",
+    "code": "DYLW",
+    "desc": "Get 5% off all Items",
+    "terms": "Get 5% off all Items",
+    "countries": [
+      "Bahrain",
+      "Kuwait",
+      "Saudi Arabia",
+      "United Arab Emirates"
+    ],
+    "end_date": null,
+    "logo": "https://media.go2speed.org/brand/files/dcm/1966/thumbnails_100/h&m.png",
+    "updated_at": "2026-09-14T06:00:18.328Z",
+    "campaign_id": 1615
+  },
+  {
+    "store_name": "Estaie",
+    "store_key": "estaie",
+    "code": "EST36",
+    "desc": "20% off sitewide",
+    "terms": "20% discount code with a maximum value of AED 200.",
+    "countries": [
+      "Bahrain",
+      "Egypt",
+      "Oman",
+      "Qatar",
+      "Saudi Arabia",
+      "United Arab Emirates"
+    ],
+    "end_date": null,
+    "logo": "https://media.go2speed.org/brand/files/dcm/1967/thumbnails_100/images (1).jpeg",
+    "updated_at": "2026-09-14T06:54:28.559Z",
+    "campaign_id": 1616
+  },
+  {
+    "store_name": "AVANTCHA TEA & BAR",
+    "store_key": "avantcha",
+    "code": "AVT04",
+    "desc": "Up to 10% Off Matcha and Japanese Tea ONLY",
+    "terms": "10% Off on Matcha and Japanese Tea ONLY The offer valid till August 15 2026 &bull; UAE &mdash; Spend a minimum of AED 500 and receive a stylish leather tea pouch worth AED 120. &bull; KSA &mdash; Spend a minimum of SAR 616 and receive the pouch, worth SAR 148. This is pouch: https://avantcha.com/products/travel-tea-pouch",
+    "countries": [
+      "Saudi Arabia",
+      "United Arab Emirates"
+    ],
+    "end_date": null,
+    "logo": "https://media.go2speed.org/brand/files/dcm/1975/thumbnails_100/avantcha-logo-xl.png",
+    "updated_at": "2026-09-14T07:00:24.016Z",
+    "campaign_id": 1620
+  },
+  {
+    "store_name": "OSMA",
+    "store_key": "osma",
+    "code": "GRR2",
+    "desc": "Get 5% off sitewide",
+    "terms": "",
+    "countries": [
+      "Saudi Arabia"
+    ],
+    "end_date": null,
+    "logo": "https://media.go2speed.org/brand/files/dcm/2016/thumbnails_100/osma-logo-en-arabiccoupon-osma-coupons-and-promo-codes-400x400.jpg",
+    "updated_at": "2026-11-23T07:08:07.023Z",
+    "campaign_id": 1648
+  },
+  {
+    "store_name": "Jeeny",
+    "store_key": "jeeny",
+    "code": "AAKW",
+    "desc": "Get Up to 40% Off sitewide",
+    "terms": "-Valid on mobile app only -40% Discount KSA user &amp; 30% Discount for Jordan user -Each new user may avail coupon max 2 time",
+    "countries": [
+      "Jordan",
+      "Saudi Arabia"
+    ],
+    "end_date": null,
+    "logo": "https://media.go2speed.org/brand/files/dcm/1744/thumbnails_100/images (10).png",
+    "updated_at": "2026-11-21T19:07:43.702Z",
+    "campaign_id": 1511
+  },
+  {
+    "store_name": "eZhire",
+    "store_key": "ezhire",
+    "code": "ARABIC",
+    "desc": "Get up to 10% off on Booking Deals",
+    "terms": "UAE 1. Daily - 10% discount 2. Weekly - 8% discount 3. Monthly - 5% discount KSA 4. Daily - 10% discount 5. Weekly - 8% discount 6. Monthly - 5% discount",
+    "countries": [
+      "Saudi Arabia",
+      "United Arab Emirates"
+    ],
+    "end_date": null,
+    "logo": "https://media.go2speed.org/brand/files/dcm/2019/thumbnails_100/ezhire (1).png",
+    "updated_at": "2026-10-08T14:31:34.703Z",
+    "campaign_id": 1650
+  },
+  {
+    "store_name": "Under 500",
+    "store_key": "under-500",
+    "code": "MEALS6",
+    "desc": "Get 5% off across all meal plans",
+    "terms": "Get 5% off across all Under500 meal plans",
+    "countries": [
+      "Saudi Arabia"
+    ],
+    "end_date": null,
+    "logo": "https://media.go2speed.org/brand/files/dcm/2027/thumbnails_100/1631319832589.jpeg",
+    "updated_at": "2026-10-14T08:44:30.992Z",
+    "campaign_id": 1653
+  },
+  {
+    "store_name": "Foot Locker",
+    "store_key": "foot-locker",
+    "code": "DZP6",
+    "desc": "Get 10% Off All Products",
+    "terms": "10% off on all products including discounted and full price items",
+    "countries": [
+      "Bahrain",
+      "Egypt",
+      "Kuwait",
+      "Qatar",
+      "Saudi Arabia",
+      "United Arab Emirates"
+    ],
+    "end_date": null,
+    "logo": "https://media.go2speed.org/brand/files/dcm/1499/thumbnails_100/footlocker-logo.png",
+    "updated_at": "2026-10-22T13:42:06.106Z",
+    "campaign_id": 1366
+  },
+  {
+    "store_name": "Foot Locker",
+    "store_key": "foot-locker",
+    "code": "DG7J",
+    "desc": "Get 10% Off All Products",
+    "terms": "10% off on all products including discounted and full price items",
+    "countries": [
+      "Bahrain",
+      "Egypt",
+      "Kuwait",
+      "Qatar",
+      "Saudi Arabia",
+      "United Arab Emirates"
+    ],
+    "end_date": null,
+    "logo": "https://media.go2speed.org/brand/files/dcm/1499/thumbnails_100/footlocker-logo.png",
+    "updated_at": "2026-10-22T13:42:06.163Z",
+    "campaign_id": 1366
+  },
+  {
+    "store_name": "Raising Canes",
+    "store_key": "raising-canes",
+    "code": "D59JHYXW",
+    "desc": "Get 40% Off on First Order",
+    "terms": "40% off on the first app order above SAR 70. Link to download the app: https://rcmena.go.link/hJIkR",
+    "countries": [
+      "Saudi Arabia"
+    ],
+    "end_date": null,
+    "logo": "https://media.go2speed.org/brand/files/dcm/2032/thumbnails_100/raising-canes-logo.jpg",
+    "updated_at": "2026-11-21T19:06:01.394Z",
+    "campaign_id": 1656
+  },
+  {
+    "store_name": "Columbia",
+    "store_key": "columbia",
+    "code": "CLM31",
+    "desc": "Get 10% Off Sitewide",
+    "terms": "- 10% off sitewide - Minimum catr value: AED/SAR 300",
+    "countries": [
+      "Saudi Arabia",
+      "United Arab Emirates"
+    ],
+    "end_date": null,
+    "logo": "https://media.go2speed.org/brand/files/dcm/2036/thumbnails_100/Columbia.jpeg",
+    "updated_at": "2026-11-21T19:04:29.079Z",
+    "campaign_id": 1657
+  }
+]

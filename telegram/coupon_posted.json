@@ -1,0 +1,29 @@
+{
+  "last_template_id": 4,
+  "history": [
+    {
+      "store_key": "vogacloset",
+      "posted_at": "2026-11-29T23:20:03+0300",
+      "template_id": 5,
+      "code": "FRB"
+    },
+    {
+      "store_key": "vogacloset",
+      "posted_at": "2026-11-30T08:20:02+0300",
+      "template_id": 1,
+      "code": "FRB"
+    },
+    {
+      "store_key": "metro-brazil",
+      "posted_at": "2026-11-30T08:50:25+0300",
+      "template_id": 3,
+      "code": "DCM43"
+    },
+    {
+      "store_key": "squatwolf",
+      "posted_at": "2026-11-30T09:50:03+0300",
+      "template_id": 4,
+      "code": "kt38"
+    }
+  ]
+}

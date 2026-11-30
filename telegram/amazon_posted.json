@@ -1,0 +1,30 @@
+{
+  "posted": [
+    {
+      "asin": "B09ZFD9CBB",
+      "ts": "2026-11-29T20:35:02+00:00",
+      "discount_percent": 49,
+      "name": "سماعة رأس لاسلكية Wh-1000Xm5 بخاصية إلغاء الضوضاء WH1000XM5B",
+      "url": "https://www.amazon.sa/dp/B09ZFD9CBB?tag=pmme06-21"
+    },
+    {
+      "asin": "B07NF7KJ5T",
+      "ts": "2026-11-30T06:05:02+00:00",
+      "discount_percent": 37,
+      "name": "سانيتا كلوب اكياس ربط 50 جالون 25 كيس",
+      "url": "https://www.amazon.sa/dp/B07NF7KJ5T?tag=pmme06-21"
+    }
+  ],
+  "last_draft": {
+    "asin": "B07NF7KJ5T",
+    "template": 3,
+    "cta": null,
+    "product_type": "WASTE_BAG",
+    "discount_percent": 37,
+    "name": "سانيتا كلوب اكياس ربط 50 جالون 25 كيس",
+    "url": "https://www.amazon.sa/dp/B07NF7KJ5T?tag=pmme06-21",
+    "ts": "2026-11-30T06:05:02+00:00"
+  },
+  "last_template": 3,
+  "last_type": "WASTE_BAG"
+}
