@@ -65,8 +65,10 @@ PEAK_MIN_DISCOUNT = 30
 def html_escape(s):
     return (s or "").replace("&", "&amp;").replace("<", "&lt;").replace(">", "&gt;")
 
+SAR_SIGN = "\u20C1"  # official Saudi Riyal symbol
+
 def format_sar(amount):
-    """Format a riyal amount for display, or None if it is missing/invalid."""
+    """Format a riyal amount with the official symbol, or None if invalid."""
     try:
         val = float(amount)
     except (TypeError, ValueError):
@@ -74,8 +76,11 @@ def format_sar(amount):
     if val <= 0:
         return None
     if abs(val - round(val)) < 0.005:
-        return f"{int(round(val))} ر.س"
-    return f"{val:.2f} ر.س"
+        num = str(int(round(val)))
+    else:
+        num = f"{val:.2f}"
+    # LTR-isolate so Telegram RTL captions keep the natural "432 ⃁" order.
+    return f"\u2066{num} {SAR_SIGN}\u2069"
 
 def telegram_price_html(price, was_price=None, compact=False):
     """HTML price lines for Telegram. Never invents a was-price."""
