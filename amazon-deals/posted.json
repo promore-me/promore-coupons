@@ -25,19 +25,26 @@
       "discount_percent": 56,
       "name": "ماسكارا بانوراما من لوريال باريس",
       "url": "https://www.amazon.sa/dp/B0CJ5GW8RY?tag=pmme06-21"
+    },
+    {
+      "asin": "B07MJVCYV2",
+      "ts": "2026-11-30T17:10:31+00:00",
+      "discount_percent": 69,
+      "name": "شامبو الترا دوكس المغذي من غارنييه",
+      "url": "https://www.amazon.sa/dp/B07MJVCYV2?tag=pmme06-21"
     }
   ],
   "last_draft": {
-    "asin": "B0CJ5GW8RY",
-    "template": 4,
-    "cta": 2,
-    "product_type": "MASCARA",
-    "discount_percent": 56,
-    "name": "ماسكارا بانوراما من لوريال باريس",
-    "url": "https://www.amazon.sa/dp/B0CJ5GW8RY?tag=pmme06-21",
-    "ts": "2026-11-30T07:15:04+00:00"
+    "asin": "B07MJVCYV2",
+    "template": 1,
+    "cta": 3,
+    "product_type": "SHAMPOO",
+    "discount_percent": 69,
+    "name": "شامبو الترا دوكس المغذي من غارنييه",
+    "url": "https://www.amazon.sa/dp/B07MJVCYV2?tag=pmme06-21",
+    "ts": "2026-11-30T17:09:30+00:00"
   },
-  "last_template": 4,
-  "last_type": "MASCARA",
-  "last_cta": 2
+  "last_template": 1,
+  "last_type": "SHAMPOO",
+  "last_cta": 3
 }
