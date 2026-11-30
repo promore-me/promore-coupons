@@ -9,9 +9,11 @@ Does not change anything without one of those flags. Never prints the bot token.
 from __future__ import annotations
 
 import argparse
+import re
 import json
 import os
 import sys
+import urllib.error
 import urllib.request
 from datetime import datetime, timedelta, timezone
 from pathlib import Path
@@ -78,15 +80,36 @@ def log(msg: str) -> None:
         print(line, file=sys.stderr, flush=True)
 
 
+def _redact(text: str) -> str:
+    s = str(text)
+    tok = os.environ.get("TG_BOT_TOKEN") or ""
+    if tok:
+        s = s.replace(tok, "***")
+    s = re.sub(r"bot[0-9]{6,}:[A-Za-z0-9_-]{20,}", "bot***", s)
+    return s
+
+
 def api(method: str, **kwargs):
     tok = os.environ["TG_BOT_TOKEN"]
+    # Token is required in the Bot API path; never log this URL.
     req = urllib.request.Request(
         f"https://api.telegram.org/bot{tok}/{method}",
         data=json.dumps(kwargs).encode(),
         headers={"Content-Type": "application/json"},
     )
-    with urllib.request.urlopen(req, timeout=30) as r:
-        return json.load(r)
+    try:
+        with urllib.request.urlopen(req, timeout=30) as r:
+            return json.load(r)
+    except urllib.error.HTTPError as exc:
+        body = exc.read().decode("utf-8", "replace") if exc.fp else ""
+        desc = ""
+        try:
+            desc = (json.loads(body) or {}).get("description") or ""
+        except json.JSONDecodeError:
+            desc = body[:200]
+        raise RuntimeError(_redact(f"HTTP {exc.code}: {desc}")) from None
+    except Exception as exc:
+        raise RuntimeError(_redact(f"{type(exc).__name__}: {exc}")) from None
 
 
 def welcome_with_date() -> str:
@@ -176,8 +199,8 @@ def main(argv=None) -> int:
         print(json.dumps(result, ensure_ascii=False, indent=2))
         return 0
     except Exception as exc:
-        log(f"error: {exc}")
-        print(json.dumps({"ok": False, "error": str(exc)}), file=sys.stderr)
+        log(f"error: {_redact(exc)}")
+        print(json.dumps({"ok": False, "error": _redact(exc)}), file=sys.stderr)
         return 1
 
 

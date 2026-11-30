@@ -14,6 +14,7 @@ from __future__ import annotations
 import argparse
 import json
 import os
+import re
 import sys
 from datetime import datetime, timedelta, timezone
 from pathlib import Path
@@ -49,9 +50,19 @@ def load_dotenv() -> None:
             return
 
 
+
+def _redact(text) -> str:
+    s = str(text)
+    tok = os.environ.get("TG_BOT_TOKEN") or ""
+    if tok:
+        s = s.replace(tok, "***")
+    s = re.sub(r"bot[0-9]{6,}:[A-Za-z0-9_-]{20,}", "bot***", s)
+    return s
+
+
 def log(msg: str) -> None:
     stamp = now_riyadh().strftime("%Y-%m-%d %H:%M:%S %z")
-    line = f"{stamp} digest: {msg}"
+    line = f"{stamp} digest: {_redact(msg)}"
     try:
         LOG.open("a", encoding="utf-8").write(line + "\n")
     except OSError:

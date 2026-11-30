@@ -23,28 +23,37 @@ concurrency:
   group: telegram-post
   cancel-in-progress: false
 
+# Repo default GITHUB_TOKEN permissions are read-only. This workflow only
+# needs write to push state back to the tg-state branch.
 permissions:
-  contents: write
+  contents: read
 
 jobs:
   run:
     runs-on: ubuntu-latest
     timeout-minutes: 15
+    permissions:
+      contents: write
     steps:
       - name: Checkout scripts (main)
-        uses: actions/checkout@v4
+        uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262 # v4.4.0
         with:
           ref: main
           path: app
+          persist-credentials: false
 
       - name: Checkout state (tg-state)
-        uses: actions/checkout@v4
+        uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262 # v4.4.0
         with:
           ref: tg-state
           path: state
+          # Needed so this job can push the slot ledger and posted marks.
+          persist-credentials: true
 
       - name: Install fonts and Pillow
         run: |
+          set -euo pipefail
+          set +x
           sudo apt-get update -qq
           sudo DEBIAN_FRONTEND=noninteractive apt-get install -y -qq \
             fonts-noto-core fonts-noto-ui-core fonts-noto-extra fonts-dejavu-core fonts-hosny-amiri \
@@ -64,6 +73,7 @@ jobs:
           PYTHONPATH: ${{ github.workspace }}/app/amazon-deals:${{ github.workspace }}/app/coupons
         run: |
           set -euo pipefail
+          set +x
           mkdir -p "$TELEGRAM_STATE_DIR" "$AMAZON_STATE_DIR" "$COUPONS_STATE_DIR"
           JOB="post"
           if [ "${{ github.event_name }}" = "workflow_dispatch" ]; then
@@ -86,9 +96,11 @@ jobs:
         working-directory: state
         run: |
           set -euo pipefail
+          set +x
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add -A
+          # Only state JSON and the branch readme — never logs, .env, or lock files.
+          git add -- telegram amazon-deals coupons README.md .gitignore
           if git diff --cached --quiet; then
             echo "No state changes"
             exit 0

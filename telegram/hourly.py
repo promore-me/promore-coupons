@@ -20,6 +20,7 @@ import argparse
 import fcntl
 import json
 import os
+import re
 import subprocess
 import sys
 from datetime import datetime, timedelta, timezone
@@ -70,9 +71,19 @@ def load_dotenv() -> None:
                 return
 
 
+
+def _redact(text) -> str:
+    s = str(text)
+    tok = os.environ.get("TG_BOT_TOKEN") or ""
+    if tok:
+        s = s.replace(tok, "***")
+    s = re.sub(r"bot[0-9]{6,}:[A-Za-z0-9_-]{20,}", "bot***", s)
+    return s
+
+
 def log(msg: str) -> None:
     stamp = now_riyadh().strftime("%Y-%m-%d %H:%M:%S %z")
-    line = f"{stamp} {msg}"
+    line = f"{stamp} {_redact(msg)}"
     try:
         LOG.parent.mkdir(parents=True, exist_ok=True)
         with LOG.open("a", encoding="utf-8") as f:
