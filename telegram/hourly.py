@@ -42,8 +42,11 @@ AMAZON_TG_STATE = STATE_DIR / "amazon_posted.json"
 COUPON_TG_STATE = STATE_DIR / "coupon_posted.json"
 
 RIYADH = timezone(timedelta(hours=3))
-# Even 10-minute marks = Amazon; odd = coupon. 144 posts/day, 72 of each.
-SLOT_KIND = {0: "amazon", 10: "coupon", 20: "amazon", 30: "coupon", 40: "amazon", 50: "coupon"}
+# 1:1 grid: even tens = Amazon, odd = coupon (144/day, 72 of each).
+SLOT_KIND_1_1 = {0: "amazon", 10: "coupon", 20: "amazon", 30: "coupon", 40: "amazon", 50: "coupon"}
+# Fallback 2:1 when the coupon store pool cannot sustain 72 unique posts/day
+# under the 6h per-store cooldown (capacity = stores * 4).
+SLOT_KIND_2_1 = {0: "amazon", 10: "amazon", 20: "coupon", 30: "amazon", 40: "amazon", 50: "coupon"}
 PYTHON = sys.executable or "/usr/bin/python3"
 
 
@@ -111,8 +114,48 @@ def due_slot(now: datetime) -> datetime:
     return now.replace(minute=minute, second=0, microsecond=0)
 
 
+def coupon_daily_capacity() -> int:
+    """Unique coupon posts/day the 6h store cooldown can support."""
+    state = Path(os.environ.get("COUPONS_STATE_DIR", "/workspace/coupons")).resolve()
+    candidates = [
+        state / "demand.json",
+        state / "cache" / "live_coupons.json",
+        COUPONS_CODE / "demand.json",
+        COUPONS_CODE / "coupons.json",
+    ]
+    stores: set[str] = set()
+    for path in candidates:
+        if not path.is_file():
+            continue
+        try:
+            data = json.loads(path.read_text(encoding="utf-8"))
+        except (OSError, json.JSONDecodeError):
+            continue
+        if isinstance(data, dict):
+            if "coupons" in data and isinstance(data["coupons"], list):
+                for row in data["coupons"]:
+                    if isinstance(row, dict) and row.get("store_key"):
+                        stores.add(row["store_key"])
+            else:
+                stores.update(str(k) for k in data.keys() if k not in {"updated_at", "fetched_at"})
+        elif isinstance(data, list):
+            for row in data:
+                if isinstance(row, dict) and row.get("store_key"):
+                    stores.add(row["store_key"])
+        if stores:
+            break
+    return len(stores) * 4  # 6-hour cooldown
+
+
+def active_grid() -> dict:
+    capacity = coupon_daily_capacity()
+    if capacity < 72:
+        return SLOT_KIND_2_1
+    return SLOT_KIND_1_1
+
+
 def kind_for(slot: datetime) -> str:
-    return SLOT_KIND[slot.minute]
+    return active_grid()[slot.minute]
 
 
 def slot_key(slot: datetime) -> str:
@@ -227,8 +270,11 @@ def main(argv=None) -> int:
     try:
         now = now_riyadh()
         slot = due_slot(now)
-        kind = args.kind or kind_for(slot)
+        grid = active_grid()
+        kind = args.kind or grid[slot.minute]
         key = slot_key(slot)
+        if grid is SLOT_KIND_2_1:
+            log(f"grid=2:1 coupon daily capacity {coupon_daily_capacity()} < 72")
         slots = load_slots()
         if slot_already_posted(slots, key) and not args.ignore_schedule:
             log(f"skip: slot {key} already posted")
