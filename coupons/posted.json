@@ -1,5 +1,5 @@
 {
-  "last_template_id": 4,
+  "last_template_id": 7,
   "history": [
     {
       "store_key": "under-armour",
@@ -11,6 +11,12 @@
       "posted_at": "2026-11-30T09:01:58+0300",
       "template_id": 4,
       "code": "NM553"
+    },
+    {
+      "store_key": "vogacloset",
+      "posted_at": "2026-11-30T21:30:49+0300",
+      "template_id": 7,
+      "code": "FRB"
     }
   ]
 }
