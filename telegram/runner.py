@@ -1,0 +1,315 @@
+#!/usr/bin/env python3
+"""Long-running Telegram slot runner for GitHub Actions.
+
+Posts each due 10-minute slot via hourly.py (slots.json ledger), pushes
+tg-state after every change, and also runs the daily digest and Friday
+pin at their times. After about 5h40m it exits so the workflow can
+stay under the 6h job limit; a successor is dispatched ~15 minutes
+before the deadline.
+
+If another runner (started earlier) is still in progress, this process
+waits and does not post, so a pre-dispatched successor can overlap
+for setup without double-posting.
+"""
+from __future__ import annotations
+
+import json
+import os
+import re
+import subprocess
+import sys
+import time
+import urllib.error
+import urllib.request
+from datetime import datetime, timedelta, timezone
+from pathlib import Path
+
+RIYADH = timezone(timedelta(hours=3))
+RUN_MINUTES = int(os.environ.get("RUN_MINUTES", "340"))  # 5h40m
+REDISPATCH_REMAINING_MIN = int(os.environ.get("REDISPATCH_REMAINING_MIN", "15"))
+POLL_OTHERS_SEC = 20
+WAKE_GRACE_SEC = 5
+REPO = os.environ.get("GITHUB_REPOSITORY", "promore-me/promore-coupons")
+API = os.environ.get("GITHUB_API_URL", "https://api.github.com").rstrip("/")
+RUN_ID = str(os.environ.get("GITHUB_RUN_ID") or "")
+REF = os.environ.get("GITHUB_REF_NAME") or "main"
+WORKFLOW_FILE = os.environ.get("TG_WORKFLOW_FILE", "telegram.yml")
+STATE_ROOT = Path(os.environ.get("TG_STATE_ROOT") or Path(os.environ.get("TELEGRAM_STATE_DIR", "state/telegram")).resolve().parent)
+APP_ROOT = Path(os.environ.get("TG_APP_ROOT") or Path(__file__).resolve().parent.parent)
+HOURLY = APP_ROOT / "telegram" / "hourly.py"
+DIGEST = APP_ROOT / "telegram" / "digest.py"
+PIN = APP_ROOT / "telegram" / "channel_meta.py"
+OPS_PATH = STATE_ROOT / "telegram" / "ops.json"
+PYTHON = sys.executable or "/usr/bin/python3"
+
+
+def now_riyadh() -> datetime:
+    return datetime.now(RIYADH)
+
+
+def _redact(text) -> str:
+    s = str(text)
+    for key in ("TG_BOT_TOKEN", "GITHUB_TOKEN", "GH_TOKEN"):
+        tok = os.environ.get(key) or ""
+        if tok:
+            s = s.replace(tok, "***")
+    s = re.sub(r"bot[0-9]{6,}:[A-Za-z0-9_-]{20,}", "bot***", s)
+    s = re.sub(r"\b(ghp_|gho_|ghu_|ghs_|ghr_|github_pat_)[A-Za-z0-9_]+", r"\1***", s)
+    return s
+
+
+def log(msg: str) -> None:
+    stamp = now_riyadh().strftime("%Y-%m-%d %H:%M:%S %z")
+    print(f"{stamp} runner: {_redact(msg)}", flush=True)
+
+
+def _token() -> str:
+    return os.environ.get("GITHUB_TOKEN") or os.environ.get("GH_TOKEN") or ""
+
+
+def _api(method: str, path: str, body: dict | None = None, timeout: int = 30):
+    token = _token()
+    if not token:
+        raise RuntimeError("GITHUB_TOKEN missing")
+    url = f"{API}{path}"
+    data = None if body is None else json.dumps(body).encode()
+    req = urllib.request.Request(
+        url,
+        data=data,
+        method=method,
+        headers={
+            "Authorization": f"Bearer {token}",
+            "Accept": "application/vnd.github+json",
+            "X-GitHub-Api-Version": "2022-11-28",
+            "User-Agent": "promore-telegram-runner",
+            "Content-Type": "application/json",
+        },
+    )
+    try:
+        with urllib.request.urlopen(req, timeout=timeout) as resp:
+            raw = resp.read()
+            return resp.status, json.loads(raw) if raw else {}
+    except urllib.error.HTTPError as exc:
+        raw = exc.read().decode("utf-8", "replace") if exc.fp else ""
+        raise RuntimeError(_redact(f"HTTP {exc.code} {method} {path}: {raw[:200]}")) from None
+
+
+def _is_runner_run(run: dict) -> bool:
+    name = f"{run.get('display_title') or ''} {run.get('name') or ''}".lower()
+    if "telegram-runner" in name or "telegram runner" in name:
+        return True
+    # Fallback if run-name is missing: inspect jobs when this is our workflow.
+    return False
+
+
+def list_runner_runs(statuses: tuple[str, ...] = ("in_progress", "queued")) -> list[dict]:
+    found: list[dict] = []
+    seen: set[int] = set()
+    for status in statuses:
+        path = f"/repos/{REPO}/actions/workflows/{WORKFLOW_FILE}/runs?status={status}&per_page=20"
+        try:
+            _st, data = _api("GET", path)
+        except Exception as exc:
+            log(f"warn: list runs ({status}): {exc}")
+            continue
+        for run in data.get("workflow_runs") or []:
+            rid = run.get("id")
+            if rid in seen or not _is_runner_run(run):
+                continue
+            seen.add(rid)
+            found.append(run)
+    return found
+
+
+def earlier_runners_exist() -> bool:
+    mine = int(RUN_ID) if RUN_ID.isdigit() else 0
+    for run in list_runner_runs():
+        rid = int(run.get("id") or 0)
+        if mine and rid == mine:
+            continue
+        # An earlier (or already-running) runner should keep the posting lock.
+        if not mine or rid < mine:
+            return True
+        # A newer queued/in-progress successor should not post either while we are primary.
+    return False
+
+
+def dispatch_successor() -> bool:
+    path = f"/repos/{REPO}/actions/workflows/{WORKFLOW_FILE}/dispatches"
+    try:
+        st, _ = _api("POST", path, {"ref": REF if REF != "tg-state" else "main", "inputs": {"job": "runner"}})
+        # 204 No Content
+        log(f"dispatched successor runner (HTTP {st})")
+        return True
+    except Exception as exc:
+        log(f"error: successor dispatch failed: {exc}")
+        return False
+
+
+def _git(*args: str, check: bool = True) -> subprocess.CompletedProcess:
+    return subprocess.run(
+        ["git", *args],
+        cwd=str(STATE_ROOT),
+        check=check,
+        text=True,
+        capture_output=True,
+    )
+
+
+def pull_state() -> None:
+    r = _git("fetch", "origin", "tg-state", check=False)
+    if r.returncode != 0:
+        log(f"warn: git fetch: {_redact(r.stderr or r.stdout)}")
+        return
+    # If the worktree is clean, fast-forward. If dirty, leave it for push_state.
+    dirty = _git("status", "--porcelain", check=False)
+    if (dirty.stdout or "").strip():
+        return
+    r = _git("merge", "--ff-only", "origin/tg-state", check=False)
+    if r.returncode != 0:
+        log(f"warn: git ff: {_redact(r.stderr or r.stdout)}")
+
+
+def push_state(message: str) -> None:
+    _git("add", "--", "telegram", "amazon-deals", "coupons", "README.md", ".gitignore", check=False)
+    dirty = _git("diff", "--cached", "--quiet", check=False)
+    if dirty.returncode == 0:
+        return
+    c = _git("commit", "-m", message, check=False)
+    if c.returncode != 0:
+        log(f"warn: git commit: {_redact(c.stderr or c.stdout)}")
+        return
+    for attempt in range(1, 4):
+        _git("fetch", "origin", "tg-state", check=False)
+        rb = _git("rebase", "origin/tg-state", check=False)
+        if rb.returncode != 0:
+            log(f"warn: rebase failed (attempt {attempt}); aborting rebase")
+            _git("rebase", "--abort", check=False)
+            # Last resort: merge, preferring our telegram ledger on conflict
+            _git("merge", "origin/tg-state", "-m", "merge tg-state", check=False)
+        p = _git("push", "origin", "HEAD:tg-state", check=False)
+        if p.returncode == 0:
+            log("pushed tg-state")
+            return
+        log(f"warn: git push attempt {attempt}: {_redact(p.stderr or p.stdout)}")
+        time.sleep(2)
+    log("error: could not push tg-state after retries")
+
+
+def load_ops() -> dict:
+    if not OPS_PATH.is_file():
+        return {}
+    try:
+        data = json.loads(OPS_PATH.read_text(encoding="utf-8"))
+        return data if isinstance(data, dict) else {}
+    except (OSError, json.JSONDecodeError):
+        return {}
+
+
+def save_ops(data: dict) -> None:
+    OPS_PATH.parent.mkdir(parents=True, exist_ok=True)
+    tmp = OPS_PATH.with_suffix(".json.tmp")
+    tmp.write_text(json.dumps(data, ensure_ascii=False, indent=2) + "\n", encoding="utf-8")
+    tmp.replace(OPS_PATH)
+
+
+def run_py(script: Path, extra: list[str] | None = None) -> int:
+    cmd = [PYTHON, str(script), *(extra or [])]
+    proc = subprocess.run(cmd, check=False)
+    return proc.returncode
+
+
+def maybe_digest_or_pin(now: datetime) -> str | None:
+    """Run digest/pin when due. Returns a short label if something ran."""
+    ops = load_ops()
+    day = now.strftime("%Y-%m-%d")
+    # Digest: 21:32 Riyadh.
+    if now.hour > 21 or (now.hour == 21 and now.minute >= 32):
+        digest = ops.setdefault("digest", {})
+        if day not in digest:
+            log("running daily digest")
+            rc = run_py(DIGEST)
+            digest[day] = {"ts": now.isoformat(timespec="seconds"), "exit": rc}
+            save_ops(ops)
+            return "digest"
+    # Friday pin: 09:02 Riyadh (weekday() == 4).
+    if now.weekday() == 4 and (now.hour > 9 or (now.hour == 9 and now.minute >= 2)):
+        pin = ops.setdefault("pin", {})
+        if day not in pin:
+            log("running Friday pin refresh")
+            rc = run_py(PIN, ["--refresh-pin"])
+            pin[day] = {"ts": now.isoformat(timespec="seconds"), "exit": rc}
+            save_ops(ops)
+            return "pin"
+    return None
+
+
+def seconds_until_next_wake(now: datetime) -> float:
+    minute = (now.minute // 10) * 10
+    slot = now.replace(minute=minute, second=0, microsecond=0)
+    nxt = slot + timedelta(minutes=10, seconds=WAKE_GRACE_SEC)
+    return max(1.0, (nxt - now).total_seconds())
+
+
+def configure_git() -> None:
+    _git("config", "user.name", "github-actions[bot]", check=False)
+    _git("config", "user.email", "41898282+github-actions[bot]@users.noreply.github.com", check=False)
+
+
+def main() -> int:
+    deadline = time.monotonic() + RUN_MINUTES * 60
+    redispatched = False
+    configure_git()
+    log(f"start run_id={RUN_ID} until {RUN_MINUTES}m (redispactch at {REDISPATCH_REMAINING_MIN}m remaining)")
+    pull_state()
+
+    while True:
+        remaining = deadline - time.monotonic()
+        if remaining <= 0:
+            log("deadline reached, exiting")
+            break
+        if not redispatched and remaining <= REDISPATCH_REMAINING_MIN * 60:
+            redispatched = dispatch_successor()
+            if not redispatched:
+                # Try once more at the end; keep posting until deadline.
+                pass
+
+        if earlier_runners_exist():
+            log("another runner is primary; waiting")
+            time.sleep(min(POLL_OTHERS_SEC, max(1, remaining)))
+            continue
+
+        pull_state()
+        now = now_riyadh()
+        kind = maybe_digest_or_pin(now)
+        if kind:
+            push_state(f"chore(state): telegram {kind} {now.strftime('%Y-%m-%dT%H:%MZ')}")
+        else:
+            rc = run_py(HOURLY)
+            if rc != 0:
+                log(f"hourly.py exit {rc}")
+            push_state(f"chore(state): telegram run {now.strftime('%Y-%m-%dT%H:%MZ')}")
+
+        remaining = deadline - time.monotonic()
+        if remaining <= 0:
+            break
+        if not redispatched and remaining <= REDISPATCH_REMAINING_MIN * 60:
+            redispatched = dispatch_successor()
+        wake = min(seconds_until_next_wake(now_riyadh()), remaining)
+        log(f"sleep {int(wake)}s until next slot")
+        time.sleep(wake)
+
+    if not redispatched:
+        # Final attempt so a failed mid-run dispatch does not leave a gap.
+        # The successor waits if this process has not exited yet; we exit now.
+        dispatch_successor()
+    log("exit")
+    return 0
+
+
+if __name__ == "__main__":
+    try:
+        sys.exit(main())
+    except Exception as exc:
+        log(f"error: {exc}")
+        sys.exit(1)

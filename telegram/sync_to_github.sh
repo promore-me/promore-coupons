@@ -13,6 +13,16 @@ if [ -z "${GH_TOKEN:-}" ]; then
   exit 0
 fi
 
+# If this script exits later (success, clone fail, or no-op), still ping the runner watchdog.
+_SYNC_DIR="$(cd "$(dirname "$0")" && pwd)"
+_watchdog_on_exit() {
+  if [ -x "$_SYNC_DIR/watchdog_dispatch.sh" ]; then
+    "$_SYNC_DIR/watchdog_dispatch.sh" >/dev/null 2>&1 || true
+  fi
+}
+trap _watchdog_on_exit EXIT
+
+
 REPO="${TG_STATE_REPO:-promore-me/promore-coupons}"
 BRANCH="${TG_STATE_BRANCH:-tg-state}"
 AMAZON_SRC="${AMAZON_STATE_DIR:-/workspace/amazon-deals}"

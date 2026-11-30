@@ -2,11 +2,11 @@ name: Telegram post
 
 on:
   schedule:
-    # Every 10 minutes. Minutes align in UTC and Asia/Riyadh.
+    # Watchdog only. Posting is done by the long-running runner.
     - cron: "*/10 * * * *"
-    # Daily digest: 21:32 Riyadh (18:32 UTC), off the 10-minute grid.
+    # Daily digest: 21:32 Riyadh (18:32 UTC). Runner also covers this.
     - cron: "32 18 * * *"
-    # Weekly welcome refresh: Friday 09:02 Riyadh (06:02 UTC).
+    # Weekly welcome refresh: Friday 09:02 Riyadh (06:02 UTC). Runner also covers this.
     - cron: "2 6 * * 5"
   workflow_dispatch:
     inputs:
@@ -14,26 +14,58 @@ on:
         description: Which job to run
         type: choice
         options:
+          - runner
+          - watchdog
           - post
           - digest
           - pin
-        default: post
+        default: runner
 
-concurrency:
-  group: telegram-post
-  cancel-in-progress: false
+# Distinct run name so the watchdog can see an in-progress runner via the API.
+run-name: Telegram-${{ github.event.inputs.job || github.event_name }}
 
-# Repo default GITHUB_TOKEN permissions are read-only. This workflow only
-# needs write to push state back to the tg-state branch.
+# Default GITHUB_TOKEN is read-only at the repo setting.
+# Jobs request only what they need below.
 permissions:
   contents: read
 
 jobs:
-  run:
+  watchdog:
+    if: ${{ github.event_name == 'schedule' && github.event.schedule == '*/10 * * * *' || (github.event_name == 'workflow_dispatch' && github.event.inputs.job == 'watchdog') }}
     runs-on: ubuntu-latest
-    timeout-minutes: 15
+    timeout-minutes: 10
+    permissions:
+      actions: write
+    concurrency:
+      group: telegram-watchdog
+      cancel-in-progress: true
+    steps:
+      - name: Checkout scripts (main)
+        uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262 # v4.4.0
+        with:
+          ref: main
+          path: app
+          persist-credentials: false
+      - name: Start runner if none is running
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+          WATCHDOG_FROM_WORKFLOW: "1"
+          TG_DISPATCH_REF: main
+        run: |
+          set -euo pipefail
+          set +x
+          bash app/telegram/watchdog_dispatch.sh
+
+  runner:
+    if: ${{ github.event_name == 'workflow_dispatch' && github.event.inputs.job == 'runner' }}
+    runs-on: ubuntu-latest
+    timeout-minutes: 360
     permissions:
       contents: write
+      actions: write
+    # No concurrency group: a successor is dispatched ~15m early so it can
+    # install fonts while this job still posts. runner.py lets only the
+    # earlier run_id post.
     steps:
       - name: Checkout scripts (main)
         uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262 # v4.4.0
@@ -47,7 +79,62 @@ jobs:
         with:
           ref: tg-state
           path: state
-          # Needed so this job can push the slot ledger and posted marks.
+          persist-credentials: true
+
+      - name: Install fonts and Pillow
+        run: |
+          set -euo pipefail
+          set +x
+          sudo apt-get update -qq
+          sudo DEBIAN_FRONTEND=noninteractive apt-get install -y -qq \
+            fonts-noto-core fonts-noto-ui-core fonts-noto-extra fonts-dejavu-core fonts-hosny-amiri \
+            python3-pil python3-pip libraqm0
+          python3 -c "from PIL import Image, ImageFont, features; print('pil', Image.__version__, 'raqm', features.check('raqm'))"
+
+      - name: Run slot loop
+        env:
+          TG_BOT_TOKEN: ${{ secrets.TG_BOT_TOKEN }}
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+          TELEGRAM_STATE_DIR: ${{ github.workspace }}/state/telegram
+          AMAZON_STATE_DIR: ${{ github.workspace }}/state/amazon-deals
+          COUPONS_STATE_DIR: ${{ github.workspace }}/state/coupons
+          AMAZON_CODE_DIR: ${{ github.workspace }}/app/amazon-deals
+          COUPONS_CODE_DIR: ${{ github.workspace }}/app/coupons
+          TG_STATE_ROOT: ${{ github.workspace }}/state
+          TG_APP_ROOT: ${{ github.workspace }}/app
+          TELEGRAM_LOG: ${{ github.workspace }}/state/telegram/hourly.log
+          TZ: Asia/Riyadh
+          PYTHONPATH: ${{ github.workspace }}/app/amazon-deals:${{ github.workspace }}/app/coupons
+          RUN_MINUTES: "340"
+          REDISPATCH_REMAINING_MIN: "15"
+        run: |
+          set -euo pipefail
+          set +x
+          mkdir -p "$TELEGRAM_STATE_DIR" "$AMAZON_STATE_DIR" "$COUPONS_STATE_DIR"
+          python3 app/telegram/runner.py
+
+  oneshot:
+    if: ${{ github.event_name == 'workflow_dispatch' && (github.event.inputs.job == 'post' || github.event.inputs.job == 'digest' || github.event.inputs.job == 'pin') || (github.event_name == 'schedule' && (github.event.schedule == '32 18 * * *' || github.event.schedule == '2 6 * * 5')) }}
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    permissions:
+      contents: write
+    concurrency:
+      group: telegram-oneshot
+      cancel-in-progress: false
+    steps:
+      - name: Checkout scripts (main)
+        uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262 # v4.4.0
+        with:
+          ref: main
+          path: app
+          persist-credentials: false
+
+      - name: Checkout state (tg-state)
+        uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262 # v4.4.0
+        with:
+          ref: tg-state
+          path: state
           persist-credentials: true
 
       - name: Install fonts and Pillow
@@ -99,7 +186,6 @@ jobs:
           set +x
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          # Only state JSON and the branch readme — never logs, .env, or lock files.
           git add -- telegram amazon-deals coupons README.md .gitignore
           if git diff --cached --quiet; then
             echo "No state changes"
