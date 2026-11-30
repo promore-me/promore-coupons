@@ -149,7 +149,7 @@ def build_text(items: list[dict], today) -> str:
             lines.append(prices)
         lines.append(it["url"])
         lines.append("")
-    lines.append("عروض جديدة كل ربع ساعة على القناة، وكوبونات المتاجر من هنا 👇")
+    lines.append("عروض مستمرة على القناة، وكوبونات المتاجر من هنا 👇")
     lines.append(PAGE_LINK)
     lines.append("")
     lines.append("#أمازون #عروض_السعودية")
