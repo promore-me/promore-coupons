@@ -405,20 +405,29 @@
       "url": "https://www.amazon.sa/dp/B00SQIG03Y?tag=pmme06-21",
       "price": 7.87,
       "was_price": 17.8
+    },
+    {
+      "asin": "B0CFYNGVWS",
+      "ts": "2026-11-30T20:10:07+00:00",
+      "discount_percent": 43,
+      "name": "ماكينة تحضير قهوة الاسبريسو ديديكا ارتي EC885M",
+      "url": "https://www.amazon.sa/dp/B0CFYNGVWS?tag=pmme06-21",
+      "price": 849.0,
+      "was_price": 1486.0
     }
   ],
   "last_draft": {
-    "asin": "B00SQIG03Y",
-    "template": 1,
+    "asin": "B0CFYNGVWS",
+    "template": 5,
     "cta": null,
-    "product_type": "TEA",
-    "discount_percent": 56,
-    "name": "شاي أسود قوي للغاية من ربيع 100 كيس",
-    "url": "https://www.amazon.sa/dp/B00SQIG03Y?tag=pmme06-21",
-    "ts": "2026-11-30T20:00:06+00:00",
-    "price": 7.87,
-    "was_price": 17.8
+    "product_type": "COFFEE_MAKER",
+    "discount_percent": 43,
+    "name": "ماكينة تحضير قهوة الاسبريسو ديديكا ارتي EC885M",
+    "url": "https://www.amazon.sa/dp/B0CFYNGVWS?tag=pmme06-21",
+    "ts": "2026-11-30T20:10:06+00:00",
+    "price": 849.0,
+    "was_price": 1486.0
   },
-  "last_template": 1,
-  "last_type": "TEA"
+  "last_template": 5,
+  "last_type": "COFFEE_MAKER"
 }

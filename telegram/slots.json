@@ -716,6 +716,13 @@
       "store_key": "fashion-sa",
       "message_id": 1832,
       "ts": "2026-11-30T23:05:06+03:00"
+    },
+    "2026-11-30T23:10": {
+      "kind": "amazon",
+      "asin": "B0CFYNGVWS",
+      "store_key": null,
+      "message_id": 1833,
+      "ts": "2026-11-30T23:10:06+03:00"
     }
   }
 }
