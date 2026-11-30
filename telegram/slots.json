@@ -78,6 +78,13 @@
       "store_key": "hm",
       "message_id": 1739,
       "ts": "2026-11-30T10:50:06+03:00"
+    },
+    "2026-11-30T11:00": {
+      "kind": "amazon",
+      "asin": "B0FQFYMLS5",
+      "store_key": null,
+      "message_id": 1740,
+      "ts": "2026-11-30T11:00:05+03:00"
     }
   }
 }

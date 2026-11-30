@@ -34,18 +34,25 @@
       "discount_percent": 49,
       "name": "بيبانثين كريم مرطب للبشرة",
       "url": "https://www.amazon.sa/dp/B08BKV14JQ?tag=pmme06-21"
+    },
+    {
+      "asin": "B0FQFYMLS5",
+      "ts": "2026-11-30T08:00:06+00:00",
+      "discount_percent": 24,
+      "name": "سماعة سماعات أذن ايربودز برو 3 اللاسلكية من ابل",
+      "url": "https://www.amazon.sa/dp/B0FQFYMLS5?tag=pmme06-21"
     }
   ],
   "last_draft": {
-    "asin": "B08BKV14JQ",
-    "template": 5,
+    "asin": "B0FQFYMLS5",
+    "template": 3,
     "cta": null,
-    "product_type": "SKIN_CARE_AGENT",
-    "discount_percent": 49,
-    "name": "بيبانثين كريم مرطب للبشرة",
-    "url": "https://www.amazon.sa/dp/B08BKV14JQ?tag=pmme06-21",
-    "ts": "2026-11-30T07:40:06+00:00"
+    "product_type": "HEADPHONES",
+    "discount_percent": 24,
+    "name": "سماعة سماعات أذن ايربودز برو 3 اللاسلكية من ابل",
+    "url": "https://www.amazon.sa/dp/B0FQFYMLS5?tag=pmme06-21",
+    "ts": "2026-11-30T08:00:05+00:00"
   },
-  "last_template": 5,
-  "last_type": "SKIN_CARE_AGENT"
+  "last_template": 3,
+  "last_type": "HEADPHONES"
 }
