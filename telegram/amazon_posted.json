@@ -423,20 +423,29 @@
       "url": "https://www.amazon.sa/dp/B07PKCVL8F?tag=pmme06-21",
       "price": 15.95,
       "was_price": 38.18
+    },
+    {
+      "asin": "B0F3PQHWTZ",
+      "ts": "2026-11-30T20:30:07+00:00",
+      "discount_percent": 34,
+      "name": "سماعة سماعات رأس لاسلكية WH-1000XM6 بخاصية إلغاء الضوضاء",
+      "url": "https://www.amazon.sa/dp/B0F3PQHWTZ?tag=pmme06-21",
+      "price": 1129.0,
+      "was_price": 1699.0
     }
   ],
   "last_draft": {
-    "asin": "B07PKCVL8F",
-    "template": 0,
+    "asin": "B0F3PQHWTZ",
+    "template": 1,
     "cta": null,
-    "product_type": "FABRIC_SOFTENER",
-    "discount_percent": 58,
-    "name": "منعم الاقمشة برائحة الندى الربيع",
-    "url": "https://www.amazon.sa/dp/B07PKCVL8F?tag=pmme06-21",
-    "ts": "2026-11-30T20:20:45+00:00",
-    "price": 15.95,
-    "was_price": 38.18
+    "product_type": "HEADPHONES",
+    "discount_percent": 34,
+    "name": "سماعة سماعات رأس لاسلكية WH-1000XM6 بخاصية إلغاء الضوضاء",
+    "url": "https://www.amazon.sa/dp/B0F3PQHWTZ?tag=pmme06-21",
+    "ts": "2026-11-30T20:30:06+00:00",
+    "price": 1129.0,
+    "was_price": 1699.0
   },
-  "last_template": 0,
-  "last_type": "FABRIC_SOFTENER"
+  "last_template": 1,
+  "last_type": "HEADPHONES"
 }
