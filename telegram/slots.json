@@ -337,6 +337,13 @@
       "store_key": null,
       "message_id": 1776,
       "ts": "2026-11-30T17:00:06+03:00"
+    },
+    "2026-11-30T17:10": {
+      "kind": "coupon",
+      "asin": null,
+      "store_key": "hm",
+      "message_id": 1777,
+      "ts": "2026-11-30T17:10:06+03:00"
     }
   }
 }
