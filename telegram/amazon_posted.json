@@ -125,18 +125,25 @@
       "discount_percent": 31,
       "name": "زيت زيتون الجوف عضوي بكر ممتاز",
       "url": "https://www.amazon.sa/dp/B08LDV1Z5X?tag=pmme06-21"
+    },
+    {
+      "asin": "B0FT8DS2LT",
+      "ts": "2026-11-30T12:20:06+00:00",
+      "discount_percent": 30,
+      "name": "مكنسة كهربائية لاسلكية",
+      "url": "https://www.amazon.sa/dp/B0FT8DS2LT?tag=pmme06-21"
     }
   ],
   "last_draft": {
-    "asin": "B08LDV1Z5X",
-    "template": 5,
+    "asin": "B0FT8DS2LT",
+    "template": 0,
     "cta": null,
-    "product_type": "EDIBLE_OIL_VEGETABLE",
-    "discount_percent": 31,
-    "name": "زيت زيتون الجوف عضوي بكر ممتاز",
-    "url": "https://www.amazon.sa/dp/B08LDV1Z5X?tag=pmme06-21",
-    "ts": "2026-11-30T12:00:44+00:00"
+    "product_type": "VACUUM_CLEANER",
+    "discount_percent": 30,
+    "name": "مكنسة كهربائية لاسلكية",
+    "url": "https://www.amazon.sa/dp/B0FT8DS2LT?tag=pmme06-21",
+    "ts": "2026-11-30T12:20:05+00:00"
   },
-  "last_template": 5,
-  "last_type": "EDIBLE_OIL_VEGETABLE"
+  "last_template": 0,
+  "last_type": "VACUUM_CLEANER"
 }
