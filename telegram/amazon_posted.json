@@ -342,20 +342,29 @@
       "url": "https://www.amazon.sa/dp/B0976ZG4KV?tag=pmme06-21",
       "price": 17.94,
       "was_price": 32.0
+    },
+    {
+      "asin": "B06WGTZ874",
+      "ts": "2026-11-30T19:00:07+00:00",
+      "discount_percent": 37,
+      "name": "ماكينة تحضير قهوة اسبريسو ديديكا بمضخة من ديلونجي",
+      "url": "https://www.amazon.sa/dp/B06WGTZ874?tag=pmme06-21",
+      "price": 629.0,
+      "was_price": 999.0
     }
   ],
   "last_draft": {
-    "asin": "B0976ZG4KV",
-    "template": 3,
+    "asin": "B06WGTZ874",
+    "template": 6,
     "cta": null,
-    "product_type": "CLEANING_AGENT",
-    "discount_percent": 44,
-    "name": "صابون سائل لغسيل الاطباق برائحة الليمون مع قوة",
-    "url": "https://www.amazon.sa/dp/B0976ZG4KV?tag=pmme06-21",
-    "ts": "2026-11-30T18:50:06+00:00",
-    "price": 17.94,
-    "was_price": 32.0
+    "product_type": "COFFEE_MAKER",
+    "discount_percent": 37,
+    "name": "ماكينة تحضير قهوة اسبريسو ديديكا بمضخة من ديلونجي",
+    "url": "https://www.amazon.sa/dp/B06WGTZ874?tag=pmme06-21",
+    "ts": "2026-11-30T19:00:06+00:00",
+    "price": 629.0,
+    "was_price": 999.0
   },
-  "last_template": 3,
-  "last_type": "CLEANING_AGENT"
+  "last_template": 6,
+  "last_type": "COFFEE_MAKER"
 }
