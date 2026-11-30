@@ -108,7 +108,19 @@ def fill_from_pool(already: list[dict], deals: list[dict], needed: int) -> list[
     used = {r["asin"] for r in already}
     x_skip = make_post.asins_from_state_file(make_post.DEFAULT_STATE, days=make_post.REPOST_DAYS)
     cands = make_post._qualifying(deals, used | x_skip)
-    cands.sort(key=lambda d: d.get("discount_percent") or 0, reverse=True)
+    cands.sort(
+        key=lambda d: (
+            make_post.commission.estimated_commission(d)["estimated_commission"],
+            d.get("discount_percent") or 0,
+        ),
+        reverse=True,
+    )
+    cands = make_post.commission.diversify(
+        cands,
+        key=lambda d: make_post.commission.fee_bucket_for(d)[0],
+        limit=None,
+        max_per_bucket=2,
+    )
     added = []
     for d in cands:
         if len(already) + len(added) >= needed:
@@ -155,7 +167,15 @@ def main(argv=None) -> int:
     deals = cache.get("deals") or []
     deals_by = {d["asin"]: d for d in deals}
     items = enrich_from_pool(todays_posts(state, today), deals_by)
-    items.sort(key=lambda r: r.get("discount_percent") or 0, reverse=True)
+    def _item_score(r):
+        src = deals_by.get(r["asin"], r)
+        merged = dict(src)
+        for k in ("price", "was_price", "discount_percent", "title", "product_type", "category"):
+            if r.get(k) is not None:
+                merged[k] = r.get(k)
+        est = make_post.commission.estimated_commission(merged)["estimated_commission"]
+        return (est, r.get("discount_percent") or 0)
+    items.sort(key=_item_score, reverse=True)
     # unique ASINs, keep highest first
     seen = set()
     uniq = []

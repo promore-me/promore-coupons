@@ -10,9 +10,10 @@ X posts (default state) always append a short Telegram CTA, then the Amazon
 affiliate link last so X previews the product image. Telegram-only posts
 (--state /workspace/telegram/amazon_posted.json) never get a Telegram CTA.
 """
-import argparse, datetime, json, math, os, random, re, sys, unicodedata
+import argparse, datetime, json, os, random, re, sys, unicodedata
 
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
+import commission
 import fetch_deals
 
 # ---------------- thresholds / settings ----------------
@@ -23,6 +24,9 @@ MIN_REVIEWS = 20
 REPOST_DAYS = 7
 MAX_NAME_WORDS = 8
 TOP_POOL = 8            # X: pick randomly (weighted) among the best N candidates
+TG_RANK_POOL = 24       # Telegram: diversified top-N, then weighted by commission
+MAX_PER_FEE_X = 2       # keep category variety inside the X shortlist
+MAX_PER_FEE_TG = 3
 MAX_LEN = 280
 URL_WEIGHT = 23
 def _env_dir(name, default):
@@ -270,6 +274,8 @@ def mark(state_path, asin):
     if d.get("asin") == asin:
         s["last_template"] = d.get("template")
         s["last_type"] = d.get("product_type")
+        if d.get("fee_bucket"):
+            s["last_fee_bucket"] = d.get("fee_bucket")
         if d.get("cta") is not None:
             s["last_cta"] = d.get("cta")
         if d.get("discount_percent") is not None:
@@ -325,6 +331,9 @@ def _qualifying(deals, banned):
             continue
         if blocked(d):
             continue
+        # Official Table 1: Coach Products earn 0% and are never worth a slot.
+        if commission.fee_bucket_for(d)[0] == "coach":
+            continue
         out.append(d)
     return out
 
@@ -370,21 +379,39 @@ def draft(state_path):
             return {"error": f"no qualifying deal ({len(deals)} fetched)"}
 
     last_type = s.get("last_type")
+    last_fee = s.get("last_fee_bucket")
+
     def score(d):
-        reviews = d.get("reviews")
-        # Unknown review count (carousel): use a modest stand-in so badge-% still leads.
-        sc = d["discount_percent"] * math.log10((reviews if reviews is not None else 50) + 10)
+        # Primary score = estimated commission (sale price × official category rate).
+        # Discount floors (MIN_DISCOUNT / peak) already filtered the pool.
+        info = commission.estimated_commission(d)
+        sc = info["estimated_commission"]
         if last_type and d.get("product_type") and d.get("product_type") == last_type:
             sc *= 0.4
-        if using_telegram and riyadh_hour() in PEAK_HOURS:
-            sc *= 1 + max(0, (d.get("discount_percent") or 0) - 20) / 50
+        if last_fee and info["fee_bucket"] == last_fee:
+            sc *= 0.4
+        # Tiny deterministic tie-break: prefer the steeper official badge if
+        # two estimates are equal, without overshadowing commission.
+        sc += (d.get("discount_percent") or 0) / 1e6
         return sc
 
     cands.sort(key=score, reverse=True)
-    # Telegram needs many unique items per day; draw from the full fresh set.
-    # X stays picky (top N) so its four daily posts stay strong.
-    pool = cands if using_telegram else cands[:TOP_POOL]
+    def _bucket(d):
+        return commission.fee_bucket_for(d)[0]
+    # Telegram needs many unique items per day; X stays picky (top N).
+    # Both lists are diversified so one fee category cannot fill the pool.
+    if using_telegram:
+        pool = commission.diversify(
+            cands, key=_bucket, limit=TG_RANK_POOL, max_per_bucket=MAX_PER_FEE_TG,
+        )
+    else:
+        pool = commission.diversify(
+            cands, key=_bucket, limit=TOP_POOL, max_per_bucket=MAX_PER_FEE_X,
+        )
+    if not pool:
+        return {"error": f"no qualifying deal ({len(deals)} fetched)"}
     pick = random.choices(pool, weights=[max(score(d), 0.01) for d in pool], k=1)[0]
+    fee_info = commission.estimated_commission(pick)
 
     avoid = {s.get("last_template"), (s.get("last_draft") or {}).get("template")}
     choices = [i for i in range(len(TEMPLATES)) if i not in avoid] or list(range(len(TEMPLATES)))
@@ -413,6 +440,9 @@ def draft(state_path):
         "discount_percent": pick["discount_percent"],
         "name": name,
         "url": url,
+        "fee_bucket": fee_info["fee_bucket"],
+        "fee_rate": fee_info["fee_rate"],
+        "estimated_commission": fee_info["estimated_commission"],
         "ts": now_utc().isoformat(timespec="seconds"),
     }
     if using_telegram:
@@ -429,15 +459,79 @@ def draft(state_path):
         "x_len": x_len(text),
     }
 
+def rank_candidates(state_path, limit=12, telegram=False):
+    """Return a ranked shortlist. Does not write state or last_draft."""
+    s = load_state(state_path)
+    cache = fetch_deals.load_pool(tag=TAG)
+    deals = cache.get("deals") or []
+    if telegram:
+        skip = recent_asins(s, hours=TELEGRAM_OWN_SKIP_HOURS)
+        skip |= recent_asins(s, hours=TELEGRAM_HARD_SKIP_HOURS)
+        skip |= asins_from_state_file(DEFAULT_STATE, days=REPOST_DAYS)
+    else:
+        skip = recent_asins(s, days=REPOST_DAYS)
+        skip |= asins_from_state_file(TELEGRAM_STATE, hours=TELEGRAM_CROSS_SKIP_HOURS)
+    cands = _qualifying(deals, skip)
+    last_type = s.get("last_type")
+    last_fee = s.get("last_fee_bucket")
+
+    def score(d):
+        info = commission.estimated_commission(d)
+        sc = info["estimated_commission"]
+        if last_type and d.get("product_type") and d.get("product_type") == last_type:
+            sc *= 0.4
+        if last_fee and info["fee_bucket"] == last_fee:
+            sc *= 0.4
+        sc += (d.get("discount_percent") or 0) / 1e6
+        return sc
+
+    cands.sort(key=score, reverse=True)
+    cap = TG_RANK_POOL if telegram else TOP_POOL
+    per = MAX_PER_FEE_TG if telegram else MAX_PER_FEE_X
+    pool = commission.diversify(
+        cands, key=lambda d: commission.fee_bucket_for(d)[0],
+        limit=cap, max_per_bucket=per,
+    )
+    rows = []
+    for d in pool[:limit]:
+        info = commission.estimated_commission(d)
+        rows.append({
+            "asin": d.get("asin"),
+            "title": (d.get("title") or "")[:80],
+            "product_type": d.get("product_type"),
+            "category": d.get("category"),
+            "price": d.get("price"),
+            "was_price": d.get("was_price"),
+            "discount_percent": d.get("discount_percent"),
+            "score": round(score(d), 4),
+            **info,
+        })
+    return {
+        "source": commission.FEE_SCHEDULE_URL,
+        "telegram": telegram,
+        "qualifying": len(cands),
+        "items": rows,
+    }
+
+
 def main():
     ap = argparse.ArgumentParser()
     ap.add_argument("--mark", metavar="ASIN", help="record ASIN as posted (run after posting)")
     ap.add_argument("--state", default=DEFAULT_STATE)
+    ap.add_argument("--rank", action="store_true",
+                    help="print a commission-ranked shortlist; do not write state")
+    ap.add_argument("--limit", type=int, default=12)
+    ap.add_argument("--telegram", action="store_true",
+                    help="with --rank, use Telegram skip windows and pool size")
     a = ap.parse_args()
     if a.mark:
         if not re.fullmatch(r"[A-Z0-9]{10}", a.mark):
             print(json.dumps({"error": "invalid ASIN"})); sys.exit(1)
         mark(a.state, a.mark)
+        return
+    if a.rank:
+        print(json.dumps(rank_candidates(a.state, limit=a.limit, telegram=a.telegram),
+                         ensure_ascii=False, indent=2))
         return
     print(json.dumps(draft(a.state), ensure_ascii=False))
 
