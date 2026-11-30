@@ -243,20 +243,29 @@
       "url": "https://www.amazon.sa/dp/B0FDKR293G?tag=pmme06-21",
       "price": 1.0,
       "was_price": 1.0
+    },
+    {
+      "asin": "B086W7JNT6",
+      "ts": "2026-11-30T17:05:07+00:00",
+      "discount_percent": 53,
+      "name": "منظف غسيل مسحوق غسيل لغسالة أوتوماتيك من اومو",
+      "url": "https://www.amazon.sa/dp/B086W7JNT6?tag=pmme06-21",
+      "price": 38.95,
+      "was_price": 83.55
     }
   ],
   "last_draft": {
-    "asin": "B0FDKR293G",
-    "template": 6,
+    "asin": "B086W7JNT6",
+    "template": 5,
     "cta": null,
-    "product_type": null,
-    "discount_percent": 24,
-    "name": "سماعات أذن كوايت كومفورت الترا لاسلكية بخاصية إلغاء",
-    "url": "https://www.amazon.sa/dp/B0FDKR293G?tag=pmme06-21",
-    "ts": "2026-11-30T16:50:45+00:00",
-    "price": 1.0,
-    "was_price": 1.0
+    "product_type": "LAUNDRY_DETERGENT",
+    "discount_percent": 53,
+    "name": "منظف غسيل مسحوق غسيل لغسالة أوتوماتيك من اومو",
+    "url": "https://www.amazon.sa/dp/B086W7JNT6?tag=pmme06-21",
+    "ts": "2026-11-30T17:05:06+00:00",
+    "price": 38.95,
+    "was_price": 83.55
   },
-  "last_template": 6,
-  "last_type": null
+  "last_template": 5,
+  "last_type": "LAUNDRY_DETERGENT"
 }
