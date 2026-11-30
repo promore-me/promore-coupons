@@ -379,6 +379,13 @@
       "store_key": null,
       "message_id": 1782,
       "ts": "2026-11-30T18:00:08+03:00"
+    },
+    "2026-11-30T18:10": {
+      "kind": "coupon",
+      "asin": null,
+      "store_key": "victorias-secret",
+      "message_id": 1783,
+      "ts": "2026-11-30T18:10:06+03:00"
     }
   }
 }
