@@ -274,6 +274,13 @@
       "store_key": "noon",
       "message_id": 1767,
       "ts": "2026-11-30T15:30:05+03:00"
+    },
+    "2026-11-30T15:40": {
+      "kind": "amazon",
+      "asin": "B086RF6YJQ",
+      "store_key": null,
+      "message_id": 1768,
+      "ts": "2026-11-30T15:40:05+03:00"
     }
   }
 }
