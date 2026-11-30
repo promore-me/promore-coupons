@@ -76,18 +76,25 @@
       "discount_percent": 38,
       "name": "زجاجة مياه بحجم 40×330 مل من بيرين",
       "url": "https://www.amazon.sa/dp/B085XMD6C7?tag=pmme06-21"
+    },
+    {
+      "asin": "B087PZ3XV6",
+      "ts": "2026-11-30T10:00:06+00:00",
+      "discount_percent": 64,
+      "name": "كريم مرطب لطيف لبشرة الأطفال الحساسة لا يسبب",
+      "url": "https://www.amazon.sa/dp/B087PZ3XV6?tag=pmme06-21"
     }
   ],
   "last_draft": {
-    "asin": "B085XMD6C7",
-    "template": 5,
+    "asin": "B087PZ3XV6",
+    "template": 3,
     "cta": null,
-    "product_type": "WATER",
-    "discount_percent": 38,
-    "name": "زجاجة مياه بحجم 40×330 مل من بيرين",
-    "url": "https://www.amazon.sa/dp/B085XMD6C7?tag=pmme06-21",
-    "ts": "2026-11-30T09:40:05+00:00"
+    "product_type": null,
+    "discount_percent": 64,
+    "name": "كريم مرطب لطيف لبشرة الأطفال الحساسة لا يسبب",
+    "url": "https://www.amazon.sa/dp/B087PZ3XV6?tag=pmme06-21",
+    "ts": "2026-11-30T10:00:05+00:00"
   },
-  "last_template": 5,
-  "last_type": "WATER"
+  "last_template": 3,
+  "last_type": null
 }
