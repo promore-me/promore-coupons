@@ -20,18 +20,25 @@
       "discount_percent": 40,
       "name": "جوال سامسونج ذكي جالكسي S25+ بتقنية الذكاء الاصطناعي",
       "url": "https://www.amazon.sa/dp/B0F5X68JNV?tag=pmme06-21"
+    },
+    {
+      "asin": "B0CJLS1XN9",
+      "ts": "2026-11-30T07:28:25+00:00",
+      "discount_percent": 32,
+      "name": "طابعة حبر ملون منزلية 3 في 1 ايكو",
+      "url": "https://www.amazon.sa/dp/B0CJLS1XN9?tag=pmme06-21"
     }
   ],
   "last_draft": {
-    "asin": "B0F5X68JNV",
-    "template": 6,
+    "asin": "B0CJLS1XN9",
+    "template": 4,
     "cta": null,
-    "product_type": "CELLULAR_PHONE",
-    "discount_percent": 40,
-    "name": "جوال سامسونج ذكي جالكسي S25+ بتقنية الذكاء الاصطناعي",
-    "url": "https://www.amazon.sa/dp/B0F5X68JNV?tag=pmme06-21",
-    "ts": "2026-11-30T07:01:07+00:00"
+    "product_type": "PRINTER",
+    "discount_percent": 32,
+    "name": "طابعة حبر ملون منزلية 3 في 1 ايكو",
+    "url": "https://www.amazon.sa/dp/B0CJLS1XN9?tag=pmme06-21",
+    "ts": "2026-11-30T07:28:24+00:00"
   },
-  "last_template": 6,
-  "last_type": "CELLULAR_PHONE"
+  "last_template": 4,
+  "last_type": "PRINTER"
 }
