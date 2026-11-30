@@ -148,6 +148,13 @@
       "store_key": "new-balance",
       "message_id": 1749,
       "ts": "2026-11-30T12:30:05+03:00"
+    },
+    "2026-11-30T12:40": {
+      "kind": "amazon",
+      "asin": "B085XMD6C7",
+      "store_key": null,
+      "message_id": 1750,
+      "ts": "2026-11-30T12:40:05+03:00"
     }
   }
 }
