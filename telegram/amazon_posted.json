@@ -234,20 +234,29 @@
       "url": "https://www.amazon.sa/dp/B0DWF4J3B9?tag=pmme06-21",
       "price": 303.84,
       "was_price": 422.0
+    },
+    {
+      "asin": "B0FDKR293G",
+      "ts": "2026-11-30T16:50:46+00:00",
+      "discount_percent": 24,
+      "name": "سماعات أذن كوايت كومفورت الترا لاسلكية بخاصية إلغاء",
+      "url": "https://www.amazon.sa/dp/B0FDKR293G?tag=pmme06-21",
+      "price": 1.0,
+      "was_price": 1.0
     }
   ],
   "last_draft": {
-    "asin": "B0DWF4J3B9",
-    "template": 1,
+    "asin": "B0FDKR293G",
+    "template": 6,
     "cta": null,
     "product_type": null,
-    "discount_percent": 28,
-    "name": "شنطة يد لوشيا كلاسيكية للنساء من جيه دبليو",
-    "url": "https://www.amazon.sa/dp/B0DWF4J3B9?tag=pmme06-21",
-    "ts": "2026-11-30T16:30:06+00:00",
-    "price": 303.84,
-    "was_price": 422.0
+    "discount_percent": 24,
+    "name": "سماعات أذن كوايت كومفورت الترا لاسلكية بخاصية إلغاء",
+    "url": "https://www.amazon.sa/dp/B0FDKR293G?tag=pmme06-21",
+    "ts": "2026-11-30T16:50:45+00:00",
+    "price": 1.0,
+    "was_price": 1.0
   },
-  "last_template": 1,
+  "last_template": 6,
   "last_type": null
 }
