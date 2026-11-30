@@ -378,20 +378,29 @@
       "url": "https://www.amazon.sa/dp/B0FN7QV838?tag=pmme06-21",
       "price": 258.77,
       "was_price": 438.0
+    },
+    {
+      "asin": "B002XZLAWM",
+      "ts": "2026-11-30T19:40:07+00:00",
+      "discount_percent": 58,
+      "name": "بيوديرما",
+      "url": "https://www.amazon.sa/dp/B002XZLAWM?tag=pmme06-21",
+      "price": 56.95,
+      "was_price": 136.85
     }
   ],
   "last_draft": {
-    "asin": "B0FN7QV838",
-    "template": 4,
+    "asin": "B002XZLAWM",
+    "template": 5,
     "cta": null,
-    "product_type": "ELECTRIC_SHAVER",
-    "discount_percent": 41,
-    "name": "فيليبس ماكينة تشذيب وحلاقة للجسم BG7470/15",
-    "url": "https://www.amazon.sa/dp/B0FN7QV838?tag=pmme06-21",
-    "ts": "2026-11-30T19:30:06+00:00",
-    "price": 258.77,
-    "was_price": 438.0
+    "product_type": null,
+    "discount_percent": 58,
+    "name": "بيوديرما",
+    "url": "https://www.amazon.sa/dp/B002XZLAWM?tag=pmme06-21",
+    "ts": "2026-11-30T19:40:06+00:00",
+    "price": 56.95,
+    "was_price": 136.85
   },
-  "last_template": 4,
-  "last_type": "ELECTRIC_SHAVER"
+  "last_template": 5,
+  "last_type": null
 }
