@@ -737,6 +737,13 @@
       "store_key": null,
       "message_id": 1835,
       "ts": "2026-11-30T23:20:06+03:00"
+    },
+    "2026-11-30T23:25": {
+      "kind": "coupon",
+      "asin": null,
+      "store_key": "raising-canes",
+      "message_id": 1836,
+      "ts": "2026-11-30T23:25:06+03:00"
     }
   }
 }
