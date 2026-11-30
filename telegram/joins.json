@@ -2,7 +2,8 @@
  "days": {
   "2026-11-30": {
    "joined": {
-    "username/search": 3
+    "username/search": 3,
+    "x-pinned": 3
    },
    "left": 0
   }
@@ -14,5 +15,5 @@
   "count": 51,
   "date": "2026-11-30"
  },
- "offset": 30449359
+ "offset": 30449362
 }
