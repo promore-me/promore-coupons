@@ -530,6 +530,13 @@
       "store_key": "columbia",
       "message_id": 1804,
       "ts": "2026-11-30T20:50:06+03:00"
+    },
+    "2026-11-30T20:55": {
+      "kind": "amazon",
+      "asin": "B0871TDVT9",
+      "store_key": null,
+      "message_id": 1805,
+      "ts": "2026-11-30T20:55:06+03:00"
     }
   }
 }
