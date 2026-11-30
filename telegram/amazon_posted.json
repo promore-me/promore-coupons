@@ -180,20 +180,29 @@
       "url": "https://www.amazon.sa/dp/B0FP27F3DX?tag=pmme06-21",
       "price": 1624.95,
       "was_price": 1999.0
+    },
+    {
+      "asin": "B081MDK8JQ",
+      "ts": "2026-11-30T14:40:07+00:00",
+      "discount_percent": 40,
+      "name": "كلينكس مناديل حمام رول فائقة الجفاف 3 طبقات",
+      "url": "https://www.amazon.sa/dp/B081MDK8JQ?tag=pmme06-21",
+      "price": 32.03,
+      "was_price": 52.95
     }
   ],
   "last_draft": {
-    "asin": "B0FP27F3DX",
-    "template": 0,
+    "asin": "B081MDK8JQ",
+    "template": 4,
     "cta": null,
-    "product_type": "PERSONAL_CARE_APPLIANCE",
-    "discount_percent": 19,
-    "name": "مكواة فرد الشعر ايرسترايت من دايسون",
-    "url": "https://www.amazon.sa/dp/B0FP27F3DX?tag=pmme06-21",
-    "ts": "2026-11-30T14:20:07+00:00",
-    "price": 1624.95,
-    "was_price": 1999.0
+    "product_type": null,
+    "discount_percent": 40,
+    "name": "كلينكس مناديل حمام رول فائقة الجفاف 3 طبقات",
+    "url": "https://www.amazon.sa/dp/B081MDK8JQ?tag=pmme06-21",
+    "ts": "2026-11-30T14:40:06+00:00",
+    "price": 32.03,
+    "was_price": 52.95
   },
-  "last_template": 0,
-  "last_type": "PERSONAL_CARE_APPLIANCE"
+  "last_template": 4,
+  "last_type": null
 }
