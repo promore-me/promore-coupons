@@ -488,6 +488,13 @@
       "store_key": "toyou",
       "message_id": 1798,
       "ts": "2026-11-30T20:20:06+03:00"
+    },
+    "2026-11-30T20:25": {
+      "kind": "amazon",
+      "asin": "B0F844LMG3",
+      "store_key": null,
+      "message_id": 1799,
+      "ts": "2026-11-30T20:25:06+03:00"
     }
   }
 }

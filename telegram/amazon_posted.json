@@ -261,20 +261,29 @@
       "url": "https://www.amazon.sa/dp/B07G975H51?tag=pmme06-21",
       "price": 14.36,
       "was_price": 26.0
+    },
+    {
+      "asin": "B0F844LMG3",
+      "ts": "2026-11-30T17:25:07+00:00",
+      "discount_percent": 38,
+      "name": "سماعة رأس لاسلكية HyperX Cloud III S",
+      "url": "https://www.amazon.sa/dp/B0F844LMG3?tag=pmme06-21",
+      "price": 369.0,
+      "was_price": 599.0
     }
   ],
   "last_draft": {
-    "asin": "B07G975H51",
-    "template": 4,
+    "asin": "B0F844LMG3",
+    "template": 1,
     "cta": null,
-    "product_type": "BLEACH",
-    "discount_percent": 45,
-    "name": "كلوركس السائل المبيض 3.78 لتر",
-    "url": "https://www.amazon.sa/dp/B07G975H51?tag=pmme06-21",
-    "ts": "2026-11-30T17:15:07+00:00",
-    "price": 14.36,
-    "was_price": 26.0
+    "product_type": "HEADPHONES",
+    "discount_percent": 38,
+    "name": "سماعة رأس لاسلكية HyperX Cloud III S",
+    "url": "https://www.amazon.sa/dp/B0F844LMG3?tag=pmme06-21",
+    "ts": "2026-11-30T17:25:06+00:00",
+    "price": 369.0,
+    "was_price": 599.0
   },
-  "last_template": 4,
-  "last_type": "BLEACH"
+  "last_template": 1,
+  "last_type": "HEADPHONES"
 }
