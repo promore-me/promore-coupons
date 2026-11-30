@@ -32,19 +32,26 @@
       "discount_percent": 69,
       "name": "شامبو الترا دوكس المغذي من غارنييه",
       "url": "https://www.amazon.sa/dp/B07MJVCYV2?tag=pmme06-21"
+    },
+    {
+      "asin": "B0CM4B43DZ",
+      "ts": "2026-11-30T17:12:24+00:00",
+      "discount_percent": 52,
+      "name": "لاروش بوزيه ميلا بي 3 سيروم للوجه النياسيناميد",
+      "url": "https://www.amazon.sa/dp/B0CM4B43DZ?tag=pmme06-21"
     }
   ],
   "last_draft": {
-    "asin": "B07MJVCYV2",
-    "template": 1,
-    "cta": 3,
-    "product_type": "SHAMPOO",
-    "discount_percent": 69,
-    "name": "شامبو الترا دوكس المغذي من غارنييه",
-    "url": "https://www.amazon.sa/dp/B07MJVCYV2?tag=pmme06-21",
-    "ts": "2026-11-30T17:09:30+00:00"
+    "asin": "B0CM4B43DZ",
+    "template": 0,
+    "cta": 4,
+    "product_type": "SKIN_SERUM",
+    "discount_percent": 52,
+    "name": "لاروش بوزيه ميلا بي 3 سيروم للوجه النياسيناميد",
+    "url": "https://www.amazon.sa/dp/B0CM4B43DZ?tag=pmme06-21",
+    "ts": "2026-11-30T17:12:21+00:00"
   },
-  "last_template": 1,
-  "last_type": "SHAMPOO",
-  "last_cta": 3
+  "last_template": 0,
+  "last_type": "SKIN_SERUM",
+  "last_cta": 4
 }
