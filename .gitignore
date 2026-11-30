@@ -1,3 +1,6 @@
 .env
 *.log
 __pycache__/
+coupons/out/
+*.log
+telegram/hourly.lock

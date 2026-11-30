@@ -1,1 +1,48 @@
-{"posted":{}}
+{
+  "posted_slots": {
+    "2026-11-29T23:20": {
+      "kind": "coupon",
+      "store_key": "vogacloset",
+      "message_id": 1727,
+      "ts": "2026-11-29T23:20:03+03:00",
+      "source": "box-cron-seed"
+    },
+    "2026-11-29T23:30": {
+      "kind": "amazon",
+      "asin": "B09ZFD9CBB",
+      "message_id": 1729,
+      "ts": "2026-11-29T23:35:02+03:00",
+      "source": "box-cron-seed",
+      "note": "posted at 23:35 on old 15-min cron; mapped to 23:30 so a late Actions run cannot restage it"
+    },
+    "2026-11-30T08:20": {
+      "kind": "coupon",
+      "store_key": "vogacloset",
+      "message_id": 1731,
+      "ts": "2026-11-30T08:20:02+03:00",
+      "source": "box-cron-seed"
+    },
+    "2026-11-30T08:50": {
+      "kind": "coupon",
+      "store_key": "metro-brazil",
+      "message_id": 1732,
+      "ts": "2026-11-30T08:50:25+03:00",
+      "source": "box-cron-seed"
+    },
+    "2026-11-30T09:00": {
+      "kind": "amazon",
+      "asin": "B07NF7KJ5T",
+      "message_id": 1733,
+      "ts": "2026-11-30T09:05:02+03:00",
+      "source": "box-cron-seed",
+      "note": "posted at 09:05 on old cron; mapped to 09:00"
+    },
+    "2026-11-30T09:50": {
+      "kind": "coupon",
+      "store_key": "squatwolf",
+      "message_id": 1734,
+      "ts": "2026-11-30T09:50:03+03:00",
+      "source": "box-cron-seed"
+    }
+  }
+}
