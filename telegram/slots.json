@@ -467,6 +467,13 @@
       "store_key": null,
       "message_id": 1795,
       "ts": "2026-11-30T20:05:06+03:00"
+    },
+    "2026-11-30T20:10": {
+      "kind": "coupon",
+      "asin": null,
+      "store_key": "muji",
+      "message_id": 1796,
+      "ts": "2026-11-30T20:10:06+03:00"
     }
   }
 }
