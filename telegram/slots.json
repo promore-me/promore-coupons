@@ -947,6 +947,13 @@
       "store_key": null,
       "message_id": 1865,
       "ts": "2026-12-01T13:00:06+03:00"
+    },
+    "2026-12-01T13:10": {
+      "kind": "coupon",
+      "asin": null,
+      "store_key": "jeeny",
+      "message_id": 1866,
+      "ts": "2026-12-01T13:10:06+03:00"
     }
   }
 }
