@@ -1535,6 +1535,14 @@
       "message_id": 1942,
       "event_id": null,
       "ts": "2026-12-01T23:40:07+03:00"
+    },
+    "2026-12-02T00:10": {
+      "kind": "coupon",
+      "asin": null,
+      "store_key": "new-balance",
+      "message_id": 1943,
+      "event_id": null,
+      "ts": "2026-12-02T00:10:06+03:00"
     }
   }
 }
