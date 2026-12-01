@@ -862,24 +862,33 @@
       "url": "https://www.amazon.sa/dp/B0DY2SWV16?tag=pmme06-21",
       "price": 854.0,
       "was_price": 1029.0
+    },
+    {
+      "asin": "B0GRK1JNHJ",
+      "ts": "2026-12-01T21:20:29+00:00",
+      "discount_percent": 20,
+      "name": "خاتم ذكي Oura Ring 5",
+      "url": "https://www.amazon.sa/dp/B0GRK1JNHJ?tag=pmme06-21",
+      "price": 1769.0,
+      "was_price": 2199.0
     }
   ],
   "last_draft": {
-    "asin": "B0DY2SWV16",
-    "template": 0,
+    "asin": "B0GRK1JNHJ",
+    "template": 2,
     "cta": null,
-    "product_type": "BIOMETRIC_MONITOR",
-    "discount_percent": 17,
-    "name": "جهاز تتبع الصحة واللياقة البدنية ووب بيك",
-    "url": "https://www.amazon.sa/dp/B0DY2SWV16?tag=pmme06-21",
+    "product_type": "WEARABLE_COMPUTER",
+    "discount_percent": 20,
+    "name": "خاتم ذكي Oura Ring 5",
+    "url": "https://www.amazon.sa/dp/B0GRK1JNHJ?tag=pmme06-21",
     "fee_bucket": "baby_beauty_health_sports_auto",
     "fee_rate": 0.07,
-    "estimated_commission": 59.78,
-    "ts": "2026-12-01T20:30:06+00:00",
-    "price": 854.0,
-    "was_price": 1029.0
+    "estimated_commission": 123.83,
+    "ts": "2026-12-01T21:20:27+00:00",
+    "price": 1769.0,
+    "was_price": 2199.0
   },
-  "last_template": 0,
-  "last_type": "BIOMETRIC_MONITOR",
+  "last_template": 2,
+  "last_type": "WEARABLE_COMPUTER",
   "last_fee_bucket": "baby_beauty_health_sports_auto"
 }
