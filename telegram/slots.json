@@ -1407,6 +1407,14 @@
       "message_id": 1926,
       "event_id": null,
       "ts": "2026-12-01T22:15:11+03:00"
+    },
+    "2026-12-01T22:20": {
+      "kind": "coupon",
+      "asin": null,
+      "store_key": "raising-canes",
+      "message_id": 1927,
+      "event_id": null,
+      "ts": "2026-12-01T22:20:06+03:00"
     }
   }
 }
