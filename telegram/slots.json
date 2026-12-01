@@ -1235,6 +1235,14 @@
       "message_id": 1903,
       "event_id": null,
       "ts": "2026-12-01T20:25:06+03:00"
+    },
+    "2026-12-01T20:30": {
+      "kind": "coupon",
+      "asin": null,
+      "store_key": "crocs",
+      "message_id": 1904,
+      "event_id": null,
+      "ts": "2026-12-01T20:30:06+03:00"
     }
   }
 }
