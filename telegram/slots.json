@@ -821,6 +821,13 @@
       "store_key": null,
       "message_id": 1847,
       "ts": "2026-12-01T07:30:06+03:00"
+    },
+    "2026-12-01T08:00": {
+      "kind": "coupon",
+      "asin": null,
+      "store_key": "sun-and-sand-sports",
+      "message_id": 1848,
+      "ts": "2026-12-01T08:00:08+03:00"
     }
   }
 }
