@@ -871,24 +871,33 @@
       "url": "https://www.amazon.sa/dp/B0GRK1JNHJ?tag=pmme06-21",
       "price": 1769.0,
       "was_price": 2199.0
+    },
+    {
+      "asin": "B0CQ4MBJK9",
+      "ts": "2026-12-01T21:50:07+00:00",
+      "discount_percent": 25,
+      "name": "حامل أجهزة إلكترونية متنقلة من يو جرين لهواتف",
+      "url": "https://www.amazon.sa/dp/B0CQ4MBJK9?tag=pmme06-21",
+      "price": 74.0,
+      "was_price": 99.0
     }
   ],
   "last_draft": {
-    "asin": "B0GRK1JNHJ",
-    "template": 2,
+    "asin": "B0CQ4MBJK9",
+    "template": 0,
     "cta": null,
-    "product_type": "WEARABLE_COMPUTER",
-    "discount_percent": 20,
-    "name": "خاتم ذكي Oura Ring 5",
-    "url": "https://www.amazon.sa/dp/B0GRK1JNHJ?tag=pmme06-21",
-    "fee_bucket": "baby_beauty_health_sports_auto",
-    "fee_rate": 0.07,
-    "estimated_commission": 123.83,
-    "ts": "2026-12-01T21:20:27+00:00",
-    "price": 1769.0,
-    "was_price": 2199.0
+    "product_type": null,
+    "discount_percent": 25,
+    "name": "حامل أجهزة إلكترونية متنقلة من يو جرين لهواتف",
+    "url": "https://www.amazon.sa/dp/B0CQ4MBJK9?tag=pmme06-21",
+    "fee_bucket": "all_other",
+    "fee_rate": 0.08,
+    "estimated_commission": 5.92,
+    "ts": "2026-12-01T21:50:06+00:00",
+    "price": 74.0,
+    "was_price": 99.0
   },
-  "last_template": 2,
-  "last_type": "WEARABLE_COMPUTER",
-  "last_fee_bucket": "baby_beauty_health_sports_auto"
+  "last_template": 0,
+  "last_type": null,
+  "last_fee_bucket": "all_other"
 }
