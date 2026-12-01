@@ -99,11 +99,14 @@ def telegram_price_html(price, was_price=None, compact=False):
             show_was = float(was_price) > float(price)
         except (TypeError, ValueError):
             show_was = False
+    note = "<i>السعر وقت النشر وقد يتغير</i>"
     if show_was:
         if compact:
-            return f"السعر قبل: <s>{was}</s> — بعد الخصم: <b>{current}</b>"
-        return f"السعر قبل: <s>{was}</s>\nبعد الخصم: <b>{current}</b>"
-    return f"السعر: <b>{current}</b>"
+            return f"السعر قبل: <s>{was}</s> — بعد الخصم: <b>{current}</b> ({note})"
+        return f"السعر قبل: <s>{was}</s>\nبعد الخصم: <b>{current}</b>\n{note}"
+    if compact:
+        return f"السعر: <b>{current}</b> ({note})"
+    return f"السعر: <b>{current}</b>\n{note}"
 
 TG_BODY_TEMPLATES = [
     "🔥 <b>خصم {pct}%</b> على <b>{name}</b> من أمازون\nلفترة محدودة 👇",
