@@ -807,6 +807,13 @@
       "store_key": null,
       "message_id": 1845,
       "ts": "2026-12-01T01:10:06+03:00"
+    },
+    "2026-12-01T07:00": {
+      "kind": "coupon",
+      "asin": null,
+      "store_key": "jeeny",
+      "message_id": 1846,
+      "ts": "2026-12-01T07:00:06+03:00"
     }
   }
 }
