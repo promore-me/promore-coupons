@@ -674,24 +674,33 @@
       "url": "https://www.amazon.sa/-/ar/dp/B07TGCVT81?tag=pmme06-21",
       "price": 98.94,
       "was_price": 190.0
+    },
+    {
+      "asin": "B0GH2CF49Y",
+      "ts": "2026-12-01T16:10:41+00:00",
+      "discount_percent": 19,
+      "name": "شاشة كمبيوتر مسطحة FHD 100Hz من كروا",
+      "url": "https://www.amazon.sa/-/ar/dp/B0GH2CF49Y?tag=pmme06-21",
+      "price": 259.94,
+      "was_price": 319.99
     }
   ],
   "last_draft": {
-    "asin": "B07TGCVT81",
-    "template": 5,
+    "asin": "B0GH2CF49Y",
+    "template": 4,
     "cta": null,
-    "product_type": "INCONTINENCE_PROTECTOR",
-    "discount_percent": 48,
-    "name": "هجيز العناية الفائقة حفائض بشريط لاصق",
-    "url": "https://www.amazon.sa/-/ar/dp/B07TGCVT81?tag=pmme06-21",
-    "fee_bucket": "baby_beauty_health_sports_auto",
-    "fee_rate": 0.07,
-    "estimated_commission": 6.9258,
-    "ts": "2026-12-01T15:50:40+00:00",
-    "price": 98.94,
-    "was_price": 190.0
+    "product_type": null,
+    "discount_percent": 19,
+    "name": "شاشة كمبيوتر مسطحة FHD 100Hz من كروا",
+    "url": "https://www.amazon.sa/-/ar/dp/B0GH2CF49Y?tag=pmme06-21",
+    "fee_bucket": "electronics_pc_wireless_camera_video_games_giftcard",
+    "fee_rate": 0.02,
+    "estimated_commission": 5.1988,
+    "ts": "2026-12-01T16:10:40+00:00",
+    "price": 259.94,
+    "was_price": 319.99
   },
-  "last_template": 5,
-  "last_type": "INCONTINENCE_PROTECTOR",
-  "last_fee_bucket": "baby_beauty_health_sports_auto"
+  "last_template": 4,
+  "last_type": null,
+  "last_fee_bucket": "electronics_pc_wireless_camera_video_games_giftcard"
 }
