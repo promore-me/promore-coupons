@@ -504,24 +504,33 @@
       "url": "https://www.amazon.sa/dp/B0D9WRWZYZ?tag=pmme06-21",
       "price": 649.0,
       "was_price": 1049.0
+    },
+    {
+      "asin": "B0GGYXY67H",
+      "ts": "2026-12-01T07:40:06+00:00",
+      "discount_percent": 19,
+      "name": "واجهة صوت الجاتو ويف XLR MK.2",
+      "url": "https://www.amazon.sa/dp/B0GGYXY67H?tag=pmme06-21",
+      "price": 547.77,
+      "was_price": 674.48
     }
   ],
   "last_draft": {
-    "asin": "B0D9WRWZYZ",
-    "template": 0,
+    "asin": "B0GGYXY67H",
+    "template": 3,
     "cta": null,
-    "product_type": "WEARABLE_COMPUTER",
-    "discount_percent": 38,
-    "name": "اختر مقاسك قبل الشراء",
-    "url": "https://www.amazon.sa/dp/B0D9WRWZYZ?tag=pmme06-21",
-    "fee_bucket": "baby_beauty_health_sports_auto",
-    "fee_rate": 0.07,
-    "estimated_commission": 45.43,
-    "ts": "2026-12-01T07:00:06+00:00",
-    "price": 649.0,
-    "was_price": 1049.0
+    "product_type": null,
+    "discount_percent": 19,
+    "name": "واجهة صوت الجاتو ويف XLR MK.2",
+    "url": "https://www.amazon.sa/dp/B0GGYXY67H?tag=pmme06-21",
+    "fee_bucket": "electronics_pc_wireless_camera_video_games_giftcard",
+    "fee_rate": 0.02,
+    "estimated_commission": 10.9554,
+    "ts": "2026-12-01T07:40:06+00:00",
+    "price": 547.77,
+    "was_price": 674.48
   },
-  "last_template": 0,
-  "last_type": "WEARABLE_COMPUTER",
-  "last_fee_bucket": "baby_beauty_health_sports_auto"
+  "last_template": 3,
+  "last_type": null,
+  "last_fee_bucket": "electronics_pc_wireless_camera_video_games_giftcard"
 }

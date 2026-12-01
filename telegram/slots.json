@@ -870,6 +870,13 @@
       "store_key": "squatwolf",
       "message_id": 1854,
       "ts": "2026-12-01T10:20:06+03:00"
+    },
+    "2026-12-01T10:40": {
+      "kind": "amazon",
+      "asin": "B0GGYXY67H",
+      "store_key": null,
+      "message_id": 1855,
+      "ts": "2026-12-01T10:40:06+03:00"
     }
   }
 }
