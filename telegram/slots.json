@@ -933,6 +933,13 @@
       "store_key": null,
       "message_id": 1863,
       "ts": "2026-12-01T12:40:06+03:00"
+    },
+    "2026-12-01T12:50": {
+      "kind": "coupon",
+      "asin": null,
+      "store_key": "estaie",
+      "message_id": 1864,
+      "ts": "2026-12-01T12:50:06+03:00"
     }
   }
 }
