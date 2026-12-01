@@ -1,5 +1,5 @@
 {
-  "last_template_id": 3,
+  "last_template_id": 2,
   "history": [
     {
       "store_key": "vogacloset",
@@ -570,6 +570,12 @@
       "posted_at": "2026-12-01T22:05:09+0300",
       "template_id": 3,
       "code": "ARABIC"
+    },
+    {
+      "store_key": "toyou",
+      "posted_at": "2026-12-01T22:10:09+0300",
+      "template_id": 2,
+      "code": "G206"
     }
   ]
 }
