@@ -621,24 +621,33 @@
       "url": "https://www.amazon.sa/-/ar/dp/B0FXMQWXC1?tag=pmme06-21",
       "price": 399.0,
       "was_price": 469.0
+    },
+    {
+      "asin": "B0GZW64F4L",
+      "ts": "2026-12-01T14:10:08+00:00",
+      "discount_percent": 35,
+      "name": "جهاز مشي كهربائي 8275 للياقة البدنية من التيس",
+      "url": "https://www.amazon.sa/-/ar/dp/B0GZW64F4L?tag=pmme06-21",
+      "price": 449.0,
+      "was_price": 691.0
     }
   ],
   "last_draft": {
-    "asin": "B0FXMQWXC1",
-    "template": 5,
+    "asin": "B0GZW64F4L",
+    "template": 6,
     "cta": null,
-    "product_type": "MONITOR",
-    "discount_percent": 15,
-    "name": "شاشة ألعاب من اسوس",
-    "url": "https://www.amazon.sa/-/ar/dp/B0FXMQWXC1?tag=pmme06-21",
-    "fee_bucket": "electronics_pc_wireless_camera_video_games_giftcard",
-    "fee_rate": 0.02,
-    "estimated_commission": 7.98,
-    "ts": "2026-12-01T13:40:41+00:00",
-    "price": 399.0,
-    "was_price": 469.0
+    "product_type": "TREADMILL",
+    "discount_percent": 35,
+    "name": "جهاز مشي كهربائي 8275 للياقة البدنية من التيس",
+    "url": "https://www.amazon.sa/-/ar/dp/B0GZW64F4L?tag=pmme06-21",
+    "fee_bucket": "baby_beauty_health_sports_auto",
+    "fee_rate": 0.07,
+    "estimated_commission": 31.43,
+    "ts": "2026-12-01T14:10:07+00:00",
+    "price": 449.0,
+    "was_price": 691.0
   },
-  "last_template": 5,
-  "last_type": "MONITOR",
-  "last_fee_bucket": "electronics_pc_wireless_camera_video_games_giftcard"
+  "last_template": 6,
+  "last_type": "TREADMILL",
+  "last_fee_bucket": "baby_beauty_health_sports_auto"
 }
