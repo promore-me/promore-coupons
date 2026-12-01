@@ -10,7 +10,7 @@ X posts (default state) always append a short Telegram CTA, then the Amazon
 affiliate link last so X previews the product image. Telegram-only posts
 (--state /workspace/telegram/amazon_posted.json) never get a Telegram CTA.
 """
-import argparse, datetime, json, os, random, re, sys, unicodedata
+import argparse, datetime, itertools, json, os, random, re, sys, unicodedata
 
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 import amazon_links
@@ -401,10 +401,167 @@ def name_problems(name):
     return probs
 
 
+# ---------------- brand (owner rule 2026-12-01, t150: brand is the most important part) ----------------
+# Known brands as they appear in amazon.sa Arabic/English titles. Matching is whole-word.
+KNOWN_BRANDS = """
+آبل|ابل|أبل|Apple|سامسونج|Samsung|هواوي|Huawei|شاومي|Xiaomi|هونر|HONOR|Honor|بوكو|POCO|اوبو|OPPO|ريلمي|realme|
+نوكيا|Nokia|جوجل|Google|فيت بيت|Fitbit|جارمين|Garmin|ووب|WHOOP|Oura|اورا|سوني|Sony|ال جي|LG|اسوس|ASUS|Asus|
+ام اس اي|MSI|لينوفو|Lenovo|ديل|Dell|اتش بي|HP|ايسر|Acer|مايكروسوفت|Microsoft|انتل|Intel|إيه إم دي|AMD|
+جيجابايت|GIGABYTE|سانديسك|SanDisk|توشيبا|Toshiba|سيجيت|Seagate|كينجستون|Kingston|كورسير|Corsair|لوجيتك|Logitech|
+ريزر|Razer|هايبر اكس|HyperX|انكور|Anker|بيلكين|Belkin|تي بي-لينك|TP-Link|نيتجير|Netgear|DJI|اوسمو|كانون|Canon|
+نيكون|Nikon|جو برو|GoPro|بوز|Bose|جيه بي ال|JBL|سونوس|Sonos|شوكز|Shokz|بيتس|Beats|هايسنس|هايسينس|Hisense|
+تي سي ال|TCL|ماجيستي|كيه تي سي|KTC|اوريجيماجيك|انفني ارك|انفينيارك|كرياليتي|Creality|اورزن|ايزفيز|EZVIZ|
+أمازون|امازون|Amazon|كيندل|Kindle|ايكو|Echo|بلاي ستيشن|PlayStation|نينتندو|Nintendo|اكس بوكس|Xbox|
+فيليبس|Philips|براون|Braun|دايسون|Dyson|ديلونجي|دي لونجي|De'Longhi|DeLonghi|نيسبريسو|نسبريسو|Nespresso|
+سايج|سيج|Sage|بريفيل|Breville|كويزنارت|Cuisinart|نينجا|Ninja|تيفال|Tefal|مولينكس|Moulinex|كينوود|Kenwood|
+بوش|Bosch|سميغ|Smeg|بلاك اند ديكر|بلاك + ديكر|Black+Decker|كوركماز|Korkmaz|دبليو ام اف|WMF|ترامونتينا|Tramontina|
+روبوروك|Roborock|ايكوفاكس|Ecovacs|دريمي|Dreame|شارك|Shark|بيسيل|Bissell|ليفويت|Levoit|دريو|Dreo|موين|Moen|
+هانسجروهي|Hansgrohe|ريمنجتون|Remington|بابليس|BaByliss|جي اتش دي|ghd|ويفي توك|روينتا|Rowenta|نوتري بوليت|نيوتري|
+التيس|ستانلي|Stanley|اوالا|Owala|هيدرو فلاسك|ثيرابودي|Therabody|TheraFace|ايرجوميكر|ايفوماو|ستايلش هوم|مردود|
+ليغو|LEGO|Lego|ماتيل|Mattel|هاسبرو|Hasbro|نايك|Nike|اديداس|Adidas|بوما|Puma|اون|On|اسكس|ASICS|اندر ارمور|
+كولومبيا|Columbia|جيس|GUESS|Guess|كالفن كلاين|Calvin Klein|تومي هيلفيغر|تومي|كوتش|Coach|جيه دبليو باي|JW PEI|
+فيفيان ويستوود|Vivienne Westwood|سيكو|Seiko|كاسيو|Casio|فوسيل|Fossil|بوس|BOSS|لوريال|L'Oreal|L'Oréal|
+لوريال باريس|لوريال بروفيشنال|كيراتاز|Kerastase|ويلا|Wella|غارنييه|Garnier|ميبيلين|Maybelline|نيفيا|Nivea|
+دوف|Dove|لاروش بوزيه|لاروش|La Roche-Posay|فيشي|Vichy|سيرافي|CeraVe|سيتافيل|Cetaphil|يوسيرن|Eucerin|
+نيوتروجينا|نيوتريجينا|نيتروجينا|Neutrogena|بيوديرما|Bioderma|فيلورجا|Filorga|أولابلكس|اولابلكس|Olaplex|
+لوكسيتان|L'Occitane|شيا|انستيتيت|ذا اورديناري|The Ordinary|فيتو|Phyto|كوزموبلاست|بيبانثين|Bepanthen|
+جونسون اند جونسون|جونسون|Johnson's|بيبي جوي|Baby Joy|هجيز|Huggies|بامبرز|Pampers|سانيتا|Sanita|ووتر وايبس|
+واتروايبس|WaterWipes|فاين|Fine|كلينكس|Kleenex|هلا|فيري|Fairy|اريال|Ariel|برسيل|Persil|اومو|OMO|ديتول|Dettol|
+كلوركس|Clorox|هاربيك|Harpic|فينيش|Finish|كومفورت|Comfort|داوني|Downy|لايف بوى|Lifebuoy|لوكس|Lux|
+فريش دايز|سكوتش جارد|3M|إيس ماجيك|ريجين|روجين|بيرين|Perrier|نستله|Nestle|Nestlé|نادك|Nadec|المراعي|Almarai|
+الماجد|الشعلان|بنجابي الشعلان|ابو كاس|أبو كاس|صنوايت|العائلة|نخلتين|تاج الهند|لونا|Luna|اروى|ربيع|
+الجوف|شل|Shell|موبيل|Mobil|كاسترول|Castrol|توتال|Total|جينتو|هيبريو|ليان|بيكتشر|ستارسيكر|بادريج|بادريغ|
+سانيتا كلوب|سانيتا بامبي|نكس|سواير|اوبن سويم|يوريو|ام اي برو|ديلوت|كليف|PUSKILL|
+جيه دبليو بي اي اي|جيه دبليو بي إي|جيه دبليو بي|ليسترين|Listerine|جيليت|Gillette|موستيلا|Mustela|كوكا كولا|
+Coca-Cola|يوفي|eufy|ريدمي|Redmi|نوثينج|Nothing|إنفنيكس|انفنيكس|Infinix|تكنو|Tecno|ايلي|illy|ايريال|شيل|
+كيو في|QV|بيروفارو|ليفيت|نانوليف|Nanoleaf|اوكسيجين-جلو|الكرسي الذهبي|سي اتش سي اتش ديوسا|CHCHDIOSA|
+جي دبليو بي اي اي|سي اتش سي اتش ديوزا|جي تي بلاير|توب مارت|إن هاوس|ستي|اسس|بلو|Bloo|فيبا|ويلا بروفيشنلز|سوفت ريتش|ذا اول داي|نانو ليف|بالما|كوماند|Command|
+""".split("|")
+KNOWN_BRANDS = sorted({b.strip() for b in KNOWN_BRANDS if b.strip()}, key=len, reverse=True)
+_AR_FOLD = str.maketrans("أإآٱةىـ", "اااايي_")   # 1:1 so match offsets stay valid
+
+
+def _fold(x):
+    return (x or "").translate(_AR_FOLD)
+
+
+_BRAND_RE = re.compile(r"(?<!\w)(" + "|".join(re.escape(_fold(b)) for b in KNOWN_BRANDS)
+                       + r")(?!\w)", re.I)
+
+
+def _brand_match(text, search=True):
+    """Find a known brand in text (alef/ya-folded); returns the ORIGINAL substring or None."""
+    f = _fold(text)
+    m = _BRAND_RE.search(f) if search else _BRAND_RE.match(f)
+    return text[m.start(1):m.end(1)] if m else None
+
+
+# "من X" words that are materials/quantities, never brands
+_NOT_BRAND = {"القماش", "الجلد", "الفولاذ", "الستانلس", "البلاستيك", "الخشب", "القطن", "الالمنيوم", "الألمنيوم",
+              "السيليكون", "الزجاج", "الحرير", "الصوف", "المخمل", "الكروم", "الفرو", "الدرجة", "الجيل", "الجراثيم",
+              "الشركة", "المصنع", "ذلك", "الدموع", "الاوزون", "الفيروسات", "القهوة", "الحبوب", "اشعة", "الاستخدام",
+              "مهندسي", "الشبح", "الجرانيت", "PTFE", "BPA",
+              "خشب", "قماش", "جلد", "بلاستيك", "ستانلس", "الومنيوم", "ألومنيوم", "قطن", "حليب", "زجاج", "فولاذ",
+              "اجل", "أجل", "خلال", "بين", "دون", "حيث", "نوع", "أي", "اي", "كل", "جميع", "مجموعة", "عبوة"}
+
+
+_LETTER_TOKENS = {"جي", "جيه", "دبليو", "سي", "اتش", "إتش", "تي", "بي", "اي", "إي", "ام", "إم", "اف", "إف", "كيه",
+                  "كي", "ار", "آر", "اس", "إس", "ايه", "إيه", "دي", "في", "ان", "إن", "او", "يو", "زد", "واي", "اكس", "إكس"}
+
+
+def _compat_cut(t):
+    """Text before 'compatible with ...' (brands after it are other makers' devices)."""
+    m = re.search(r"(?:متوافق(?:ة)?|يتوافق|تتوافق|compatible|for use with)", t, re.I)
+    return t[:m.start()] if m else t
+
+
+def product_brand(title):
+    """Brand named in the title, or None when no reliable brand is found."""
+    t = _norm_title(title)
+    if not t:
+        return None
+    head = _compat_cut(t)
+    segs = [x.strip(" -–—.") for x in re.split(r"[،,|(\[\]):؛;]|\.\s|\s[-–—]\s", head) if x.strip(" -–—.")]
+    good = [x for x in segs if len(x.split()) >= 2 and not _is_variant_segment(x)]
+    first_seg = good[0] if good else head
+    # 1) "… من <Brand>" (amazon.sa Arabic convention) inside the product-name segment, known brand
+    for m in re.finditer(r"(?:^|\s)من\s+(?=(\S+(?:\s\S+){0,3}))", first_seg):
+        km = _brand_match(m.group(1), search=False)
+        if km:
+            return km
+    # 2) first known brand anywhere before a 'compatible with' clause
+    km = _brand_match(head)
+    if km:
+        return km
+    # 3) unknown brand after "من" (1-2 words; stops at ل/ب/و-prefixed words, "ال" words, digits)
+    for m in itertools.chain(re.finditer(r"(?:^|\s)من\s+(?=(\S+(?:\s\S+)?))", first_seg),
+                             re.finditer(r"(?:^|\s)من\s+(?=([^\s،,|(\[\]:؛;]+(?:\s[^\s،,|(\[\]:؛;]+)?))", head)):
+        words = []
+        for w in m.group(1).split():
+            if (re.search(r"\d", w) or w in _NOT_BRAND or w.startswith("ال") or w in DANGLING
+                    or w.lower() in STOP_WORDS or (words and w[0] in "لبو" and _has_ar(w))):
+                break
+            words.append(w)
+        if words and not (words[0][0] in "لب" and len(words[0]) > 3 and _has_ar(words[0]) and words[0] not in _KEEP_B_WORDS):
+            # spelled-out letter brands ("جي دبليو بي اي اي", "سي اتش سي اتش ديوزا"): keep reading letters
+            if all(w in _LETTER_TOKENS for w in words):
+                rest = head[m.end(1):].split()
+                for w in rest:
+                    if w.strip("،,|;:") != w:
+                        words.append(w.strip("،,|;:")); break
+                    if w in _LETTER_TOKENS or (len(words) >= 2 and _has_ar(w) and w[0] not in "لبو" and not w.startswith("ال")):
+                        words.append(w)
+                        if w not in _LETTER_TOKENS:
+                            break
+                    else:
+                        break
+                    if len(words) >= 5:
+                        break
+            return " ".join(words)
+    # 4) English brand-first title ("MSI PRO …", "Owala FreeSip …")
+    first = t.split()[0]
+    if re.fullmatch(r"[A-Z][A-Za-z0-9&'+-]{1,15}", first) and first.upper() not in {"THE", "NEW", "PACK", "SET"}:
+        return first
+    return None
+
+
+def _has_brand(name, brand):
+    if not name or not brand:
+        return False
+    if _fold(brand).lower() in _fold(name).lower():
+        return True
+    # Arabic/English aliases of the same maker
+    aliases = [{"آبل", "ابل", "أبل", "apple"}, {"ال جي", "lg"}, {"اسوس", "asus"}, {"سامسونج", "samsung"},
+               {"اتش بي", "hp"}, {"ام اس اي", "msi"}, {"هونر", "honor"}, {"دي لونجي", "ديلونجي"},
+               {"نيسبريسو", "نسبريسو", "nespresso"}, {"جيجابايت", "gigabyte"}, {"ليغو", "lego"}]
+    for grp in aliases:
+        if brand.lower() in grp and any(a in name.lower() for a in grp):
+            return True
+    return False
+
+
 def product_name(d):
-    """Validated name for a deal dict, or None (skip the product)."""
-    name = clean_name(d.get("title"), d.get("product_type"))
-    return name if name and not name_problems(name) else None
+    """Validated name for a deal dict that always contains the brand, or None (skip the product)."""
+    title = d.get("title")
+    brand = product_brand(title)
+    if not brand:
+        return None
+    name = clean_name(title, d.get("product_type"))
+    if not name:
+        return None
+    if not _has_brand(name, brand):
+        bw = brand.split()
+        words = name.split()
+        keep = max(2, MAX_NAME_WORDS - len(bw) - 1)
+        words = _trim_tail(words[:keep]) if len(words) > keep else words
+        if "من" in words[-3:]:
+            # drop a trailing "من X" that is not the brand (e.g. material)
+            i = len(words) - 1 - words[::-1].index("من")
+            words = _trim_tail(words[:i]) or words
+        name = " ".join(words + ["من"] + bw)
+    if name_problems(name) or not _has_brand(name, brand):
+        return None
+    return name
 
 
 def blocked(d):

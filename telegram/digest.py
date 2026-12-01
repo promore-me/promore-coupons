@@ -97,8 +97,8 @@ def enrich_from_pool(rows: list[dict], deals_by_asin: dict) -> list[dict]:
             "asin": row["asin"],
             "discount_percent": row.get("discount_percent") or deal.get("discount_percent") or 0,
             # Owner rule 2026-12-01: recompute a validated name; Arabic page link always.
-            "name": (make_post.product_name(deal) if deal.get("title") else None)
-                    or (row.get("name") if row.get("name") and not make_post.name_problems(row.get("name")) else None),
+            # brand-checked name from the live title only (old stored names may lack the brand)
+            "name": make_post.product_name(deal) if deal.get("title") else None,
             "url": make_post.amazon_links.product_url(row["asin"]),
             "price": deal["price"] if deal.get("price") is not None else row.get("price"),
             "was_price": deal["was_price"] if deal.get("was_price") is not None else row.get("was_price"),

@@ -16,9 +16,15 @@ PROBLEMS = [
     ("التخفي - Oura Ring 5", None, "Oura Ring 5"),
     ("أسود - المقاس L - سامسونج ساعة جالكسي 8 الذكية، 44 مم", None, "سامسونج"),
     ("سماعات أذن ايربودز برو 3 اللاسلكية من ابل، خاصية إلغاء الضوضاء", "HEADPHONES", "ايربودز"),
-    ("ماكينة حلاقة الكل في واحد سلسلة 7000 13 في 1 للرجال MG7922/15", None, "ماكينة حلاقة"),
+    ("ماكينة حلاقة الكل في واحد سلسلة 7000 13 في 1 للرجال من فيليبس MG7922/15", None, "فيليبس"),
     ("شاشة ألعاب روج سويفت من اسوس مقاس 27 بوصة 4K QD-OLED (PG27UCDM) - 240Hz", None, "اسوس"),
     ("زجاجة مياه بحجم 40×330 مل من بيرين", "WATER", "بيرين"),
+    # t150 / Telegram 1875: old name "جهاز تتبع متتبع ام جي قابل للارتداء للصحة واللياقة البدنية" had no brand
+    ("متتبع ام جي قابل للارتداء للصحة واللياقة البدنية ومراقبة ضغط الدم وتتبع النشاط والنوم وتخطيط القلب "
+     "وإشعارات ضربات القلب غير المنتظمة مع بطارية تدوم حتى 14 يوم وعضوية لمدة 12 شهر من ووب لايف | 24/7 Activity",
+     "BIOMETRIC_MONITOR", "ووب"),
+    ("سماعات اذن فري كليب 2 لاسلكية من هواوي، سماعات اذن بلوتوث، متوافقة مع ايفون 17", "HEADPHONES", "هواوي"),
+    ("مجموعة ذاكرة PUSKILL DDR4 سعة 32GB (2×16GB) | مجموعة ذاكرة لأجهزة الكمبيوتر المكتبية من إنتل", None, "PUSKILL"),
 ]
 for title, pt, must in PROBLEMS:
     n = mp.product_name({"title": title, "product_type": pt})
@@ -26,21 +32,27 @@ for title, pt, must in PROBLEMS:
     if n:
         check(not n.startswith(("التخفي", "أسود", "المقاس")), f"variant lead: {n!r}")
         check("سماعة سماعات" not in n, f"dup type: {n!r}")
-for title in ["MSI PRO MP273Q E7 ضمان و دعم", "التخفي - المقاس 12", "Owala FreeSip - Stainless Steel - 32-oz."]:
+for title in ["MSI PRO MP273Q E7 ضمان و دعم", "التخفي - المقاس 12", "Owala FreeSip - Stainless Steel - 32-oz.",
+              "ماكينة حلاقة الكل في واحد سلسلة 7000 13 في 1 للرجال MG7922/15",   # no brand in title -> skip
+              "مكتب كهربائي قائم بارتفاع قابل للتعديل 120 × 60 سم"]:
     check(mp.product_name({"title": title}) is None, f"should skip {title!r}")
 
 # 2) current deals pool: every accepted name passes validation; every X draft fits 280
 HERE = os.path.dirname(os.path.abspath(__file__))
-pool = []
+pool, _seen = [], set()
 for fn in ("pool_cache.json", "test_pool_20261130.json"):   # live pool + frozen 358-deal fixture
     try:
-        pool += json.load(open(os.path.join(HERE, fn))).get("deals") or []
+        for d in json.load(open(os.path.join(HERE, fn))).get("deals") or []:
+            if d.get("asin") not in _seen:
+                _seen.add(d.get("asin")); pool.append(d)
     except FileNotFoundError:
         pass
 accepted = [(d, mp.product_name(d)) for d in pool]
 accepted = [(d, n) for d, n in accepted if n]
 for d, n in accepted:
     check(not mp.name_problems(n), f"{d['asin']} {n!r} {mp.name_problems(n)}")
+    b = mp.product_brand(d["title"])
+    check(bool(b) and mp._has_brand(n, b), f"brand missing: {d['asin']} {n!r} brand={b!r}")
     url = L.product_url(d["asin"])
     check(not L.link_problems(url), f"url {url}")
     for tpl, cta in itertools.product(mp.TEMPLATES, mp.TG_CTA_VARIANTS):
