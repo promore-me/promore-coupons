@@ -772,24 +772,33 @@
       "url": "https://www.amazon.sa/-/ar/dp/B0DJBWW6NJ?tag=pmme06-21",
       "price": 4499.0,
       "was_price": 5599.0
+    },
+    {
+      "asin": "B08LDRQ6TP",
+      "ts": "2026-12-01T18:25:07+00:00",
+      "discount_percent": 29,
+      "name": "زيت زيتون الجوف عضوي بكر ممتاز",
+      "url": "https://www.amazon.sa/-/ar/dp/B08LDRQ6TP?tag=pmme06-21",
+      "price": 184.63,
+      "was_price": 259.0
     }
   ],
   "last_draft": {
-    "asin": "B0DJBWW6NJ",
-    "template": 2,
+    "asin": "B08LDRQ6TP",
+    "template": 4,
     "cta": null,
-    "product_type": "TELEVISION",
-    "discount_percent": 20,
-    "name": "تلفزيون ذكي 98UT90006LA من ال جي",
-    "url": "https://www.amazon.sa/-/ar/dp/B0DJBWW6NJ?tag=pmme06-21",
-    "fee_bucket": "electronics_pc_wireless_camera_video_games_giftcard",
-    "fee_rate": 0.02,
-    "estimated_commission": 89.98,
-    "ts": "2026-12-01T18:15:07+00:00",
-    "price": 4499.0,
-    "was_price": 5599.0
+    "product_type": "EDIBLE_OIL_VEGETABLE",
+    "discount_percent": 29,
+    "name": "زيت زيتون الجوف عضوي بكر ممتاز",
+    "url": "https://www.amazon.sa/-/ar/dp/B08LDRQ6TP?tag=pmme06-21",
+    "fee_bucket": "home_grocery_outdoor_appliances_pets_toys",
+    "fee_rate": 0.04,
+    "estimated_commission": 7.3852,
+    "ts": "2026-12-01T18:25:06+00:00",
+    "price": 184.63,
+    "was_price": 259.0
   },
-  "last_template": 2,
-  "last_type": "TELEVISION",
-  "last_fee_bucket": "electronics_pc_wireless_camera_video_games_giftcard"
+  "last_template": 4,
+  "last_type": "EDIBLE_OIL_VEGETABLE",
+  "last_fee_bucket": "home_grocery_outdoor_appliances_pets_toys"
 }
