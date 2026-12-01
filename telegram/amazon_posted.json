@@ -719,24 +719,33 @@
       "url": "https://www.amazon.sa/-/ar/dp/B0H1WP5DXR?tag=pmme06-21",
       "price": 2399.0,
       "was_price": 2999.0
+    },
+    {
+      "asin": "B0882PBKZT",
+      "ts": "2026-12-01T17:25:07+00:00",
+      "discount_percent": 52,
+      "name": "كلينكس مناديل وجه نايلون فائق القوة طبقتان",
+      "url": "https://www.amazon.sa/-/ar/dp/B0882PBKZT?tag=pmme06-21",
+      "price": 77.95,
+      "was_price": 162.95
     }
   ],
   "last_draft": {
-    "asin": "B0H1WP5DXR",
-    "template": 6,
+    "asin": "B0882PBKZT",
+    "template": 4,
     "cta": null,
-    "product_type": "ROBOTIC_VACUUM_CLEANER",
-    "discount_percent": 20,
-    "name": "مكنسة وممسحة روبوت كيو فيو 2 من روبوروك",
-    "url": "https://www.amazon.sa/-/ar/dp/B0H1WP5DXR?tag=pmme06-21",
-    "fee_bucket": "home_grocery_outdoor_appliances_pets_toys",
-    "fee_rate": 0.04,
-    "estimated_commission": 95.96,
-    "ts": "2026-12-01T17:15:06+00:00",
-    "price": 2399.0,
-    "was_price": 2999.0
+    "product_type": "FACIAL_TISSUE",
+    "discount_percent": 52,
+    "name": "كلينكس مناديل وجه نايلون فائق القوة طبقتان",
+    "url": "https://www.amazon.sa/-/ar/dp/B0882PBKZT?tag=pmme06-21",
+    "fee_bucket": "baby_beauty_health_sports_auto",
+    "fee_rate": 0.07,
+    "estimated_commission": 5.4565,
+    "ts": "2026-12-01T17:25:06+00:00",
+    "price": 77.95,
+    "was_price": 162.95
   },
-  "last_template": 6,
-  "last_type": "ROBOTIC_VACUUM_CLEANER",
-  "last_fee_bucket": "home_grocery_outdoor_appliances_pets_toys"
+  "last_template": 4,
+  "last_type": "FACIAL_TISSUE",
+  "last_fee_bucket": "baby_beauty_health_sports_auto"
 }
