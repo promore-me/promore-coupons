@@ -1503,6 +1503,14 @@
       "message_id": 1938,
       "event_id": null,
       "ts": "2026-12-01T23:15:06+03:00"
+    },
+    "2026-12-01T23:20": {
+      "kind": "amazon",
+      "asin": "B0994LBCCV",
+      "store_key": null,
+      "message_id": 1939,
+      "event_id": null,
+      "ts": "2026-12-01T23:20:06+03:00"
     }
   }
 }

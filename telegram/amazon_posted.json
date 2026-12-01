@@ -844,24 +844,33 @@
       "url": "https://www.amazon.sa/dp/B0G6ZRMMZT?tag=pmme06-21",
       "price": 995.0,
       "was_price": 1.0
+    },
+    {
+      "asin": "B0994LBCCV",
+      "ts": "2026-12-01T20:20:07+00:00",
+      "discount_percent": 49,
+      "name": "فريزر من إل جي",
+      "url": "https://www.amazon.sa/dp/B0994LBCCV?tag=pmme06-21",
+      "price": 3.0,
+      "was_price": 6.0
     }
   ],
   "last_draft": {
-    "asin": "B0G6ZRMMZT",
-    "template": 5,
+    "asin": "B0994LBCCV",
+    "template": 3,
     "cta": null,
     "product_type": null,
-    "discount_percent": 34,
-    "name": "كرسي مكتب كبير وطويل من ايفوماو",
-    "url": "https://www.amazon.sa/dp/B0G6ZRMMZT?tag=pmme06-21",
-    "fee_bucket": "electronics_pc_wireless_camera_video_games_giftcard",
-    "fee_rate": 0.02,
-    "estimated_commission": 19.9,
-    "ts": "2026-12-01T20:15:07+00:00",
-    "price": 995.0,
-    "was_price": 1.0
+    "discount_percent": 49,
+    "name": "فريزر من إل جي",
+    "url": "https://www.amazon.sa/dp/B0994LBCCV?tag=pmme06-21",
+    "fee_bucket": "all_other",
+    "fee_rate": 0.08,
+    "estimated_commission": 0.24,
+    "ts": "2026-12-01T20:20:07+00:00",
+    "price": 3.0,
+    "was_price": 6.0
   },
-  "last_template": 5,
+  "last_template": 3,
   "last_type": null,
-  "last_fee_bucket": "electronics_pc_wireless_camera_video_games_giftcard"
+  "last_fee_bucket": "all_other"
 }
