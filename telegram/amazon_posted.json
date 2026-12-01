@@ -737,24 +737,31 @@
       "url": "https://www.amazon.sa/-/ar/dp/B0FSDC2S6B?tag=pmme06-21",
       "price": 1792.0,
       "was_price": 2149.0
+    },
+    {
+      "asin": "B0DCBB2YTR",
+      "ts": "2026-12-01T17:45:07+00:00",
+      "discount_percent": 26,
+      "name": "باور بانك من سامسونج",
+      "url": "https://www.amazon.sa/-/ar/dp/B0DCBB2YTR?tag=pmme06-21",
+      "price": 249.14
     }
   ],
   "last_draft": {
-    "asin": "B0FSDC2S6B",
-    "template": 1,
+    "asin": "B0DCBB2YTR",
+    "template": 5,
     "cta": null,
-    "product_type": "MONITOR",
-    "discount_percent": 17,
-    "name": "شاشة ألعاب MO27Q28G OLED 27 بوصة من جيجابايت",
-    "url": "https://www.amazon.sa/-/ar/dp/B0FSDC2S6B?tag=pmme06-21",
+    "product_type": "POWER_BANK",
+    "discount_percent": 26,
+    "name": "باور بانك من سامسونج",
+    "url": "https://www.amazon.sa/-/ar/dp/B0DCBB2YTR?tag=pmme06-21",
     "fee_bucket": "electronics_pc_wireless_camera_video_games_giftcard",
     "fee_rate": 0.02,
-    "estimated_commission": 35.84,
-    "ts": "2026-12-01T17:35:06+00:00",
-    "price": 1792.0,
-    "was_price": 2149.0
+    "estimated_commission": 4.9828,
+    "ts": "2026-12-01T17:45:06+00:00",
+    "price": 249.14
   },
-  "last_template": 1,
-  "last_type": "MONITOR",
+  "last_template": 5,
+  "last_type": "POWER_BANK",
   "last_fee_bucket": "electronics_pc_wireless_camera_video_games_giftcard"
 }
