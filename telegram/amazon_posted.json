@@ -540,24 +540,33 @@
       "url": "https://www.amazon.sa/dp/B09BZR9JFG?tag=pmme06-21",
       "price": 669.0,
       "was_price": 999.0
+    },
+    {
+      "asin": "B0B42KZTH2",
+      "ts": "2026-12-01T09:40:07+00:00",
+      "discount_percent": 32,
+      "name": "مكنسة كهربائية ستراتوس عمودية لاسلكية من شارك",
+      "url": "https://www.amazon.sa/dp/B0B42KZTH2?tag=pmme06-21",
+      "price": 1149.0,
+      "was_price": 1699.0
     }
   ],
   "last_draft": {
-    "asin": "B09BZR9JFG",
-    "template": 1,
+    "asin": "B0B42KZTH2",
+    "template": 4,
     "cta": null,
-    "product_type": "AIR_FRYER",
-    "discount_percent": 33,
-    "name": "قلاية هوائية مقلاة هوائية فودي ثنائية المنطقة بدرجين و6 وظائف",
-    "url": "https://www.amazon.sa/dp/B09BZR9JFG?tag=pmme06-21",
+    "product_type": "VACUUM_CLEANER",
+    "discount_percent": 32,
+    "name": "مكنسة كهربائية ستراتوس عمودية لاسلكية من شارك",
+    "url": "https://www.amazon.sa/dp/B0B42KZTH2?tag=pmme06-21",
     "fee_bucket": "home_grocery_outdoor_appliances_pets_toys",
     "fee_rate": 0.04,
-    "estimated_commission": 26.76,
-    "ts": "2026-12-01T09:20:42+00:00",
-    "price": 669.0,
-    "was_price": 999.0
+    "estimated_commission": 45.96,
+    "ts": "2026-12-01T09:40:06+00:00",
+    "price": 1149.0,
+    "was_price": 1699.0
   },
-  "last_template": 1,
-  "last_type": "AIR_FRYER",
+  "last_template": 4,
+  "last_type": "VACUUM_CLEANER",
   "last_fee_bucket": "home_grocery_outdoor_appliances_pets_toys"
 }

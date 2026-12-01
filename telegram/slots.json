@@ -926,6 +926,13 @@
       "store_key": "hm",
       "message_id": 1862,
       "ts": "2026-12-01T12:30:06+03:00"
+    },
+    "2026-12-01T12:40": {
+      "kind": "amazon",
+      "asin": "B0B42KZTH2",
+      "store_key": null,
+      "message_id": 1863,
+      "ts": "2026-12-01T12:40:06+03:00"
     }
   }
 }
