@@ -1171,6 +1171,14 @@
       "message_id": 1895,
       "event_id": null,
       "ts": "2026-12-01T19:30:06+03:00"
+    },
+    "2026-12-01T19:40": {
+      "kind": "coupon",
+      "asin": null,
+      "store_key": "estaie",
+      "message_id": 1896,
+      "event_id": null,
+      "ts": "2026-12-01T19:40:06+03:00"
     }
   }
 }
