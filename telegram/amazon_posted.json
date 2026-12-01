@@ -835,24 +835,33 @@
       "url": "https://www.amazon.sa/dp/B08L73QL1V?tag=pmme06-21",
       "price": 478.0,
       "was_price": 799.0
+    },
+    {
+      "asin": "B0G6ZRMMZT",
+      "ts": "2026-12-01T20:15:08+00:00",
+      "discount_percent": 34,
+      "name": "كرسي مكتب كبير وطويل من ايفوماو",
+      "url": "https://www.amazon.sa/dp/B0G6ZRMMZT?tag=pmme06-21",
+      "price": 995.0,
+      "was_price": 1.0
     }
   ],
   "last_draft": {
-    "asin": "B08L73QL1V",
-    "template": 0,
+    "asin": "B0G6ZRMMZT",
+    "template": 5,
     "cta": null,
     "product_type": null,
-    "discount_percent": 40,
-    "name": "ليفويت منقي هواء ذكي لغرفة النوم المنزلية",
-    "url": "https://www.amazon.sa/dp/B08L73QL1V?tag=pmme06-21",
-    "fee_bucket": "home_grocery_outdoor_appliances_pets_toys",
-    "fee_rate": 0.04,
-    "estimated_commission": 19.12,
-    "ts": "2026-12-01T20:10:06+00:00",
-    "price": 478.0,
-    "was_price": 799.0
+    "discount_percent": 34,
+    "name": "كرسي مكتب كبير وطويل من ايفوماو",
+    "url": "https://www.amazon.sa/dp/B0G6ZRMMZT?tag=pmme06-21",
+    "fee_bucket": "electronics_pc_wireless_camera_video_games_giftcard",
+    "fee_rate": 0.02,
+    "estimated_commission": 19.9,
+    "ts": "2026-12-01T20:15:07+00:00",
+    "price": 995.0,
+    "was_price": 1.0
   },
-  "last_template": 0,
+  "last_template": 5,
   "last_type": null,
-  "last_fee_bucket": "home_grocery_outdoor_appliances_pets_toys"
+  "last_fee_bucket": "electronics_pc_wireless_camera_video_games_giftcard"
 }
