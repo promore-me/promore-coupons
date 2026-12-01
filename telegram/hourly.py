@@ -258,11 +258,27 @@ def mark_event_posted(data, message_id):
         pass
 
 
+def _arabic_amazon_links(text: str) -> str:
+    """Owner rule 2026-12-01: rewrite amazon.sa links in queued captions to the Arabic
+    /-/ar/ page with tag=pmme06-21 (older queued captions used plain /deals, /prime)."""
+    try:
+        sys.path.insert(0, str(AMAZON_CODE))
+        import amazon_links
+    except Exception:
+        return text
+    def fix(m):
+        try:
+            return amazon_links.ar_tagged(m.group(0))
+        except ValueError:
+            return m.group(0)
+    return re.sub(r"https?://(?:www\.)?amazon\.sa/[^\s<>\"']*", fix, text or "")
+
+
 def try_event():
     data = load_event_pending()
     if not data:
         return None
-    item = {"text": data["caption"], "image_path": None, "event_id": data["event_id"], "event": data}
+    item = {"text": _arabic_amazon_links(data["caption"]), "image_path": None, "event_id": data["event_id"], "event": data}
     try:
         item["image_path"] = event_photo(data)
     except Exception as exc:

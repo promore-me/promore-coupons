@@ -96,12 +96,14 @@ def enrich_from_pool(rows: list[dict], deals_by_asin: dict) -> list[dict]:
         filled.append({
             "asin": row["asin"],
             "discount_percent": row.get("discount_percent") or deal.get("discount_percent") or 0,
-            "name": row.get("name") or make_post.clean_name(deal.get("title"), deal.get("product_type")),
-            "url": row.get("url") or f"https://www.amazon.sa/dp/{row['asin']}?tag={TAG}",
+            # Owner rule 2026-12-01: recompute a validated name; Arabic page link always.
+            "name": (make_post.product_name(deal) if deal.get("title") else None)
+                    or (row.get("name") if row.get("name") and not make_post.name_problems(row.get("name")) else None),
+            "url": make_post.amazon_links.product_url(row["asin"]),
             "price": deal["price"] if deal.get("price") is not None else row.get("price"),
             "was_price": deal["was_price"] if deal.get("was_price") is not None else row.get("was_price"),
         })
-    return filled
+    return [f for f in filled if f.get("name")]   # never list a product with an unclear name
 
 
 def fill_from_pool(already: list[dict], deals: list[dict], needed: int) -> list[dict]:
@@ -128,8 +130,8 @@ def fill_from_pool(already: list[dict], deals: list[dict], needed: int) -> list[
         added.append({
             "asin": d["asin"],
             "discount_percent": d["discount_percent"],
-            "name": make_post.clean_name(d.get("title"), d.get("product_type")),
-            "url": f"https://www.amazon.sa/dp/{d['asin']}?tag={TAG}",
+            "name": make_post.product_name(d),
+            "url": make_post.amazon_links.product_url(d["asin"]),
             "price": d.get("price"),
             "was_price": d.get("was_price"),
             "filler": True,

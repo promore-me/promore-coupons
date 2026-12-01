@@ -25,6 +25,7 @@ CACHE_PATH = os.path.join(
     "pool_cache.json",
 )
 CACHE_MAX_AGE = 90 * 60          # seconds (1.5 hours)
+STALE_MAX_AGE = 24 * 3600        # never fall back to deals older than a day
 REQUEST_GAP = 2.0                # polite delay between page fetches
 MAIN_URL = "https://www.amazon.sa/-/ar/deals?language=ar_AE"
 COLLECTION_BUBBLES = [
@@ -125,7 +126,7 @@ def parse(html, tag):
             "rating": ((rev.get("rating") or {}).get("shortDisplayString")),
             "reviews": ((rev.get("count") or {}).get("value")),
             "image": _hires_image(f'{img["baseUrl"]}.{img["extension"]}' if img.get("baseUrl") else None),
-            "url": f"https://www.amazon.sa/dp/{asin}?tag={tag}",
+            "url": f"https://www.amazon.sa/-/ar/dp/{asin}?tag={tag}",  # Arabic page (owner rule)
             "fetched_at": now,
             "source": "psr",
         })
@@ -186,7 +187,7 @@ def parse_cards(html, tag):
             "rating": None,
             "reviews": None,
             "image": _hires_image(img),
-            "url": f"https://www.amazon.sa/dp/{asin}?tag={tag}",
+            "url": f"https://www.amazon.sa/-/ar/dp/{asin}?tag={tag}",  # Arabic page (owner rule)
             "fetched_at": now,
             "source": "card",
         })
@@ -269,7 +270,12 @@ def refresh_pool(tag=DEFAULT_TAG, path=CACHE_PATH, log=None):
     old = _load_cache(path)
     deals = []
     sources = []
+    fails = 0
     for i, url in enumerate(_page_urls()):
+        if fails >= 2 and not deals:
+            # Amazon unreachable from this network: stop early so cron callers (300s budget) don't time out.
+            log("pool: 2 consecutive page failures; giving up this refresh")
+            break
         if i:
             time.sleep(REQUEST_GAP)
         t0 = time.time()
@@ -298,11 +304,13 @@ def refresh_pool(tag=DEFAULT_TAG, path=CACHE_PATH, log=None):
                     "partial": True,
                 }, path)
         except Exception as e:
+            fails += 1
             sources.append({"url": url, "ok": False, "error": str(e)})
             log(f"pool: fetch failed ({e})")
     if not deals:
-        if old and old.get("deals"):
-            log("pool: all fetches failed; using stale cache")
+        age = cache_age_seconds(old) if old else None
+        if old and old.get("deals") and age is not None and age < STALE_MAX_AGE:
+            log(f"pool: all fetches failed; using stale cache ({int(age)}s old)")
             return old
         raise RuntimeError("Amazon pool refresh failed and no cache is available")
     data = {

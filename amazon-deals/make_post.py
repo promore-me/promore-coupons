@@ -13,6 +13,7 @@ affiliate link last so X previews the product image. Telegram-only posts
 import argparse, datetime, json, os, random, re, sys, unicodedata
 
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
+import amazon_links
 import commission
 import fetch_deals
 
@@ -194,20 +195,217 @@ def x_len(text):
             n += 2
     return n
 
+# ---------------- product naming (owner rule 2026-12-01) ----------------
+# A posted name must say clearly what the product is: product type + brand/model,
+# taken from the Arabic amazon.sa title. Never lead with a colour/size/variant
+# fragment (e.g. "التخفي - المقاس 12 - حدد مقاسك" on Oura Ring 5). If no clean,
+# confident name can be built, product_name() returns None and the deal is skipped.
+_BIDI_CTRL = dict.fromkeys(map(ord, "\u200e\u200f\u202a\u202b\u202c\u202d\u202e\u2066\u2067\u2068\u2069\ufeff\u00ad"), None)
+_AR = re.compile(r"[\u0600-\u06FF]")
+COLOR_WORDS = {
+    "أسود", "اسود", "أبيض", "ابيض", "فضي", "ذهبي", "رمادي", "أزرق", "ازرق", "أحمر", "احمر", "أخضر", "اخضر",
+    "وردي", "بني", "بيج", "كحلي", "جرافيت", "بنفسجي", "برتقالي", "أصفر", "اصفر", "عاجي", "نحاسي", "برونزي",
+    "شفاف", "التخفي", "تخفي", "منتصف", "الليل", "ضوء", "النجوم", "داكن", "فاتح", "غامق", "لامع", "مطفي",
+    "black", "white", "silver", "gold", "grey", "gray", "blue", "red", "green", "pink", "graphite", "midnight",
+    "starlight", "stealth", "invisibility", "rose", "titanium", "brushed", "matte",
+}
+_VARIANT_KW = re.compile(r"(?:^|\s)(?:ال|ب|و)?(?:مقاس|مقاسك|مقاسات|قياس|لون|اللون|ألوان|حدد|اختر)(?:\s|$)|\b(?:size|colou?r|select|choose)\b", re.I)
+_UNIT = r"(?:ملم|ملليمتر|مليمتر|جيجا(?:بايت)?|تيرا(?:بايت)?|ميجا(?:بايت)?|gb|tb|mb|مل|لتر|ل|كجم|كغ|جم|غرام|جرام|انش|إنش|بوصة|سم|مم|م|واط|w|mah|مللي\s*أمبير|قطعة|حبة|عبوة|كيس)"
+_SIZE_ONLY = re.compile(rf"^[\d.,×xX*/\s-]+\s*{_UNIT}?$", re.I)
+# Words that begin a spec/feature tail; the name is cut before them (once >=2 words are kept).
+STOP_WORDS = {
+    "مقاس", "بمقاس", "المقاس", "سعة", "بسعة", "حجم", "بحجم", "بسرعة", "بقوة", "بدون", "مع", "لجميع",
+    "متوافق", "متوافقة", "ضمان", "طراز", "موديل", "اصدار", "إصدار", "عبوة", "بعبوة", "يدعم", "تدعم",
+    "مناسب", "مناسبة", "مثالي", "مثالية", "حدد", "اللون", "بلون", "لون", "قطعة", "عدد",
+    "حزمة", "بحزمة", "وزن", "بوزن", "عدد", "بعدد",
+    "with", "for", "compatible", "warranty", "size", "color", "colour",
+}
+# Latin-only names (e.g. "Oura Ring 5") get an Arabic product word so readers know what it is.
+LATIN_TYPE_HINTS = [
+    (r"\bring\b", "خاتم ذكي"), (r"\b(?:watch|band)\b", "ساعة ذكية"),
+    (r"\b(?:airpods|earbuds|buds|headphones?|headset|earphones?)\b", "سماعات"),
+    (r"\bmonitor\b", "شاشة"), (r"\b(?:laptop|notebook|macbook)\b", "لابتوب"),
+    (r"\b(?:ipad|tablet|galaxy tab)\b", "تابلت"), (r"\b(?:iphone|galaxy [sazm]\d*|pixel)\b", "جوال"),
+    (r"\bssd\b", "قرص"), (r"\b(?:tv|oled tv|qled)\b", "تلفزيون"), (r"\bmouse\b", "ماوس"),
+    (r"\bkeyboard\b", "لوحة مفاتيح"), (r"\b(?:speaker|soundbar)\b", "سماعة"), (r"\bcamera\b", "كاميرا"),
+    (r"\b(?:playstation|ps5|xbox|nintendo switch)\b", "جهاز ألعاب"), (r"\brouter\b", "راوتر"),
+    (r"\bpower ?bank\b", "باور بانك"), (r"\bcharger\b", "شاحن"),
+    (r"\becho\b", "سماعة ذكية"), (r"\bkindle\b", "قارئ كتب إلكترونية"),
+]
+MAX_NAME_CHARS = 70
+# words that cannot end a name (they need a complement): "... 27 انش الجيل", "... الفولاذ المقاوم"
+TRAIL_INCOMPLETE = {"الجيل", "جيل", "شبكة", "نظام", "بنظام", "تقنية", "بتقنية", "طراز", "إصدار", "الإصدار",
+                    "المقاوم", "مقاوم", "قابل", "قابلة", "حتى", "يصل", "تصل", "بدرجة", "درجة"}
+
+
+def _norm_title(title):
+    t = unicodedata.normalize("NFC", title or "").translate(_BIDI_CTRL)
+    return re.sub(r"\s+", " ", t).strip()
+
+
+def _is_variant_segment(seg):
+    w = seg.split()
+    if not w:
+        return True
+    if all(x.strip(".-").lower() in COLOR_WORDS for x in w):
+        return True
+    if _SIZE_ONLY.match(seg):
+        return True
+    if _VARIANT_KW.search(seg) and len(w) <= 5:
+        return True
+    # a lone Arabic word with no brand/model (colour or style label like "التخفي")
+    if len(w) == 1 and _AR.search(seg) and not re.search(r"[A-Za-z0-9]", seg):
+        return True
+    return False
+
+
+def _has_ar(s):
+    return bool(_AR.search(s or ""))
+
+
+def _numeric(tok):
+    return bool(re.fullmatch(r"[\d.,/×xX+-]+", tok)) and any(c.isdigit() for c in tok)
+
+
+def _trim_tail(words):
+    changed = True
+    while words and changed:
+        changed = False
+        last = words[-1]
+        if last in {"x", "×", "*", "+", "/"}:
+            words.pop(); changed = True
+            if len(words) >= 3 and _numeric(words[-1]):
+                words.pop()                      # "... 80 ×" -> "..."
+        elif last in DANGLING or last.lower() in STOP_WORDS or last in TRAIL_INCOMPLETE:
+            words.pop(); changed = True
+        elif len(words) >= 3 and _numeric(last) and words[-2] in ("من", "x", "×"):
+            words.pop(); words.pop(); changed = True  # "مناديل وجه من 50" -> "مناديل وجه"
+        elif len(words) >= 3 and _numeric(last) and _numeric(words[-2]):
+            words.pop(); changed = True          # "سلسلة 7000 13" -> "سلسلة 7000"
+        elif re.fullmatch(rf"{_UNIT}", last, re.I) and len(words) >= 3 and _numeric(words[-2]):
+            words.pop(); words.pop(); changed = True  # trailing "13.6 لتر"
+    return words
+
+
+_KEEP_B_WORDS = {"بلوتوث", "برو", "بلس", "باور", "بيبي", "بيور", "بيسيكس", "بانك", "بوك", "بودز", "براون", "بوز", "بيرين"}
+
+
+def _trim_cut_tail(words):
+    """After a word-limit cut: drop a half-finished feature phrase at the end
+    ("... بحركة", "... وشاشة 14.2", "... بتفريغ ذاتي وغسيل")."""
+    while len(words) > 2:
+        last = words[-1]
+        prev = words[-2]
+        if re.fullmatch(rf"{_UNIT}", last, re.I) and _numeric(prev):
+            words.pop(); words.pop(); continue      # "... 45 ملم"
+        if last in {"x", "×", "*", "+", "/"}:
+            words.pop()
+            if len(words) > 2 and _numeric(words[-1]):
+                words.pop()
+            continue
+        if _numeric(last) and (_numeric(prev) or (_has_ar(prev) and prev[0] in "وب" and prev not in _KEEP_B_WORDS)):
+            words.pop(); continue                    # "... وشاشة 14.2"; keep model numbers like "إيبيل 9"
+        if _has_ar(last) and len(last) > 3 and last[0] in "وب" and last not in _KEEP_B_WORDS:
+            words.pop(); continue
+        break
+    return _trim_tail(words)
+
+
+def _brand_tail(seg):
+    """'... من فيفيان ويستوود' at the end of a segment -> ['من','فيفيان','ويستوود']."""
+    m = re.search(r"(?:^|\s)من\s+((?:\S+\s?){1,3})$", seg)
+    if not m:
+        return []
+    tail = m.group(1).split()
+    if any(re.search(r"\d", x) or x.lower() in STOP_WORDS or x in DANGLING for x in tail):
+        return []
+    return ["من"] + tail
+
+
 def clean_name(title, ptype):
-    t = unicodedata.normalize("NFC", title or "").strip()
-    t = re.split(r"[،,|(\[:؛;]|\.\s|\s[-–—]\s|\s[-–—]$", t, maxsplit=1)[0].strip()
-    words = t.split()
-    words = words[:MAX_NAME_WORDS]
-    while words and words[-1] in DANGLING:
-        words.pop()
-    name = " ".join(words).strip(" .")
-    tw = TYPE_AR.get(ptype or "", "")
-    if tw:
-        first = tw.split()[0]
-        if first not in name:
+    """Best-effort short Arabic product name ('' if nothing usable). Use product_name() to post."""
+    t = _norm_title(title)
+    if not t:
+        return ""
+    segs = [x.strip(" -–—.") for x in re.split(r"[،,|(\[\]):؛;]|\.\s|\s[-–—]\s|\s[-–—]$|^[-–—]\s", t)]
+    segs = [x for x in segs if x]
+    good = [x for x in segs if len(x.split()) >= 2 and not _is_variant_segment(x)]
+    if not good:
+        good = [x for x in segs if not _is_variant_segment(x) and re.search(r"[A-Za-z]", x)]
+    if not good:
+        return ""
+    seg = good[0]
+    # "المكتبي/بدون شاشة" -> cut at an Arabic slash-joined feature
+    seg = re.split(r"(?<=[\u0600-\u06FF])/(?=[\u0600-\u06FF])", seg)[0].strip()
+    words = seg.split()
+    # cut before the first spec/feature word (keep at least 2 words)
+    cut = len(words)
+    for i, w in enumerate(words):
+        if i >= 2 and w.lower() in STOP_WORDS:
+            cut = i
+            break
+    limit_cut = cut > MAX_NAME_WORDS or (cut == len(words) and len(words) > MAX_NAME_WORDS)
+    truncated = cut < len(words) or len(words) > MAX_NAME_WORDS
+    words = words[:min(cut, MAX_NAME_WORDS)]
+    words = _trim_cut_tail(words) if limit_cut else _trim_tail(words)
+    # keep the brand when truncation dropped a trailing "من <brand>"
+    if truncated and "من" not in words:
+        bt = _brand_tail(seg)
+        if bt and any(x in words for x in bt[1:]):
+            bt = []                              # brand already in the name
+        if bt:
+            keep = max(2, MAX_NAME_WORDS - len(bt))
+            words = _trim_cut_tail(words[:keep]) + bt
+    while words and (words[0] in DANGLING or words[0].lower() in STOP_WORDS):
+        words = words[1:]
+    name = " ".join(words).strip(" .-–—")
+    # Arabic product word: only when the name has no Arabic at all (avoids "سماعة سماعات ...")
+    if name and not _has_ar(name):
+        tw = TYPE_AR.get(ptype or "", "")
+        if not tw:
+            low = name.lower()
+            tw = next((ar for rx, ar in LATIN_TYPE_HINTS if re.search(rx, low)), "")
+        if tw:
             name = f"{tw} {name}"
     return name
+
+
+def name_problems(name):
+    """Why a name is not safe to post (empty list = OK)."""
+    probs = []
+    n = (name or "").strip()
+    w = n.split()
+    if len(w) < 2:
+        probs.append("fewer than 2 words")
+    if len(w) > MAX_NAME_WORDS + 2 or len(n) > MAX_NAME_CHARS:
+        probs.append("too long")
+    if not _has_ar(n):
+        probs.append("no Arabic product word")
+    lipstick = len(w) >= 2 and w[0] in ("أحمر", "احمر") and w[1].startswith("شفا")
+    if w and ((w[0].lower() in COLOR_WORDS and not lipstick) or _numeric(w[0]) or w[0] in DANGLING):
+        probs.append("starts with colour/size/number")
+    if _VARIANT_KW.search(n):
+        probs.append("contains size/colour wording")
+    if w and (w[-1] in DANGLING or w[-1].lower() in STOP_WORDS or w[-1] in TRAIL_INCOMPLETE):
+        probs.append("dangling last word")
+    if re.search(r"[\u200e\u200f\u202a-\u202e\u2066-\u2069]", n):
+        probs.append("bidi control chars")
+    if n.count("(") != n.count(")") or n.count("[") != n.count("]") or re.search(r"[|:؛;،,]$", n):
+        probs.append("broken punctuation")
+    bigrams = list(zip(w, w[1:]))
+    if len(set(bigrams)) < len(bigrams) - 1:
+        probs.append("repeated words")
+    type_firsts = {v.split()[0] for v in TYPE_AR.values() if v}
+    if len(w) >= 2 and len(w[0]) >= 4 and w[0] in type_firsts and w[1].startswith(w[0][:-1]):
+        probs.append("duplicated type word")
+    return probs
+
+
+def product_name(d):
+    """Validated name for a deal dict, or None (skip the product)."""
+    name = clean_name(d.get("title"), d.get("product_type"))
+    return name if name and not name_problems(name) else None
+
 
 def blocked(d):
     pt = (d.get("product_type") or "").upper()
@@ -331,6 +529,9 @@ def _qualifying(deals, banned):
             continue
         if blocked(d):
             continue
+        # Owner rule: never post a product whose name would be unclear/confusing.
+        if not product_name(d):
+            continue
         # Official Table 1: Coach Products earn 0% and are never worth a slot.
         if commission.fee_bucket_for(d)[0] == "coach":
             continue
@@ -416,8 +617,10 @@ def draft(state_path):
     avoid = {s.get("last_template"), (s.get("last_draft") or {}).get("template")}
     choices = [i for i in range(len(TEMPLATES)) if i not in avoid] or list(range(len(TEMPLATES)))
     ti = random.choice(choices)
-    url = f"https://www.amazon.sa/dp/{pick['asin']}?tag={TAG}"
-    name = clean_name(pick["title"], pick.get("product_type"))
+    url = amazon_links.product_url(pick["asin"])   # Arabic page + affiliate tag
+    name = product_name(pick)
+    if not name:
+        return {"error": f"no clean product name for {pick['asin']}"}
 
     extra = []
     cta_i = None
@@ -450,6 +653,10 @@ def draft(state_path):
             s["last_draft"]["price"] = pick.get("price")
         if pick.get("was_price") is not None:
             s["last_draft"]["was_price"] = pick.get("was_price")
+    try:
+        amazon_links.assert_links_ok(text)
+    except ValueError as e:
+        return {"error": str(e)}
     save_state(state_path, s)
     return {
         "asin": pick["asin"],

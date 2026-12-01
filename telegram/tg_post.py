@@ -42,6 +42,24 @@ def _call(req, timeout=60):
         raise RuntimeError(_redact(f"{type(exc).__name__}: {exc}")) from None
 
 
+def _amazon_link_problems(text: str) -> list:
+    """Owner rule: every Amazon link must be the Arabic amazon.sa page with tag=pmme06-21."""
+    here = os.path.dirname(os.path.abspath(__file__))
+    for d in (os.environ.get("AMAZON_CODE_DIR"), os.path.join(here, "..", "amazon-deals"), "/workspace/amazon-deals"):
+        if d and os.path.isfile(os.path.join(d, "amazon_links.py")):
+            sys.path.insert(0, os.path.abspath(d))
+            break
+    try:
+        import amazon_links
+        return amazon_links.text_problems(text)
+    except ImportError:
+        bad = []
+        for u in re.findall(r"https?://[^\s\"'<>]*(?:amazon\.|amzn\.|a\.co/)[^\s\"'<>]*", text or ""):
+            if not (u.startswith("https://www.amazon.sa/-/ar/") and re.search(r"[?&]tag=pmme06-21(?:&|$)", u)):
+                bad.append(u)
+        return bad
+
+
 def main() -> int:
     p = argparse.ArgumentParser()
     p.add_argument("--text")
@@ -53,6 +71,10 @@ def main() -> int:
         print(json.dumps({"ok": False, "error": "missing --text or --text-json"}))
         return 1
     text = a.text if a.text else json.load(open(a.text_json, encoding="utf-8"))["text"]
+    bad_links = _amazon_link_problems(text)
+    if bad_links:
+        print(json.dumps({"ok": False, "error": "refused: Amazon link not Arabic amazon.sa + tag: " + " | ".join(bad_links)}, ensure_ascii=False))
+        return 1
     if not os.environ.get("TG_BOT_TOKEN"):
         print(json.dumps({"ok": False, "error": "TG_BOT_TOKEN missing"}))
         return 1
