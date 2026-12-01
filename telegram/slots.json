@@ -877,6 +877,13 @@
       "store_key": null,
       "message_id": 1855,
       "ts": "2026-12-01T10:40:06+03:00"
+    },
+    "2026-12-01T11:00": {
+      "kind": "coupon",
+      "asin": null,
+      "store_key": "foot-locker",
+      "message_id": 1856,
+      "ts": "2026-12-01T11:00:06+03:00"
     }
   }
 }
