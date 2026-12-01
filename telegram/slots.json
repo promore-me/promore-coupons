@@ -1431,6 +1431,14 @@
       "message_id": 1929,
       "event_id": null,
       "ts": "2026-12-01T22:30:06+03:00"
+    },
+    "2026-12-01T22:35": {
+      "kind": "coupon",
+      "asin": null,
+      "store_key": "yola",
+      "message_id": 1930,
+      "event_id": null,
+      "ts": "2026-12-01T22:35:06+03:00"
     }
   }
 }
