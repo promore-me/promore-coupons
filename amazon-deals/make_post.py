@@ -235,7 +235,8 @@ LATIN_TYPE_HINTS = [
 MAX_NAME_CHARS = 70
 # words that cannot end a name (they need a complement): "... 27 انش الجيل", "... الفولاذ المقاوم"
 TRAIL_INCOMPLETE = {"الجيل", "جيل", "شبكة", "نظام", "بنظام", "تقنية", "بتقنية", "طراز", "إصدار", "الإصدار",
-                    "المقاوم", "مقاوم", "قابل", "قابلة", "حتى", "يصل", "تصل", "بدرجة", "درجة"}
+                    "المقاوم", "مقاوم", "قابل", "قابلة", "حتى", "يصل", "تصل", "بدرجة", "درجة", "الغاء", "إلغاء",
+                    "سلسلة", "للمنصات", "متعددة"}
 
 
 def _norm_title(title):
@@ -305,7 +306,8 @@ def _trim_cut_tail(words):
             continue
         if _numeric(last) and (_numeric(prev) or (_has_ar(prev) and prev[0] in "وب" and prev not in _KEEP_B_WORDS)):
             words.pop(); continue                    # "... وشاشة 14.2"; keep model numbers like "إيبيل 9"
-        if _has_ar(last) and len(last) > 3 and last[0] in "وب" and last not in _KEEP_B_WORDS:
+        if (_has_ar(last) and len(last) > 3 and last[0] in "وب" and last not in _KEEP_B_WORDS) \
+                or last in TRAIL_INCOMPLETE or last in DANGLING:
             words.pop(); continue
         break
     return _trim_tail(words)
@@ -469,6 +471,11 @@ _LETTER_TOKENS = {"جي", "جيه", "دبليو", "سي", "اتش", "إتش", "�
                   "كي", "ار", "آر", "اس", "إس", "ايه", "إيه", "دي", "في", "ان", "إن", "او", "يو", "زد", "واي", "اكس", "إكس"}
 
 
+_COMPONENT_BRANDS = {_fold(x).lower() for x in (
+    "انتل", "إنتل", "Intel", "AMD", "إيه إم دي", "انفيديا", "Nvidia", "NVIDIA", "Qualcomm", "ويندوز", "Windows",
+    "اندرويد", "Android", "دولبي", "Dolby", "اليكسا", "أليكسا", "Alexa", "جوجل", "Google")}
+
+
 def _compat_cut(t):
     """Text before 'compatible with ...' (brands after it are other makers' devices)."""
     m = re.search(r"(?:متوافق(?:ة)?|يتوافق|تتوافق|compatible|for use with)", t, re.I)
@@ -489,10 +496,18 @@ def product_brand(title):
         km = _brand_match(m.group(1), search=False)
         if km:
             return km
-    # 2) first known brand anywhere before a 'compatible with' clause
-    km = _brand_match(head)
-    if km:
-        return km
+    # 1b) "من <known maker>" anywhere (amazon.sa often ends the title with "… من اسوس")
+    for m in re.finditer(r"(?:^|\s)من\s+(?=(\S+(?:\s\S+){0,3}))", head):
+        km = _brand_match(m.group(1), search=False)
+        if km and _fold(km).lower() not in _COMPONENT_BRANDS:
+            return km
+    # 2) first known maker anywhere before a 'compatible with' clause (component/platform
+    #    names such as Intel/AMD/Windows count only when the title starts with them)
+    f = _fold(head)
+    for m in _BRAND_RE.finditer(f):
+        km = head[m.start(1):m.end(1)]
+        if _fold(km).lower() not in _COMPONENT_BRANDS or m.start(1) == 0:
+            return km
     # 3) unknown brand after "من" (1-2 words; stops at ل/ب/و-prefixed words, "ال" words, digits)
     for m in itertools.chain(re.finditer(r"(?:^|\s)من\s+(?=(\S+(?:\s\S+)?))", first_seg),
                              re.finditer(r"(?:^|\s)من\s+(?=([^\s،,|(\[\]:؛;]+(?:\s[^\s،,|(\[\]:؛;]+)?))", head)):
@@ -553,7 +568,7 @@ def product_name(d):
         bw = brand.split()
         words = name.split()
         keep = max(2, MAX_NAME_WORDS - len(bw) - 1)
-        words = _trim_tail(words[:keep]) if len(words) > keep else words
+        words = _trim_cut_tail(words[:keep]) if len(words) > keep else words
         if "من" in words[-3:]:
             # drop a trailing "من X" that is not the brand (e.g. material)
             i = len(words) - 1 - words[::-1].index("من")
