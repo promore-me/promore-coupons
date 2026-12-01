@@ -954,6 +954,13 @@
       "store_key": "jeeny",
       "message_id": 1866,
       "ts": "2026-12-01T13:10:06+03:00"
+    },
+    "2026-12-01T13:20": {
+      "kind": "amazon",
+      "asin": "B0F5X3381W",
+      "store_key": null,
+      "message_id": 1867,
+      "ts": "2026-12-01T13:20:06+03:00"
     }
   }
 }

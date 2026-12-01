@@ -558,24 +558,33 @@
       "url": "https://www.amazon.sa/dp/B0D6WB326J?tag=pmme06-21",
       "price": 185.0,
       "was_price": 323.0
+    },
+    {
+      "asin": "B0F5X3381W",
+      "ts": "2026-12-01T10:20:42+00:00",
+      "discount_percent": 36,
+      "name": "جوال سامسونج جالكسي S25 الترا بالذكاء الاصطناعي سعة",
+      "url": "https://www.amazon.sa/dp/B0F5X3381W?tag=pmme06-21",
+      "price": 2928.9,
+      "was_price": 4589.0
     }
   ],
   "last_draft": {
-    "asin": "B0D6WB326J",
-    "template": 6,
+    "asin": "B0F5X3381W",
+    "template": 0,
     "cta": null,
-    "product_type": null,
-    "discount_percent": 43,
-    "name": "وسادة للنوم ناعمة الملمس قابلة للتعديل من إسفنج",
-    "url": "https://www.amazon.sa/dp/B0D6WB326J?tag=pmme06-21",
+    "product_type": "CELLULAR_PHONE",
+    "discount_percent": 36,
+    "name": "جوال سامسونج جالكسي S25 الترا بالذكاء الاصطناعي سعة",
+    "url": "https://www.amazon.sa/dp/B0F5X3381W?tag=pmme06-21",
     "fee_bucket": "electronics_pc_wireless_camera_video_games_giftcard",
     "fee_rate": 0.02,
-    "estimated_commission": 3.7,
-    "ts": "2026-12-01T10:00:06+00:00",
-    "price": 185.0,
-    "was_price": 323.0
+    "estimated_commission": 58.578,
+    "ts": "2026-12-01T10:20:41+00:00",
+    "price": 2928.9,
+    "was_price": 4589.0
   },
-  "last_template": 6,
-  "last_type": null,
+  "last_template": 0,
+  "last_type": "CELLULAR_PHONE",
   "last_fee_bucket": "electronics_pc_wireless_camera_video_games_giftcard"
 }
