@@ -513,24 +513,33 @@
       "url": "https://www.amazon.sa/dp/B0GGYXY67H?tag=pmme06-21",
       "price": 547.77,
       "was_price": 674.48
+    },
+    {
+      "asin": "B0DY2SWV16",
+      "ts": "2026-12-01T08:20:42+00:00",
+      "discount_percent": 17,
+      "name": "جهاز تتبع الصحة واللياقة البدنية ووب بيك 5.0",
+      "url": "https://www.amazon.sa/dp/B0DY2SWV16?tag=pmme06-21",
+      "price": 854.0,
+      "was_price": 1029.0
     }
   ],
   "last_draft": {
-    "asin": "B0GGYXY67H",
-    "template": 3,
+    "asin": "B0DY2SWV16",
+    "template": 2,
     "cta": null,
-    "product_type": null,
-    "discount_percent": 19,
-    "name": "واجهة صوت الجاتو ويف XLR MK.2",
-    "url": "https://www.amazon.sa/dp/B0GGYXY67H?tag=pmme06-21",
-    "fee_bucket": "electronics_pc_wireless_camera_video_games_giftcard",
-    "fee_rate": 0.02,
-    "estimated_commission": 10.9554,
-    "ts": "2026-12-01T07:40:06+00:00",
-    "price": 547.77,
-    "was_price": 674.48
+    "product_type": "BIOMETRIC_MONITOR",
+    "discount_percent": 17,
+    "name": "جهاز تتبع الصحة واللياقة البدنية ووب بيك 5.0",
+    "url": "https://www.amazon.sa/dp/B0DY2SWV16?tag=pmme06-21",
+    "fee_bucket": "baby_beauty_health_sports_auto",
+    "fee_rate": 0.07,
+    "estimated_commission": 59.78,
+    "ts": "2026-12-01T08:20:41+00:00",
+    "price": 854.0,
+    "was_price": 1029.0
   },
-  "last_template": 3,
-  "last_type": null,
-  "last_fee_bucket": "electronics_pc_wireless_camera_video_games_giftcard"
+  "last_template": 2,
+  "last_type": "BIOMETRIC_MONITOR",
+  "last_fee_bucket": "baby_beauty_health_sports_auto"
 }

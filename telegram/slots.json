@@ -884,6 +884,13 @@
       "store_key": "foot-locker",
       "message_id": 1856,
       "ts": "2026-12-01T11:00:06+03:00"
+    },
+    "2026-12-01T11:20": {
+      "kind": "amazon",
+      "asin": "B0DY2SWV16",
+      "store_key": null,
+      "message_id": 1857,
+      "ts": "2026-12-01T11:20:06+03:00"
     }
   }
 }
