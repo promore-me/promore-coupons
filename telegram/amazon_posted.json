@@ -657,24 +657,31 @@
       "url": "https://www.amazon.sa/-/ar/dp/B0GQVBJ3KT?tag=pmme06-21",
       "price": 2899.0,
       "was_price": 3499.0
+    },
+    {
+      "asin": "B0DSLVCPQB",
+      "ts": "2026-12-01T15:30:41+00:00",
+      "discount_percent": 44,
+      "name": "جوال سامسونج جالكسي S25 الترا",
+      "url": "https://www.amazon.sa/-/ar/dp/B0DSLVCPQB?tag=pmme06-21",
+      "price": 2999.0
     }
   ],
   "last_draft": {
-    "asin": "B0GQVBJ3KT",
-    "template": 0,
+    "asin": "B0DSLVCPQB",
+    "template": 4,
     "cta": null,
-    "product_type": "TABLET_COMPUTER",
-    "discount_percent": 17,
-    "name": "ايباد اير من آبل",
-    "url": "https://www.amazon.sa/-/ar/dp/B0GQVBJ3KT?tag=pmme06-21",
+    "product_type": "CELLULAR_PHONE",
+    "discount_percent": 44,
+    "name": "جوال سامسونج جالكسي S25 الترا",
+    "url": "https://www.amazon.sa/-/ar/dp/B0DSLVCPQB?tag=pmme06-21",
     "fee_bucket": "electronics_pc_wireless_camera_video_games_giftcard",
     "fee_rate": 0.02,
-    "estimated_commission": 57.98,
-    "ts": "2026-12-01T15:10:06+00:00",
-    "price": 2899.0,
-    "was_price": 3499.0
+    "estimated_commission": 59.98,
+    "ts": "2026-12-01T15:30:40+00:00",
+    "price": 2999.0
   },
-  "last_template": 0,
-  "last_type": "TABLET_COMPUTER",
+  "last_template": 4,
+  "last_type": "CELLULAR_PHONE",
   "last_fee_bucket": "electronics_pc_wireless_camera_video_games_giftcard"
 }
