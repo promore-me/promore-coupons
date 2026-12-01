@@ -639,24 +639,33 @@
       "url": "https://www.amazon.sa/-/ar/dp/B0GQC47HKT?tag=pmme06-21",
       "price": 3632.99,
       "was_price": 5499.0
+    },
+    {
+      "asin": "B0CV7FZ7ND",
+      "ts": "2026-12-01T14:50:08+00:00",
+      "discount_percent": 26,
+      "name": "مجفف ومصفف شعر دايسون اير راب متعدد الاستخدامات",
+      "url": "https://www.amazon.sa/-/ar/dp/B0CV7FZ7ND?tag=pmme06-21",
+      "price": 1693.0,
+      "was_price": 2299.0
     }
   ],
   "last_draft": {
-    "asin": "B0GQC47HKT",
-    "template": 0,
+    "asin": "B0CV7FZ7ND",
+    "template": 4,
     "cta": null,
-    "product_type": "CELLULAR_PHONE",
-    "discount_percent": 34,
-    "name": "جوال سامسونج جالكسي S26 الترا",
-    "url": "https://www.amazon.sa/-/ar/dp/B0GQC47HKT?tag=pmme06-21",
-    "fee_bucket": "electronics_pc_wireless_camera_video_games_giftcard",
-    "fee_rate": 0.02,
-    "estimated_commission": 72.6598,
-    "ts": "2026-12-01T14:30:06+00:00",
-    "price": 3632.99,
-    "was_price": 5499.0
+    "product_type": "HAIR_DRYER",
+    "discount_percent": 26,
+    "name": "مجفف ومصفف شعر دايسون اير راب متعدد الاستخدامات",
+    "url": "https://www.amazon.sa/-/ar/dp/B0CV7FZ7ND?tag=pmme06-21",
+    "fee_bucket": "baby_beauty_health_sports_auto",
+    "fee_rate": 0.07,
+    "estimated_commission": 118.51,
+    "ts": "2026-12-01T14:50:07+00:00",
+    "price": 1693.0,
+    "was_price": 2299.0
   },
-  "last_template": 0,
-  "last_type": "CELLULAR_PHONE",
-  "last_fee_bucket": "electronics_pc_wireless_camera_video_games_giftcard"
+  "last_template": 4,
+  "last_type": "HAIR_DRYER",
+  "last_fee_bucket": "baby_beauty_health_sports_auto"
 }
