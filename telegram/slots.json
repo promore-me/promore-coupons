@@ -1447,6 +1447,14 @@
       "message_id": 1931,
       "event_id": null,
       "ts": "2026-12-01T22:40:06+03:00"
+    },
+    "2026-12-01T22:45": {
+      "kind": "coupon",
+      "asin": null,
+      "store_key": "florose",
+      "message_id": 1932,
+      "event_id": null,
+      "ts": "2026-12-01T22:45:06+03:00"
     }
   }
 }
