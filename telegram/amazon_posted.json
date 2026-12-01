@@ -468,24 +468,33 @@
       "url": "https://www.amazon.sa/dp/B0GLGKCVYD?tag=pmme06-21",
       "price": 5197.0,
       "was_price": 7999.0
+    },
+    {
+      "asin": "B08F7QSD3L",
+      "ts": "2026-12-01T04:30:41+00:00",
+      "discount_percent": 34,
+      "name": "براون بالد رازور للرجال سلسلة 9 برو بلس",
+      "url": "https://www.amazon.sa/dp/B08F7QSD3L?tag=pmme06-21",
+      "price": 920.4,
+      "was_price": 1.0
     }
   ],
   "last_draft": {
-    "asin": "B0GLGKCVYD",
-    "template": 0,
+    "asin": "B08F7QSD3L",
+    "template": 6,
     "cta": null,
-    "product_type": "ROBOTIC_VACUUM_CLEANER",
-    "discount_percent": 35,
-    "name": "مكنسة روبوت دريمي X60 Ultra Complete",
-    "url": "https://www.amazon.sa/dp/B0GLGKCVYD?tag=pmme06-21",
-    "fee_bucket": "home_grocery_outdoor_appliances_pets_toys",
-    "fee_rate": 0.04,
-    "estimated_commission": 207.88,
-    "ts": "2026-11-30T22:10:27+00:00",
-    "price": 5197.0,
-    "was_price": 7999.0
+    "product_type": null,
+    "discount_percent": 34,
+    "name": "براون بالد رازور للرجال سلسلة 9 برو بلس",
+    "url": "https://www.amazon.sa/dp/B08F7QSD3L?tag=pmme06-21",
+    "fee_bucket": "electronics_pc_wireless_camera_video_games_giftcard",
+    "fee_rate": 0.02,
+    "estimated_commission": 18.408,
+    "ts": "2026-12-01T04:30:40+00:00",
+    "price": 920.4,
+    "was_price": 1.0
   },
-  "last_template": 0,
-  "last_type": "ROBOTIC_VACUUM_CLEANER",
-  "last_fee_bucket": "home_grocery_outdoor_appliances_pets_toys"
+  "last_template": 6,
+  "last_type": null,
+  "last_fee_bucket": "electronics_pc_wireless_camera_video_games_giftcard"
 }
