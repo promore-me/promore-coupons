@@ -1463,6 +1463,14 @@
       "message_id": 1933,
       "event_id": null,
       "ts": "2026-12-01T22:50:07+03:00"
+    },
+    "2026-12-01T22:55": {
+      "kind": "coupon",
+      "asin": null,
+      "store_key": "kanaa",
+      "message_id": 1934,
+      "event_id": null,
+      "ts": "2026-12-01T22:55:06+03:00"
     }
   }
 }
