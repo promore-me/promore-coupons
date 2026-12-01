@@ -745,23 +745,33 @@
       "name": "باور بانك من سامسونج",
       "url": "https://www.amazon.sa/-/ar/dp/B0DCBB2YTR?tag=pmme06-21",
       "price": 249.14
+    },
+    {
+      "asin": "B08HMWZBXC",
+      "ts": "2026-12-01T17:55:07+00:00",
+      "discount_percent": 19,
+      "name": "سماعة راس بلوتوث ساوند كور لايف من انكر",
+      "url": "https://www.amazon.sa/-/ar/dp/B08HMWZBXC?tag=pmme06-21",
+      "price": 169.0,
+      "was_price": 208.89
     }
   ],
   "last_draft": {
-    "asin": "B0DCBB2YTR",
-    "template": 5,
+    "asin": "B08HMWZBXC",
+    "template": 3,
     "cta": null,
-    "product_type": "POWER_BANK",
-    "discount_percent": 26,
-    "name": "باور بانك من سامسونج",
-    "url": "https://www.amazon.sa/-/ar/dp/B0DCBB2YTR?tag=pmme06-21",
+    "product_type": null,
+    "discount_percent": 19,
+    "name": "سماعة راس بلوتوث ساوند كور لايف من انكر",
+    "url": "https://www.amazon.sa/-/ar/dp/B08HMWZBXC?tag=pmme06-21",
     "fee_bucket": "electronics_pc_wireless_camera_video_games_giftcard",
     "fee_rate": 0.02,
-    "estimated_commission": 4.9828,
-    "ts": "2026-12-01T17:45:06+00:00",
-    "price": 249.14
+    "estimated_commission": 3.38,
+    "ts": "2026-12-01T17:55:06+00:00",
+    "price": 169.0,
+    "was_price": 208.89
   },
-  "last_template": 5,
-  "last_type": "POWER_BANK",
+  "last_template": 3,
+  "last_type": null,
   "last_fee_bucket": "electronics_pc_wireless_camera_video_games_giftcard"
 }
