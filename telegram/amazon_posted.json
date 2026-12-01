@@ -692,24 +692,33 @@
       "url": "https://www.amazon.sa/-/ar/dp/B0GZDPJYVL?tag=pmme06-21",
       "price": 4164.15,
       "was_price": 4899.0
+    },
+    {
+      "asin": "B0DBV18LG4",
+      "ts": "2026-12-01T16:50:07+00:00",
+      "discount_percent": 70,
+      "name": "مكنسة وممسحة روبوتية ديبوت T30S برو من ايكوفاكس",
+      "url": "https://www.amazon.sa/-/ar/dp/B0DBV18LG4?tag=pmme06-21",
+      "price": 1499.0,
+      "was_price": 4999.0
     }
   ],
   "last_draft": {
-    "asin": "B0GZDPJYVL",
-    "template": 1,
+    "asin": "B0DBV18LG4",
+    "template": 4,
     "cta": null,
-    "product_type": "REFRIGERATOR",
-    "discount_percent": 15,
-    "name": "LG ثلاجة LT23CBBMIV بحامل علوي",
-    "url": "https://www.amazon.sa/-/ar/dp/B0GZDPJYVL?tag=pmme06-21",
+    "product_type": "ROBOTIC_VACUUM_CLEANER",
+    "discount_percent": 70,
+    "name": "مكنسة وممسحة روبوتية ديبوت T30S برو من ايكوفاكس",
+    "url": "https://www.amazon.sa/-/ar/dp/B0DBV18LG4?tag=pmme06-21",
     "fee_bucket": "home_grocery_outdoor_appliances_pets_toys",
     "fee_rate": 0.04,
-    "estimated_commission": 166.566,
-    "ts": "2026-12-01T16:30:27+00:00",
-    "price": 4164.15,
-    "was_price": 4899.0
+    "estimated_commission": 59.96,
+    "ts": "2026-12-01T16:50:06+00:00",
+    "price": 1499.0,
+    "was_price": 4999.0
   },
-  "last_template": 1,
-  "last_type": "REFRIGERATOR",
+  "last_template": 4,
+  "last_type": "ROBOTIC_VACUUM_CLEANER",
   "last_fee_bucket": "home_grocery_outdoor_appliances_pets_toys"
 }
