@@ -1219,6 +1219,14 @@
       "message_id": 1901,
       "event_id": null,
       "ts": "2026-12-01T20:15:06+03:00"
+    },
+    "2026-12-01T20:20": {
+      "kind": "coupon",
+      "asin": null,
+      "store_key": "victorias-secret",
+      "message_id": 1902,
+      "event_id": null,
+      "ts": "2026-12-01T20:20:06+03:00"
     }
   }
 }
