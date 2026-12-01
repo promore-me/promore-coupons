@@ -989,6 +989,13 @@
       "store_key": null,
       "message_id": 1871,
       "ts": "2026-12-01T14:00:06+03:00"
+    },
+    "2026-12-01T14:20": {
+      "kind": "coupon",
+      "asin": null,
+      "store_key": "crocs",
+      "message_id": 1872,
+      "ts": "2026-12-01T14:20:06+03:00"
     }
   }
 }
