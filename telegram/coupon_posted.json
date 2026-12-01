@@ -1,5 +1,5 @@
 {
-  "last_template_id": 1,
+  "last_template_id": 3,
   "history": [
     {
       "store_key": "vogacloset",
@@ -426,6 +426,12 @@
       "posted_at": "2026-12-01T14:20:08+0300",
       "template_id": 1,
       "code": "RN"
+    },
+    {
+      "store_key": "sun-and-sand-sports",
+      "posted_at": "2026-12-01T15:00:08+0300",
+      "template_id": 3,
+      "code": "GFD40"
     }
   ]
 }
