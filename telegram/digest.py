@@ -5,6 +5,9 @@ Prefers Amazon deals already posted to Telegram today (no new overlap).
 If fewer than 3 are on record, fills from the cached live pool (skipping X's
 7-day marks and today's Telegram posts) and marks any fillers used.
 
+A once-per-day guard in once_a_day.json (tg-state) stops a second run
+(the Actions oneshot or the runner) from posting twice.
+
 Usage:
   python3 /workspace/telegram/digest.py
   python3 /workspace/telegram/digest.py --dry-run
@@ -24,6 +27,7 @@ STATE_DIR = Path(os.environ.get("TELEGRAM_STATE_DIR", "/workspace/telegram")).re
 sys.path.insert(0, os.environ.get("AMAZON_CODE_DIR", "/workspace/amazon-deals"))
 import fetch_deals  # noqa: E402
 import make_post  # noqa: E402
+import once_a_day  # noqa: E402
 
 RIYADH = timezone(timedelta(hours=3))
 TAG = "pmme06-21"
@@ -210,22 +214,29 @@ def main(argv=None) -> int:
         log("error: TG_BOT_TOKEN missing")
         return 1
     import subprocess
-    proc = subprocess.run(
-        [sys.executable, str(CODE_DIR / "tg_post.py"), "--html", "--text", text],
-        capture_output=True, text=True, timeout=120,
-    )
-    raw = (proc.stdout or "").strip()
-    try:
-        result = json.loads(raw) if raw else {"error": proc.stderr}
-    except json.JSONDecodeError:
-        result = {"error": raw or proc.stderr}
-    if not result.get("ok"):
-        log(f"error posting digest: {result}")
-        return 1
-    for it in fillers:
-        make_post.mark(str(AMAZON_TG_STATE), it["asin"])
-    log(f"posted digest n={len(items)} message_id={result.get('message_id')}")
-    return 0
+    with once_a_day.DayLock("digest") as lock:
+        prior = lock.already_done()
+        if prior:
+            log(f"skip: already posted today message_id={prior.get('message_id')}")
+            print(json.dumps({"ok": True, "skip": "already posted today", "message_id": prior.get("message_id")}, ensure_ascii=False))
+            return 0
+        proc = subprocess.run(
+            [sys.executable, str(CODE_DIR / "tg_post.py"), "--html", "--text", text],
+            capture_output=True, text=True, timeout=120,
+        )
+        raw = (proc.stdout or "").strip()
+        try:
+            result = json.loads(raw) if raw else {"error": proc.stderr}
+        except json.JSONDecodeError:
+            result = {"error": raw or proc.stderr}
+        if not result.get("ok"):
+            log(f"error posting digest: {result}")
+            return 1
+        for it in fillers:
+            make_post.mark(str(AMAZON_TG_STATE), it["asin"])
+        lock.mark({"message_id": result.get("message_id")})
+        log(f"posted digest n={len(items)} message_id={result.get('message_id')}")
+        return 0
 
 
 if __name__ == "__main__":

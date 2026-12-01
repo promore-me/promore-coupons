@@ -5,6 +5,7 @@
   --refresh-pin     weekly refresh of the pinned welcome (edit + re-pin, silent)
 
 Does not change anything without one of those flags. Never prints the bot token.
+--refresh-pin is once per day via once_a_day.json on tg-state.
 """
 from __future__ import annotations
 
@@ -17,6 +18,8 @@ import urllib.error
 import urllib.request
 from datetime import datetime, timedelta, timezone
 from pathlib import Path
+
+import once_a_day
 
 DIR = Path(__file__).resolve().parent
 ENV_FILE = DIR / ".env"
@@ -194,8 +197,16 @@ def main(argv=None) -> int:
             result = apply_profile()
             log(f"applied profile {json.dumps(result, ensure_ascii=False)}")
         else:
-            result = refresh_pin()
-            log(f"refreshed pin {json.dumps(result, ensure_ascii=False)}")
+            with once_a_day.DayLock("pin") as lock:
+                prior = lock.already_done()
+                if prior:
+                    log(f"skip: already refreshed today ts={prior.get('ts')}")
+                    result = {"ok": True, "skip": "already refreshed today", "ts": prior.get("ts")}
+                    print(json.dumps(result, ensure_ascii=False, indent=2))
+                    return 0
+                result = refresh_pin()
+                lock.mark({"message_id": PIN_ID})
+                log(f"refreshed pin {json.dumps(result, ensure_ascii=False)}")
         print(json.dumps(result, ensure_ascii=False, indent=2))
         return 0
     except Exception as exc:

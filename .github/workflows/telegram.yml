@@ -2,12 +2,8 @@ name: Telegram post
 
 on:
   schedule:
-    # Watchdog only. Posting is done by the long-running runner.
+    # Watchdog only. The runner posts slots, the daily digest, and the Friday pin.
     - cron: "*/10 * * * *"
-    # Daily digest: 21:32 Riyadh (18:32 UTC). Runner also covers this.
-    - cron: "32 18 * * *"
-    # Weekly welcome refresh: Friday 09:02 Riyadh (06:02 UTC). Runner also covers this.
-    - cron: "2 6 * * 5"
   workflow_dispatch:
     inputs:
       job:
@@ -114,7 +110,7 @@ jobs:
           python3 app/telegram/runner.py
 
   oneshot:
-    if: ${{ github.event_name == 'workflow_dispatch' && (github.event.inputs.job == 'post' || github.event.inputs.job == 'digest' || github.event.inputs.job == 'pin') || (github.event_name == 'schedule' && (github.event.schedule == '32 18 * * *' || github.event.schedule == '2 6 * * 5')) }}
+    if: ${{ github.event_name == 'workflow_dispatch' && (github.event.inputs.job == 'post' || github.event.inputs.job == 'digest' || github.event.inputs.job == 'pin') }}
     runs-on: ubuntu-latest
     timeout-minutes: 15
     permissions:
@@ -162,16 +158,7 @@ jobs:
           set -euo pipefail
           set +x
           mkdir -p "$TELEGRAM_STATE_DIR" "$AMAZON_STATE_DIR" "$COUPONS_STATE_DIR"
-          JOB="post"
-          if [ "${{ github.event_name }}" = "workflow_dispatch" ]; then
-            JOB="${{ github.event.inputs.job }}"
-          elif [ "${{ github.event_name }}" = "schedule" ]; then
-            case "${{ github.event.schedule }}" in
-              "32 18 * * *") JOB="digest" ;;
-              "2 6 * * 5") JOB="pin" ;;
-              *) JOB="post" ;;
-            esac
-          fi
+          JOB="${{ github.event.inputs.job }}"
           echo "Running job=$JOB at $(date '+%Y-%m-%d %H:%M:%S %z')"
           case "$JOB" in
             digest) python3 app/telegram/digest.py ;;
