@@ -1155,6 +1155,14 @@
       "message_id": 1893,
       "event_id": null,
       "ts": "2026-12-01T19:10:06+03:00"
+    },
+    "2026-12-01T19:20": {
+      "kind": "coupon",
+      "asin": null,
+      "store_key": "jeeny",
+      "message_id": 1894,
+      "event_id": null,
+      "ts": "2026-12-01T19:20:07+03:00"
     }
   }
 }
