@@ -799,24 +799,33 @@
       "url": "https://www.amazon.sa/-/ar/dp/B0FWXZLD6F?tag=pmme06-21",
       "price": 995.0,
       "was_price": 1499.0
+    },
+    {
+      "asin": "B0GRK9KZ2P",
+      "ts": "2026-12-01T19:40:27+00:00",
+      "discount_percent": 20,
+      "name": "Oura Ring 5 ذهب",
+      "url": "https://www.amazon.sa/dp/B0GRK9KZ2P?tag=pmme06-21",
+      "price": 1769.0,
+      "was_price": 2199.0
     }
   ],
   "last_draft": {
-    "asin": "B0FWXZLD6F",
-    "template": 0,
+    "asin": "B0GRK9KZ2P",
+    "template": 5,
     "cta": null,
-    "product_type": "CHAIR",
-    "discount_percent": 34,
-    "name": "كرسي مكتب كبير وطويل من ايفوماو",
-    "url": "https://www.amazon.sa/-/ar/dp/B0FWXZLD6F?tag=pmme06-21",
-    "fee_bucket": "furniture_music_office_tools",
-    "fee_rate": 0.05,
-    "estimated_commission": 49.75,
-    "ts": "2026-12-01T18:50:06+00:00",
-    "price": 995.0,
-    "was_price": 1499.0
+    "product_type": "WEARABLE_COMPUTER",
+    "discount_percent": 20,
+    "name": "Oura Ring 5 ذهب",
+    "url": "https://www.amazon.sa/dp/B0GRK9KZ2P?tag=pmme06-21",
+    "fee_bucket": "baby_beauty_health_sports_auto",
+    "fee_rate": 0.07,
+    "estimated_commission": 123.83,
+    "ts": "2026-12-01T19:40:26+00:00",
+    "price": 1769.0,
+    "was_price": 2199.0
   },
-  "last_template": 0,
-  "last_type": "CHAIR",
-  "last_fee_bucket": "furniture_music_office_tools"
+  "last_template": 5,
+  "last_type": "WEARABLE_COMPUTER",
+  "last_fee_bucket": "baby_beauty_health_sports_auto"
 }
