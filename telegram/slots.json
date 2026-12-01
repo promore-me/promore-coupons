@@ -856,6 +856,13 @@
       "store_key": "metro-brazil",
       "message_id": 1852,
       "ts": "2026-12-01T09:40:06+03:00"
+    },
+    "2026-12-01T10:00": {
+      "kind": "amazon",
+      "asin": "B0D9WRWZYZ",
+      "store_key": null,
+      "message_id": 1853,
+      "ts": "2026-12-01T10:00:06+03:00"
     }
   }
 }

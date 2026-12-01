@@ -495,24 +495,33 @@
       "url": "https://www.amazon.sa/dp/B0FWXZLD6F?tag=pmme06-21",
       "price": 995.0,
       "was_price": 1499.0
+    },
+    {
+      "asin": "B0D9WRWZYZ",
+      "ts": "2026-12-01T07:00:06+00:00",
+      "discount_percent": 38,
+      "name": "اختر مقاسك قبل الشراء",
+      "url": "https://www.amazon.sa/dp/B0D9WRWZYZ?tag=pmme06-21",
+      "price": 649.0,
+      "was_price": 1049.0
     }
   ],
   "last_draft": {
-    "asin": "B0FWXZLD6F",
-    "template": 1,
+    "asin": "B0D9WRWZYZ",
+    "template": 0,
     "cta": null,
-    "product_type": "CHAIR",
-    "discount_percent": 34,
-    "name": "كرسي مكتب كبير وطويل من القماش للمكتب المنزلي",
-    "url": "https://www.amazon.sa/dp/B0FWXZLD6F?tag=pmme06-21",
-    "fee_bucket": "furniture_music_office_tools",
-    "fee_rate": 0.05,
-    "estimated_commission": 49.75,
-    "ts": "2026-12-01T06:20:41+00:00",
-    "price": 995.0,
-    "was_price": 1499.0
+    "product_type": "WEARABLE_COMPUTER",
+    "discount_percent": 38,
+    "name": "اختر مقاسك قبل الشراء",
+    "url": "https://www.amazon.sa/dp/B0D9WRWZYZ?tag=pmme06-21",
+    "fee_bucket": "baby_beauty_health_sports_auto",
+    "fee_rate": 0.07,
+    "estimated_commission": 45.43,
+    "ts": "2026-12-01T07:00:06+00:00",
+    "price": 649.0,
+    "was_price": 1049.0
   },
-  "last_template": 1,
-  "last_type": "CHAIR",
-  "last_fee_bucket": "furniture_music_office_tools"
+  "last_template": 0,
+  "last_type": "WEARABLE_COMPUTER",
+  "last_fee_bucket": "baby_beauty_health_sports_auto"
 }
