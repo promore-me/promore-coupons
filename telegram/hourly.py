@@ -17,7 +17,10 @@ and never posts within min_gap_minutes of the previous post.
 Usage:
   python3 hourly.py
   python3 hourly.py --dry-run
-  python3 hourly.py --dry-run --ignore-schedule --kind amazon|coupon
+  python3 hourly.py --dry-run --ignore-schedule --kind amazon|coupon|event
+
+A pending Amazon sale-event announcement (telegram/event_pending.json, synced
+from the box onto tg-state) takes the next due slot in place of amazon/coupon.
 """
 from __future__ import annotations
 
@@ -28,6 +31,7 @@ import os
 import re
 import subprocess
 import sys
+import urllib.request
 from datetime import datetime, timedelta, timezone
 from pathlib import Path
 
@@ -203,8 +207,67 @@ def post_telegram(text: str, photo: str | None = None) -> dict:
 def summarize(kind: str, item: dict) -> str:
     if kind == "amazon":
         return f"amazon asin={item.get('asin')} discount={item.get('discount_percent')}"
+    if kind == "event":
+        return f"event id={item.get('event_id')}"
     return f"coupon store={item.get('store_key')} image={item.get('image_path')}"
 
+
+
+EVENT_PENDING = STATE_DIR / "event_pending.json"
+EVENT_POSTED = STATE_DIR / "event_posted.json"
+
+
+def load_event_pending():
+    """Return a queued sale-event post, or None if missing / already posted."""
+    data = load_json(EVENT_PENDING, None)
+    if not data or not data.get("caption") or not data.get("event_id"):
+        return None
+    posted = load_json(EVENT_POSTED, {"posted": []})
+    if any((r or {}).get("event_id") == data["event_id"] for r in (posted.get("posted") or [])):
+        try:
+            EVENT_PENDING.unlink()
+        except Exception:
+            pass
+        return None
+    return data
+
+
+def event_photo(data) -> str | None:
+    url = data.get("image_url") or ""
+    if not url.startswith("https://"):
+        return None
+    dest = STATE_DIR / "event_tmp.jpg"
+    req = urllib.request.Request(url, headers={"User-Agent": "Mozilla/5.0"})
+    with urllib.request.urlopen(req, timeout=30) as r:
+        dest.write_bytes(r.read())
+    return str(dest)
+
+
+def mark_event_posted(data, message_id):
+    posted = load_json(EVENT_POSTED, {"posted": []})
+    posted.setdefault("posted", []).append({
+        "event_id": data.get("event_id"),
+        "ts": now_riyadh().isoformat(timespec="seconds"),
+        "message_id": message_id,
+    })
+    posted["posted"] = posted["posted"][-100:]
+    save_json(EVENT_POSTED, posted)
+    try:
+        EVENT_PENDING.unlink()
+    except FileNotFoundError:
+        pass
+
+
+def try_event():
+    data = load_event_pending()
+    if not data:
+        return None
+    item = {"text": data["caption"], "image_path": None, "event_id": data["event_id"], "event": data}
+    try:
+        item["image_path"] = event_photo(data)
+    except Exception as exc:
+        log(f"event image download failed, posting text only: {exc}")
+    return {"ok": True, "kind": "event", "item": item}
 
 def try_kind(kind: str) -> dict:
     item = draft_amazon() if kind == "amazon" else draft_coupon()
@@ -218,14 +281,19 @@ def try_kind(kind: str) -> dict:
 
 
 def publish(kind: str, item: dict) -> dict:
-    photo = item.get("image_path") if kind == "coupon" else None
+    photo = item.get("image_path") if kind in ("coupon", "event") else None
     if photo and not Path(photo).is_file():
-        return {"ok": False, "error": f"image not found: {photo}"}
+        if kind == "event":
+            photo = None  # event can still go out as text
+        else:
+            return {"ok": False, "error": f"image not found: {photo}"}
     result = post_telegram(item["text"], photo)
     if not result.get("ok"):
         return {"ok": False, "error": result.get("error") or result}
     if kind == "amazon":
         mark_amazon(item["asin"])
+    elif kind == "event":
+        mark_event_posted(item.get("event") or item, result.get("message_id"))
     else:
         mark_coupon(item["store_key"])
     return {"ok": True, "message_id": result.get("message_id")}
@@ -235,7 +303,7 @@ def main(argv=None) -> int:
     parser = argparse.ArgumentParser(description="Peak-aware Telegram Amazon/coupon poster")
     parser.add_argument("--dry-run", action="store_true")
     parser.add_argument("--ignore-schedule", action="store_true", help="Post even if this slot was already filled")
-    parser.add_argument("--kind", choices=("amazon", "coupon"), help="Force kind (still uses the due slot key unless --ignore-schedule)")
+    parser.add_argument("--kind", choices=("amazon", "coupon", "event"), help="Force kind (still uses the due slot key unless --ignore-schedule)")
     args = parser.parse_args(argv)
 
     load_dotenv()
@@ -264,20 +332,28 @@ def main(argv=None) -> int:
         if last_ts is not None and now - last_ts < min_gap and not args.ignore_schedule:
             log(f"skip: slot {key} last post {last_ts.isoformat(timespec='seconds')} is under the min gap")
             return 0
-        kind = args.kind or ("coupon" if last_kind == "amazon" else "amazon")
         if not args.dry_run and not os.environ.get("TG_BOT_TOKEN"):
             log("error: TG_BOT_TOKEN is missing (env and .env)")
             return 1
 
-        result = try_kind(kind)
-        if not result["ok"] and not args.kind:
-            other = "amazon" if kind == "coupon" else "coupon"
-            log(f"{kind} has nothing fresh for {key} ({result['error']}); trying {other}")
-            result = try_kind(other)
-            kind = other
-        if not result["ok"]:
-            log(f"skip: nothing fresh for {key} ({result['error']})")
-            return 0
+        result = None
+        kind = args.kind or ""
+        if kind not in ("amazon", "coupon"):
+            ev = try_event()
+            if ev:
+                kind, result = "event", ev
+                log(f"slot {key}: using pending sale-event {ev['item'].get('event_id')}")
+        if result is None:
+            kind = kind if kind in ("amazon", "coupon") else ("coupon" if last_kind == "amazon" else "amazon")
+            result = try_kind(kind)
+            if not result["ok"] and not args.kind:
+                other = "amazon" if kind == "coupon" else "coupon"
+                log(f"{kind} has nothing fresh for {key} ({result['error']}); trying {other}")
+                result = try_kind(other)
+                kind = other
+            if not result["ok"]:
+                log(f"skip: nothing fresh for {key} ({result['error']})")
+                return 0
 
         item = result["item"]
         summary = summarize(kind, item)
@@ -292,6 +368,7 @@ def main(argv=None) -> int:
                 "discount_percent": item.get("discount_percent"),
                 "store_key": item.get("store_key"),
                 "image_path": item.get("image_path"),
+                "event_id": item.get("event_id"),
             }
             print(json.dumps(payload, ensure_ascii=False, indent=2))
             log(f"dry-run would post {summary} slot={key}")
@@ -307,6 +384,7 @@ def main(argv=None) -> int:
             "asin": item.get("asin"),
             "store_key": item.get("store_key"),
             "message_id": posted.get("message_id"),
+            "event_id": item.get("event_id"),
             "ts": now.isoformat(timespec="seconds"),
         })
         log(f"posted {summary} slot={key} message_id={posted.get('message_id')}")

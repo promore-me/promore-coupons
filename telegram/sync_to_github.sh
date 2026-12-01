@@ -51,10 +51,33 @@ copy_if "$AMAZON_SRC/pool_cache.json" "$WORKDIR/amazon-deals/pool_cache.json"
 copy_if "$COUPONS_SRC/posted.json" "$WORKDIR/coupons/posted.json"
 copy_if "$COUPONS_SRC/demand.json" "$WORKDIR/coupons/demand.json"
 
+# Sale-event announcements: pull runner marks, push a pending caption only if not yet posted.
+TG_SRC="${TELEGRAM_STATE_DIR:-/workspace/telegram}"
+mkdir -p "$TG_SRC" "$WORKDIR/telegram"
+if [ -f "$WORKDIR/telegram/event_posted.json" ]; then
+  cp -f "$WORKDIR/telegram/event_posted.json" "$TG_SRC/event_posted.json"
+fi
+if [ -f "$TG_SRC/event_pending.json" ]; then
+  already=0
+  if [ -f "$TG_SRC/event_posted.json" ]; then
+    eid=$(python3 -c 'import json,sys; print((json.load(open(sys.argv[1],encoding="utf-8")) or {}).get("event_id") or "")' "$TG_SRC/event_pending.json" 2>/dev/null || true)
+    if [ -n "$eid" ] && python3 -c 'import json,sys
+rows=(json.load(open(sys.argv[1],encoding="utf-8")) or {}).get("posted") or []
+sys.exit(0 if any((r or {}).get("event_id")==sys.argv[2] for r in rows) else 1)' "$TG_SRC/event_posted.json" "$eid" 2>/dev/null; then
+      already=1
+    fi
+  fi
+  if [ "$already" -eq 0 ]; then
+    cp -f "$TG_SRC/event_pending.json" "$WORKDIR/telegram/event_pending.json"
+  else
+    rm -f "$TG_SRC/event_pending.json"
+  fi
+fi
+
 cd "$WORKDIR"
 git config user.name "ProMore sync"
 git config user.email "promore-me@users.noreply.github.com"
-git add amazon-deals/posted.json amazon-deals/pool_cache.json coupons/posted.json coupons/demand.json 2>/dev/null || true
+git add amazon-deals/posted.json amazon-deals/pool_cache.json coupons/posted.json coupons/demand.json telegram/event_pending.json 2>/dev/null || true
 if git diff --cached --quiet; then
   exit 0
 fi
