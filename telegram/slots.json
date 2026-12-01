@@ -835,6 +835,13 @@
       "store_key": null,
       "message_id": 1849,
       "ts": "2026-12-01T08:30:06+03:00"
+    },
+    "2026-12-01T09:00": {
+      "kind": "coupon",
+      "asin": null,
+      "store_key": "osma",
+      "message_id": 1850,
+      "ts": "2026-12-01T09:00:06+03:00"
     }
   }
 }
