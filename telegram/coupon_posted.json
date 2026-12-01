@@ -1,5 +1,5 @@
 {
-  "last_template_id": 2,
+  "last_template_id": 1,
   "history": [
     {
       "store_key": "vogacloset",
@@ -438,6 +438,12 @@
       "posted_at": "2026-12-01T15:40:08+0300",
       "template_id": 2,
       "code": "DCM43"
+    },
+    {
+      "store_key": "squatwolf",
+      "posted_at": "2026-12-01T17:00:08+0300",
+      "template_id": 1,
+      "code": "kt38"
     }
   ]
 }

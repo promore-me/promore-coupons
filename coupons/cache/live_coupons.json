@@ -568,7 +568,7 @@
     ],
     "end_date": null,
     "logo": "https://media.go2speed.org/brand/files/dcm/2016/thumbnails_100/osma-logo-en-arabiccoupon-osma-coupons-and-promo-codes-400x400.jpg",
-    "updated_at": "2026-11-23T07:08:07.023Z",
+    "updated_at": "2026-12-01T13:40:26.247Z",
     "campaign_id": 1648
   },
   {
@@ -709,7 +709,7 @@
     ],
     "end_date": null,
     "logo": "https://media.go2speed.org/brand/files/dcm/2000/thumbnails_100/florose_logo.jpg",
-    "updated_at": "2026-11-30T18:30:46.592Z",
+    "updated_at": "2026-12-01T13:40:15.011Z",
     "campaign_id": 1640
   },
   {
@@ -724,7 +724,35 @@
     ],
     "end_date": null,
     "logo": "https://media.go2speed.org/brand/files/dcm/2001/thumbnails_100/unnamed.jpg",
-    "updated_at": "2026-11-30T18:30:32.435Z",
+    "updated_at": "2026-12-01T13:40:20.561Z",
     "campaign_id": 1641
+  },
+  {
+    "store_name": "Kanaa",
+    "store_key": "kanaa",
+    "code": "AFFN18",
+    "desc": "5% off up to SAR 50 for New Users Only",
+    "terms": "5% off up to SAR 50 for New Users Only",
+    "countries": [
+      "Saudi Arabia"
+    ],
+    "end_date": null,
+    "logo": "https://media.go2speed.org/brand/files/dcm/2042/thumbnails_100/Kanaa-logo.jpeg",
+    "updated_at": "2026-12-01T13:39:53.148Z",
+    "campaign_id": 1661
+  },
+  {
+    "store_name": "Kanaa",
+    "store_key": "kanaa",
+    "code": "AFF04",
+    "desc": "15% off sitewide for all users",
+    "terms": "Get 15% off sitewide",
+    "countries": [
+      "Saudi Arabia"
+    ],
+    "end_date": null,
+    "logo": "",
+    "updated_at": "2026-12-01T13:39:58.877Z",
+    "campaign_id": 1662
   }
 ]
