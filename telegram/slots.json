@@ -849,6 +849,13 @@
       "store_key": null,
       "message_id": 1851,
       "ts": "2026-12-01T09:20:06+03:00"
+    },
+    "2026-12-01T09:40": {
+      "kind": "coupon",
+      "asin": null,
+      "store_key": "metro-brazil",
+      "message_id": 1852,
+      "ts": "2026-12-01T09:40:06+03:00"
     }
   }
 }
