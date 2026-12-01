@@ -665,23 +665,33 @@
       "name": "جوال سامسونج جالكسي S25 الترا",
       "url": "https://www.amazon.sa/-/ar/dp/B0DSLVCPQB?tag=pmme06-21",
       "price": 2999.0
+    },
+    {
+      "asin": "B07TGCVT81",
+      "ts": "2026-12-01T15:50:41+00:00",
+      "discount_percent": 48,
+      "name": "هجيز العناية الفائقة حفائض بشريط لاصق",
+      "url": "https://www.amazon.sa/-/ar/dp/B07TGCVT81?tag=pmme06-21",
+      "price": 98.94,
+      "was_price": 190.0
     }
   ],
   "last_draft": {
-    "asin": "B0DSLVCPQB",
-    "template": 4,
+    "asin": "B07TGCVT81",
+    "template": 5,
     "cta": null,
-    "product_type": "CELLULAR_PHONE",
-    "discount_percent": 44,
-    "name": "جوال سامسونج جالكسي S25 الترا",
-    "url": "https://www.amazon.sa/-/ar/dp/B0DSLVCPQB?tag=pmme06-21",
-    "fee_bucket": "electronics_pc_wireless_camera_video_games_giftcard",
-    "fee_rate": 0.02,
-    "estimated_commission": 59.98,
-    "ts": "2026-12-01T15:30:40+00:00",
-    "price": 2999.0
+    "product_type": "INCONTINENCE_PROTECTOR",
+    "discount_percent": 48,
+    "name": "هجيز العناية الفائقة حفائض بشريط لاصق",
+    "url": "https://www.amazon.sa/-/ar/dp/B07TGCVT81?tag=pmme06-21",
+    "fee_bucket": "baby_beauty_health_sports_auto",
+    "fee_rate": 0.07,
+    "estimated_commission": 6.9258,
+    "ts": "2026-12-01T15:50:40+00:00",
+    "price": 98.94,
+    "was_price": 190.0
   },
-  "last_template": 4,
-  "last_type": "CELLULAR_PHONE",
-  "last_fee_bucket": "electronics_pc_wireless_camera_video_games_giftcard"
+  "last_template": 5,
+  "last_type": "INCONTINENCE_PROTECTOR",
+  "last_fee_bucket": "baby_beauty_health_sports_auto"
 }
