@@ -1423,6 +1423,14 @@
       "message_id": 1928,
       "event_id": null,
       "ts": "2026-12-01T22:25:06+03:00"
+    },
+    "2026-12-01T22:30": {
+      "kind": "coupon",
+      "asin": null,
+      "store_key": "cartlow",
+      "message_id": 1929,
+      "event_id": null,
+      "ts": "2026-12-01T22:30:06+03:00"
     }
   }
 }
