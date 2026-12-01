@@ -39,19 +39,37 @@
       "discount_percent": 52,
       "name": "لاروش بوزيه ميلا بي 3 سيروم للوجه النياسيناميد",
       "url": "https://www.amazon.sa/dp/B0CM4B43DZ?tag=pmme06-21"
+    },
+    {
+      "asin": "B0FGPRRFZZ",
+      "ts": "2026-11-30T19:00:06+00:00",
+      "discount_percent": 34,
+      "name": "سامسونج جوال جالكسي زد فولد 7",
+      "url": "https://www.amazon.sa/dp/B0FGPRRFZZ?tag=pmme06-21"
+    },
+    {
+      "asin": "B0GRJTN7M9",
+      "ts": "2026-12-01T10:08:18+00:00",
+      "discount_percent": 20,
+      "name": "‎التخفي",
+      "url": "https://www.amazon.sa/dp/B0GRJTN7M9?tag=pmme06-21"
     }
   ],
   "last_draft": {
-    "asin": "B0CM4B43DZ",
-    "template": 0,
-    "cta": 4,
-    "product_type": "SKIN_SERUM",
-    "discount_percent": 52,
-    "name": "لاروش بوزيه ميلا بي 3 سيروم للوجه النياسيناميد",
-    "url": "https://www.amazon.sa/dp/B0CM4B43DZ?tag=pmme06-21",
-    "ts": "2026-11-30T17:12:21+00:00"
+    "asin": "B0GRJTN7M9",
+    "template": 4,
+    "cta": 5,
+    "product_type": "WEARABLE_COMPUTER",
+    "discount_percent": 20,
+    "name": "‎التخفي",
+    "url": "https://www.amazon.sa/dp/B0GRJTN7M9?tag=pmme06-21",
+    "fee_bucket": "baby_beauty_health_sports_auto",
+    "fee_rate": 0.07,
+    "estimated_commission": 123.83,
+    "ts": "2026-12-01T10:08:17+00:00"
   },
-  "last_template": 0,
-  "last_type": "SKIN_SERUM",
-  "last_cta": 4
+  "last_template": 4,
+  "last_type": "WEARABLE_COMPUTER",
+  "last_cta": 5,
+  "last_fee_bucket": "baby_beauty_health_sports_auto"
 }
