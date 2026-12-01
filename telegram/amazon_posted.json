@@ -477,24 +477,33 @@
       "url": "https://www.amazon.sa/dp/B08F7QSD3L?tag=pmme06-21",
       "price": 920.4,
       "was_price": 1.0
+    },
+    {
+      "asin": "B075R9FFDD",
+      "ts": "2026-12-01T05:30:41+00:00",
+      "discount_percent": 38,
+      "name": "مهد سليبي هيد بود للأطفال حديثي الولادة للسفر",
+      "url": "https://www.amazon.sa/dp/B075R9FFDD?tag=pmme06-21",
+      "price": 549.68,
+      "was_price": 889.86
     }
   ],
   "last_draft": {
-    "asin": "B08F7QSD3L",
-    "template": 6,
+    "asin": "B075R9FFDD",
+    "template": 3,
     "cta": null,
     "product_type": null,
-    "discount_percent": 34,
-    "name": "براون بالد رازور للرجال سلسلة 9 برو بلس",
-    "url": "https://www.amazon.sa/dp/B08F7QSD3L?tag=pmme06-21",
-    "fee_bucket": "electronics_pc_wireless_camera_video_games_giftcard",
-    "fee_rate": 0.02,
-    "estimated_commission": 18.408,
-    "ts": "2026-12-01T04:30:40+00:00",
-    "price": 920.4,
-    "was_price": 1.0
+    "discount_percent": 38,
+    "name": "مهد سليبي هيد بود للأطفال حديثي الولادة للسفر",
+    "url": "https://www.amazon.sa/dp/B075R9FFDD?tag=pmme06-21",
+    "fee_bucket": "luggage_apparel_shoes",
+    "fee_rate": 0.09,
+    "estimated_commission": 49.4712,
+    "ts": "2026-12-01T05:30:40+00:00",
+    "price": 549.68,
+    "was_price": 889.86
   },
-  "last_template": 6,
+  "last_template": 3,
   "last_type": null,
-  "last_fee_bucket": "electronics_pc_wireless_camera_video_games_giftcard"
+  "last_fee_bucket": "luggage_apparel_shoes"
 }
