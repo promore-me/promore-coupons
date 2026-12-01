@@ -549,24 +549,33 @@
       "url": "https://www.amazon.sa/dp/B0B42KZTH2?tag=pmme06-21",
       "price": 1149.0,
       "was_price": 1699.0
+    },
+    {
+      "asin": "B0D6WB326J",
+      "ts": "2026-12-01T10:00:07+00:00",
+      "discount_percent": 43,
+      "name": "وسادة للنوم ناعمة الملمس قابلة للتعديل من إسفنج",
+      "url": "https://www.amazon.sa/dp/B0D6WB326J?tag=pmme06-21",
+      "price": 185.0,
+      "was_price": 323.0
     }
   ],
   "last_draft": {
-    "asin": "B0B42KZTH2",
-    "template": 4,
+    "asin": "B0D6WB326J",
+    "template": 6,
     "cta": null,
-    "product_type": "VACUUM_CLEANER",
-    "discount_percent": 32,
-    "name": "مكنسة كهربائية ستراتوس عمودية لاسلكية من شارك",
-    "url": "https://www.amazon.sa/dp/B0B42KZTH2?tag=pmme06-21",
-    "fee_bucket": "home_grocery_outdoor_appliances_pets_toys",
-    "fee_rate": 0.04,
-    "estimated_commission": 45.96,
-    "ts": "2026-12-01T09:40:06+00:00",
-    "price": 1149.0,
-    "was_price": 1699.0
+    "product_type": null,
+    "discount_percent": 43,
+    "name": "وسادة للنوم ناعمة الملمس قابلة للتعديل من إسفنج",
+    "url": "https://www.amazon.sa/dp/B0D6WB326J?tag=pmme06-21",
+    "fee_bucket": "electronics_pc_wireless_camera_video_games_giftcard",
+    "fee_rate": 0.02,
+    "estimated_commission": 3.7,
+    "ts": "2026-12-01T10:00:06+00:00",
+    "price": 185.0,
+    "was_price": 323.0
   },
-  "last_template": 4,
-  "last_type": "VACUUM_CLEANER",
-  "last_fee_bucket": "home_grocery_outdoor_appliances_pets_toys"
+  "last_template": 6,
+  "last_type": null,
+  "last_fee_bucket": "electronics_pc_wireless_camera_video_games_giftcard"
 }
