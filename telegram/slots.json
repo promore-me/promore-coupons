@@ -961,6 +961,13 @@
       "store_key": null,
       "message_id": 1867,
       "ts": "2026-12-01T13:20:06+03:00"
+    },
+    "2026-12-01T13:30": {
+      "kind": "coupon",
+      "asin": null,
+      "store_key": "noon",
+      "message_id": 1868,
+      "ts": "2026-12-01T13:30:06+03:00"
     }
   }
 }
