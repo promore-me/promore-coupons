@@ -486,24 +486,33 @@
       "url": "https://www.amazon.sa/dp/B075R9FFDD?tag=pmme06-21",
       "price": 549.68,
       "was_price": 889.86
+    },
+    {
+      "asin": "B0FWXZLD6F",
+      "ts": "2026-12-01T06:20:41+00:00",
+      "discount_percent": 34,
+      "name": "كرسي مكتب كبير وطويل من القماش للمكتب المنزلي",
+      "url": "https://www.amazon.sa/dp/B0FWXZLD6F?tag=pmme06-21",
+      "price": 995.0,
+      "was_price": 1499.0
     }
   ],
   "last_draft": {
-    "asin": "B075R9FFDD",
-    "template": 3,
+    "asin": "B0FWXZLD6F",
+    "template": 1,
     "cta": null,
-    "product_type": null,
-    "discount_percent": 38,
-    "name": "مهد سليبي هيد بود للأطفال حديثي الولادة للسفر",
-    "url": "https://www.amazon.sa/dp/B075R9FFDD?tag=pmme06-21",
-    "fee_bucket": "luggage_apparel_shoes",
-    "fee_rate": 0.09,
-    "estimated_commission": 49.4712,
-    "ts": "2026-12-01T05:30:40+00:00",
-    "price": 549.68,
-    "was_price": 889.86
+    "product_type": "CHAIR",
+    "discount_percent": 34,
+    "name": "كرسي مكتب كبير وطويل من القماش للمكتب المنزلي",
+    "url": "https://www.amazon.sa/dp/B0FWXZLD6F?tag=pmme06-21",
+    "fee_bucket": "furniture_music_office_tools",
+    "fee_rate": 0.05,
+    "estimated_commission": 49.75,
+    "ts": "2026-12-01T06:20:41+00:00",
+    "price": 995.0,
+    "was_price": 1499.0
   },
-  "last_template": 3,
-  "last_type": null,
-  "last_fee_bucket": "luggage_apparel_shoes"
+  "last_template": 1,
+  "last_type": "CHAIR",
+  "last_fee_bucket": "furniture_music_office_tools"
 }

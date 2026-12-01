@@ -842,6 +842,13 @@
       "store_key": "osma",
       "message_id": 1850,
       "ts": "2026-12-01T09:00:06+03:00"
+    },
+    "2026-12-01T09:20": {
+      "kind": "amazon",
+      "asin": "B0FWXZLD6F",
+      "store_key": null,
+      "message_id": 1851,
+      "ts": "2026-12-01T09:20:06+03:00"
     }
   }
 }
