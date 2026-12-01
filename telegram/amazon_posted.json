@@ -683,24 +683,33 @@
       "url": "https://www.amazon.sa/-/ar/dp/B0GH2CF49Y?tag=pmme06-21",
       "price": 259.94,
       "was_price": 319.99
+    },
+    {
+      "asin": "B0GZDPJYVL",
+      "ts": "2026-12-01T16:30:29+00:00",
+      "discount_percent": 15,
+      "name": "LG ثلاجة LT23CBBMIV بحامل علوي",
+      "url": "https://www.amazon.sa/-/ar/dp/B0GZDPJYVL?tag=pmme06-21",
+      "price": 4164.15,
+      "was_price": 4899.0
     }
   ],
   "last_draft": {
-    "asin": "B0GH2CF49Y",
-    "template": 4,
+    "asin": "B0GZDPJYVL",
+    "template": 1,
     "cta": null,
-    "product_type": null,
-    "discount_percent": 19,
-    "name": "شاشة كمبيوتر مسطحة FHD 100Hz من كروا",
-    "url": "https://www.amazon.sa/-/ar/dp/B0GH2CF49Y?tag=pmme06-21",
-    "fee_bucket": "electronics_pc_wireless_camera_video_games_giftcard",
-    "fee_rate": 0.02,
-    "estimated_commission": 5.1988,
-    "ts": "2026-12-01T16:10:40+00:00",
-    "price": 259.94,
-    "was_price": 319.99
+    "product_type": "REFRIGERATOR",
+    "discount_percent": 15,
+    "name": "LG ثلاجة LT23CBBMIV بحامل علوي",
+    "url": "https://www.amazon.sa/-/ar/dp/B0GZDPJYVL?tag=pmme06-21",
+    "fee_bucket": "home_grocery_outdoor_appliances_pets_toys",
+    "fee_rate": 0.04,
+    "estimated_commission": 166.566,
+    "ts": "2026-12-01T16:30:27+00:00",
+    "price": 4164.15,
+    "was_price": 4899.0
   },
-  "last_template": 4,
-  "last_type": null,
-  "last_fee_bucket": "electronics_pc_wireless_camera_video_games_giftcard"
+  "last_template": 1,
+  "last_type": "REFRIGERATOR",
+  "last_fee_bucket": "home_grocery_outdoor_appliances_pets_toys"
 }
