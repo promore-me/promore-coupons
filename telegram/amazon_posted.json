@@ -826,24 +826,33 @@
       "url": "https://www.amazon.sa/dp/B0H1X5D4PN?tag=pmme06-21",
       "price": 2399.0,
       "was_price": 2999.0
+    },
+    {
+      "asin": "B08L73QL1V",
+      "ts": "2026-12-01T20:10:07+00:00",
+      "discount_percent": 40,
+      "name": "ليفويت منقي هواء ذكي لغرفة النوم المنزلية",
+      "url": "https://www.amazon.sa/dp/B08L73QL1V?tag=pmme06-21",
+      "price": 478.0,
+      "was_price": 799.0
     }
   ],
   "last_draft": {
-    "asin": "B0H1X5D4PN",
-    "template": 3,
+    "asin": "B08L73QL1V",
+    "template": 0,
     "cta": null,
-    "product_type": "ROBOTIC_VACUUM_CLEANER",
-    "discount_percent": 20,
-    "name": "مكنسة وممسحة كيو ريفو 2 برو من روبوروك",
-    "url": "https://www.amazon.sa/dp/B0H1X5D4PN?tag=pmme06-21",
+    "product_type": null,
+    "discount_percent": 40,
+    "name": "ليفويت منقي هواء ذكي لغرفة النوم المنزلية",
+    "url": "https://www.amazon.sa/dp/B08L73QL1V?tag=pmme06-21",
     "fee_bucket": "home_grocery_outdoor_appliances_pets_toys",
     "fee_rate": 0.04,
-    "estimated_commission": 95.96,
-    "ts": "2026-12-01T20:00:06+00:00",
-    "price": 2399.0,
-    "was_price": 2999.0
+    "estimated_commission": 19.12,
+    "ts": "2026-12-01T20:10:06+00:00",
+    "price": 478.0,
+    "was_price": 799.0
   },
-  "last_template": 3,
-  "last_type": "ROBOTIC_VACUUM_CLEANER",
+  "last_template": 0,
+  "last_type": null,
   "last_fee_bucket": "home_grocery_outdoor_appliances_pets_toys"
 }
