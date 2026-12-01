@@ -1267,6 +1267,14 @@
       "message_id": 1907,
       "event_id": null,
       "ts": "2026-12-01T20:45:06+03:00"
+    },
+    "2026-12-01T20:50": {
+      "kind": "coupon",
+      "asin": null,
+      "store_key": "maje",
+      "message_id": 1908,
+      "event_id": null,
+      "ts": "2026-12-01T20:50:06+03:00"
     }
   }
 }
