@@ -763,24 +763,33 @@
       "url": "https://www.amazon.sa/-/ar/dp/B0GRKGYQ1R?tag=pmme06-21",
       "price": 1769.0,
       "was_price": 2199.0
+    },
+    {
+      "asin": "B0DJBWW6NJ",
+      "ts": "2026-12-01T18:15:07+00:00",
+      "discount_percent": 20,
+      "name": "تلفزيون ذكي 98UT90006LA من ال جي",
+      "url": "https://www.amazon.sa/-/ar/dp/B0DJBWW6NJ?tag=pmme06-21",
+      "price": 4499.0,
+      "was_price": 5599.0
     }
   ],
   "last_draft": {
-    "asin": "B0GRKGYQ1R",
-    "template": 0,
+    "asin": "B0DJBWW6NJ",
+    "template": 2,
     "cta": null,
-    "product_type": "WEARABLE_COMPUTER",
+    "product_type": "TELEVISION",
     "discount_percent": 20,
-    "name": "Oura Ring 5 فضة مصقولة",
-    "url": "https://www.amazon.sa/-/ar/dp/B0GRKGYQ1R?tag=pmme06-21",
-    "fee_bucket": "baby_beauty_health_sports_auto",
-    "fee_rate": 0.07,
-    "estimated_commission": 123.83,
-    "ts": "2026-12-01T18:05:27+00:00",
-    "price": 1769.0,
-    "was_price": 2199.0
+    "name": "تلفزيون ذكي 98UT90006LA من ال جي",
+    "url": "https://www.amazon.sa/-/ar/dp/B0DJBWW6NJ?tag=pmme06-21",
+    "fee_bucket": "electronics_pc_wireless_camera_video_games_giftcard",
+    "fee_rate": 0.02,
+    "estimated_commission": 89.98,
+    "ts": "2026-12-01T18:15:07+00:00",
+    "price": 4499.0,
+    "was_price": 5599.0
   },
-  "last_template": 0,
-  "last_type": "WEARABLE_COMPUTER",
-  "last_fee_bucket": "baby_beauty_health_sports_auto"
+  "last_template": 2,
+  "last_type": "TELEVISION",
+  "last_fee_bucket": "electronics_pc_wireless_camera_video_games_giftcard"
 }
