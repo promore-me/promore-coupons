@@ -1551,6 +1551,14 @@
       "message_id": 1944,
       "event_id": null,
       "ts": "2026-12-02T00:20:06+03:00"
+    },
+    "2026-12-02T00:30": {
+      "kind": "coupon",
+      "asin": null,
+      "store_key": "osma",
+      "message_id": 1945,
+      "event_id": null,
+      "ts": "2026-12-02T00:30:06+03:00"
     }
   }
 }
