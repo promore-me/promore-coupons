@@ -522,24 +522,33 @@
       "url": "https://www.amazon.sa/dp/B0DY2SWV16?tag=pmme06-21",
       "price": 854.0,
       "was_price": 1029.0
+    },
+    {
+      "asin": "B08H3PCGWT",
+      "ts": "2026-12-01T09:00:42+00:00",
+      "discount_percent": 50,
+      "name": "عطر ليبر انتنس من ايف سان لوران للنساء",
+      "url": "https://www.amazon.sa/dp/B08H3PCGWT?tag=pmme06-21",
+      "price": 299.0,
+      "was_price": 594.74
     }
   ],
   "last_draft": {
-    "asin": "B0DY2SWV16",
-    "template": 2,
+    "asin": "B08H3PCGWT",
+    "template": 4,
     "cta": null,
-    "product_type": "BIOMETRIC_MONITOR",
-    "discount_percent": 17,
-    "name": "جهاز تتبع الصحة واللياقة البدنية ووب بيك 5.0",
-    "url": "https://www.amazon.sa/dp/B0DY2SWV16?tag=pmme06-21",
+    "product_type": "PERSONAL_FRAGRANCE",
+    "discount_percent": 50,
+    "name": "عطر ليبر انتنس من ايف سان لوران للنساء",
+    "url": "https://www.amazon.sa/dp/B08H3PCGWT?tag=pmme06-21",
     "fee_bucket": "baby_beauty_health_sports_auto",
     "fee_rate": 0.07,
-    "estimated_commission": 59.78,
-    "ts": "2026-12-01T08:20:41+00:00",
-    "price": 854.0,
-    "was_price": 1029.0
+    "estimated_commission": 20.93,
+    "ts": "2026-12-01T09:00:41+00:00",
+    "price": 299.0,
+    "was_price": 594.74
   },
-  "last_template": 2,
-  "last_type": "BIOMETRIC_MONITOR",
+  "last_template": 4,
+  "last_type": "PERSONAL_FRAGRANCE",
   "last_fee_bucket": "baby_beauty_health_sports_auto"
 }
