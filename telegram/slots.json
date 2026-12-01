@@ -1315,6 +1315,14 @@
       "message_id": 1914,
       "event_id": null,
       "ts": "2026-12-01T21:15:07+03:00"
+    },
+    "2026-12-01T21:20": {
+      "kind": "coupon",
+      "asin": null,
+      "store_key": "fashion-sa",
+      "message_id": 1915,
+      "event_id": null,
+      "ts": "2026-12-01T21:20:06+03:00"
     }
   }
 }
