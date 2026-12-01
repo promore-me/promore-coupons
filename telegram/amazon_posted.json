@@ -603,24 +603,33 @@
       "url": "https://www.amazon.sa/dp/B0DY2PB7RB?tag=pmme06-21",
       "price": 1289.0,
       "was_price": 1549.0
+    },
+    {
+      "asin": "B0F4QXKWZ9",
+      "ts": "2026-12-01T13:00:09+00:00",
+      "discount_percent": 39,
+      "name": "كرسي ألعاب من إيفوماو للمكتب و الألعاب",
+      "url": "https://www.amazon.sa/dp/B0F4QXKWZ9?tag=pmme06-21",
+      "price": 914.0,
+      "was_price": 1499.0
     }
   ],
   "last_draft": {
-    "asin": "B0DY2PB7RB",
-    "template": 4,
+    "asin": "B0F4QXKWZ9",
+    "template": 2,
     "cta": null,
-    "product_type": "BIOMETRIC_MONITOR",
-    "discount_percent": 17,
-    "name": "جهاز تتبع متتبع ام جي قابل للارتداء للصحة واللياقة البدنية",
-    "url": "https://www.amazon.sa/dp/B0DY2PB7RB?tag=pmme06-21",
-    "fee_bucket": "baby_beauty_health_sports_auto",
-    "fee_rate": 0.07,
-    "estimated_commission": 90.23,
-    "ts": "2026-12-01T12:20:06+00:00",
-    "price": 1289.0,
-    "was_price": 1549.0
+    "product_type": "CHAIR",
+    "discount_percent": 39,
+    "name": "كرسي ألعاب من إيفوماو للمكتب و الألعاب",
+    "url": "https://www.amazon.sa/dp/B0F4QXKWZ9?tag=pmme06-21",
+    "fee_bucket": "furniture_music_office_tools",
+    "fee_rate": 0.05,
+    "estimated_commission": 45.7,
+    "ts": "2026-12-01T13:00:08+00:00",
+    "price": 914.0,
+    "was_price": 1499.0
   },
-  "last_template": 4,
-  "last_type": "BIOMETRIC_MONITOR",
-  "last_fee_bucket": "baby_beauty_health_sports_auto"
+  "last_template": 2,
+  "last_type": "CHAIR",
+  "last_fee_bucket": "furniture_music_office_tools"
 }
