@@ -781,24 +781,33 @@
       "url": "https://www.amazon.sa/-/ar/dp/B08LDRQ6TP?tag=pmme06-21",
       "price": 184.63,
       "was_price": 259.0
+    },
+    {
+      "asin": "B0FGV5FK8C",
+      "ts": "2026-12-01T18:40:07+00:00",
+      "discount_percent": 47,
+      "name": "ثلاجة من إديسون",
+      "url": "https://www.amazon.sa/-/ar/dp/B0FGV5FK8C?tag=pmme06-21",
+      "price": 2.0,
+      "was_price": 3.0
     }
   ],
   "last_draft": {
-    "asin": "B08LDRQ6TP",
-    "template": 4,
+    "asin": "B0FGV5FK8C",
+    "template": 2,
     "cta": null,
-    "product_type": "EDIBLE_OIL_VEGETABLE",
-    "discount_percent": 29,
-    "name": "زيت زيتون الجوف عضوي بكر ممتاز",
-    "url": "https://www.amazon.sa/-/ar/dp/B08LDRQ6TP?tag=pmme06-21",
+    "product_type": null,
+    "discount_percent": 47,
+    "name": "ثلاجة من إديسون",
+    "url": "https://www.amazon.sa/-/ar/dp/B0FGV5FK8C?tag=pmme06-21",
     "fee_bucket": "home_grocery_outdoor_appliances_pets_toys",
     "fee_rate": 0.04,
-    "estimated_commission": 7.3852,
-    "ts": "2026-12-01T18:25:06+00:00",
-    "price": 184.63,
-    "was_price": 259.0
+    "estimated_commission": 0.08,
+    "ts": "2026-12-01T18:40:06+00:00",
+    "price": 2.0,
+    "was_price": 3.0
   },
-  "last_template": 4,
-  "last_type": "EDIBLE_OIL_VEGETABLE",
+  "last_template": 2,
+  "last_type": null,
   "last_fee_bucket": "home_grocery_outdoor_appliances_pets_toys"
 }
