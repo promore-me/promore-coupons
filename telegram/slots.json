@@ -1479,6 +1479,14 @@
       "message_id": 1935,
       "event_id": null,
       "ts": "2026-12-01T23:00:06+03:00"
+    },
+    "2026-12-01T23:05": {
+      "kind": "coupon",
+      "asin": null,
+      "store_key": "squatwolf",
+      "message_id": 1936,
+      "event_id": null,
+      "ts": "2026-12-01T23:05:06+03:00"
     }
   }
 }
