@@ -1399,6 +1399,14 @@
       "message_id": 1925,
       "event_id": null,
       "ts": "2026-12-01T22:10:07+03:00"
+    },
+    "2026-12-01T22:15": {
+      "kind": "coupon",
+      "asin": null,
+      "store_key": "mothercare",
+      "message_id": 1926,
+      "event_id": null,
+      "ts": "2026-12-01T22:15:11+03:00"
     }
   }
 }
