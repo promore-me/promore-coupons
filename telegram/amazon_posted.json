@@ -594,24 +594,33 @@
       "url": "https://www.amazon.sa/dp/B079GV6RX7?tag=pmme06-21",
       "price": 3499.0,
       "was_price": 4499.0
+    },
+    {
+      "asin": "B0DY2PB7RB",
+      "ts": "2026-12-01T12:20:07+00:00",
+      "discount_percent": 17,
+      "name": "جهاز تتبع متتبع ام جي قابل للارتداء للصحة واللياقة البدنية",
+      "url": "https://www.amazon.sa/dp/B0DY2PB7RB?tag=pmme06-21",
+      "price": 1289.0,
+      "was_price": 1549.0
     }
   ],
   "last_draft": {
-    "asin": "B079GV6RX7",
-    "template": 0,
+    "asin": "B0DY2PB7RB",
+    "template": 4,
     "cta": null,
-    "product_type": "COFFEE_MAKER",
-    "discount_percent": 22,
-    "name": "ماكينة تحضير اسبرسو نصف اوتوماتيكية SES880BSS مع لمسة",
-    "url": "https://www.amazon.sa/dp/B079GV6RX7?tag=pmme06-21",
-    "fee_bucket": "home_grocery_outdoor_appliances_pets_toys",
-    "fee_rate": 0.04,
-    "estimated_commission": 139.96,
-    "ts": "2026-12-01T11:40:06+00:00",
-    "price": 3499.0,
-    "was_price": 4499.0
+    "product_type": "BIOMETRIC_MONITOR",
+    "discount_percent": 17,
+    "name": "جهاز تتبع متتبع ام جي قابل للارتداء للصحة واللياقة البدنية",
+    "url": "https://www.amazon.sa/dp/B0DY2PB7RB?tag=pmme06-21",
+    "fee_bucket": "baby_beauty_health_sports_auto",
+    "fee_rate": 0.07,
+    "estimated_commission": 90.23,
+    "ts": "2026-12-01T12:20:06+00:00",
+    "price": 1289.0,
+    "was_price": 1549.0
   },
-  "last_template": 0,
-  "last_type": "COFFEE_MAKER",
-  "last_fee_bucket": "home_grocery_outdoor_appliances_pets_toys"
+  "last_template": 4,
+  "last_type": "BIOMETRIC_MONITOR",
+  "last_fee_bucket": "baby_beauty_health_sports_auto"
 }
