@@ -585,24 +585,33 @@
       "url": "https://www.amazon.sa/dp/B0CRR1HFZF?tag=pmme06-21",
       "price": 799.0,
       "was_price": 989.0
+    },
+    {
+      "asin": "B079GV6RX7",
+      "ts": "2026-12-01T11:40:07+00:00",
+      "discount_percent": 22,
+      "name": "ماكينة تحضير اسبرسو نصف اوتوماتيكية SES880BSS مع لمسة",
+      "url": "https://www.amazon.sa/dp/B079GV6RX7?tag=pmme06-21",
+      "price": 3499.0,
+      "was_price": 4499.0
     }
   ],
   "last_draft": {
-    "asin": "B0CRR1HFZF",
-    "template": 5,
+    "asin": "B079GV6RX7",
+    "template": 0,
     "cta": null,
-    "product_type": null,
-    "discount_percent": 19,
-    "name": "طابعة كرياليتي اندر 3 في 3 اس اي",
-    "url": "https://www.amazon.sa/dp/B0CRR1HFZF?tag=pmme06-21",
-    "fee_bucket": "all_other",
-    "fee_rate": 0.08,
-    "estimated_commission": 63.92,
-    "ts": "2026-12-01T11:00:27+00:00",
-    "price": 799.0,
-    "was_price": 989.0
+    "product_type": "COFFEE_MAKER",
+    "discount_percent": 22,
+    "name": "ماكينة تحضير اسبرسو نصف اوتوماتيكية SES880BSS مع لمسة",
+    "url": "https://www.amazon.sa/dp/B079GV6RX7?tag=pmme06-21",
+    "fee_bucket": "home_grocery_outdoor_appliances_pets_toys",
+    "fee_rate": 0.04,
+    "estimated_commission": 139.96,
+    "ts": "2026-12-01T11:40:06+00:00",
+    "price": 3499.0,
+    "was_price": 4499.0
   },
-  "last_template": 5,
-  "last_type": null,
-  "last_fee_bucket": "all_other"
+  "last_template": 0,
+  "last_type": "COFFEE_MAKER",
+  "last_fee_bucket": "home_grocery_outdoor_appliances_pets_toys"
 }

@@ -996,6 +996,13 @@
       "store_key": "crocs",
       "message_id": 1872,
       "ts": "2026-12-01T14:20:06+03:00"
+    },
+    "2026-12-01T14:40": {
+      "kind": "amazon",
+      "asin": "B079GV6RX7",
+      "store_key": null,
+      "message_id": 1873,
+      "ts": "2026-12-01T14:40:06+03:00"
     }
   }
 }
