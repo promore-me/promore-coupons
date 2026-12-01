@@ -531,24 +531,33 @@
       "url": "https://www.amazon.sa/dp/B08H3PCGWT?tag=pmme06-21",
       "price": 299.0,
       "was_price": 594.74
+    },
+    {
+      "asin": "B09BZR9JFG",
+      "ts": "2026-12-01T09:20:42+00:00",
+      "discount_percent": 33,
+      "name": "قلاية هوائية مقلاة هوائية فودي ثنائية المنطقة بدرجين و6 وظائف",
+      "url": "https://www.amazon.sa/dp/B09BZR9JFG?tag=pmme06-21",
+      "price": 669.0,
+      "was_price": 999.0
     }
   ],
   "last_draft": {
-    "asin": "B08H3PCGWT",
-    "template": 4,
+    "asin": "B09BZR9JFG",
+    "template": 1,
     "cta": null,
-    "product_type": "PERSONAL_FRAGRANCE",
-    "discount_percent": 50,
-    "name": "عطر ليبر انتنس من ايف سان لوران للنساء",
-    "url": "https://www.amazon.sa/dp/B08H3PCGWT?tag=pmme06-21",
-    "fee_bucket": "baby_beauty_health_sports_auto",
-    "fee_rate": 0.07,
-    "estimated_commission": 20.93,
-    "ts": "2026-12-01T09:00:41+00:00",
-    "price": 299.0,
-    "was_price": 594.74
+    "product_type": "AIR_FRYER",
+    "discount_percent": 33,
+    "name": "قلاية هوائية مقلاة هوائية فودي ثنائية المنطقة بدرجين و6 وظائف",
+    "url": "https://www.amazon.sa/dp/B09BZR9JFG?tag=pmme06-21",
+    "fee_bucket": "home_grocery_outdoor_appliances_pets_toys",
+    "fee_rate": 0.04,
+    "estimated_commission": 26.76,
+    "ts": "2026-12-01T09:20:42+00:00",
+    "price": 669.0,
+    "was_price": 999.0
   },
-  "last_template": 4,
-  "last_type": "PERSONAL_FRAGRANCE",
-  "last_fee_bucket": "baby_beauty_health_sports_auto"
+  "last_template": 1,
+  "last_type": "AIR_FRYER",
+  "last_fee_bucket": "home_grocery_outdoor_appliances_pets_toys"
 }

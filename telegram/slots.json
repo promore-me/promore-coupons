@@ -912,6 +912,13 @@
       "store_key": "muji",
       "message_id": 1860,
       "ts": "2026-12-01T12:10:06+03:00"
+    },
+    "2026-12-01T12:20": {
+      "kind": "amazon",
+      "asin": "B09BZR9JFG",
+      "store_key": null,
+      "message_id": 1861,
+      "ts": "2026-12-01T12:20:06+03:00"
     }
   }
 }
