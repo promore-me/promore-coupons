@@ -1367,6 +1367,14 @@
       "message_id": 1921,
       "event_id": null,
       "ts": "2026-12-01T21:50:06+03:00"
+    },
+    "2026-12-01T21:55": {
+      "kind": "coupon",
+      "asin": null,
+      "store_key": "noon-now",
+      "message_id": 1922,
+      "event_id": null,
+      "ts": "2026-12-01T21:55:06+03:00"
     }
   }
 }
