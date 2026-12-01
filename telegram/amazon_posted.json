@@ -710,24 +710,33 @@
       "url": "https://www.amazon.sa/-/ar/dp/B0FY6QBXBX?tag=pmme06-21",
       "price": 1315.0,
       "was_price": 1599.0
+    },
+    {
+      "asin": "B0H1WP5DXR",
+      "ts": "2026-12-01T17:15:07+00:00",
+      "discount_percent": 20,
+      "name": "مكنسة وممسحة روبوت كيو فيو 2 من روبوروك",
+      "url": "https://www.amazon.sa/-/ar/dp/B0H1WP5DXR?tag=pmme06-21",
+      "price": 2399.0,
+      "was_price": 2999.0
     }
   ],
   "last_draft": {
-    "asin": "B0FY6QBXBX",
-    "template": 0,
+    "asin": "B0H1WP5DXR",
+    "template": 6,
     "cta": null,
-    "product_type": "CELLULAR_PHONE",
-    "discount_percent": 18,
-    "name": "هاتف HONOR X9d 5G",
-    "url": "https://www.amazon.sa/-/ar/dp/B0FY6QBXBX?tag=pmme06-21",
-    "fee_bucket": "electronics_pc_wireless_camera_video_games_giftcard",
-    "fee_rate": 0.02,
-    "estimated_commission": 26.3,
-    "ts": "2026-12-01T17:05:06+00:00",
-    "price": 1315.0,
-    "was_price": 1599.0
+    "product_type": "ROBOTIC_VACUUM_CLEANER",
+    "discount_percent": 20,
+    "name": "مكنسة وممسحة روبوت كيو فيو 2 من روبوروك",
+    "url": "https://www.amazon.sa/-/ar/dp/B0H1WP5DXR?tag=pmme06-21",
+    "fee_bucket": "home_grocery_outdoor_appliances_pets_toys",
+    "fee_rate": 0.04,
+    "estimated_commission": 95.96,
+    "ts": "2026-12-01T17:15:06+00:00",
+    "price": 2399.0,
+    "was_price": 2999.0
   },
-  "last_template": 0,
-  "last_type": "CELLULAR_PHONE",
-  "last_fee_bucket": "electronics_pc_wireless_camera_video_games_giftcard"
+  "last_template": 6,
+  "last_type": "ROBOTIC_VACUUM_CLEANER",
+  "last_fee_bucket": "home_grocery_outdoor_appliances_pets_toys"
 }
