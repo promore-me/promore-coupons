@@ -1415,6 +1415,14 @@
       "message_id": 1927,
       "event_id": null,
       "ts": "2026-12-01T22:20:06+03:00"
+    },
+    "2026-12-01T22:25": {
+      "kind": "coupon",
+      "asin": null,
+      "store_key": "under-500",
+      "message_id": 1928,
+      "event_id": null,
+      "ts": "2026-12-01T22:25:06+03:00"
     }
   }
 }
