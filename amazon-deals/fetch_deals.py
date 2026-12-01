@@ -126,7 +126,7 @@ def parse(html, tag):
             "rating": ((rev.get("rating") or {}).get("shortDisplayString")),
             "reviews": ((rev.get("count") or {}).get("value")),
             "image": _hires_image(f'{img["baseUrl"]}.{img["extension"]}' if img.get("baseUrl") else None),
-            "url": f"https://www.amazon.sa/-/ar/dp/{asin}?tag={tag}",  # Arabic page (owner rule)
+            "url": f"https://www.amazon.sa/dp/{asin}?tag={tag}",  # plain link (owner rule 2026-12-01)
             "fetched_at": now,
             "source": "psr",
         })
@@ -187,7 +187,7 @@ def parse_cards(html, tag):
             "rating": None,
             "reviews": None,
             "image": _hires_image(img),
-            "url": f"https://www.amazon.sa/-/ar/dp/{asin}?tag={tag}",  # Arabic page (owner rule)
+            "url": f"https://www.amazon.sa/dp/{asin}?tag={tag}",  # plain link (owner rule 2026-12-01)
             "fetched_at": now,
             "source": "card",
         })

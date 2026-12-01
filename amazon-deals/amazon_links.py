@@ -16,7 +16,7 @@ from urllib.parse import parse_qsl, urlencode, urlparse, urlunparse
 
 TAG = "pmme06-21"
 HOST = "www.amazon.sa"
-AR_PREFIX = "/-/ar"
+AR_PREFIX = ""  # owner rule 2026-12-01 21:05: plain /dp/ links (Arabic /-/ar/ hurt X link previews)
 
 # Any Amazon-ish link: amazon.<tld>, amzn.to/amzn.eu shorteners, a.co.
 _AMZ_RE = re.compile(
@@ -67,8 +67,8 @@ def link_problems(url: str) -> list[str]:
     probs = []
     if p.netloc.lower() != HOST:
         probs.append("host is not www.amazon.sa")
-    if not (p.path == AR_PREFIX or p.path.startswith(AR_PREFIX + "/")):
-        probs.append("missing Arabic /-/ar/ path")
+    if re.match(r"^/-/[a-z]{2}", p.path):
+        probs.append("language prefix in path (use plain amazon.sa/...)")
     tags = [v for k, v in parse_qsl(p.query, keep_blank_values=True) if k.lower() == "tag"]
     if tags != [TAG]:
         probs.append(f"tag must be exactly {TAG} (found {tags or 'none'})")
@@ -89,7 +89,7 @@ def assert_links_ok(text: str) -> None:
     """Refuse to publish text containing any Amazon link that is not Arabic+tagged."""
     probs = text_problems(text)
     if probs:
-        raise ValueError("Amazon link rule violated (need https://www.amazon.sa/-/ar/...?tag="
+        raise ValueError("Amazon link rule violated (need https://www.amazon.sa/...?tag="
                          f"{TAG}): " + " | ".join(probs))
 
 

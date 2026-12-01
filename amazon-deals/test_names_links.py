@@ -64,12 +64,12 @@ for d, n in accepted:
     L.assert_links_ok(tg)
 
 # 3) link guard refuses bad links
-for bad in ["https://www.amazon.sa/dp/B0GRJTN7M9?tag=pmme06-21",
-            "https://www.amazon.sa/-/ar/dp/B0GRJTN7M9",
-            "https://www.amazon.sa/-/ar/dp/B0GRJTN7M9?tag=other-21",
-            "https://www.amazon.sa/prime?tag=pmme06-21", "https://amzn.to/abc"]:
+for bad in ["https://www.amazon.sa/-/ar/dp/B0GRJTN7M9?tag=pmme06-21",
+            "https://www.amazon.sa/dp/B0GRJTN7M9",
+            "https://www.amazon.sa/dp/B0GRJTN7M9?tag=other-21",
+            "https://amzn.to/abc"]:
     check(bool(L.text_problems("x " + bad)), f"guard accepted {bad}")
-check(L.ar_tagged("https://www.amazon.sa/prime") == "https://www.amazon.sa/-/ar/prime?tag=pmme06-21", "prime url")
+check(L.ar_tagged("https://www.amazon.sa/prime") == "https://www.amazon.sa/prime?tag=pmme06-21", "prime url")
 
 print(json.dumps({"pool": len(pool), "accepted": len(accepted), "skipped": len(pool) - len(accepted),
                   "failures": fails[:30], "n_fail": len(fails)}, ensure_ascii=False, indent=1))

@@ -55,7 +55,7 @@ def _amazon_link_problems(text: str) -> list:
     except ImportError:
         bad = []
         for u in re.findall(r"https?://[^\s\"'<>]*(?:amazon\.|amzn\.|a\.co/)[^\s\"'<>]*", text or ""):
-            if not (u.startswith("https://www.amazon.sa/-/ar/") and re.search(r"[?&]tag=pmme06-21(?:&|$)", u)):
+            if not (u.startswith("https://www.amazon.sa/") and "/-/" not in u and re.search(r"[?&]tag=pmme06-21(?:&|$)", u)):
                 bad.append(u)
         return bad
 
