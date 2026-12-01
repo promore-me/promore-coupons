@@ -567,24 +567,33 @@
       "url": "https://www.amazon.sa/dp/B0F5X3381W?tag=pmme06-21",
       "price": 2928.9,
       "was_price": 4589.0
+    },
+    {
+      "asin": "B0H95GYWYS",
+      "ts": "2026-12-01T10:40:42+00:00",
+      "discount_percent": 54,
+      "name": "حزمة أداة الكي المتكاملة من فيليبس",
+      "url": "https://www.amazon.sa/dp/B0H95GYWYS?tag=pmme06-21",
+      "price": 1267.0,
+      "was_price": 2759.0
     }
   ],
   "last_draft": {
-    "asin": "B0F5X3381W",
-    "template": 0,
+    "asin": "B0H95GYWYS",
+    "template": 2,
     "cta": null,
-    "product_type": "CELLULAR_PHONE",
-    "discount_percent": 36,
-    "name": "جوال سامسونج جالكسي S25 الترا بالذكاء الاصطناعي سعة",
-    "url": "https://www.amazon.sa/dp/B0F5X3381W?tag=pmme06-21",
-    "fee_bucket": "electronics_pc_wireless_camera_video_games_giftcard",
-    "fee_rate": 0.02,
-    "estimated_commission": 58.578,
-    "ts": "2026-12-01T10:20:41+00:00",
-    "price": 2928.9,
-    "was_price": 4589.0
+    "product_type": "TEXTILE_IRON",
+    "discount_percent": 54,
+    "name": "حزمة أداة الكي المتكاملة من فيليبس",
+    "url": "https://www.amazon.sa/dp/B0H95GYWYS?tag=pmme06-21",
+    "fee_bucket": "home_grocery_outdoor_appliances_pets_toys",
+    "fee_rate": 0.04,
+    "estimated_commission": 50.68,
+    "ts": "2026-12-01T10:40:41+00:00",
+    "price": 1267.0,
+    "was_price": 2759.0
   },
-  "last_template": 0,
-  "last_type": "CELLULAR_PHONE",
-  "last_fee_bucket": "electronics_pc_wireless_camera_video_games_giftcard"
+  "last_template": 2,
+  "last_type": "TEXTILE_IRON",
+  "last_fee_bucket": "home_grocery_outdoor_appliances_pets_toys"
 }

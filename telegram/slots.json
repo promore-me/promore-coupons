@@ -968,6 +968,13 @@
       "store_key": "noon",
       "message_id": 1868,
       "ts": "2026-12-01T13:30:06+03:00"
+    },
+    "2026-12-01T13:40": {
+      "kind": "amazon",
+      "asin": "B0H95GYWYS",
+      "store_key": null,
+      "message_id": 1869,
+      "ts": "2026-12-01T13:40:06+03:00"
     }
   }
 }
