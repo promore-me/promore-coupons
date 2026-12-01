@@ -817,24 +817,33 @@
       "url": "https://www.amazon.sa/dp/B0FM4893QZ?tag=pmme06-21",
       "price": 1749.0,
       "was_price": 2049.0
+    },
+    {
+      "asin": "B0H1X5D4PN",
+      "ts": "2026-12-01T20:00:07+00:00",
+      "discount_percent": 20,
+      "name": "مكنسة وممسحة كيو ريفو 2 برو من روبوروك",
+      "url": "https://www.amazon.sa/dp/B0H1X5D4PN?tag=pmme06-21",
+      "price": 2399.0,
+      "was_price": 2999.0
     }
   ],
   "last_draft": {
-    "asin": "B0FM4893QZ",
-    "template": 4,
+    "asin": "B0H1X5D4PN",
+    "template": 3,
     "cta": null,
-    "product_type": "MONITOR",
-    "discount_percent": 15,
-    "name": "شاشة ألعاب OLED من ماجيستي 27 بوصة 2K",
-    "url": "https://www.amazon.sa/dp/B0FM4893QZ?tag=pmme06-21",
-    "fee_bucket": "electronics_pc_wireless_camera_video_games_giftcard",
-    "fee_rate": 0.02,
-    "estimated_commission": 34.98,
-    "ts": "2026-12-01T19:50:07+00:00",
-    "price": 1749.0,
-    "was_price": 2049.0
+    "product_type": "ROBOTIC_VACUUM_CLEANER",
+    "discount_percent": 20,
+    "name": "مكنسة وممسحة كيو ريفو 2 برو من روبوروك",
+    "url": "https://www.amazon.sa/dp/B0H1X5D4PN?tag=pmme06-21",
+    "fee_bucket": "home_grocery_outdoor_appliances_pets_toys",
+    "fee_rate": 0.04,
+    "estimated_commission": 95.96,
+    "ts": "2026-12-01T20:00:06+00:00",
+    "price": 2399.0,
+    "was_price": 2999.0
   },
-  "last_template": 4,
-  "last_type": "MONITOR",
-  "last_fee_bucket": "electronics_pc_wireless_camera_video_games_giftcard"
+  "last_template": 3,
+  "last_type": "ROBOTIC_VACUUM_CLEANER",
+  "last_fee_bucket": "home_grocery_outdoor_appliances_pets_toys"
 }
