@@ -23,6 +23,14 @@
       "message_id": 2017,
       "event_id": null,
       "ts": "2026-12-02T21:20:06+03:00"
+    },
+    "2026-12-02T21:25": {
+      "kind": "coupon",
+      "asin": null,
+      "store_key": "hm",
+      "message_id": 2018,
+      "event_id": null,
+      "ts": "2026-12-02T21:25:06+03:00"
     }
   }
 }
