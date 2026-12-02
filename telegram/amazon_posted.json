@@ -907,24 +907,33 @@
       "url": "https://www.amazon.sa/dp/B0HHJXKZSX?tag=pmme06-21",
       "price": 2299.0,
       "was_price": 2799.0
+    },
+    {
+      "asin": "B0B1249JDF",
+      "ts": "2026-12-02T06:40:07+00:00",
+      "discount_percent": 36,
+      "name": "كرسي من إيفوماو للمكتب المنزلي",
+      "url": "https://www.amazon.sa/dp/B0B1249JDF?tag=pmme06-21",
+      "price": 899.99,
+      "was_price": 1399.0
     }
   ],
   "last_draft": {
-    "asin": "B0HHJXKZSX",
-    "template": 4,
+    "asin": "B0B1249JDF",
+    "template": 3,
     "cta": null,
-    "product_type": "NOTEBOOK_COMPUTER",
-    "discount_percent": 18,
-    "name": "لابتوب فيفوبوك 16\" WUXGA من اسوس",
-    "url": "https://www.amazon.sa/dp/B0HHJXKZSX?tag=pmme06-21",
-    "fee_bucket": "electronics_pc_wireless_camera_video_games_giftcard",
-    "fee_rate": 0.02,
-    "estimated_commission": 45.98,
-    "ts": "2026-12-02T06:00:26+00:00",
-    "price": 2299.0,
-    "was_price": 2799.0
+    "product_type": "CHAIR",
+    "discount_percent": 36,
+    "name": "كرسي من إيفوماو للمكتب المنزلي",
+    "url": "https://www.amazon.sa/dp/B0B1249JDF?tag=pmme06-21",
+    "fee_bucket": "furniture_music_office_tools",
+    "fee_rate": 0.05,
+    "estimated_commission": 44.9995,
+    "ts": "2026-12-02T06:40:06+00:00",
+    "price": 899.99,
+    "was_price": 1399.0
   },
-  "last_template": 4,
-  "last_type": "NOTEBOOK_COMPUTER",
-  "last_fee_bucket": "electronics_pc_wireless_camera_video_games_giftcard"
+  "last_template": 3,
+  "last_type": "CHAIR",
+  "last_fee_bucket": "furniture_music_office_tools"
 }
