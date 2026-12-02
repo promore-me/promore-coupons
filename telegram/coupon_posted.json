@@ -1,5 +1,5 @@
 {
-  "last_template_id": 3,
+  "last_template_id": 4,
   "history": [
     {
       "store_key": "vogacloset",
@@ -798,6 +798,12 @@
       "posted_at": "2026-12-02T20:00:08+0300",
       "template_id": 3,
       "code": "DTCJ"
+    },
+    {
+      "store_key": "right-bite-ksa",
+      "posted_at": "2026-12-02T20:20:09+0300",
+      "template_id": 4,
+      "code": "RSA94"
     }
   ]
 }
