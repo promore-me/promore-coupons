@@ -1033,29 +1033,38 @@
       "url": "https://www.amazon.sa/dp/B0H5JWXP5D?tag=pmme06-21",
       "price": 6499.0,
       "was_price": 7799.0
+    },
+    {
+      "asin": "B0HCYTHVY7",
+      "ts": "2026-12-02T14:10:08+00:00",
+      "discount_percent": 44,
+      "name": "غسالة ملابس من هاير",
+      "url": "https://www.amazon.sa/dp/B0HCYTHVY7?tag=pmme06-21",
+      "price": 1119.0,
+      "was_price": 1999.0
     }
   ],
   "last_draft": {
-    "asin": "B0H5JWXP5D",
-    "template": 0,
+    "asin": "B0HCYTHVY7",
+    "template": 4,
     "cta": null,
-    "product_type": "NOTEBOOK_COMPUTER",
-    "discount_percent": 17,
-    "name": "لابتوب من مايكروسوفت",
-    "url": "https://www.amazon.sa/dp/B0H5JWXP5D?tag=pmme06-21",
-    "fee_bucket": "electronics_pc_wireless_camera_video_games_giftcard",
-    "fee_rate": 0.02,
-    "estimated_commission": 129.98,
-    "ts": "2026-12-02T13:40:42+00:00",
+    "product_type": null,
+    "discount_percent": 44,
+    "name": "غسالة ملابس من هاير",
+    "url": "https://www.amazon.sa/dp/B0HCYTHVY7?tag=pmme06-21",
+    "fee_bucket": "luggage_apparel_shoes",
+    "fee_rate": 0.09,
+    "estimated_commission": 100.71,
+    "ts": "2026-12-02T14:10:06+00:00",
     "promo_codes": [
-      "APPX30",
-      "NEW20"
+      "NEW20",
+      "SUPER20"
     ],
-    "promo_line": "🎟️ كود إضافي: <b>APPX30</b> (التطبيق، 10% حتى 30 ريال) و<b>NEW20</b> (للعملاء الجدد، 20% حتى 30 ريال)",
-    "price": 6499.0,
-    "was_price": 7799.0
+    "promo_line": "🎟️ كود إضافي: <b>NEW20</b> (للعملاء الجدد، 20% حتى 30 ريال) و<b>SUPER20</b> (برايم، 20% حتى 75 ريال)",
+    "price": 1119.0,
+    "was_price": 1999.0
   },
-  "last_template": 0,
-  "last_type": "NOTEBOOK_COMPUTER",
-  "last_fee_bucket": "electronics_pc_wireless_camera_video_games_giftcard"
+  "last_template": 4,
+  "last_type": null,
+  "last_fee_bucket": "luggage_apparel_shoes"
 }
