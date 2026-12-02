@@ -89,6 +89,13 @@ def format_sar(amount):
 
 def telegram_price_html(price, was_price=None, compact=False):
     """HTML price lines for Telegram. Never invents a was-price."""
+    # Guard: a thousands-separator parse bug once turned 4,199 into 4. Prices
+    # under 10 SAR are almost surely broken data; show no price rather than a wrong one.
+    try:
+        if float(price) < 10 or (was_price is not None and float(was_price) < 10):
+            return ""
+    except (TypeError, ValueError):
+        return ""
     current = format_sar(price)
     if not current:
         return ""

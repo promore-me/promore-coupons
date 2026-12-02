@@ -135,10 +135,15 @@ def parse(html, tag):
 
 def _parse_price(chunk, css_class):
     m = re.search(
-        rf'class="[^"]*{re.escape(css_class)}[^"]*"[^>]*>\s*<span class="a-offscreen">[^0-9]*([\d.]+)',
+        rf'class="[^"]*{re.escape(css_class)}[^"]*"[^>]*>\s*<span class="a-offscreen">[^0-9]*([\d,.]+)',
         chunk,
     )
-    return float(m.group(1)) if m else None
+    if not m:
+        return None
+    try:
+        return float(m.group(1).replace(",", ""))
+    except ValueError:
+        return None
 
 
 def parse_cards(html, tag):
