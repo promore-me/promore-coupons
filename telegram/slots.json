@@ -2027,6 +2027,14 @@
       "message_id": 2004,
       "event_id": null,
       "ts": "2026-12-02T20:35:06+03:00"
+    },
+    "2026-12-02T20:40": {
+      "kind": "coupon",
+      "asin": null,
+      "store_key": "toyou",
+      "message_id": 2005,
+      "event_id": null,
+      "ts": "2026-12-02T20:40:06+03:00"
     }
   }
 }
