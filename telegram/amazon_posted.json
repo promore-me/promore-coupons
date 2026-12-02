@@ -1976,6 +1976,15 @@
       "message_id": 2002
     },
     {
+      "asin": "B0GQVFZ7W7",
+      "ts": "2026-12-02T20:30:11+00:00",
+      "discount_percent": 17,
+      "name": "جهاز ايباد اير واي فاي من آبل",
+      "url": "https://www.amazon.sa/dp/B0GQVFZ7W7?tag=pmme06-21",
+      "price": 2899.0,
+      "was_price": 3499.0
+    },
+    {
       "asin": "B0GRK1TQMZ",
       "ts": "2026-12-02T20:35:06+03:00",
       "message_id": 2004
@@ -2072,25 +2081,26 @@
     }
   ],
   "last_draft": {
-    "asin": "B0G6ZRMMZT",
-    "template": 5,
+    "asin": "B0GQVFZ7W7",
+    "template": 1,
     "cta": null,
-    "product_type": null,
-    "discount_percent": 34,
-    "name": "كرسي مكتب كبير وطويل من ايفوماو",
-    "url": "https://www.amazon.sa/dp/B0G6ZRMMZT?tag=pmme06-21",
+    "product_type": "TABLET_COMPUTER",
+    "discount_percent": 17,
+    "name": "جهاز ايباد اير واي فاي من آبل",
+    "url": "https://www.amazon.sa/dp/B0GQVFZ7W7?tag=pmme06-21",
     "fee_bucket": "electronics_pc_wireless_camera_video_games_giftcard",
     "fee_rate": 0.02,
-    "estimated_commission": 19.9,
-    "ts": "2026-12-02T20:20:27+00:00",
+    "estimated_commission": 57.98,
+    "ts": "2026-12-02T20:30:10+00:00",
     "promo_codes": [
-      "NEW20",
-      "SUPER20"
+      "APPX30",
+      "NEW20"
     ],
-    "promo_line": "🎟️ كود إضافي: <b>NEW20</b> (للعملاء الجدد، 20% حتى 30 ريال) و<b>SUPER20</b> (برايم، 20% حتى 75 ريال)",
-    "price": 995.0,
-    "was_price": 1499.0
+    "promo_line": "🎟️ كود إضافي: <b>APPX30</b> (التطبيق، 10% حتى 30 ريال) و<b>NEW20</b> (للعملاء الجدد، 20% حتى 30 ريال)",
+    "price": 2899.0,
+    "was_price": 3499.0
   },
-  "last_template": 5,
+  "last_template": 1,
+  "last_type": "TABLET_COMPUTER",
   "last_fee_bucket": "electronics_pc_wireless_camera_video_games_giftcard"
 }
