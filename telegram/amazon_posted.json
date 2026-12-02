@@ -988,24 +988,33 @@
       "url": "https://www.amazon.sa/dp/B0H4RSMY6J?tag=pmme06-21",
       "price": 2.0,
       "was_price": 5.0
+    },
+    {
+      "asin": "B0F55J9F1V",
+      "ts": "2026-12-02T11:00:07+00:00",
+      "discount_percent": 56,
+      "name": "LG غسالة صحون بـ14 مكان",
+      "url": "https://www.amazon.sa/dp/B0F55J9F1V?tag=pmme06-21",
+      "price": 1.0,
+      "was_price": 4.0
     }
   ],
   "last_draft": {
-    "asin": "B0H4RSMY6J",
-    "template": 5,
+    "asin": "B0F55J9F1V",
+    "template": 4,
     "cta": null,
     "product_type": null,
-    "discount_percent": 63,
-    "name": "مكنسة كهربائية روبوتية من إيكوفاكس",
-    "url": "https://www.amazon.sa/dp/B0H4RSMY6J?tag=pmme06-21",
-    "fee_bucket": "electronics_pc_wireless_camera_video_games_giftcard",
-    "fee_rate": 0.02,
+    "discount_percent": 56,
+    "name": "LG غسالة صحون بـ14 مكان",
+    "url": "https://www.amazon.sa/dp/B0F55J9F1V?tag=pmme06-21",
+    "fee_bucket": "home_grocery_outdoor_appliances_pets_toys",
+    "fee_rate": 0.04,
     "estimated_commission": 0.04,
-    "ts": "2026-12-02T10:40:06+00:00",
-    "price": 2.0,
-    "was_price": 5.0
+    "ts": "2026-12-02T11:00:06+00:00",
+    "price": 1.0,
+    "was_price": 4.0
   },
-  "last_template": 5,
+  "last_template": 4,
   "last_type": null,
-  "last_fee_bucket": "electronics_pc_wireless_camera_video_games_giftcard"
+  "last_fee_bucket": "home_grocery_outdoor_appliances_pets_toys"
 }
