@@ -1149,29 +1149,38 @@
       "url": "https://www.amazon.sa/dp/B079GV6RX7?tag=pmme06-21",
       "price": 3499.0,
       "was_price": 4499.0
+    },
+    {
+      "asin": "B0H1WP5DXR",
+      "ts": "2026-12-02T17:55:11+00:00",
+      "discount_percent": 20,
+      "name": "مكنسة وممسحة روبوت كيو فيو 2 من روبوروك",
+      "url": "https://www.amazon.sa/dp/B0H1WP5DXR?tag=pmme06-21",
+      "price": 2399.0,
+      "was_price": 2999.0
     }
   ],
   "last_draft": {
-    "asin": "B079GV6RX7",
-    "template": 1,
+    "asin": "B0H1WP5DXR",
+    "template": 0,
     "cta": null,
-    "product_type": "COFFEE_MAKER",
-    "discount_percent": 22,
-    "name": "ماكينة تحضير اسبرسو نصف اوتوماتيكية SES880BSS من سايج",
-    "url": "https://www.amazon.sa/dp/B079GV6RX7?tag=pmme06-21",
+    "product_type": "ROBOTIC_VACUUM_CLEANER",
+    "discount_percent": 20,
+    "name": "مكنسة وممسحة روبوت كيو فيو 2 من روبوروك",
+    "url": "https://www.amazon.sa/dp/B0H1WP5DXR?tag=pmme06-21",
     "fee_bucket": "home_grocery_outdoor_appliances_pets_toys",
     "fee_rate": 0.04,
-    "estimated_commission": 139.96,
-    "ts": "2026-12-02T17:45:06+00:00",
+    "estimated_commission": 95.96,
+    "ts": "2026-12-02T17:55:09+00:00",
     "promo_codes": [
       "APPX30",
       "NEW20"
     ],
     "promo_line": "🎟️ كود إضافي: <b>APPX30</b> (التطبيق، 10% حتى 30 ريال) و<b>NEW20</b> (للعملاء الجدد، 20% حتى 30 ريال)",
-    "price": 3499.0,
-    "was_price": 4499.0
+    "price": 2399.0,
+    "was_price": 2999.0
   },
-  "last_template": 1,
-  "last_type": "COFFEE_MAKER",
+  "last_template": 0,
+  "last_type": "ROBOTIC_VACUUM_CLEANER",
   "last_fee_bucket": "home_grocery_outdoor_appliances_pets_toys"
 }
