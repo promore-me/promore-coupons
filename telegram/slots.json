@@ -1979,6 +1979,14 @@
       "message_id": 1998,
       "event_id": null,
       "ts": "2026-12-02T19:50:06+03:00"
+    },
+    "2026-12-02T20:00": {
+      "kind": "coupon",
+      "asin": null,
+      "store_key": "victorias-secret",
+      "message_id": 1999,
+      "event_id": null,
+      "ts": "2026-12-02T20:00:06+03:00"
     }
   }
 }
