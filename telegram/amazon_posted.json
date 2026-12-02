@@ -52,29 +52,38 @@
       "url": "https://www.amazon.sa/dp/B0H95KRWDM?tag=pmme06-21",
       "price": 3497.99,
       "was_price": 7018.0
+    },
+    {
+      "asin": "B0DJBWW6NJ",
+      "ts": "2026-12-02T19:10:08+00:00",
+      "discount_percent": 20,
+      "name": "تلفزيون ذكي 98UT90006LA من ال جي",
+      "url": "https://www.amazon.sa/dp/B0DJBWW6NJ?tag=pmme06-21",
+      "price": 4499.0,
+      "was_price": 5599.0
     }
   ],
   "last_draft": {
-    "asin": "B0H95KRWDM",
-    "template": 0,
+    "asin": "B0DJBWW6NJ",
+    "template": 3,
     "cta": null,
-    "product_type": "COFFEE_MAKER",
-    "discount_percent": 50,
-    "name": "ماكينة تحضير القهوة الأوتوماتيكية بالكامل من فيليبس",
-    "url": "https://www.amazon.sa/dp/B0H95KRWDM?tag=pmme06-21",
-    "fee_bucket": "home_grocery_outdoor_appliances_pets_toys",
-    "fee_rate": 0.04,
-    "estimated_commission": 139.9196,
-    "ts": "2026-12-02T19:00:06+00:00",
+    "product_type": "TELEVISION",
+    "discount_percent": 20,
+    "name": "تلفزيون ذكي 98UT90006LA من ال جي",
+    "url": "https://www.amazon.sa/dp/B0DJBWW6NJ?tag=pmme06-21",
+    "fee_bucket": "electronics_pc_wireless_camera_video_games_giftcard",
+    "fee_rate": 0.02,
+    "estimated_commission": 89.98,
+    "ts": "2026-12-02T19:10:06+00:00",
     "promo_codes": [
-      "SUPER20",
-      "APPX30"
+      "APPX30",
+      "NEW20"
     ],
-    "promo_line": "🎟️ كود إضافي: <b>SUPER20</b> (برايم، 20% حتى 75 ريال) و<b>APPX30</b> (التطبيق، 10% حتى 30 ريال)",
-    "price": 3497.99,
-    "was_price": 7018.0
+    "promo_line": "🎟️ كود إضافي: <b>APPX30</b> (التطبيق، 10% حتى 30 ريال) و<b>NEW20</b> (للعملاء الجدد، 20% حتى 30 ريال)",
+    "price": 4499.0,
+    "was_price": 5599.0
   },
-  "last_template": 0,
-  "last_type": "COFFEE_MAKER",
-  "last_fee_bucket": "home_grocery_outdoor_appliances_pets_toys"
+  "last_template": 3,
+  "last_type": "TELEVISION",
+  "last_fee_bucket": "electronics_pc_wireless_camera_video_games_giftcard"
 }
