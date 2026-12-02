@@ -790,8 +790,86 @@ def mark(state_path, asin):
     print(json.dumps({"marked": asin, "posted_count": len(s["posted"])}, ensure_ascii=False))
 
 
-def build_telegram_text(name, pct, url, follow=False, price=None, was_price=None, promo_line=None):
-    """HTML body for Telegram: offer, before/after prices, optional promo code, product link, then coupon-page CTA."""
+
+CATEGORY_TAGS_PATH = os.path.join(os.path.dirname(os.path.abspath(__file__)), "category_tags.json")
+TG_CHANNEL_HASHTAG = "promoredotme"
+_CATEGORY_TAGS_CACHE = None
+
+
+def _norm_tag_text(s):
+    s = (s or "").casefold()
+    s = s.translate(str.maketrans({
+        "أ": "ا", "إ": "ا", "آ": "ا", "ة": "ه", "ى": "ي", "ؤ": "و", "ئ": "ي",
+    }))
+    return re.sub(r"[\u064B-\u0652\u0670\u0640]", "", s)
+
+
+def load_category_tags():
+    global _CATEGORY_TAGS_CACHE
+    if _CATEGORY_TAGS_CACHE is not None:
+        return _CATEGORY_TAGS_CACHE
+    try:
+        with open(CATEGORY_TAGS_PATH, encoding="utf-8") as f:
+            data = json.load(f)
+    except (OSError, json.JSONDecodeError):
+        data = {}
+    kws = []
+    for row in data.get("title_keywords") or []:
+        tag = row.get("tag")
+        needles = [_norm_tag_text(n) for n in (row.get("any") or []) if n]
+        needles = [n for n in needles if n]
+        if tag and needles:
+            kws.append((tag, needles))
+    data["_kw"] = kws
+    data["_types"] = {str(k).upper(): v for k, v in (data.get("product_type") or {}).items()}
+    data["_cats"] = {_norm_tag_text(k): v for k, v in (data.get("category") or {}).items()}
+    data["_overrides"] = {_norm_tag_text(k): v for k, v in (data.get("category_overrides") or {}).items()}
+    data["_allowed"] = set(data.get("tags") or [])
+    _CATEGORY_TAGS_CACHE = data
+    return data
+
+
+def category_tag_for(deal):
+    """Arabic category slug (e.g. جمال_وعناية), or None when the mapping is uncertain."""
+    if not deal:
+        return None
+    cfg = load_category_tags()
+    allowed = cfg.get("_allowed") or set()
+
+    def ok(tag):
+        return tag if tag in allowed else None
+
+    cat = _norm_tag_text((deal.get("category") or "").replace("gl_", ""))
+    ptype = (deal.get("product_type") or "").strip().upper()
+    if cat and cat in cfg["_overrides"]:
+        return ok(cfg["_overrides"][cat])
+    if ptype and ptype in cfg["_types"]:
+        return ok(cfg["_types"][ptype])
+    if cat and cat in cfg["_cats"]:
+        return ok(cfg["_cats"][cat])
+    title = _norm_tag_text(deal.get("title") or "")
+    if title:
+        for tag, needles in cfg["_kw"]:
+            if any(n in title for n in needles):
+                return ok(tag)
+    return None
+
+
+def tg_hashtag_line(tag=None):
+    base = "#أمازون #عروض_السعودية"
+    if not tag:
+        return base
+    channel = (load_category_tags().get("channel") or TG_CHANNEL_HASHTAG).lstrip("@")
+    return f"{base} #{tag}@{channel}"
+
+
+def build_telegram_text(name, pct, url, follow=False, price=None, was_price=None, promo_line=None, deal=None, category_tag=None):
+    """HTML body for Telegram: offer, before/after prices, optional promo code, product link, then coupon-page CTA.
+
+    Category hashtags are Telegram-only and use the channel-specific form #وسم@promoredotme.
+    """
+    if category_tag is None:
+        category_tag = category_tag_for(deal)
     safe = html_escape(name)
     body = random.choice(TG_BODY_TEMPLATES).format(name=safe, pct=int(pct))
     parts = [body]
@@ -803,7 +881,7 @@ def build_telegram_text(name, pct, url, follow=False, price=None, was_price=None
     parts.extend([url, "", "كوبونات خصم للمزيد من المتاجر 👇", COUPON_PAGE_LINK])
     if follow:
         parts.extend(["", random.choice(X_FOLLOW_CTA_VARIANTS)])
-    parts.extend(["", "#أمازون #عروض_السعودية"])
+    parts.extend(["", tg_hashtag_line(category_tag)])
     return "\n".join(parts)
 
 def riyadh_hour():
@@ -930,7 +1008,7 @@ def draft(state_path):
         text = build_telegram_text(
             name, pick["discount_percent"], url, follow=follow,
             price=pick.get("price"), was_price=pick.get("was_price"),
-            promo_line=promo_line or None,
+            promo_line=promo_line or None, deal=pick,
         )
     else:
         avoid_cta = {s.get("last_cta"), (s.get("last_draft") or {}).get("cta")}

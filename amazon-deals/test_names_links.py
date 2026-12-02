@@ -71,6 +71,43 @@ for bad in ["https://www.amazon.sa/-/ar/dp/B0GRJTN7M9?tag=pmme06-21",
     check(bool(L.text_problems("x " + bad)), f"guard accepted {bad}")
 check(L.ar_tagged("https://www.amazon.sa/prime") == "https://www.amazon.sa/prime?tag=pmme06-21", "prime url")
 
+
+# 4) Telegram category hashtags (channel-specific); X text stays unchanged
+CASES = [
+    ({"category": "wireless", "product_type": "CELLULAR_PHONE", "title": "سامسونج جوال جالكسي"}, "جوالات_وإكسسوارات"),
+    ({"category": "pc", "product_type": "MONITOR", "title": "شاشة ألعاب"}, "إلكترونيات"),
+    ({"category": "beauty", "product_type": "SKIN_MOISTURIZER", "title": "مرطب"}, "جمال_وعناية"),
+    ({"category": "luxury_beauty", "product_type": "PERSONAL_FRAGRANCE", "title": "عطر"}, "عطور"),
+    ({"category": "baby_product", "product_type": "SHAMPOO", "title": "جونسون شامبو للأطفال"}, "أطفال"),
+    ({"category": "drugstore", "product_type": "LAUNDRY_DETERGENT", "title": "مسحوق غسيل اومو"}, "البيت"),
+    ({"category": "kitchen", "product_type": "COFFEE_MAKER", "title": "ماكينة قهوة"}, "المطبخ"),
+    ({"category": "grocery", "product_type": "EDIBLE_OIL_VEGETABLE", "title": "زيت زيتون"}, "بقالة"),
+    ({"category": "sports", "product_type": "ROWING_MACHINE", "title": "جهاز تجديف"}, "رياضة"),
+    ({"category": "major_appliances", "product_type": "WASHER", "title": "غسالة"}, "أجهزة_كهربائية"),
+    ({"category": None, "product_type": None, "title": "جهاز مشي كهربائي لللياقة"}, "رياضة"),
+    ({"category": "biss", "product_type": "3D_PRINTER", "title": "طابعة ثلاثية الأبعاد"}, None),
+    ({"category": "drugstore", "product_type": None, "title": "منتج عام بدون كلمات مميزة"}, None),
+]
+for deal, expect in CASES:
+    got = mp.category_tag_for(deal)
+    check(got == expect, f"tag {deal} -> {got!r} expected {expect!r}")
+# X drafts never get a channel-specific category hashtag
+for d, n in accepted[:5]:
+    url = L.product_url(d["asin"])
+    t = mp.build_text(mp.TEMPLATES[0], n, 40, url, extra_lines=[mp.TG_CTA_VARIANTS[0]])
+    check("@promoredotme" not in t, f"X text leaked channel tag for {d['asin']}")
+    tg = mp.build_telegram_text(n, 30, url, price=d.get("price"), was_price=d.get("was_price"), deal=d)
+    check("#أمازون" in tg and "#عروض_السعودية" in tg, f"telegram missing base tags {d['asin']}")
+    tag = mp.category_tag_for(d)
+    if tag:
+        check(f"#{tag}@promoredotme" in tg, f"telegram missing {tag} for {d['asin']}")
+    else:
+        check("@promoredotme" not in tg, f"telegram unexpected channel tag for {d['asin']}: {tg[-80:]}")
+# no deal / unknown -> same hashtags as before
+plain = mp.build_telegram_text("تجربة", 20, "https://www.amazon.sa/dp/B0GRJTN7M9?tag=pmme06-21")
+check(plain.rstrip().endswith("#أمازون #عروض_السعودية"), f"plain telegram hashtags changed: {plain[-60:]!r}")
+check("@promoredotme" not in plain, "plain telegram grew a channel tag")
+
 print(json.dumps({"pool": len(pool), "accepted": len(accepted), "skipped": len(pool) - len(accepted),
                   "failures": fails[:30], "n_fail": len(fails)}, ensure_ascii=False, indent=1))
 sys.exit(1 if fails else 0)
