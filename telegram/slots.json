@@ -67,6 +67,14 @@
       "message_id": 2023,
       "event_id": null,
       "ts": "2026-12-02T21:50:06+03:00"
+    },
+    "2026-12-02T21:55": {
+      "kind": "coupon",
+      "asin": null,
+      "store_key": "new-balance",
+      "message_id": 2024,
+      "event_id": null,
+      "ts": "2026-12-02T21:55:06+03:00"
     }
   }
 }

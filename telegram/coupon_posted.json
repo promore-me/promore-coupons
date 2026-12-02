@@ -1,5 +1,5 @@
 {
-  "last_template_id": 3,
+  "last_template_id": 1,
   "history": [
     {
       "store_key": "victorias-secret",
@@ -24,6 +24,12 @@
       "posted_at": "2026-12-02T21:45:08+0300",
       "template_id": 3,
       "code": "RSA94"
+    },
+    {
+      "store_key": "new-balance",
+      "posted_at": "2026-12-02T21:55:09+0300",
+      "template_id": 1,
+      "code": "D1NV"
     }
   ]
 }
