@@ -39,10 +39,13 @@ DEFAULT_STATE = os.path.join(AMAZON_STATE_DIR, "posted.json")
 # Telegram-only posts use a separate state file so they do not burn the 7-day
 # X cooldown. Telegram always honors X's 7-day marks. X skips a Telegram item
 # for 24h, dropped only if the live pool would otherwise be empty.
+# Telegram itself never reposts an ASIN inside 72h, unless the live price has
+# dropped by at least TELEGRAM_PRICE_DROP_RATIO versus the last Telegram post.
 TELEGRAM_STATE = os.path.join(TELEGRAM_STATE_DIR, "amazon_posted.json")
-TELEGRAM_OWN_SKIP_HOURS = 24
-TELEGRAM_HARD_SKIP_HOURS = 12
+TELEGRAM_OWN_SKIP_HOURS = 72
+TELEGRAM_HARD_SKIP_HOURS = 72
 TELEGRAM_CROSS_SKIP_HOURS = 24
+TELEGRAM_PRICE_DROP_RATIO = 0.10
 
 TG_CHANNEL_LINK = "https://t.me/+TM1JdLhG35kzN2Y8"  # named invite link "x-posts" (join-source tracking); same card as t.me/promoredotme
 X_PROFILE_LINK = "https://x.com/ProMore_Me"
@@ -175,13 +178,52 @@ TEMPLATES = [
 def now_utc():
     return datetime.datetime.now(datetime.timezone.utc)
 
+def _recover_json_objects(raw):
+    found = []
+    try:
+        found.append(json.loads(raw))
+        return found
+    except json.JSONDecodeError:
+        pass
+    chunks = raw.replace("<<<<<<<", "\n---\n").replace("=======", "\n---\n").replace(">>>>>>>", "\n---\n")
+    # Split conflict sides and also try the full text with markers stripped.
+    for part in chunks.split("\n---\n"):
+        part = "\n".join(line for line in part.splitlines() if not line.startswith(">>>>>>>") and not line.startswith("<<<<<<<"))
+        part = part.strip()
+        if not part:
+            continue
+        try:
+            found.append(json.loads(part))
+        except json.JSONDecodeError:
+            continue
+    return found
+
+
 def load_state(path):
     try:
         with open(path, encoding="utf-8") as f:
-            s = json.load(f)
-    except (FileNotFoundError, json.JSONDecodeError):
-        s = {}
-    s.setdefault("posted", [])
+            raw = f.read()
+    except FileNotFoundError:
+        return {"posted": []}
+    if not raw.strip():
+        return {"posted": []}
+    found = _recover_json_objects(raw)
+    s = {}
+    posts = []
+    seen = set()
+    for obj in found:
+        if not isinstance(obj, dict):
+            continue
+        s = {**s, **obj}
+        for row in obj.get("posted") or []:
+            if not isinstance(row, dict):
+                continue
+            key = (row.get("asin"), row.get("ts"))
+            if key in seen:
+                continue
+            seen.add(key)
+            posts.append(row)
+    s["posted"] = posts
     return s
 
 def save_state(path, s):
@@ -618,6 +660,50 @@ def asins_from_state_file(path, *, days=None, hours=None):
     return recent_asins(load_state(path), days=days, hours=hours)
 
 
+def last_posted_by_asin(state, *, hours=None):
+    """Most recent posted row per ASIN, optionally limited to a trailing window."""
+    cutoff = None
+    if hours is not None:
+        cutoff = now_utc() - datetime.timedelta(hours=hours)
+    out = {}
+    for p in state.get("posted") or []:
+        asin = p.get("asin")
+        ts = p.get("ts")
+        if not asin or not ts:
+            continue
+        try:
+            when = datetime.datetime.fromisoformat(ts)
+        except ValueError:
+            continue
+        if cutoff is not None and when < cutoff:
+            continue
+        prev = out.get(asin)
+        if prev is None or when >= datetime.datetime.fromisoformat(prev["ts"]):
+            out[asin] = p
+    return out
+
+
+def price_drop_asins(state, deals, *, hours, ratio=None):
+    """ASINs posted in the window whose live price fell by at least `ratio`."""
+    ratio = TELEGRAM_PRICE_DROP_RATIO if ratio is None else ratio
+    last = last_posted_by_asin(state, hours=hours)
+    live = {d.get("asin"): d for d in deals if d.get("asin")}
+    ok = set()
+    for asin, row in last.items():
+        prev = row.get("price")
+        cur = (live.get(asin) or {}).get("price")
+        try:
+            prev = float(prev)
+            cur = float(cur)
+        except (TypeError, ValueError):
+            continue
+        if prev <= 0 or cur <= 0:
+            continue
+        if cur <= prev * (1.0 - ratio) and cur < prev - 0.5:
+            ok.add(asin)
+    return ok
+
+
 # ---------------- Amazon.sa promo codes (optional extra line) ----------------
 PROMO_STATE_CANONICAL = "/workspace/social/state/amazon_promo_codes.json"
 
@@ -933,13 +1019,13 @@ def draft(state_path):
     using_telegram = state_abs == os.path.abspath(TELEGRAM_STATE)
     x_marks = asins_from_state_file(DEFAULT_STATE, days=REPOST_DAYS)
     if using_telegram:
-        soft = recent_asins(s, hours=TELEGRAM_OWN_SKIP_HOURS)
-        hard = recent_asins(s, hours=TELEGRAM_HARD_SKIP_HOURS) | x_marks
-        cands = _qualifying(deals, soft | hard)
-        if not cands:
-            # Allow a 12–24h repeat rather than go silent, but never within 12h
-            # and never an ASIN X still has in its 7-day window.
-            cands = _qualifying(deals, hard)
+        # 72h hard skip, plus X's 7-day marks. A meaningful price drop is the
+        # only way to reuse a Telegram ASIN inside the 72h window; never relax
+        # just because the remaining pool is small.
+        skipped = recent_asins(s, hours=TELEGRAM_OWN_SKIP_HOURS)
+        dropped = price_drop_asins(s, deals, hours=TELEGRAM_OWN_SKIP_HOURS)
+        banned = (skipped - dropped) | x_marks
+        cands = _qualifying(deals, banned)
     else:
         skip = recent_asins(s, days=REPOST_DAYS)
         extra = asins_from_state_file(TELEGRAM_STATE, hours=TELEGRAM_CROSS_SKIP_HOURS)
@@ -1074,9 +1160,9 @@ def rank_candidates(state_path, limit=12, telegram=False):
     cache = fetch_deals.load_pool(tag=TAG)
     deals = cache.get("deals") or []
     if telegram:
-        skip = recent_asins(s, hours=TELEGRAM_OWN_SKIP_HOURS)
-        skip |= recent_asins(s, hours=TELEGRAM_HARD_SKIP_HOURS)
-        skip |= asins_from_state_file(DEFAULT_STATE, days=REPOST_DAYS)
+        skipped = recent_asins(s, hours=TELEGRAM_OWN_SKIP_HOURS)
+        dropped = price_drop_asins(s, deals, hours=TELEGRAM_OWN_SKIP_HOURS)
+        skip = (skipped - dropped) | asins_from_state_file(DEFAULT_STATE, days=REPOST_DAYS)
     else:
         skip = recent_asins(s, days=REPOST_DAYS)
         skip |= asins_from_state_file(TELEGRAM_STATE, hours=TELEGRAM_CROSS_SKIP_HOURS)

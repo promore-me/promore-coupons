@@ -107,19 +107,34 @@ def _is_runner_run(run: dict) -> bool:
     name = f"{run.get('display_title') or ''} {run.get('name') or ''}".lower()
     if "telegram-runner" in name or "telegram runner" in name:
         return True
-    # Fallback if run-name is missing: inspect jobs when this is our workflow.
+    event = (run.get("event") or "").lower()
+    # Older run-name values, or a missing display_title, still count as a
+    # runner when this is a workflow_dispatch that is not a oneshot job.
+    if event == "workflow_dispatch":
+        if any(tag in name for tag in ("watchdog", "digest", "pin", "oneshot", "telegram-post", "telegram-schedule")):
+            return False
+        if "runner" in name:
+            return True
+        if name.strip() in ("telegram post", "telegram-post", ""):
+            return True
     return False
+
+
+class RunnerListError(RuntimeError):
+    pass
 
 
 def list_runner_runs(statuses: tuple[str, ...] = ("in_progress", "queued")) -> list[dict]:
     found: list[dict] = []
     seen: set[int] = set()
+    errors = 0
     for status in statuses:
         path = f"/repos/{REPO}/actions/workflows/{WORKFLOW_FILE}/runs?status={status}&per_page=20"
         try:
             _st, data = _api("GET", path)
         except Exception as exc:
             log(f"warn: list runs ({status}): {exc}")
+            errors += 1
             continue
         for run in data.get("workflow_runs") or []:
             rid = run.get("id")
@@ -127,12 +142,20 @@ def list_runner_runs(statuses: tuple[str, ...] = ("in_progress", "queued")) -> l
                 continue
             seen.add(rid)
             found.append(run)
+    if errors == len(statuses):
+        raise RunnerListError("could not list workflow runs")
     return found
 
 
 def earlier_runners_exist() -> bool:
+    # Fail closed: if we cannot see other runs, do not post (avoids two primaries).
+    try:
+        runs = list_runner_runs()
+    except RunnerListError as exc:
+        log(f"warn: {exc}; not posting until listing works")
+        return True
     mine = int(RUN_ID) if RUN_ID.isdigit() else 0
-    for run in list_runner_runs():
+    for run in runs:
         rid = int(run.get("id") or 0)
         if mine and rid == mine:
             continue
@@ -165,12 +188,26 @@ def _git(*args: str, check: bool = True) -> subprocess.CompletedProcess:
     )
 
 
+def _union_origin_ledgers() -> list[str]:
+    """Merge origin/tg-state ledger JSON into the worktree (union, never wipe)."""
+    try:
+        import merge_state
+        changed = merge_state.union_tree_with_origin(STATE_ROOT, "origin/tg-state")
+        if changed:
+            log("union-merged ledgers with origin: " + ", ".join(changed))
+        return changed
+    except Exception as exc:
+        log(f"warn: ledger union: {exc}")
+        return []
+
+
 def pull_state() -> None:
     r = _git("fetch", "origin", "tg-state", check=False)
     if r.returncode != 0:
         log(f"warn: git fetch: {_redact(r.stderr or r.stdout)}")
         return
-    # If the worktree is clean, fast-forward. If dirty, leave it for push_state.
+    # Always union ledgers first so a short local copy cannot hide remote history.
+    _union_origin_ledgers()
     dirty = _git("status", "--porcelain", check=False)
     if (dirty.stdout or "").strip():
         return
@@ -190,12 +227,27 @@ def push_state(message: str) -> None:
         return
     for attempt in range(1, 4):
         _git("fetch", "origin", "tg-state", check=False)
+        if _union_origin_ledgers():
+            _git("add", "--", "telegram", "amazon-deals", "coupons", check=False)
+            _git("commit", "--amend", "--no-edit", check=False)
         rb = _git("rebase", "origin/tg-state", check=False)
         if rb.returncode != 0:
             log(f"warn: rebase failed (attempt {attempt}); aborting rebase")
             _git("rebase", "--abort", check=False)
-            # Last resort: merge, preferring our telegram ledger on conflict
-            _git("merge", "origin/tg-state", "-m", "merge tg-state", check=False)
+            # Union ledgers, then merge. On conflict, rewrite ledgers from both
+            # sides so a short copy can never wipe posted history.
+            _union_origin_ledgers()
+            merged = _git("merge", "origin/tg-state", "-m", "merge tg-state", check=False)
+            if merged.returncode != 0:
+                _union_origin_ledgers()
+                _git("checkout", "--ours", "--", "telegram/amazon_tmp.jpg", "telegram/event_tmp.jpg", "telegram/coupon_last_run.json", check=False)
+                _git("add", "--", "telegram", "amazon-deals", "coupons", "README.md", ".gitignore", check=False)
+                cm = _git("commit", "-m", "merge tg-state (union ledgers)", check=False)
+                if cm.returncode != 0:
+                    log(f"warn: merge commit failed: {_redact(cm.stderr or cm.stdout)}")
+                    _git("merge", "--abort", check=False)
+                    time.sleep(2)
+                    continue
         p = _git("push", "origin", "HEAD:tg-state", check=False)
         if p.returncode == 0:
             log("pushed tg-state")

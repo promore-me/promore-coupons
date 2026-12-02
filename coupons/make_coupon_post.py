@@ -50,11 +50,12 @@ LAST_RUN_JSON = DIR / "last_run.json"
 # Telegram-only hourly posts use a separate state file so they do not burn the
 # 3-day X per-store cooldown. X still skips a Telegram store for 12h (dropped
 # only if every remaining store would be blocked). Telegram always honors X's
-# 3-day marks and never relaxes into them. Telegram's own per-store cooldown
-# is 6 hours; wording/code rotate when a store comes around again.
+# 3-day marks and never relaxes into them. Telegram does not repost the same
+# store offer or the same coupon code within 72 hours.
 TG_POSTED_JSON = TG_DIR / "coupon_posted.json"
 TG_LAST_RUN_JSON = TG_DIR / "coupon_last_run.json"
-TG_OWN_COOLDOWN = timedelta(hours=6)
+TG_OWN_COOLDOWN = timedelta(hours=72)
+TG_CODE_COOLDOWN = timedelta(hours=72)
 TG_CROSS_COOLDOWN = timedelta(hours=12)
 LOGOS_DIR = DIR / "logos" / "cache"
 OUT_DIR = DIR / "out"
@@ -457,6 +458,26 @@ def cooldown_store_keys(
             continue
         if when - ts < cooldown:
             blocked.add(key)
+    return blocked
+
+
+def cooldown_code_keys(
+    posted: dict,
+    when: datetime | None = None,
+    cooldown: timedelta | None = None,
+) -> set[tuple[str, str]]:
+    """(store_key, CODE) pairs posted inside the coupon-code cooldown."""
+    when = when or now_riyadh()
+    cooldown = TG_CODE_COOLDOWN if cooldown is None else cooldown
+    blocked: set[tuple[str, str]] = set()
+    for row in posted.get("history") or []:
+        key = row.get("store_key")
+        code = (row.get("code") or "").strip().upper()
+        ts = parse_end_date(row.get("posted_at"))
+        if not key or not code or ts is None:
+            continue
+        if when - ts < cooldown:
+            blocked.add((key, code))
     return blocked
 
 
@@ -957,6 +978,13 @@ def cmd_mark(store: str, state_path: Path | None = None) -> int:
     posted.setdefault("history", []).append(entry)
     if template_id is not None:
         posted["last_template_id"] = template_id
+    cutoff = now_riyadh() - timedelta(days=30)
+    kept = []
+    for row in posted.get("history") or []:
+        ts = parse_end_date(row.get("posted_at"))
+        if ts is None or ts >= cutoff:
+            kept.append(row)
+    posted["history"] = kept
     save_json(state_path, posted)
     if state_path.resolve() == POSTED_JSON.resolve():
         _sync_github_best_effort()
@@ -972,7 +1000,7 @@ def cmd_generate(state_path: Path | None = None) -> int:
     grouped = group_one_per_store(usable)
     posted = load_posted(state_path)
     if is_telegram_state(state_path):
-        # Telegram-only: 24h own skip (soft) + X's 3-day marks (hard).
+        # Telegram-only: 72h store + code skip (hard) + X's 3-day marks.
         blocked = cooldown_store_keys(posted, cooldown=TG_OWN_COOLDOWN)
         hard_blocked = cooldown_store_keys(load_posted(POSTED_JSON), cooldown=COOLDOWN)
         log_label = "telegram"
@@ -1004,6 +1032,31 @@ def cmd_generate(state_path: Path | None = None) -> int:
     destination = "telegram" if is_telegram_state(state_path) else "x"
     if destination == "telegram":
         coupon = rotate_code(coupon, usable, posted)
+        blocked_codes = cooldown_code_keys(posted, cooldown=TG_CODE_COOLDOWN)
+        pair = (coupon["store_key"], (coupon.get("code") or "").strip().upper())
+        if pair[1] and pair in blocked_codes:
+            alts = [
+                c for c in usable
+                if c.get("store_key") == coupon["store_key"]
+                and (c.get("code") or "").strip().upper()
+                and (c["store_key"], (c.get("code") or "").strip().upper()) not in blocked_codes
+            ]
+            if alts:
+                coupon = best_coupon_for_store(alts)
+            else:
+                retry = [
+                    c for c in grouped
+                    if c["store_key"] not in blocked
+                    and c["store_key"] not in hard_blocked
+                    and c["store_key"] != coupon["store_key"]
+                ]
+                if not retry:
+                    raise RuntimeError("all coupon stores are within the cooldown")
+                coupon = pick_coupon(
+                    retry, blocked, demand, hard_blocked=hard_blocked, posted=posted,
+                    allow_relax=False,
+                )
+                coupon = rotate_code(coupon, usable, posted)
     text, template_id = build_tweet(coupon, posted.get("last_template_id"), destination=destination)
     logo_path = fetch_logo(coupon)
     image_path = render_image(coupon, logo_path)

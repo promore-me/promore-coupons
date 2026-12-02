@@ -6,9 +6,9 @@ tapering to 10/15/20/30 and stopping off-peak, with separate weekday,
 Thursday, Friday and Saturday profiles.
 
 Mix is 1:1: each post alternates Amazon deal / coupon (from the ledger's last
-kind). If the wanted kind has nothing fresh (coupon stores all inside their 6h
-cooldown, or no unposted Amazon deal), the other kind is used; if neither has
-anything, the slot is skipped rather than reposting a duplicate.
+kind). If the wanted kind has nothing fresh (coupon stores/codes all inside their
+72h cooldown, or no unposted Amazon deal), the other kind is used; if neither
+has anything, the slot is skipped rather than reposting a duplicate.
 
 A late run posts only the most recently due slot (and only while still inside
 that slot's interval), never posts the same slot twice (slots.json ledger),
@@ -113,9 +113,24 @@ def acquire_lock():
 
 def load_json(path: Path, default):
     try:
-        return json.loads(path.read_text(encoding="utf-8"))
-    except (OSError, json.JSONDecodeError):
+        raw = path.read_text(encoding="utf-8")
+    except OSError:
         return default
+    if not raw.strip():
+        return default
+    try:
+        return json.loads(raw)
+    except json.JSONDecodeError:
+        try:
+            import merge_state
+            recovered = merge_state._parse_json_text(raw)
+            if recovered is not None:
+                log(f"recovered JSON from conflicted {path.name}")
+                return recovered
+        except Exception:
+            pass
+        log(f"error: {path.name} is not valid JSON; refusing to overwrite it")
+        raise
 
 
 def save_json(path: Path, data) -> None:
@@ -427,6 +442,7 @@ def main(argv=None) -> int:
             "kind": kind,
             "asin": item.get("asin"),
             "store_key": item.get("store_key"),
+            "code": item.get("code"),
             "message_id": posted.get("message_id"),
             "event_id": item.get("event_id"),
             "ts": now.isoformat(timespec="seconds"),

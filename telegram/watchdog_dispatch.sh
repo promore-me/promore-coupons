@@ -45,6 +45,7 @@ api_code() {
 }
 
 runner_active=0
+list_ok=0
 body="$(mktemp)"
 cleanup() { rm -f "$body" "${payload:-}"; }
 trap cleanup EXIT
@@ -55,14 +56,22 @@ for status in in_progress queued; do
     echo "watchdog: list runs (${status}) HTTP ${code}" >&2
     continue
   fi
+  list_ok=1
   count=$(python3 -c '
 import json,sys
 data=json.load(open(sys.argv[1], encoding="utf-8"))
 n=0
 for run in data.get("workflow_runs") or []:
     name=f"{run.get("display_title") or ""} {run.get("name") or ""}".lower()
+    event=(run.get("event") or "").lower()
     if "telegram-runner" in name or "telegram runner" in name:
         n+=1
+        continue
+    if event == "workflow_dispatch":
+        if any(tag in name for tag in ("watchdog", "digest", "pin", "oneshot", "telegram-post", "telegram-schedule")):
+            continue
+        if "runner" in name or name.strip() in ("telegram post", "telegram-post", ""):
+            n+=1
 print(n)
 ' "$body")
   if [ "${count:-0}" -gt 0 ]; then
@@ -70,6 +79,11 @@ print(n)
     break
   fi
 done
+
+if [ "$list_ok" != "1" ]; then
+  echo "watchdog: could not list runs; not dispatching" >&2
+  exit 0
+fi
 
 if [ "$runner_active" -eq 1 ]; then
   echo "watchdog: runner already in progress or queued"
