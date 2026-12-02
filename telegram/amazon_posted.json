@@ -943,24 +943,33 @@
       "url": "https://www.amazon.sa/dp/B0GH2P36PL?tag=pmme06-21",
       "price": 639.96,
       "was_price": 759.99
+    },
+    {
+      "asin": "B0CTD76W9C",
+      "ts": "2026-12-02T09:10:07+00:00",
+      "discount_percent": 17,
+      "name": "معالج كمبيوتر من آي إم دي رايزن 7",
+      "url": "https://www.amazon.sa/dp/B0CTD76W9C?tag=pmme06-21",
+      "price": 1099.0,
+      "was_price": 1329.0
     }
   ],
   "last_draft": {
-    "asin": "B0GH2P36PL",
-    "template": 1,
+    "asin": "B0CTD76W9C",
+    "template": 3,
     "cta": null,
-    "product_type": null,
-    "discount_percent": 16,
-    "name": "شاشة CRUA 32 inch Curved Gaming Monitor 200Hz FHD",
-    "url": "https://www.amazon.sa/dp/B0GH2P36PL?tag=pmme06-21",
+    "product_type": "COMPUTER_PROCESSOR",
+    "discount_percent": 17,
+    "name": "معالج كمبيوتر من آي إم دي رايزن 7",
+    "url": "https://www.amazon.sa/dp/B0CTD76W9C?tag=pmme06-21",
     "fee_bucket": "electronics_pc_wireless_camera_video_games_giftcard",
     "fee_rate": 0.02,
-    "estimated_commission": 12.7992,
-    "ts": "2026-12-02T08:40:06+00:00",
-    "price": 639.96,
-    "was_price": 759.99
+    "estimated_commission": 21.98,
+    "ts": "2026-12-02T09:10:06+00:00",
+    "price": 1099.0,
+    "was_price": 1329.0
   },
-  "last_template": 1,
-  "last_type": null,
+  "last_template": 3,
+  "last_type": "COMPUTER_PROCESSOR",
   "last_fee_bucket": "electronics_pc_wireless_camera_video_games_giftcard"
 }
