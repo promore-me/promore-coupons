@@ -1,5 +1,5 @@
 {
-  "last_template_id": 7,
+  "last_template_id": 4,
   "history": [
     {
       "store_key": "under-armour",
@@ -17,6 +17,18 @@
       "posted_at": "2026-11-30T21:30:49+0300",
       "template_id": 7,
       "code": "FRB"
+    },
+    {
+      "store_key": "metro-brazil",
+      "posted_at": "2026-12-01T17:30:07+0300",
+      "template_id": 6,
+      "code": "DCM43"
+    },
+    {
+      "store_key": "jeeny",
+      "posted_at": "2026-12-01T22:18:13+0300",
+      "template_id": 4,
+      "code": "AAKW"
     }
   ]
 }

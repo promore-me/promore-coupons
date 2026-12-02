@@ -53,23 +53,37 @@
       "discount_percent": 20,
       "name": "‎التخفي",
       "url": "https://www.amazon.sa/dp/B0GRJTN7M9?tag=pmme06-21"
+    },
+    {
+      "asin": "B0DSLVCPQB",
+      "ts": "2026-12-01T17:01:14+00:00",
+      "discount_percent": 44,
+      "name": "جوال سامسونج جالكسي S25 الترا",
+      "url": "https://www.amazon.sa/-/ar/dp/B0DSLVCPQB?tag=pmme06-21"
+    },
+    {
+      "asin": "B0CV7FZ7ND",
+      "ts": "2026-12-01T19:34:05+00:00",
+      "discount_percent": 26,
+      "name": "مجفف ومصفف شعر دايسون اير راب متعدد الاستخدامات",
+      "url": "https://www.amazon.sa/dp/B0CV7FZ7ND?tag=pmme06-21"
     }
   ],
   "last_draft": {
-    "asin": "B0GRJTN7M9",
-    "template": 4,
-    "cta": 5,
-    "product_type": "WEARABLE_COMPUTER",
-    "discount_percent": 20,
-    "name": "‎التخفي",
-    "url": "https://www.amazon.sa/dp/B0GRJTN7M9?tag=pmme06-21",
+    "asin": "B0CV7FZ7ND",
+    "template": 0,
+    "cta": 2,
+    "product_type": "HAIR_DRYER",
+    "discount_percent": 26,
+    "name": "مجفف ومصفف شعر دايسون اير راب متعدد الاستخدامات",
+    "url": "https://www.amazon.sa/dp/B0CV7FZ7ND?tag=pmme06-21",
     "fee_bucket": "baby_beauty_health_sports_auto",
     "fee_rate": 0.07,
-    "estimated_commission": 123.83,
-    "ts": "2026-12-01T10:08:17+00:00"
+    "estimated_commission": 118.51,
+    "ts": "2026-12-01T19:33:53+00:00"
   },
-  "last_template": 4,
-  "last_type": "WEARABLE_COMPUTER",
-  "last_cta": 5,
+  "last_template": 0,
+  "last_type": "HAIR_DRYER",
+  "last_cta": 2,
   "last_fee_bucket": "baby_beauty_health_sports_auto"
 }
