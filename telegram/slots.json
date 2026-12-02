@@ -1903,6 +1903,14 @@
       "message_id": 1988,
       "event_id": null,
       "ts": "2026-12-02T18:10:06+03:00"
+    },
+    "2026-12-02T18:20": {
+      "kind": "coupon",
+      "asin": null,
+      "store_key": "hm",
+      "message_id": 1989,
+      "event_id": null,
+      "ts": "2026-12-02T18:20:06+03:00"
     }
   }
 }
