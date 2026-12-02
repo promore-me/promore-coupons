@@ -17,29 +17,36 @@
       "url": "https://www.amazon.sa/dp/B0GLGKCVYD?tag=pmme06-21",
       "price": 5197.0,
       "was_price": 7999.0
+    },
+    {
+      "asin": "B0DSLS4MN7",
+      "ts": "2026-12-02T18:30:08+00:00",
+      "discount_percent": 44,
+      "name": "جوال سامسونج جالكسي S25 الترا",
+      "url": "https://www.amazon.sa/dp/B0DSLS4MN7?tag=pmme06-21",
+      "price": 2948.0
     }
   ],
   "last_draft": {
-    "asin": "B0GLGKCVYD",
-    "template": 5,
+    "asin": "B0DSLS4MN7",
+    "template": 2,
     "cta": null,
-    "product_type": "ROBOTIC_VACUUM_CLEANER",
-    "discount_percent": 35,
-    "name": "دريمي X60 Ultra Complete",
-    "url": "https://www.amazon.sa/dp/B0GLGKCVYD?tag=pmme06-21",
-    "fee_bucket": "home_grocery_outdoor_appliances_pets_toys",
-    "fee_rate": 0.04,
-    "estimated_commission": 207.88,
-    "ts": "2026-12-02T18:20:06+00:00",
+    "product_type": "CELLULAR_PHONE",
+    "discount_percent": 44,
+    "name": "جوال سامسونج جالكسي S25 الترا",
+    "url": "https://www.amazon.sa/dp/B0DSLS4MN7?tag=pmme06-21",
+    "fee_bucket": "electronics_pc_wireless_camera_video_games_giftcard",
+    "fee_rate": 0.02,
+    "estimated_commission": 58.96,
+    "ts": "2026-12-02T18:30:06+00:00",
     "promo_codes": [
-      "NEW20",
-      "SUPER20"
+      "SUPER20",
+      "APPX30"
     ],
-    "promo_line": "🎟️ كود إضافي: <b>NEW20</b> (للعملاء الجدد، 20% حتى 30 ريال) و<b>SUPER20</b> (برايم، 20% حتى 75 ريال)",
-    "price": 5197.0,
-    "was_price": 7999.0
+    "promo_line": "🎟️ كود إضافي: <b>SUPER20</b> (برايم، 20% حتى 75 ريال) و<b>APPX30</b> (التطبيق، 10% حتى 30 ريال)",
+    "price": 2948.0
   },
-  "last_template": 5,
-  "last_type": "ROBOTIC_VACUUM_CLEANER",
-  "last_fee_bucket": "home_grocery_outdoor_appliances_pets_toys"
+  "last_template": 2,
+  "last_type": "CELLULAR_PHONE",
+  "last_fee_bucket": "electronics_pc_wireless_camera_video_games_giftcard"
 }
