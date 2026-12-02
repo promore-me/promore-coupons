@@ -2011,6 +2011,14 @@
       "message_id": 2002,
       "event_id": null,
       "ts": "2026-12-02T20:25:06+03:00"
+    },
+    "2026-12-02T20:30": {
+      "kind": "coupon",
+      "asin": null,
+      "store_key": "maje",
+      "message_id": 2003,
+      "event_id": null,
+      "ts": "2026-12-02T20:30:06+03:00"
     }
   }
 }
