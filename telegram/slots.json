@@ -1783,6 +1783,14 @@
       "message_id": 1973,
       "event_id": null,
       "ts": "2026-12-02T14:20:06+03:00"
+    },
+    "2026-12-02T14:40": {
+      "kind": "amazon",
+      "asin": "B0FM3PTRD1",
+      "store_key": null,
+      "message_id": 1974,
+      "event_id": null,
+      "ts": "2026-12-02T14:40:06+03:00"
     }
   }
 }

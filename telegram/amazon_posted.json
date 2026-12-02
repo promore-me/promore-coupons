@@ -997,24 +997,38 @@
       "url": "https://www.amazon.sa/dp/B0F55J9F1V?tag=pmme06-21",
       "price": 1.0,
       "was_price": 4.0
+    },
+    {
+      "asin": "B0FM3PTRD1",
+      "ts": "2026-12-02T11:40:43+00:00",
+      "discount_percent": 20,
+      "name": "مكنسة كهربائية روبوتية من روبوروك بشفط 25000 باسكال",
+      "url": "https://www.amazon.sa/dp/B0FM3PTRD1?tag=pmme06-21",
+      "price": 3596.4,
+      "was_price": 4499.0
     }
   ],
   "last_draft": {
-    "asin": "B0F55J9F1V",
-    "template": 4,
+    "asin": "B0FM3PTRD1",
+    "template": 5,
     "cta": null,
-    "product_type": null,
-    "discount_percent": 56,
-    "name": "LG غسالة صحون بـ14 مكان",
-    "url": "https://www.amazon.sa/dp/B0F55J9F1V?tag=pmme06-21",
+    "product_type": "ROBOTIC_VACUUM_CLEANER",
+    "discount_percent": 20,
+    "name": "مكنسة كهربائية روبوتية من روبوروك بشفط 25000 باسكال",
+    "url": "https://www.amazon.sa/dp/B0FM3PTRD1?tag=pmme06-21",
     "fee_bucket": "home_grocery_outdoor_appliances_pets_toys",
     "fee_rate": 0.04,
-    "estimated_commission": 0.04,
-    "ts": "2026-12-02T11:00:06+00:00",
-    "price": 1.0,
-    "was_price": 4.0
+    "estimated_commission": 143.856,
+    "ts": "2026-12-02T11:40:42+00:00",
+    "promo_codes": [
+      "APPX30",
+      "NEW20"
+    ],
+    "promo_line": "🎟️ كود إضافي: <b>APPX30</b> (التطبيق، 10% حتى 30 ريال) و<b>NEW20</b> (للعملاء الجدد، 20% حتى 30 ريال)",
+    "price": 3596.4,
+    "was_price": 4499.0
   },
-  "last_template": 4,
-  "last_type": null,
+  "last_template": 5,
+  "last_type": "ROBOTIC_VACUUM_CLEANER",
   "last_fee_bucket": "home_grocery_outdoor_appliances_pets_toys"
 }
