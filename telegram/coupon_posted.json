@@ -2,10 +2,1666 @@
   "last_template_id": 1,
   "history": [
     {
+      "store_key": "vogacloset",
+      "posted_at": "2026-11-29T23:20:03+0300",
+      "template_id": 5,
+      "code": "FRB"
+    },
+    {
+      "store_key": "vogacloset",
+      "posted_at": "2026-11-29T23:20:03+03:00",
+      "code": null,
+      "message_id": 1727
+    },
+    {
+      "store_key": "vogacloset",
+      "posted_at": "2026-11-30T08:20:02+0300",
+      "template_id": 1,
+      "code": "FRB"
+    },
+    {
+      "store_key": "vogacloset",
+      "posted_at": "2026-11-30T08:20:02+03:00",
+      "code": null,
+      "message_id": 1731
+    },
+    {
+      "store_key": "metro-brazil",
+      "posted_at": "2026-11-30T08:50:25+0300",
+      "template_id": 3,
+      "code": "DCM43"
+    },
+    {
+      "store_key": "metro-brazil",
+      "posted_at": "2026-11-30T08:50:25+03:00",
+      "code": null,
+      "message_id": 1732
+    },
+    {
+      "store_key": "squatwolf",
+      "posted_at": "2026-11-30T09:50:03+0300",
+      "template_id": 4,
+      "code": "kt38"
+    },
+    {
+      "store_key": "squatwolf",
+      "posted_at": "2026-11-30T09:50:03+03:00",
+      "code": null,
+      "message_id": 1734
+    },
+    {
+      "store_key": "sun-and-sand-sports",
+      "posted_at": "2026-11-30T10:33:01+03:00",
+      "code": null,
+      "message_id": 1737
+    },
+    {
+      "store_key": "sun-and-sand-sports",
+      "posted_at": "2026-11-30T10:33:04+0300",
+      "template_id": 2,
+      "code": "GFD40"
+    },
+    {
+      "store_key": "hm",
+      "posted_at": "2026-11-30T10:50:06+03:00",
+      "code": null,
+      "message_id": 1739
+    },
+    {
+      "store_key": "hm",
+      "posted_at": "2026-11-30T10:50:08+0300",
+      "template_id": 0,
+      "code": "DWMX"
+    },
+    {
+      "store_key": "estaie",
+      "posted_at": "2026-11-30T11:10:05+03:00",
+      "code": null,
+      "message_id": 1741
+    },
+    {
+      "store_key": "estaie",
+      "posted_at": "2026-11-30T11:10:07+0300",
+      "template_id": 3,
+      "code": "EST36"
+    },
+    {
+      "store_key": "jeeny",
+      "posted_at": "2026-11-30T11:30:05+03:00",
+      "code": null,
+      "message_id": 1743
+    },
+    {
+      "store_key": "jeeny",
+      "posted_at": "2026-11-30T11:30:07+0300",
+      "template_id": 1,
+      "code": "AAKW"
+    },
+    {
+      "store_key": "victorias-secret",
+      "posted_at": "2026-11-30T11:50:05+03:00",
+      "code": null,
+      "message_id": 1745
+    },
+    {
+      "store_key": "victorias-secret",
+      "posted_at": "2026-11-30T11:50:07+0300",
+      "template_id": 3,
+      "code": "DTCJ"
+    },
+    {
+      "store_key": "foot-locker",
+      "posted_at": "2026-11-30T12:10:05+03:00",
+      "code": null,
+      "message_id": 1747
+    },
+    {
+      "store_key": "foot-locker",
+      "posted_at": "2026-11-30T12:10:07+0300",
+      "template_id": 0,
+      "code": "DZP6"
+    },
+    {
+      "store_key": "new-balance",
+      "posted_at": "2026-11-30T12:30:05+03:00",
+      "code": null,
+      "message_id": 1749
+    },
+    {
+      "store_key": "new-balance",
+      "posted_at": "2026-11-30T12:30:07+0300",
+      "template_id": 2,
+      "code": "D1NV"
+    },
+    {
+      "store_key": "crocs",
+      "posted_at": "2026-11-30T12:50:05+03:00",
+      "code": null,
+      "message_id": 1751
+    },
+    {
+      "store_key": "crocs",
+      "posted_at": "2026-11-30T12:50:07+0300",
+      "template_id": 1,
+      "code": "RN"
+    },
+    {
+      "store_key": "toyou",
+      "posted_at": "2026-11-30T13:10:05+03:00",
+      "code": null,
+      "message_id": 1753
+    },
+    {
+      "store_key": "toyou",
+      "posted_at": "2026-11-30T13:10:07+0300",
+      "template_id": 0,
+      "code": "G206"
+    },
+    {
+      "store_key": "watsons",
+      "posted_at": "2026-11-30T13:30:05+03:00",
+      "code": null,
+      "message_id": 1755
+    },
+    {
+      "store_key": "watsons",
+      "posted_at": "2026-11-30T13:30:07+0300",
+      "template_id": 4,
+      "code": "WA93"
+    },
+    {
+      "store_key": "right-bite-ksa",
+      "posted_at": "2026-11-30T13:50:05+03:00",
+      "code": null,
+      "message_id": 1757
+    },
+    {
+      "store_key": "right-bite-ksa",
+      "posted_at": "2026-11-30T13:50:07+0300",
+      "template_id": 1,
+      "code": "RSA94"
+    },
+    {
+      "store_key": "muji",
+      "posted_at": "2026-11-30T14:10:05+03:00",
+      "code": null,
+      "message_id": 1759
+    },
+    {
+      "store_key": "muji",
+      "posted_at": "2026-11-30T14:10:07+0300",
+      "template_id": 0,
+      "code": "D2096"
+    },
+    {
+      "store_key": "vogacloset",
+      "posted_at": "2026-11-30T14:30:05+03:00",
+      "code": null,
+      "message_id": 1761
+    },
+    {
+      "store_key": "vogacloset",
+      "posted_at": "2026-11-30T14:30:07+0300",
+      "template_id": 4,
+      "code": "FRB"
+    },
+    {
+      "store_key": "columbia",
+      "posted_at": "2026-11-30T14:50:05+03:00",
+      "code": null,
+      "message_id": 1763
+    },
+    {
+      "store_key": "columbia",
+      "posted_at": "2026-11-30T14:50:07+0300",
+      "template_id": 0,
+      "code": "CLM31"
+    },
+    {
+      "store_key": "metro-brazil",
+      "posted_at": "2026-11-30T15:10:05+03:00",
+      "code": null,
+      "message_id": 1765
+    },
+    {
+      "store_key": "metro-brazil",
+      "posted_at": "2026-11-30T15:10:07+0300",
+      "template_id": 1,
+      "code": "DCM43"
+    },
+    {
+      "store_key": "noon",
+      "posted_at": "2026-11-30T15:30:05+03:00",
+      "code": null,
+      "message_id": 1767
+    },
+    {
+      "store_key": "noon",
+      "posted_at": "2026-11-30T15:30:07+0300",
+      "template_id": 2,
+      "code": "NDX13"
+    },
+    {
+      "store_key": "squatwolf",
+      "posted_at": "2026-11-30T15:50:05+03:00",
+      "code": null,
+      "message_id": 1769
+    },
+    {
+      "store_key": "squatwolf",
+      "posted_at": "2026-11-30T15:50:07+0300",
+      "template_id": 1,
+      "code": "kt38"
+    },
+    {
+      "store_key": "osma",
+      "posted_at": "2026-11-30T16:10:05+03:00",
+      "code": null,
+      "message_id": 1771
+    },
+    {
+      "store_key": "osma",
+      "posted_at": "2026-11-30T16:10:07+0300",
+      "template_id": 4,
+      "code": "GRR2"
+    },
+    {
+      "store_key": "charlotte-tilbury",
+      "posted_at": "2026-11-30T16:30:07+03:00",
+      "code": null,
+      "message_id": 1773
+    },
+    {
+      "store_key": "charlotte-tilbury",
+      "posted_at": "2026-11-30T16:30:09+0300",
+      "template_id": 0,
+      "code": "TT8L"
+    },
+    {
+      "store_key": "sun-and-sand-sports",
+      "posted_at": "2026-11-30T16:50:06+03:00",
+      "code": null,
+      "message_id": 1775
+    },
+    {
+      "store_key": "sun-and-sand-sports",
+      "posted_at": "2026-11-30T16:50:08+0300",
+      "template_id": 4,
+      "code": "GFD40"
+    },
+    {
+      "store_key": "hm",
+      "posted_at": "2026-11-30T17:10:06+03:00",
+      "code": null,
+      "message_id": 1777
+    },
+    {
+      "store_key": "hm",
+      "posted_at": "2026-11-30T17:10:08+0300",
+      "template_id": 0,
+      "code": "DIP7"
+    },
+    {
+      "store_key": "jeeny",
+      "posted_at": "2026-11-30T17:30:06+03:00",
+      "code": null,
+      "message_id": 1779
+    },
+    {
+      "store_key": "jeeny",
+      "posted_at": "2026-11-30T17:30:08+0300",
+      "template_id": 3,
+      "code": "AAKW"
+    },
+    {
+      "store_key": "maje",
+      "posted_at": "2026-11-30T17:50:06+03:00",
+      "code": null,
+      "message_id": 1781
+    },
+    {
+      "store_key": "maje",
+      "posted_at": "2026-11-30T17:50:08+0300",
+      "template_id": 2,
+      "code": "MA9"
+    },
+    {
+      "store_key": "victorias-secret",
+      "posted_at": "2026-11-30T18:10:06+03:00",
+      "code": null,
+      "message_id": 1783
+    },
+    {
+      "store_key": "victorias-secret",
+      "posted_at": "2026-11-30T18:10:08+0300",
+      "template_id": 0,
+      "code": "DTCJ"
+    },
+    {
+      "store_key": "new-balance",
+      "posted_at": "2026-11-30T18:30:06+03:00",
+      "code": null,
+      "message_id": 1785
+    },
+    {
+      "store_key": "new-balance",
+      "posted_at": "2026-11-30T18:30:09+0300",
+      "template_id": 3,
+      "code": "D1NV"
+    },
+    {
+      "store_key": "estaie",
+      "posted_at": "2026-11-30T18:50:06+03:00",
+      "code": null,
+      "message_id": 1787
+    },
+    {
+      "store_key": "estaie",
+      "posted_at": "2026-11-30T18:50:08+0300",
+      "template_id": 1,
+      "code": "EST36"
+    },
+    {
+      "store_key": "crocs",
+      "posted_at": "2026-11-30T19:20:06+03:00",
+      "code": null,
+      "message_id": 1790
+    },
+    {
+      "store_key": "crocs",
+      "posted_at": "2026-11-30T19:20:09+0300",
+      "template_id": 4,
+      "code": "RN"
+    },
+    {
+      "store_key": "foot-locker",
+      "posted_at": "2026-11-30T19:40:06+03:00",
+      "code": null,
+      "message_id": 1792
+    },
+    {
+      "store_key": "foot-locker",
+      "posted_at": "2026-11-30T19:40:08+0300",
+      "template_id": 0,
+      "code": "DG7J"
+    },
+    {
+      "store_key": "right-bite-ksa",
+      "posted_at": "2026-11-30T20:00:06+03:00",
+      "code": null,
+      "message_id": 1794
+    },
+    {
+      "store_key": "right-bite-ksa",
+      "posted_at": "2026-11-30T20:00:10+0300",
+      "template_id": 2,
+      "code": "RSA94"
+    },
+    {
+      "store_key": "muji",
+      "posted_at": "2026-11-30T20:10:06+03:00",
+      "code": null,
+      "message_id": 1796
+    },
+    {
+      "store_key": "muji",
+      "posted_at": "2026-11-30T20:10:08+0300",
+      "template_id": 4,
+      "code": "D2096"
+    },
+    {
+      "store_key": "toyou",
+      "posted_at": "2026-11-30T20:20:06+03:00",
+      "code": null,
+      "message_id": 1798
+    },
+    {
+      "store_key": "toyou",
+      "posted_at": "2026-11-30T20:20:09+0300",
+      "template_id": 1,
+      "code": "G206"
+    },
+    {
+      "store_key": "vogacloset",
+      "posted_at": "2026-11-30T20:30:06+03:00",
+      "code": null,
+      "message_id": 1800
+    },
+    {
+      "store_key": "vogacloset",
+      "posted_at": "2026-11-30T20:30:09+0300",
+      "template_id": 2,
+      "code": "FRB"
+    },
+    {
+      "store_key": "under-500",
+      "posted_at": "2026-11-30T20:40:06+03:00",
+      "code": null,
+      "message_id": 1802
+    },
+    {
+      "store_key": "under-500",
+      "posted_at": "2026-11-30T20:40:09+0300",
+      "template_id": 3,
+      "code": "MEALS6"
+    },
+    {
+      "store_key": "columbia",
+      "posted_at": "2026-11-30T20:50:06+03:00",
+      "code": null,
+      "message_id": 1804
+    },
+    {
+      "store_key": "columbia",
+      "posted_at": "2026-11-30T20:50:09+0300",
+      "template_id": 2,
+      "code": "CLM31"
+    },
+    {
+      "store_key": "mothercare",
+      "posted_at": "2026-11-30T21:00:06+03:00",
+      "code": null,
+      "message_id": 1806
+    },
+    {
+      "store_key": "mothercare",
+      "posted_at": "2026-11-30T21:00:10+0300",
+      "template_id": 1,
+      "code": "DWCPI"
+    },
+    {
+      "store_key": "metro-brazil",
+      "posted_at": "2026-11-30T21:10:06+03:00",
+      "code": null,
+      "message_id": 1808
+    },
+    {
+      "store_key": "metro-brazil",
+      "posted_at": "2026-11-30T21:10:10+0300",
+      "template_id": 4,
+      "code": "DCM43"
+    },
+    {
+      "store_key": "ezhire",
+      "posted_at": "2026-11-30T21:20:06+03:00",
+      "code": null,
+      "message_id": 1810
+    },
+    {
+      "store_key": "ezhire",
+      "posted_at": "2026-11-30T21:20:09+0300",
+      "template_id": 1,
+      "code": "ARABIC"
+    },
+    {
+      "store_key": "noon",
+      "posted_at": "2026-11-30T21:30:06+03:00",
+      "code": null,
+      "message_id": 1812
+    },
+    {
+      "store_key": "noon",
+      "posted_at": "2026-11-30T21:30:09+0300",
+      "template_id": 4,
+      "code": "NDC50"
+    },
+    {
+      "store_key": "watsons",
+      "posted_at": "2026-11-30T21:45:06+03:00",
+      "code": null,
+      "message_id": 1815
+    },
+    {
+      "store_key": "watsons",
+      "posted_at": "2026-11-30T21:45:09+0300",
+      "template_id": 2,
+      "code": "WA93"
+    },
+    {
+      "store_key": "yola",
+      "posted_at": "2026-11-30T21:55:06+03:00",
+      "code": null,
+      "message_id": 1817
+    },
+    {
+      "store_key": "yola",
+      "posted_at": "2026-11-30T21:55:09+0300",
+      "template_id": 4,
+      "code": "DENQ"
+    },
+    {
+      "store_key": "squatwolf",
+      "posted_at": "2026-11-30T22:05:06+03:00",
+      "code": null,
+      "message_id": 1819
+    },
+    {
+      "store_key": "squatwolf",
+      "posted_at": "2026-11-30T22:05:11+0300",
+      "template_id": 3,
+      "code": "kt38"
+    },
+    {
+      "store_key": "osma",
+      "posted_at": "2026-11-30T22:15:06+03:00",
+      "code": null,
+      "message_id": 1821
+    },
+    {
+      "store_key": "osma",
+      "posted_at": "2026-11-30T22:15:09+0300",
+      "template_id": 2,
+      "code": "GRR2"
+    },
+    {
+      "store_key": "noon-now",
+      "posted_at": "2026-11-30T22:25:06+03:00",
+      "code": null,
+      "message_id": 1823
+    },
+    {
+      "store_key": "noon-now",
+      "posted_at": "2026-11-30T22:25:11+0300",
+      "template_id": 1,
+      "code": "TAKE15"
+    },
+    {
+      "store_key": "charlotte-tilbury",
+      "posted_at": "2026-11-30T22:35:06+03:00",
+      "code": null,
+      "message_id": 1825
+    },
+    {
+      "store_key": "charlotte-tilbury",
+      "posted_at": "2026-11-30T22:35:10+0300",
+      "template_id": 4,
+      "code": "TT8L"
+    },
+    {
+      "store_key": "ubuy",
+      "posted_at": "2026-11-30T22:45:06+03:00",
+      "code": null,
+      "message_id": 1828
+    },
+    {
+      "store_key": "ubuy",
+      "posted_at": "2026-11-30T22:45:09+0300",
+      "template_id": 3,
+      "code": "UBUD425"
+    },
+    {
+      "store_key": "sun-and-sand-sports",
+      "posted_at": "2026-11-30T22:55:06+03:00",
+      "code": null,
+      "message_id": 1830
+    },
+    {
+      "store_key": "sun-and-sand-sports",
+      "posted_at": "2026-11-30T22:55:08+0300",
+      "template_id": 1,
+      "code": "GFD40"
+    },
+    {
+      "store_key": "fashion-sa",
+      "posted_at": "2026-11-30T23:05:06+03:00",
+      "code": null,
+      "message_id": 1832
+    },
+    {
+      "store_key": "fashion-sa",
+      "posted_at": "2026-11-30T23:05:09+0300",
+      "template_id": 2,
+      "code": "DEXU"
+    },
+    {
+      "store_key": "hm",
+      "posted_at": "2026-11-30T23:15:06+03:00",
+      "code": null,
+      "message_id": 1834
+    },
+    {
+      "store_key": "hm",
+      "posted_at": "2026-11-30T23:15:09+0300",
+      "template_id": 4,
+      "code": "DWMX"
+    },
+    {
+      "store_key": "raising-canes",
+      "posted_at": "2026-11-30T23:25:06+03:00",
+      "code": null,
+      "message_id": 1836
+    },
+    {
+      "store_key": "raising-canes",
+      "posted_at": "2026-11-30T23:25:11+0300",
+      "template_id": 2,
+      "code": "D59JHYXW"
+    },
+    {
+      "store_key": "jeeny",
+      "posted_at": "2026-11-30T23:40:06+03:00",
+      "code": null,
+      "message_id": 1838
+    },
+    {
+      "store_key": "jeeny",
+      "posted_at": "2026-11-30T23:40:08+0300",
+      "template_id": 1,
+      "code": "AAKW"
+    },
+    {
+      "store_key": "maje",
+      "posted_at": "2026-12-01T00:00:07+03:00",
+      "code": null,
+      "message_id": 1840
+    },
+    {
+      "store_key": "maje",
+      "posted_at": "2026-12-01T00:00:09+0300",
+      "template_id": 4,
+      "code": "MA9"
+    },
+    {
+      "store_key": "victorias-secret",
+      "posted_at": "2026-12-01T00:20:06+03:00",
+      "code": null,
+      "message_id": 1842
+    },
+    {
+      "store_key": "victorias-secret",
+      "posted_at": "2026-12-01T00:20:08+0300",
+      "template_id": 3,
+      "code": "DTCJ"
+    },
+    {
+      "store_key": "new-balance",
+      "posted_at": "2026-12-01T00:50:06+03:00",
+      "code": null,
+      "message_id": 1844
+    },
+    {
+      "store_key": "new-balance",
+      "posted_at": "2026-12-01T00:50:08+0300",
+      "template_id": 2,
+      "code": "D1NV"
+    },
+    {
+      "store_key": "jeeny",
+      "posted_at": "2026-12-01T07:00:06+03:00",
+      "code": null,
+      "message_id": 1846
+    },
+    {
+      "store_key": "jeeny",
+      "posted_at": "2026-12-01T07:00:07+0300",
+      "template_id": 0,
+      "code": "AAKW"
+    },
+    {
+      "store_key": "sun-and-sand-sports",
+      "posted_at": "2026-12-01T08:00:08+03:00",
+      "code": null,
+      "message_id": 1848
+    },
+    {
+      "store_key": "sun-and-sand-sports",
+      "posted_at": "2026-12-01T08:00:09+0300",
+      "template_id": 4,
+      "code": "GFD40"
+    },
+    {
+      "store_key": "osma",
+      "posted_at": "2026-12-01T09:00:06+03:00",
+      "code": null,
+      "message_id": 1850
+    },
+    {
+      "store_key": "osma",
+      "posted_at": "2026-12-01T09:00:07+0300",
+      "template_id": 1,
+      "code": "GRR2"
+    },
+    {
+      "store_key": "metro-brazil",
+      "posted_at": "2026-12-01T09:40:06+03:00",
+      "code": null,
+      "message_id": 1852
+    },
+    {
+      "store_key": "metro-brazil",
+      "posted_at": "2026-12-01T09:40:07+0300",
+      "template_id": 4,
+      "code": "DCM43"
+    },
+    {
+      "store_key": "squatwolf",
+      "posted_at": "2026-12-01T10:20:06+03:00",
+      "code": null,
+      "message_id": 1854
+    },
+    {
+      "store_key": "squatwolf",
+      "posted_at": "2026-12-01T10:20:07+0300",
+      "template_id": 1,
+      "code": "kt38"
+    },
+    {
+      "store_key": "foot-locker",
+      "posted_at": "2026-12-01T11:00:06+03:00",
+      "code": null,
+      "message_id": 1856
+    },
+    {
+      "store_key": "foot-locker",
+      "posted_at": "2026-12-01T11:00:09+0300",
+      "template_id": 3,
+      "code": "DZP6"
+    },
+    {
+      "store_key": "new-balance",
+      "posted_at": "2026-12-01T11:40:06+03:00",
+      "code": null,
+      "message_id": 1858
+    },
+    {
+      "store_key": "new-balance",
+      "posted_at": "2026-12-01T11:40:08+0300",
+      "template_id": 1,
+      "code": "D1NV"
+    },
+    {
+      "store_key": "muji",
+      "posted_at": "2026-12-01T12:10:06+03:00",
+      "code": null,
+      "message_id": 1860
+    },
+    {
+      "store_key": "muji",
+      "posted_at": "2026-12-01T12:10:09+0300",
+      "template_id": 0,
+      "code": "D2096"
+    },
+    {
+      "store_key": "hm",
+      "posted_at": "2026-12-01T12:30:06+03:00",
+      "code": null,
+      "message_id": 1862
+    },
+    {
+      "store_key": "hm",
+      "posted_at": "2026-12-01T12:30:08+0300",
+      "template_id": 1,
+      "code": "DIP7"
+    },
+    {
+      "store_key": "estaie",
+      "posted_at": "2026-12-01T12:50:06+03:00",
+      "code": null,
+      "message_id": 1864
+    },
+    {
+      "store_key": "estaie",
+      "posted_at": "2026-12-01T12:50:09+0300",
+      "template_id": 0,
+      "code": "EST36"
+    },
+    {
+      "store_key": "jeeny",
+      "posted_at": "2026-12-01T13:10:06+03:00",
+      "code": null,
+      "message_id": 1866
+    },
+    {
+      "store_key": "jeeny",
+      "posted_at": "2026-12-01T13:10:08+0300",
+      "template_id": 2,
+      "code": "AAKW"
+    },
+    {
+      "store_key": "noon",
+      "posted_at": "2026-12-01T13:30:06+03:00",
+      "code": null,
+      "message_id": 1868
+    },
+    {
+      "store_key": "noon",
+      "posted_at": "2026-12-01T13:30:08+0300",
+      "template_id": 1,
+      "code": "NDX13"
+    },
+    {
+      "store_key": "victorias-secret",
+      "posted_at": "2026-12-01T13:50:06+03:00",
+      "code": null,
+      "message_id": 1870
+    },
+    {
+      "store_key": "victorias-secret",
+      "posted_at": "2026-12-01T13:50:08+0300",
+      "template_id": 0,
+      "code": "DTCJ"
+    },
+    {
+      "store_key": "crocs",
+      "posted_at": "2026-12-01T14:20:06+03:00",
+      "code": null,
+      "message_id": 1872
+    },
+    {
+      "store_key": "crocs",
+      "posted_at": "2026-12-01T14:20:08+0300",
+      "template_id": 1,
+      "code": "RN"
+    },
+    {
+      "store_key": "sun-and-sand-sports",
+      "posted_at": "2026-12-01T15:00:06+03:00",
+      "code": null,
+      "message_id": 1874
+    },
+    {
+      "store_key": "sun-and-sand-sports",
+      "posted_at": "2026-12-01T15:00:08+0300",
+      "template_id": 3,
+      "code": "GFD40"
+    },
+    {
+      "store_key": "metro-brazil",
+      "posted_at": "2026-12-01T15:40:06+03:00",
+      "code": null,
+      "message_id": 1876
+    },
+    {
+      "store_key": "metro-brazil",
+      "posted_at": "2026-12-01T15:40:08+0300",
+      "template_id": 2,
+      "code": "DCM43"
+    },
+    {
+      "store_key": "squatwolf",
+      "posted_at": "2026-12-01T17:00:06+03:00",
+      "code": null,
+      "message_id": 1880
+    },
+    {
+      "store_key": "squatwolf",
+      "posted_at": "2026-12-01T17:00:08+0300",
+      "template_id": 1,
+      "code": "kt38"
+    },
+    {
+      "store_key": "right-bite-ksa",
+      "posted_at": "2026-12-01T17:20:07+03:00",
+      "code": null,
+      "message_id": 1882
+    },
+    {
+      "store_key": "right-bite-ksa",
+      "posted_at": "2026-12-01T17:20:09+0300",
+      "template_id": 2,
+      "code": "RSA94"
+    },
+    {
+      "store_key": "foot-locker",
+      "posted_at": "2026-12-01T17:40:06+03:00",
+      "code": null,
+      "message_id": 1884
+    },
+    {
+      "store_key": "foot-locker",
+      "posted_at": "2026-12-01T17:40:08+0300",
+      "template_id": 3,
+      "code": "DG7J"
+    },
+    {
+      "store_key": "new-balance",
+      "posted_at": "2026-12-01T18:00:07+03:00",
+      "code": null,
+      "message_id": 1886
+    },
+    {
+      "store_key": "new-balance",
+      "posted_at": "2026-12-01T18:00:09+0300",
+      "template_id": 0,
+      "code": "D1NV"
+    },
+    {
+      "store_key": "osma",
+      "posted_at": "2026-12-01T18:20:06+03:00",
+      "code": null,
+      "message_id": 1888
+    },
+    {
+      "store_key": "osma",
+      "posted_at": "2026-12-01T18:20:08+0300",
+      "template_id": 1,
+      "code": "GRR2"
+    },
+    {
+      "store_key": "hm",
+      "posted_at": "2026-12-01T18:40:06+03:00",
+      "code": null,
+      "message_id": 1890
+    },
+    {
+      "store_key": "hm",
+      "posted_at": "2026-12-01T18:40:09+0300",
+      "template_id": 4,
+      "code": "DWMX"
+    },
+    {
+      "store_key": "jeeny",
+      "posted_at": "2026-12-01T19:20:07+03:00",
+      "code": null,
+      "message_id": 1894
+    },
+    {
+      "store_key": "jeeny",
+      "posted_at": "2026-12-01T19:20:08+0300",
+      "template_id": 1,
+      "code": "AAKW"
+    },
+    {
+      "store_key": "estaie",
+      "posted_at": "2026-12-01T19:40:06+03:00",
+      "code": null,
+      "message_id": 1896
+    },
+    {
+      "store_key": "estaie",
+      "posted_at": "2026-12-01T19:40:08+0300",
+      "template_id": 3,
+      "code": "EST36"
+    },
+    {
+      "store_key": "noon",
+      "posted_at": "2026-12-01T20:00:06+03:00",
+      "code": null,
+      "message_id": 1898
+    },
+    {
+      "store_key": "noon",
+      "posted_at": "2026-12-01T20:00:08+0300",
+      "template_id": 0,
+      "code": "NDC50"
+    },
+    {
+      "store_key": "columbia",
+      "posted_at": "2026-12-01T20:10:06+03:00",
+      "code": null,
+      "message_id": 1900
+    },
+    {
+      "store_key": "columbia",
+      "posted_at": "2026-12-01T20:10:09+0300",
+      "template_id": 1,
+      "code": "CLM31"
+    },
+    {
+      "store_key": "victorias-secret",
+      "posted_at": "2026-12-01T20:20:06+03:00",
+      "code": null,
+      "message_id": 1902
+    },
+    {
+      "store_key": "victorias-secret",
+      "posted_at": "2026-12-01T20:20:08+0300",
+      "template_id": 3,
+      "code": "DTCJ"
+    },
+    {
+      "store_key": "crocs",
+      "posted_at": "2026-12-01T20:30:06+03:00",
+      "code": null,
+      "message_id": 1904
+    },
+    {
+      "store_key": "crocs",
+      "posted_at": "2026-12-01T20:30:09+0300",
+      "template_id": 2,
+      "code": "RN"
+    },
+    {
+      "store_key": "muji",
+      "posted_at": "2026-12-01T20:40:06+03:00",
+      "code": null,
+      "message_id": 1906
+    },
+    {
+      "store_key": "muji",
+      "posted_at": "2026-12-01T20:40:08+0300",
+      "template_id": 1,
+      "code": "D2096"
+    },
+    {
+      "store_key": "maje",
+      "posted_at": "2026-12-01T20:50:06+03:00",
+      "code": null,
+      "message_id": 1908
+    },
+    {
+      "store_key": "maje",
+      "posted_at": "2026-12-01T20:50:09+0300",
+      "template_id": 3,
+      "code": "MA9"
+    },
+    {
+      "store_key": "ubuy",
+      "posted_at": "2026-12-01T21:00:06+03:00",
+      "code": null,
+      "message_id": 1910
+    },
+    {
+      "store_key": "ubuy",
+      "posted_at": "2026-12-01T21:00:10+0300",
+      "template_id": 4,
+      "code": "UBUD425"
+    },
+    {
+      "store_key": "sun-and-sand-sports",
+      "posted_at": "2026-12-01T21:10:06+03:00",
+      "code": null,
+      "message_id": 1913
+    },
+    {
+      "store_key": "sun-and-sand-sports",
+      "posted_at": "2026-12-01T21:10:09+0300",
+      "template_id": 2,
+      "code": "GFD40"
+    },
+    {
+      "store_key": "fashion-sa",
+      "posted_at": "2026-12-01T21:20:06+03:00",
+      "code": null,
+      "message_id": 1915
+    },
+    {
+      "store_key": "fashion-sa",
+      "posted_at": "2026-12-01T21:20:09+0300",
+      "template_id": 0,
+      "code": "DEXU"
+    },
+    {
+      "store_key": "charlotte-tilbury",
+      "posted_at": "2026-12-01T21:30:06+03:00",
+      "code": null,
+      "message_id": 1917
+    },
+    {
+      "store_key": "charlotte-tilbury",
+      "posted_at": "2026-12-01T21:30:09+0300",
+      "template_id": 2,
+      "code": "TT8L"
+    },
+    {
+      "store_key": "metro-brazil",
+      "posted_at": "2026-12-01T21:45:06+03:00",
+      "code": null,
+      "message_id": 1920
+    },
+    {
+      "store_key": "metro-brazil",
+      "posted_at": "2026-12-01T21:45:09+0300",
+      "template_id": 1,
+      "code": "DCM43"
+    },
+    {
+      "store_key": "noon-now",
+      "posted_at": "2026-12-01T21:55:06+03:00",
+      "code": null,
+      "message_id": 1922
+    },
+    {
+      "store_key": "noon-now",
+      "posted_at": "2026-12-01T21:55:09+0300",
+      "template_id": 0,
+      "code": "OWW6"
+    },
+    {
+      "store_key": "watsons",
+      "posted_at": "2026-12-01T22:00:01+03:00",
+      "code": null,
+      "message_id": 1923
+    },
+    {
+      "store_key": "watsons",
+      "posted_at": "2026-12-01T22:00:05+0300",
+      "template_id": 4,
+      "code": "WA93"
+    },
+    {
+      "store_key": "ezhire",
+      "posted_at": "2026-12-01T22:05:06+03:00",
+      "code": null,
+      "message_id": 1924
+    },
+    {
+      "store_key": "ezhire",
+      "posted_at": "2026-12-01T22:05:09+0300",
+      "template_id": 3,
+      "code": "ARABIC"
+    },
+    {
+      "store_key": "toyou",
+      "posted_at": "2026-12-01T22:10:07+03:00",
+      "code": null,
+      "message_id": 1925
+    },
+    {
+      "store_key": "toyou",
+      "posted_at": "2026-12-01T22:10:09+0300",
+      "template_id": 2,
+      "code": "G206"
+    },
+    {
+      "store_key": "mothercare",
+      "posted_at": "2026-12-01T22:15:11+03:00",
+      "code": null,
+      "message_id": 1926
+    },
+    {
+      "store_key": "mothercare",
+      "posted_at": "2026-12-01T22:15:13+0300",
+      "template_id": 3,
+      "code": "DWCPI"
+    },
+    {
+      "store_key": "raising-canes",
+      "posted_at": "2026-12-01T22:20:06+03:00",
+      "code": null,
+      "message_id": 1927
+    },
+    {
+      "store_key": "raising-canes",
+      "posted_at": "2026-12-01T22:20:08+0300",
+      "template_id": 4,
+      "code": "D59JHYXW"
+    },
+    {
+      "store_key": "under-500",
+      "posted_at": "2026-12-01T22:25:06+03:00",
+      "code": null,
+      "message_id": 1928
+    },
+    {
+      "store_key": "under-500",
+      "posted_at": "2026-12-01T22:25:08+0300",
+      "template_id": 0,
+      "code": "MEALS6"
+    },
+    {
+      "store_key": "cartlow",
+      "posted_at": "2026-12-01T22:30:06+03:00",
+      "code": null,
+      "message_id": 1929
+    },
+    {
+      "store_key": "cartlow",
+      "posted_at": "2026-12-01T22:30:09+0300",
+      "template_id": 4,
+      "code": "ZZ92"
+    },
+    {
+      "store_key": "yola",
+      "posted_at": "2026-12-01T22:35:06+03:00",
+      "code": null,
+      "message_id": 1930
+    },
+    {
+      "store_key": "yola",
+      "posted_at": "2026-12-01T22:35:09+0300",
+      "template_id": 2,
+      "code": "DENQ"
+    },
+    {
+      "store_key": "florose",
+      "posted_at": "2026-12-01T22:45:06+03:00",
+      "code": null,
+      "message_id": 1932
+    },
+    {
+      "store_key": "florose",
+      "posted_at": "2026-12-01T22:45:09+0300",
+      "template_id": 1,
+      "code": "FL21"
+    },
+    {
+      "store_key": "kanaa",
+      "posted_at": "2026-12-01T22:55:06+03:00",
+      "code": null,
+      "message_id": 1934
+    },
+    {
+      "store_key": "kanaa",
+      "posted_at": "2026-12-01T22:55:09+0300",
+      "template_id": 2,
+      "code": "AFF04"
+    },
+    {
+      "store_key": "squatwolf",
+      "posted_at": "2026-12-01T23:05:06+03:00",
+      "code": null,
+      "message_id": 1936
+    },
+    {
+      "store_key": "squatwolf",
+      "posted_at": "2026-12-01T23:05:08+0300",
+      "template_id": 1,
+      "code": "kt38"
+    },
+    {
+      "store_key": "right-bite-ksa",
+      "posted_at": "2026-12-01T23:25:06+03:00",
+      "code": null,
+      "message_id": 1940
+    },
+    {
+      "store_key": "right-bite-ksa",
+      "posted_at": "2026-12-01T23:25:08+0300",
+      "template_id": 3,
+      "code": "RSA94"
+    },
+    {
+      "store_key": "foot-locker",
+      "posted_at": "2026-12-01T23:40:07+03:00",
+      "code": null,
+      "message_id": 1942
+    },
+    {
+      "store_key": "foot-locker",
+      "posted_at": "2026-12-01T23:40:11+0300",
+      "template_id": 0,
+      "code": "DZP6"
+    },
+    {
+      "store_key": "new-balance",
+      "posted_at": "2026-12-02T00:10:06+03:00",
+      "code": null,
+      "message_id": 1943
+    },
+    {
+      "store_key": "new-balance",
+      "posted_at": "2026-12-02T00:10:08+0300",
+      "template_id": 1,
+      "code": "D1NV"
+    },
+    {
+      "store_key": "osma",
+      "posted_at": "2026-12-02T00:30:06+03:00",
+      "code": null,
+      "message_id": 1945
+    },
+    {
+      "store_key": "osma",
+      "posted_at": "2026-12-02T00:30:08+0300",
+      "template_id": 4,
+      "code": "GRR2"
+    },
+    {
+      "store_key": "hm",
+      "posted_at": "2026-12-02T01:10:06+03:00",
+      "code": null,
+      "message_id": 1947
+    },
+    {
+      "store_key": "hm",
+      "posted_at": "2026-12-02T01:10:09+0300",
+      "template_id": 2,
+      "code": "DIP7"
+    },
+    {
+      "store_key": "metro-brazil",
+      "posted_at": "2026-12-02T07:30:06+03:00",
+      "code": null,
+      "message_id": 1949
+    },
+    {
+      "store_key": "metro-brazil",
+      "posted_at": "2026-12-02T07:30:08+0300",
+      "template_id": 0,
+      "code": "DCM43"
+    },
+    {
+      "store_key": "sun-and-sand-sports",
+      "posted_at": "2026-12-02T09:20:06+03:00",
+      "code": null,
+      "message_id": 1953
+    },
+    {
+      "store_key": "sun-and-sand-sports",
+      "posted_at": "2026-12-02T09:20:08+0300",
+      "template_id": 1,
+      "code": "GFD40"
+    },
+    {
+      "store_key": "osma",
+      "posted_at": "2026-12-02T10:00:06+03:00",
+      "code": null,
+      "message_id": 1955
+    },
+    {
+      "store_key": "osma",
+      "posted_at": "2026-12-02T10:00:08+0300",
+      "template_id": 0,
+      "code": "GRR2"
+    },
+    {
+      "store_key": "new-balance",
+      "posted_at": "2026-12-02T10:40:06+03:00",
+      "code": null,
+      "message_id": 1957
+    },
+    {
+      "store_key": "new-balance",
+      "posted_at": "2026-12-02T10:40:09+0300",
+      "template_id": 1,
+      "code": "D1NV"
+    },
+    {
+      "store_key": "squatwolf",
+      "posted_at": "2026-12-02T11:20:06+03:00",
+      "code": null,
+      "message_id": 1959
+    },
+    {
+      "store_key": "squatwolf",
+      "posted_at": "2026-12-02T11:20:08+0300",
+      "template_id": 4,
+      "code": "kt38"
+    },
+    {
+      "store_key": "hm",
+      "posted_at": "2026-12-02T12:00:06+03:00",
+      "code": null,
+      "message_id": 1961
+    },
+    {
+      "store_key": "hm",
+      "posted_at": "2026-12-02T12:00:08+0300",
+      "template_id": 0,
+      "code": "DWMX"
+    },
+    {
+      "store_key": "crocs",
+      "posted_at": "2026-12-02T12:30:06+03:00",
+      "code": null,
+      "message_id": 1963
+    },
+    {
+      "store_key": "crocs",
+      "posted_at": "2026-12-02T12:30:08+0300",
+      "template_id": 4,
+      "code": "RN"
+    },
+    {
+      "store_key": "estaie",
+      "posted_at": "2026-12-02T12:50:06+03:00",
+      "code": null,
+      "message_id": 1965
+    },
+    {
+      "store_key": "estaie",
+      "posted_at": "2026-12-02T12:50:08+0300",
+      "template_id": 0,
+      "code": "EST36"
+    },
+    {
+      "store_key": "foot-locker",
+      "posted_at": "2026-12-02T13:10:07+03:00",
+      "code": null,
+      "message_id": 1967
+    },
+    {
+      "store_key": "foot-locker",
+      "posted_at": "2026-12-02T13:10:09+0300",
+      "template_id": 1,
+      "code": "DG7J"
+    },
+    {
+      "store_key": "right-bite-ksa",
+      "posted_at": "2026-12-02T13:30:06+03:00",
+      "code": null,
+      "message_id": 1969
+    },
+    {
+      "store_key": "right-bite-ksa",
+      "posted_at": "2026-12-02T13:30:08+0300",
+      "template_id": 2,
+      "code": "RSA94"
+    },
+    {
+      "store_key": "victorias-secret",
+      "posted_at": "2026-12-02T13:50:06+03:00",
+      "code": null,
+      "message_id": 1971
+    },
+    {
+      "store_key": "victorias-secret",
+      "posted_at": "2026-12-02T13:50:09+0300",
+      "template_id": 0,
+      "code": "DTCJ"
+    },
+    {
+      "store_key": "muji",
+      "posted_at": "2026-12-02T14:20:06+03:00",
+      "code": null,
+      "message_id": 1973
+    },
+    {
+      "store_key": "muji",
+      "posted_at": "2026-12-02T14:20:08+0300",
+      "template_id": 3,
+      "code": "D2096"
+    },
+    {
+      "store_key": "noon",
+      "posted_at": "2026-12-02T15:00:06+03:00",
+      "code": null,
+      "message_id": 1975
+    },
+    {
+      "store_key": "noon",
+      "posted_at": "2026-12-02T15:00:08+0300",
+      "template_id": 1,
+      "code": "NDX13"
+    },
+    {
+      "store_key": "sun-and-sand-sports",
+      "posted_at": "2026-12-02T15:40:06+03:00",
+      "code": null,
+      "message_id": 1977
+    },
+    {
+      "store_key": "sun-and-sand-sports",
+      "posted_at": "2026-12-02T15:40:08+0300",
+      "template_id": 0,
+      "code": "GFD40"
+    },
+    {
+      "store_key": "columbia",
+      "posted_at": "2026-12-02T16:20:06+03:00",
+      "code": null,
+      "message_id": 1979
+    },
+    {
+      "store_key": "columbia",
+      "posted_at": "2026-12-02T16:20:08+0300",
+      "template_id": 4,
+      "code": "CLM31"
+    },
+    {
+      "store_key": "new-balance",
+      "posted_at": "2026-12-02T17:00:06+03:00",
+      "code": null,
+      "message_id": 1981
+    },
+    {
+      "store_key": "new-balance",
+      "posted_at": "2026-12-02T17:00:08+0300",
+      "template_id": 2,
+      "code": "D1NV"
+    },
+    {
+      "store_key": "mothercare",
+      "posted_at": "2026-12-02T17:20:06+03:00",
+      "code": null,
+      "message_id": 1983
+    },
+    {
+      "store_key": "mothercare",
+      "posted_at": "2026-12-02T17:20:08+0300",
+      "template_id": 4,
+      "code": "DWCPI"
+    },
+    {
+      "store_key": "squatwolf",
+      "posted_at": "2026-12-02T17:40:06+03:00",
+      "code": null,
+      "message_id": 1985
+    },
+    {
+      "store_key": "squatwolf",
+      "posted_at": "2026-12-02T17:40:08+0300",
+      "template_id": 0,
+      "code": "kt38"
+    },
+    {
+      "store_key": "osma",
+      "posted_at": "2026-12-02T18:00:06+03:00",
+      "code": null,
+      "message_id": 1987
+    },
+    {
+      "store_key": "osma",
+      "posted_at": "2026-12-02T18:00:08+0300",
+      "template_id": 3,
+      "code": "GRR2"
+    },
+    {
+      "store_key": "hm",
+      "posted_at": "2026-12-02T18:20:06+03:00",
+      "code": null,
+      "message_id": 1989
+    },
+    {
+      "store_key": "hm",
+      "posted_at": "2026-12-02T18:20:08+0300",
+      "template_id": 2,
+      "code": "DIP7"
+    },
+    {
+      "store_key": "ubuy",
+      "posted_at": "2026-12-02T18:40:06+03:00",
+      "code": null,
+      "message_id": 1991
+    },
+    {
+      "store_key": "ubuy",
+      "posted_at": "2026-12-02T18:40:08+0300",
+      "template_id": 1,
+      "code": "UBUD425"
+    },
+    {
+      "store_key": "foot-locker",
+      "posted_at": "2026-12-02T19:20:06+03:00",
+      "code": null,
+      "message_id": 1995
+    },
+    {
+      "store_key": "foot-locker",
+      "posted_at": "2026-12-02T19:20:08+0300",
+      "template_id": 0,
+      "code": "DZP6"
+    },
+    {
+      "store_key": "crocs",
+      "posted_at": "2026-12-02T19:40:06+03:00",
+      "code": null,
+      "message_id": 1997
+    },
+    {
+      "store_key": "crocs",
+      "posted_at": "2026-12-02T19:40:08+0300",
+      "template_id": 2,
+      "code": "RN"
+    },
+    {
+      "store_key": "victorias-secret",
+      "posted_at": "2026-12-02T20:00:06+03:00",
+      "code": null,
+      "message_id": 1999
+    },
+    {
+      "store_key": "victorias-secret",
+      "posted_at": "2026-12-02T20:00:08+0300",
+      "template_id": 3,
+      "code": "DTCJ"
+    },
+    {
+      "store_key": "right-bite-ksa",
+      "posted_at": "2026-12-02T20:20:06+03:00",
+      "code": null,
+      "message_id": 2001
+    },
+    {
+      "store_key": "right-bite-ksa",
+      "posted_at": "2026-12-02T20:20:09+0300",
+      "template_id": 4,
+      "code": "RSA94"
+    },
+    {
+      "store_key": "maje",
+      "posted_at": "2026-12-02T20:30:06+03:00",
+      "code": null,
+      "message_id": 2003
+    },
+    {
+      "store_key": "maje",
+      "posted_at": "2026-12-02T20:30:11+0300",
+      "template_id": 2,
+      "code": "MA9"
+    },
+    {
+      "store_key": "toyou",
+      "posted_at": "2026-12-02T20:40:06+03:00",
+      "code": null,
+      "message_id": 2005
+    },
+    {
+      "store_key": "toyou",
+      "posted_at": "2026-12-02T20:40:09+0300",
+      "template_id": 0,
+      "code": "G206"
+    },
+    {
+      "store_key": "muji",
+      "posted_at": "2026-12-02T20:50:08+0300",
+      "template_id": 2,
+      "code": "D2096"
+    },
+    {
+      "store_key": "muji",
+      "posted_at": "2026-12-02T20:50:09+03:00",
+      "code": null,
+      "message_id": 2008
+    },
+    {
+      "store_key": "muji",
+      "posted_at": "2026-12-02T20:50:11+0300",
+      "template_id": 3,
+      "code": "D2096"
+    },
+    {
       "store_key": "victorias-secret",
       "posted_at": "2026-12-02T21:00:08+0300",
       "template_id": 2,
       "code": "DTCJ"
+    },
+    {
+      "store_key": "squatwolf",
+      "posted_at": "2026-12-02T21:15:06+03:00",
+      "code": null,
+      "message_id": 2016
     },
     {
       "store_key": "squatwolf",
@@ -15,9 +1671,21 @@
     },
     {
       "store_key": "hm",
+      "posted_at": "2026-12-02T21:25:06+03:00",
+      "code": null,
+      "message_id": 2018
+    },
+    {
+      "store_key": "hm",
       "posted_at": "2026-12-02T21:25:09+0300",
       "template_id": 1,
       "code": "DWMX"
+    },
+    {
+      "store_key": "right-bite-ksa",
+      "posted_at": "2026-12-02T21:45:06+03:00",
+      "code": null,
+      "message_id": 2022
     },
     {
       "store_key": "right-bite-ksa",
@@ -27,9 +1695,21 @@
     },
     {
       "store_key": "new-balance",
+      "posted_at": "2026-12-02T21:55:06+03:00",
+      "code": null,
+      "message_id": 2024
+    },
+    {
+      "store_key": "new-balance",
       "posted_at": "2026-12-02T21:55:09+0300",
       "template_id": 1,
       "code": "D1NV"
+    },
+    {
+      "store_key": "sun-and-sand-sports",
+      "posted_at": "2026-12-02T22:05:06+03:00",
+      "code": null,
+      "message_id": 2026
     },
     {
       "store_key": "sun-and-sand-sports",
@@ -39,9 +1719,21 @@
     },
     {
       "store_key": "noon",
+      "posted_at": "2026-12-02T22:15:06+03:00",
+      "code": null,
+      "message_id": 2028
+    },
+    {
+      "store_key": "noon",
       "posted_at": "2026-12-02T22:15:09+0300",
       "template_id": 4,
       "code": "NDX13"
+    },
+    {
+      "store_key": "foot-locker",
+      "posted_at": "2026-12-02T22:25:06+03:00",
+      "code": null,
+      "message_id": 2030
     },
     {
       "store_key": "foot-locker",
@@ -51,9 +1743,21 @@
     },
     {
       "store_key": "under-armour",
+      "posted_at": "2026-12-02T22:35:06+03:00",
+      "code": null,
+      "message_id": 2032
+    },
+    {
+      "store_key": "under-armour",
       "posted_at": "2026-12-02T22:35:09+0300",
       "template_id": 2,
       "code": "BH54"
+    },
+    {
+      "store_key": "estaie",
+      "posted_at": "2026-12-02T22:45:06+03:00",
+      "code": null,
+      "message_id": 2034
     },
     {
       "store_key": "estaie",
@@ -63,15 +1767,33 @@
     },
     {
       "store_key": "muji",
+      "posted_at": "2026-12-02T22:55:06+03:00",
+      "code": null,
+      "message_id": 2036
+    },
+    {
+      "store_key": "muji",
       "posted_at": "2026-12-02T22:55:09+0300",
       "template_id": 3,
       "code": "D2096"
     },
     {
       "store_key": "crocs",
+      "posted_at": "2026-12-02T23:05:06+03:00",
+      "code": null,
+      "message_id": 2038
+    },
+    {
+      "store_key": "crocs",
       "posted_at": "2026-12-02T23:05:08+0300",
       "template_id": 4,
       "code": "RN"
+    },
+    {
+      "store_key": "toyou",
+      "posted_at": "2026-12-02T23:15:06+03:00",
+      "code": null,
+      "message_id": 2040
     },
     {
       "store_key": "toyou",
