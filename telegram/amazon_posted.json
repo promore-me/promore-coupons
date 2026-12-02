@@ -952,24 +952,33 @@
       "url": "https://www.amazon.sa/dp/B0CTD76W9C?tag=pmme06-21",
       "price": 1099.0,
       "was_price": 1329.0
+    },
+    {
+      "asin": "B0DDTCZT4L",
+      "ts": "2026-12-02T09:40:28+00:00",
+      "discount_percent": 15,
+      "name": "جارمين كاميرا تابلوه X310",
+      "url": "https://www.amazon.sa/dp/B0DDTCZT4L?tag=pmme06-21",
+      "price": 1486.65,
+      "was_price": 1749.0
     }
   ],
   "last_draft": {
-    "asin": "B0CTD76W9C",
-    "template": 3,
+    "asin": "B0DDTCZT4L",
+    "template": 6,
     "cta": null,
-    "product_type": "COMPUTER_PROCESSOR",
-    "discount_percent": 17,
-    "name": "معالج كمبيوتر من آي إم دي رايزن 7",
-    "url": "https://www.amazon.sa/dp/B0CTD76W9C?tag=pmme06-21",
-    "fee_bucket": "electronics_pc_wireless_camera_video_games_giftcard",
-    "fee_rate": 0.02,
-    "estimated_commission": 21.98,
-    "ts": "2026-12-02T09:10:06+00:00",
-    "price": 1099.0,
-    "was_price": 1329.0
+    "product_type": "ONBOARD_CAMERA",
+    "discount_percent": 15,
+    "name": "جارمين كاميرا تابلوه X310",
+    "url": "https://www.amazon.sa/dp/B0DDTCZT4L?tag=pmme06-21",
+    "fee_bucket": "baby_beauty_health_sports_auto",
+    "fee_rate": 0.07,
+    "estimated_commission": 104.0655,
+    "ts": "2026-12-02T09:40:27+00:00",
+    "price": 1486.65,
+    "was_price": 1749.0
   },
-  "last_template": 3,
-  "last_type": "COMPUTER_PROCESSOR",
-  "last_fee_bucket": "electronics_pc_wireless_camera_video_games_giftcard"
+  "last_template": 6,
+  "last_type": "ONBOARD_CAMERA",
+  "last_fee_bucket": "baby_beauty_health_sports_auto"
 }

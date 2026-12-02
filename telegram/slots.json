@@ -1703,6 +1703,14 @@
       "message_id": 1963,
       "event_id": null,
       "ts": "2026-12-02T12:30:06+03:00"
+    },
+    "2026-12-02T12:40": {
+      "kind": "amazon",
+      "asin": "B0DDTCZT4L",
+      "store_key": null,
+      "message_id": 1964,
+      "event_id": null,
+      "ts": "2026-12-02T12:40:06+03:00"
     }
   }
 }
