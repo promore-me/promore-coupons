@@ -1042,29 +1042,38 @@
       "url": "https://www.amazon.sa/dp/B0HCYTHVY7?tag=pmme06-21",
       "price": 1119.0,
       "was_price": 1999.0
+    },
+    {
+      "asin": "B0GRK5XX1P",
+      "ts": "2026-12-02T14:30:08+00:00",
+      "discount_percent": 20,
+      "name": "وردة عميقة من Oura",
+      "url": "https://www.amazon.sa/dp/B0GRK5XX1P?tag=pmme06-21",
+      "price": 1769.0,
+      "was_price": 2199.0
     }
   ],
   "last_draft": {
-    "asin": "B0HCYTHVY7",
-    "template": 4,
+    "asin": "B0GRK5XX1P",
+    "template": 0,
     "cta": null,
-    "product_type": null,
-    "discount_percent": 44,
-    "name": "غسالة ملابس من هاير",
-    "url": "https://www.amazon.sa/dp/B0HCYTHVY7?tag=pmme06-21",
-    "fee_bucket": "luggage_apparel_shoes",
-    "fee_rate": 0.09,
-    "estimated_commission": 100.71,
-    "ts": "2026-12-02T14:10:06+00:00",
+    "product_type": "WEARABLE_COMPUTER",
+    "discount_percent": 20,
+    "name": "وردة عميقة من Oura",
+    "url": "https://www.amazon.sa/dp/B0GRK5XX1P?tag=pmme06-21",
+    "fee_bucket": "baby_beauty_health_sports_auto",
+    "fee_rate": 0.07,
+    "estimated_commission": 123.83,
+    "ts": "2026-12-02T14:30:06+00:00",
     "promo_codes": [
-      "NEW20",
-      "SUPER20"
+      "SUPER20",
+      "APPX30"
     ],
-    "promo_line": "🎟️ كود إضافي: <b>NEW20</b> (للعملاء الجدد، 20% حتى 30 ريال) و<b>SUPER20</b> (برايم، 20% حتى 75 ريال)",
-    "price": 1119.0,
-    "was_price": 1999.0
+    "promo_line": "🎟️ كود إضافي: <b>SUPER20</b> (برايم، 20% حتى 75 ريال) و<b>APPX30</b> (التطبيق، 10% حتى 30 ريال)",
+    "price": 1769.0,
+    "was_price": 2199.0
   },
-  "last_template": 4,
-  "last_type": null,
-  "last_fee_bucket": "luggage_apparel_shoes"
+  "last_template": 0,
+  "last_type": "WEARABLE_COMPUTER",
+  "last_fee_bucket": "baby_beauty_health_sports_auto"
 }
