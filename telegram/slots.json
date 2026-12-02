@@ -1963,6 +1963,14 @@
       "message_id": 1996,
       "event_id": null,
       "ts": "2026-12-02T19:30:06+03:00"
+    },
+    "2026-12-02T19:40": {
+      "kind": "coupon",
+      "asin": null,
+      "store_key": "crocs",
+      "message_id": 1997,
+      "event_id": null,
+      "ts": "2026-12-02T19:40:06+03:00"
     }
   }
 }
