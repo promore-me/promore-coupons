@@ -232,15 +232,28 @@ def load_event_pending():
     return data
 
 
-def event_photo(data) -> str | None:
-    url = data.get("image_url") or ""
-    if not url.startswith("https://"):
+CAPTION_LIMIT = 1024
+
+
+def download_photo(url: str, dest: Path) -> str | None:
+    """Download an HTTPS image to dest. Returns the path, or None if skipped."""
+    if not (url or "").startswith("https://"):
         return None
-    dest = STATE_DIR / "event_tmp.jpg"
     req = urllib.request.Request(url, headers={"User-Agent": "Mozilla/5.0"})
     with urllib.request.urlopen(req, timeout=30) as r:
-        dest.write_bytes(r.read())
+        data = r.read()
+    if not data:
+        return None
+    dest.write_bytes(data)
     return str(dest)
+
+
+def event_photo(data) -> str | None:
+    return download_photo(data.get("image_url") or "", STATE_DIR / "event_tmp.jpg")
+
+
+def amazon_photo(item) -> str | None:
+    return download_photo(item.get("image_url") or "", STATE_DIR / "amazon_tmp.jpg")
 
 
 def mark_event_posted(data, message_id):
@@ -293,17 +306,32 @@ def try_kind(kind: str) -> dict:
         return {"ok": False, "kind": kind, "error": item.get("error") or "no item", "item": item}
     if kind == "coupon" and not item.get("image_path"):
         return {"ok": False, "kind": kind, "error": "coupon missing image_path", "item": item}
+    if kind == "amazon":
+        text = item.get("text") or ""
+        if len(text) <= CAPTION_LIMIT and item.get("image_url"):
+            try:
+                item["image_path"] = amazon_photo(item)
+            except Exception as exc:
+                log(f"amazon image download failed, posting text only: {exc}")
+                item["image_path"] = None
+        else:
+            item["image_path"] = None
     return {"ok": True, "kind": kind, "item": item}
 
 
 def publish(kind: str, item: dict) -> dict:
-    photo = item.get("image_path") if kind in ("coupon", "event") else None
+    photo = item.get("image_path") if kind in ("coupon", "event", "amazon") else None
+    if kind == "amazon" and photo and len(item.get("text") or "") > CAPTION_LIMIT:
+        photo = None
     if photo and not Path(photo).is_file():
-        if kind == "event":
-            photo = None  # event can still go out as text
+        if kind in ("event", "amazon"):
+            photo = None  # event/amazon can still go out as text
         else:
             return {"ok": False, "error": f"image not found: {photo}"}
     result = post_telegram(item["text"], photo)
+    if not result.get("ok") and photo and kind == "amazon":
+        log(f"amazon sendPhoto failed, posting text only: {result.get('error')}")
+        result = post_telegram(item["text"], None)
     if not result.get("ok"):
         return {"ok": False, "error": result.get("error") or result}
     if kind == "amazon":

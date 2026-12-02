@@ -60,6 +60,32 @@ def _amazon_link_problems(text: str) -> list:
         return bad
 
 
+
+def _photo_filename_type(path: str) -> tuple[str, str]:
+    """Filename + Content-Type from magic bytes, else extension, else octet-stream."""
+    try:
+        with open(path, "rb") as f:
+            head = f.read(16)
+    except OSError:
+        head = b""
+    if head.startswith(b"\xff\xd8"):
+        return "img.jpg", "image/jpeg"
+    if head.startswith(b"\x89PNG\r\n\x1a\n"):
+        return "img.png", "image/png"
+    if head.startswith((b"GIF87a", b"GIF89a")):
+        return "img.gif", "image/gif"
+    if head.startswith(b"RIFF") and head[8:12] == b"WEBP":
+        return "img.webp", "image/webp"
+    ext = os.path.splitext(path)[1].lower()
+    return {
+        ".jpg": ("img.jpg", "image/jpeg"),
+        ".jpeg": ("img.jpg", "image/jpeg"),
+        ".png": ("img.png", "image/png"),
+        ".webp": ("img.webp", "image/webp"),
+        ".gif": ("img.gif", "image/gif"),
+    }.get(ext, ("image.bin", "application/octet-stream"))
+
+
 def main() -> int:
     p = argparse.ArgumentParser()
     p.add_argument("--text")
@@ -84,10 +110,12 @@ def main() -> int:
     base = f"https://api.telegram.org/bot{tok}/"
 
     try:
-        if a.photo:
+        # Captions are capped at 1024; a longer body goes out as sendMessage so nothing is cut.
+        if a.photo and len(text) <= 1024:
             b = uuid.uuid4().hex
+            fname, ctype = _photo_filename_type(a.photo)
             parts = []
-            fields = [("chat_id", chat), ("caption", text[:1024])]
+            fields = [("chat_id", chat), ("caption", text)]
             if a.html:
                 fields.append(("parse_mode", "HTML"))
             for k, v in fields:
@@ -95,8 +123,8 @@ def main() -> int:
                     f"--{b}\r\nContent-Disposition: form-data; name=\"{k}\"\r\n\r\n{v}\r\n".encode()
                 )
             parts.append(
-                f"--{b}\r\nContent-Disposition: form-data; name=\"photo\"; filename=\"img.png\"\r\n"
-                f"Content-Type: image/png\r\n\r\n".encode()
+                f"--{b}\r\nContent-Disposition: form-data; name=\"photo\"; filename=\"{fname}\"\r\n"
+                f"Content-Type: {ctype}\r\n\r\n".encode()
                 + open(a.photo, "rb").read()
                 + b"\r\n"
             )
