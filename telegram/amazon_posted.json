@@ -43,29 +43,38 @@
       "url": "https://www.amazon.sa/dp/B0CVXQRLK1?tag=pmme06-21",
       "price": 1497.99,
       "was_price": 1999.0
+    },
+    {
+      "asin": "B0H95KRWDM",
+      "ts": "2026-12-02T19:00:08+00:00",
+      "discount_percent": 50,
+      "name": "ماكينة تحضير القهوة الأوتوماتيكية بالكامل من فيليبس",
+      "url": "https://www.amazon.sa/dp/B0H95KRWDM?tag=pmme06-21",
+      "price": 3497.99,
+      "was_price": 7018.0
     }
   ],
   "last_draft": {
-    "asin": "B0CVXQRLK1",
-    "template": 2,
+    "asin": "B0H95KRWDM",
+    "template": 0,
     "cta": null,
-    "product_type": null,
-    "discount_percent": 25,
-    "name": "كرسي من ميكاسا لغرفة المعيشة و الاسترخاء",
-    "url": "https://www.amazon.sa/dp/B0CVXQRLK1?tag=pmme06-21",
-    "fee_bucket": "furniture_music_office_tools",
-    "fee_rate": 0.05,
-    "estimated_commission": 74.8995,
-    "ts": "2026-12-02T18:50:06+00:00",
+    "product_type": "COFFEE_MAKER",
+    "discount_percent": 50,
+    "name": "ماكينة تحضير القهوة الأوتوماتيكية بالكامل من فيليبس",
+    "url": "https://www.amazon.sa/dp/B0H95KRWDM?tag=pmme06-21",
+    "fee_bucket": "home_grocery_outdoor_appliances_pets_toys",
+    "fee_rate": 0.04,
+    "estimated_commission": 139.9196,
+    "ts": "2026-12-02T19:00:06+00:00",
     "promo_codes": [
-      "NEW20",
-      "SUPER20"
+      "SUPER20",
+      "APPX30"
     ],
-    "promo_line": "🎟️ كود إضافي: <b>NEW20</b> (للعملاء الجدد، 20% حتى 30 ريال) و<b>SUPER20</b> (برايم، 20% حتى 75 ريال)",
-    "price": 1497.99,
-    "was_price": 1999.0
+    "promo_line": "🎟️ كود إضافي: <b>SUPER20</b> (برايم، 20% حتى 75 ريال) و<b>APPX30</b> (التطبيق، 10% حتى 30 ريال)",
+    "price": 3497.99,
+    "was_price": 7018.0
   },
-  "last_template": 2,
-  "last_type": null,
-  "last_fee_bucket": "furniture_music_office_tools"
+  "last_template": 0,
+  "last_type": "COFFEE_MAKER",
+  "last_fee_bucket": "home_grocery_outdoor_appliances_pets_toys"
 }
