@@ -2035,6 +2035,14 @@
       "message_id": 2005,
       "event_id": null,
       "ts": "2026-12-02T20:40:06+03:00"
+    },
+    "2026-12-02T20:45": {
+      "kind": "amazon",
+      "asin": "B079GV6RX7",
+      "store_key": null,
+      "message_id": 2006,
+      "event_id": null,
+      "ts": "2026-12-02T20:45:06+03:00"
     }
   }
 }

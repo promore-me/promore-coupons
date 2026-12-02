@@ -1140,29 +1140,38 @@
       "url": "https://www.amazon.sa/dp/B0GRK1TQMZ?tag=pmme06-21",
       "price": 1769.0,
       "was_price": 2199.0
+    },
+    {
+      "asin": "B079GV6RX7",
+      "ts": "2026-12-02T17:45:08+00:00",
+      "discount_percent": 22,
+      "name": "ماكينة تحضير اسبرسو نصف اوتوماتيكية SES880BSS من سايج",
+      "url": "https://www.amazon.sa/dp/B079GV6RX7?tag=pmme06-21",
+      "price": 3499.0,
+      "was_price": 4499.0
     }
   ],
   "last_draft": {
-    "asin": "B0GRK1TQMZ",
-    "template": 6,
+    "asin": "B079GV6RX7",
+    "template": 1,
     "cta": null,
-    "product_type": "WEARABLE_COMPUTER",
-    "discount_percent": 20,
-    "name": "خاتم ذكي Oura Ring 5",
-    "url": "https://www.amazon.sa/dp/B0GRK1TQMZ?tag=pmme06-21",
-    "fee_bucket": "baby_beauty_health_sports_auto",
-    "fee_rate": 0.07,
-    "estimated_commission": 123.83,
-    "ts": "2026-12-02T17:35:06+00:00",
+    "product_type": "COFFEE_MAKER",
+    "discount_percent": 22,
+    "name": "ماكينة تحضير اسبرسو نصف اوتوماتيكية SES880BSS من سايج",
+    "url": "https://www.amazon.sa/dp/B079GV6RX7?tag=pmme06-21",
+    "fee_bucket": "home_grocery_outdoor_appliances_pets_toys",
+    "fee_rate": 0.04,
+    "estimated_commission": 139.96,
+    "ts": "2026-12-02T17:45:06+00:00",
     "promo_codes": [
-      "SUPER20",
-      "APPX30"
+      "APPX30",
+      "NEW20"
     ],
-    "promo_line": "🎟️ كود إضافي: <b>SUPER20</b> (برايم، 20% حتى 75 ريال) و<b>APPX30</b> (التطبيق، 10% حتى 30 ريال)",
-    "price": 1769.0,
-    "was_price": 2199.0
+    "promo_line": "🎟️ كود إضافي: <b>APPX30</b> (التطبيق، 10% حتى 30 ريال) و<b>NEW20</b> (للعملاء الجدد، 20% حتى 30 ريال)",
+    "price": 3499.0,
+    "was_price": 4499.0
   },
-  "last_template": 6,
-  "last_type": "WEARABLE_COMPUTER",
-  "last_fee_bucket": "baby_beauty_health_sports_auto"
+  "last_template": 1,
+  "last_type": "COFFEE_MAKER",
+  "last_fee_bucket": "home_grocery_outdoor_appliances_pets_toys"
 }
