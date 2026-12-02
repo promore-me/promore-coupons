@@ -34,29 +34,38 @@
       "url": "https://www.amazon.sa/dp/B0H1WP5DXR?tag=pmme06-21",
       "price": 2399.0,
       "was_price": 2999.0
+    },
+    {
+      "asin": "B0CVXQRLK1",
+      "ts": "2026-12-02T18:50:08+00:00",
+      "discount_percent": 25,
+      "name": "كرسي من ميكاسا لغرفة المعيشة و الاسترخاء",
+      "url": "https://www.amazon.sa/dp/B0CVXQRLK1?tag=pmme06-21",
+      "price": 1497.99,
+      "was_price": 1999.0
     }
   ],
   "last_draft": {
-    "asin": "B0H1WP5DXR",
-    "template": 6,
+    "asin": "B0CVXQRLK1",
+    "template": 2,
     "cta": null,
-    "product_type": "ROBOTIC_VACUUM_CLEANER",
-    "discount_percent": 20,
-    "name": "مكنسة وممسحة روبوت كيو فيو 2 من روبوروك",
-    "url": "https://www.amazon.sa/dp/B0H1WP5DXR?tag=pmme06-21",
-    "fee_bucket": "home_grocery_outdoor_appliances_pets_toys",
-    "fee_rate": 0.04,
-    "estimated_commission": 95.96,
-    "ts": "2026-12-02T18:40:43+00:00",
+    "product_type": null,
+    "discount_percent": 25,
+    "name": "كرسي من ميكاسا لغرفة المعيشة و الاسترخاء",
+    "url": "https://www.amazon.sa/dp/B0CVXQRLK1?tag=pmme06-21",
+    "fee_bucket": "furniture_music_office_tools",
+    "fee_rate": 0.05,
+    "estimated_commission": 74.8995,
+    "ts": "2026-12-02T18:50:06+00:00",
     "promo_codes": [
-      "APPX30",
-      "NEW20"
+      "NEW20",
+      "SUPER20"
     ],
-    "promo_line": "🎟️ كود إضافي: <b>APPX30</b> (التطبيق، 10% حتى 30 ريال) و<b>NEW20</b> (للعملاء الجدد، 20% حتى 30 ريال)",
-    "price": 2399.0,
-    "was_price": 2999.0
+    "promo_line": "🎟️ كود إضافي: <b>NEW20</b> (للعملاء الجدد، 20% حتى 30 ريال) و<b>SUPER20</b> (برايم، 20% حتى 75 ريال)",
+    "price": 1497.99,
+    "was_price": 1999.0
   },
-  "last_template": 6,
-  "last_type": "ROBOTIC_VACUUM_CLEANER",
-  "last_fee_bucket": "home_grocery_outdoor_appliances_pets_toys"
+  "last_template": 2,
+  "last_type": null,
+  "last_fee_bucket": "furniture_music_office_tools"
 }

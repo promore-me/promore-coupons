@@ -59,6 +59,14 @@
       "message_id": 2022,
       "event_id": null,
       "ts": "2026-12-02T21:45:06+03:00"
+    },
+    "2026-12-02T21:50": {
+      "kind": "amazon",
+      "asin": "B0CVXQRLK1",
+      "store_key": null,
+      "message_id": 2023,
+      "event_id": null,
+      "ts": "2026-12-02T21:50:06+03:00"
     }
   }
 }
