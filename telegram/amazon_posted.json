@@ -934,24 +934,33 @@
       "url": "https://www.amazon.sa/dp/B0DX1T7JQ3?tag=pmme06-21",
       "price": 2575.0,
       "was_price": 3219.0
+    },
+    {
+      "asin": "B0GH2P36PL",
+      "ts": "2026-12-02T08:40:07+00:00",
+      "discount_percent": 16,
+      "name": "شاشة CRUA 32 inch Curved Gaming Monitor 200Hz FHD",
+      "url": "https://www.amazon.sa/dp/B0GH2P36PL?tag=pmme06-21",
+      "price": 639.96,
+      "was_price": 759.99
     }
   ],
   "last_draft": {
-    "asin": "B0DX1T7JQ3",
-    "template": 5,
+    "asin": "B0GH2P36PL",
+    "template": 1,
     "cta": null,
-    "product_type": "WEARABLE_COMPUTER",
-    "discount_percent": 20,
-    "name": "جارمين ديسنت جي 2",
-    "url": "https://www.amazon.sa/dp/B0DX1T7JQ3?tag=pmme06-21",
-    "fee_bucket": "baby_beauty_health_sports_auto",
-    "fee_rate": 0.07,
-    "estimated_commission": 180.25,
-    "ts": "2026-12-02T08:00:42+00:00",
-    "price": 2575.0,
-    "was_price": 3219.0
+    "product_type": null,
+    "discount_percent": 16,
+    "name": "شاشة CRUA 32 inch Curved Gaming Monitor 200Hz FHD",
+    "url": "https://www.amazon.sa/dp/B0GH2P36PL?tag=pmme06-21",
+    "fee_bucket": "electronics_pc_wireless_camera_video_games_giftcard",
+    "fee_rate": 0.02,
+    "estimated_commission": 12.7992,
+    "ts": "2026-12-02T08:40:06+00:00",
+    "price": 639.96,
+    "was_price": 759.99
   },
-  "last_template": 5,
-  "last_type": "WEARABLE_COMPUTER",
-  "last_fee_bucket": "baby_beauty_health_sports_auto"
+  "last_template": 1,
+  "last_type": null,
+  "last_fee_bucket": "electronics_pc_wireless_camera_video_games_giftcard"
 }
