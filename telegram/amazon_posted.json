@@ -1006,29 +1006,38 @@
       "url": "https://www.amazon.sa/dp/B0FM3PTRD1?tag=pmme06-21",
       "price": 3596.4,
       "was_price": 4499.0
+    },
+    {
+      "asin": "B0G6ZSSFYY",
+      "ts": "2026-12-02T12:20:08+00:00",
+      "discount_percent": 34,
+      "name": "كرسي مكتب كبير وطويل من ايفوماو",
+      "url": "https://www.amazon.sa/dp/B0G6ZSSFYY?tag=pmme06-21",
+      "price": 995.0,
+      "was_price": 1499.0
     }
   ],
   "last_draft": {
-    "asin": "B0FM3PTRD1",
-    "template": 5,
+    "asin": "B0G6ZSSFYY",
+    "template": 2,
     "cta": null,
-    "product_type": "ROBOTIC_VACUUM_CLEANER",
-    "discount_percent": 20,
-    "name": "مكنسة كهربائية روبوتية من روبوروك بشفط 25000 باسكال",
-    "url": "https://www.amazon.sa/dp/B0FM3PTRD1?tag=pmme06-21",
-    "fee_bucket": "home_grocery_outdoor_appliances_pets_toys",
-    "fee_rate": 0.04,
-    "estimated_commission": 143.856,
-    "ts": "2026-12-02T11:40:42+00:00",
+    "product_type": "CHAIR",
+    "discount_percent": 34,
+    "name": "كرسي مكتب كبير وطويل من ايفوماو",
+    "url": "https://www.amazon.sa/dp/B0G6ZSSFYY?tag=pmme06-21",
+    "fee_bucket": "furniture_music_office_tools",
+    "fee_rate": 0.05,
+    "estimated_commission": 49.75,
+    "ts": "2026-12-02T12:20:06+00:00",
     "promo_codes": [
-      "APPX30",
-      "NEW20"
+      "NEW20",
+      "SUPER20"
     ],
-    "promo_line": "🎟️ كود إضافي: <b>APPX30</b> (التطبيق، 10% حتى 30 ريال) و<b>NEW20</b> (للعملاء الجدد، 20% حتى 30 ريال)",
-    "price": 3596.4,
-    "was_price": 4499.0
+    "promo_line": "🎟️ كود إضافي: <b>NEW20</b> (للعملاء الجدد، 20% حتى 30 ريال) و<b>SUPER20</b> (برايم، 20% حتى 75 ريال)",
+    "price": 995.0,
+    "was_price": 1499.0
   },
-  "last_template": 5,
-  "last_type": "ROBOTIC_VACUUM_CLEANER",
-  "last_fee_bucket": "home_grocery_outdoor_appliances_pets_toys"
+  "last_template": 2,
+  "last_type": "CHAIR",
+  "last_fee_bucket": "furniture_music_office_tools"
 }
