@@ -1051,29 +1051,38 @@
       "url": "https://www.amazon.sa/dp/B0GRK5XX1P?tag=pmme06-21",
       "price": 1769.0,
       "was_price": 2199.0
+    },
+    {
+      "asin": "B0F2MLPWTG",
+      "ts": "2026-12-02T14:50:07+00:00",
+      "discount_percent": 22,
+      "name": "منقي هواء LEVOIT Smart Air Purifier",
+      "url": "https://www.amazon.sa/dp/B0F2MLPWTG?tag=pmme06-21",
+      "price": 428.07,
+      "was_price": 549.99
     }
   ],
   "last_draft": {
-    "asin": "B0GRK5XX1P",
-    "template": 0,
+    "asin": "B0F2MLPWTG",
+    "template": 3,
     "cta": null,
-    "product_type": "WEARABLE_COMPUTER",
-    "discount_percent": 20,
-    "name": "وردة عميقة من Oura",
-    "url": "https://www.amazon.sa/dp/B0GRK5XX1P?tag=pmme06-21",
-    "fee_bucket": "baby_beauty_health_sports_auto",
-    "fee_rate": 0.07,
-    "estimated_commission": 123.83,
-    "ts": "2026-12-02T14:30:06+00:00",
+    "product_type": "AIR_PURIFIER",
+    "discount_percent": 22,
+    "name": "منقي هواء LEVOIT Smart Air Purifier",
+    "url": "https://www.amazon.sa/dp/B0F2MLPWTG?tag=pmme06-21",
+    "fee_bucket": "home_grocery_outdoor_appliances_pets_toys",
+    "fee_rate": 0.04,
+    "estimated_commission": 17.1228,
+    "ts": "2026-12-02T14:50:06+00:00",
     "promo_codes": [
-      "SUPER20",
-      "APPX30"
+      "APPX30",
+      "NEW20"
     ],
-    "promo_line": "🎟️ كود إضافي: <b>SUPER20</b> (برايم، 20% حتى 75 ريال) و<b>APPX30</b> (التطبيق، 10% حتى 30 ريال)",
-    "price": 1769.0,
-    "was_price": 2199.0
+    "promo_line": "🎟️ كود إضافي: <b>APPX30</b> (التطبيق، 10% حتى 30 ريال) و<b>NEW20</b> (للعملاء الجدد، 20% حتى 30 ريال)",
+    "price": 428.07,
+    "was_price": 549.99
   },
-  "last_template": 0,
-  "last_type": "WEARABLE_COMPUTER",
-  "last_fee_bucket": "baby_beauty_health_sports_auto"
+  "last_template": 3,
+  "last_type": "AIR_PURIFIER",
+  "last_fee_bucket": "home_grocery_outdoor_appliances_pets_toys"
 }
