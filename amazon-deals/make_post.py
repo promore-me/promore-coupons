@@ -856,11 +856,13 @@ def category_tag_for(deal):
 
 
 def tg_hashtag_line(tag=None):
-    base = "#أمازون #عروض_السعودية"
-    if not tag:
-        return base
-    channel = (load_category_tags().get("channel") or TG_CHANNEL_HASHTAG).lstrip("@")
-    return f"{base} #{tag}@{channel}"
+    """Closing Telegram hashtag block. Category tag, if any, is on its own labelled line."""
+    lines = []
+    if tag:
+        channel = (load_category_tags().get("channel") or TG_CHANNEL_HASHTAG).lstrip("@")
+        lines.append(f"التصنيف: #{tag}@{channel}")
+    lines.append("#أمازون #عروض_السعودية")
+    return "\n".join(lines)
 
 
 def build_telegram_text(name, pct, url, follow=False, price=None, was_price=None, promo_line=None, deal=None, category_tag=None):

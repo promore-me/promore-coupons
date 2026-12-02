@@ -100,13 +100,17 @@ for d, n in accepted[:5]:
     check("#أمازون" in tg and "#عروض_السعودية" in tg, f"telegram missing base tags {d['asin']}")
     tag = mp.category_tag_for(d)
     if tag:
-        check(f"#{tag}@promoredotme" in tg, f"telegram missing {tag} for {d['asin']}")
+        labeled = f"التصنيف: #{tag}@promoredotme"
+        check(labeled in tg, f"telegram missing {labeled!r} for {d['asin']}")
+        check(f"#أمازون #عروض_السعودية #{tag}" not in tg, f"category tag still on hashtag line for {d['asin']}")
+        check(tg.index(labeled) < tg.index("#أمازون #عروض_السعودية"), f"التصنيف after hashtags for {d['asin']}")
     else:
-        check("@promoredotme" not in tg, f"telegram unexpected channel tag for {d['asin']}: {tg[-80:]}")
+        check("@promoredotme" not in tg and "التصنيف:" not in tg,
+              f"telegram unexpected category line for {d['asin']}: {tg[-80:]}")
 # no deal / unknown -> same hashtags as before
 plain = mp.build_telegram_text("تجربة", 20, "https://www.amazon.sa/dp/B0GRJTN7M9?tag=pmme06-21")
 check(plain.rstrip().endswith("#أمازون #عروض_السعودية"), f"plain telegram hashtags changed: {plain[-60:]!r}")
-check("@promoredotme" not in plain, "plain telegram grew a channel tag")
+check("@promoredotme" not in plain and "التصنيف:" not in plain, "plain telegram grew a category line")
 
 print(json.dumps({"pool": len(pool), "accepted": len(accepted), "skipped": len(pool) - len(accepted),
                   "failures": fails[:30], "n_fail": len(fails)}, ensure_ascii=False, indent=1))
