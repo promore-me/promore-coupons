@@ -1823,6 +1823,14 @@
       "message_id": 1978,
       "event_id": null,
       "ts": "2026-12-02T16:00:06+03:00"
+    },
+    "2026-12-02T16:20": {
+      "kind": "coupon",
+      "asin": null,
+      "store_key": "columbia",
+      "message_id": 1979,
+      "event_id": null,
+      "ts": "2026-12-02T16:20:06+03:00"
     }
   }
 }
