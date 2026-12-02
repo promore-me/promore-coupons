@@ -88,29 +88,38 @@
       "url": "https://www.amazon.sa/dp/B079GV6RX7?tag=pmme06-21",
       "price": 3499.0,
       "was_price": 4499.0
+    },
+    {
+      "asin": "B0FWY4Z964",
+      "ts": "2026-12-02T19:50:08+00:00",
+      "discount_percent": 33,
+      "name": "كرسي مكتب كبير وطويل من ايفوماو",
+      "url": "https://www.amazon.sa/dp/B0FWY4Z964?tag=pmme06-21",
+      "price": 999.0,
+      "was_price": 1499.0
     }
   ],
   "last_draft": {
-    "asin": "B079GV6RX7",
-    "template": 1,
+    "asin": "B0FWY4Z964",
+    "template": 2,
     "cta": null,
     "product_type": null,
-    "discount_percent": 22,
-    "name": "ماكينة تحضير اسبرسو نصف اوتوماتيكية SES880BSS من سايج",
-    "url": "https://www.amazon.sa/dp/B079GV6RX7?tag=pmme06-21",
-    "fee_bucket": "home_grocery_outdoor_appliances_pets_toys",
-    "fee_rate": 0.04,
-    "estimated_commission": 139.96,
-    "ts": "2026-12-02T19:40:06+00:00",
+    "discount_percent": 33,
+    "name": "كرسي مكتب كبير وطويل من ايفوماو",
+    "url": "https://www.amazon.sa/dp/B0FWY4Z964?tag=pmme06-21",
+    "fee_bucket": "electronics_pc_wireless_camera_video_games_giftcard",
+    "fee_rate": 0.02,
+    "estimated_commission": 19.98,
+    "ts": "2026-12-02T19:50:06+00:00",
     "promo_codes": [
-      "APPX30",
-      "NEW20"
+      "NEW20",
+      "SUPER20"
     ],
-    "promo_line": "🎟️ كود إضافي: <b>APPX30</b> (التطبيق، 10% حتى 30 ريال) و<b>NEW20</b> (للعملاء الجدد، 20% حتى 30 ريال)",
-    "price": 3499.0,
-    "was_price": 4499.0
+    "promo_line": "🎟️ كود إضافي: <b>NEW20</b> (للعملاء الجدد، 20% حتى 30 ريال) و<b>SUPER20</b> (برايم، 20% حتى 75 ريال)",
+    "price": 999.0,
+    "was_price": 1499.0
   },
-  "last_template": 1,
+  "last_template": 2,
   "last_type": null,
-  "last_fee_bucket": "home_grocery_outdoor_appliances_pets_toys"
+  "last_fee_bucket": "electronics_pc_wireless_camera_video_games_giftcard"
 }
