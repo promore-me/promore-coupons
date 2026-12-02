@@ -1,5 +1,9 @@
 {
   "last_page": 2,
+<<<<<<< HEAD
+  "fetched_at": "2026-12-02T20:50:10+0300",
+=======
   "fetched_at": "2026-12-02T20:50:07+0300",
+>>>>>>> origin/tg-state
   "page_count": 18
 }
