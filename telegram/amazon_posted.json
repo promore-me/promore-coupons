@@ -1096,29 +1096,38 @@
       "url": "https://www.amazon.sa/dp/B0GT8W8GJ1?tag=pmme06-21",
       "price": 899.0,
       "was_price": 1399.0
+    },
+    {
+      "asin": "B0F9YXVLL8",
+      "ts": "2026-12-02T16:30:07+00:00",
+      "discount_percent": 30,
+      "name": "جالكسي S25 ايدج من سامسونج",
+      "url": "https://www.amazon.sa/dp/B0F9YXVLL8?tag=pmme06-21",
+      "price": 2298.99,
+      "was_price": 3299.0
     }
   ],
   "last_draft": {
-    "asin": "B0GT8W8GJ1",
-    "template": 6,
+    "asin": "B0F9YXVLL8",
+    "template": 4,
     "cta": null,
     "product_type": null,
-    "discount_percent": 36,
-    "name": "مكنسة كهربائية روبوتية من روبوروك بتفريغ ذاتي",
-    "url": "https://www.amazon.sa/dp/B0GT8W8GJ1?tag=pmme06-21",
+    "discount_percent": 30,
+    "name": "جالكسي S25 ايدج من سامسونج",
+    "url": "https://www.amazon.sa/dp/B0F9YXVLL8?tag=pmme06-21",
     "fee_bucket": "electronics_pc_wireless_camera_video_games_giftcard",
     "fee_rate": 0.02,
-    "estimated_commission": 17.98,
-    "ts": "2026-12-02T16:10:06+00:00",
+    "estimated_commission": 45.9798,
+    "ts": "2026-12-02T16:30:06+00:00",
     "promo_codes": [
-      "NEW20",
-      "SUPER20"
+      "SUPER20",
+      "APPX30"
     ],
-    "promo_line": "🎟️ كود إضافي: <b>NEW20</b> (للعملاء الجدد، 20% حتى 30 ريال) و<b>SUPER20</b> (برايم، 20% حتى 75 ريال)",
-    "price": 899.0,
-    "was_price": 1399.0
+    "promo_line": "🎟️ كود إضافي: <b>SUPER20</b> (برايم، 20% حتى 75 ريال) و<b>APPX30</b> (التطبيق، 10% حتى 30 ريال)",
+    "price": 2298.99,
+    "was_price": 3299.0
   },
-  "last_template": 6,
+  "last_template": 4,
   "last_type": null,
   "last_fee_bucket": "electronics_pc_wireless_camera_video_games_giftcard"
 }
