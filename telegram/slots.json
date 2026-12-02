@@ -43,6 +43,14 @@
     "2026-12-02T21:35": {
       "kind": "digest",
       "ts": "2026-12-02T21:35:06+03:00"
+    },
+    "2026-12-02T21:40": {
+      "kind": "amazon",
+      "asin": "B0H1WP5DXR",
+      "store_key": null,
+      "message_id": 2021,
+      "event_id": null,
+      "ts": "2026-12-02T21:40:06+03:00"
     }
   }
 }
