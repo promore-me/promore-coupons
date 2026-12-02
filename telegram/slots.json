@@ -7,6 +7,14 @@
       "message_id": 2015,
       "event_id": null,
       "ts": "2026-12-02T21:10:07+03:00"
+    },
+    "2026-12-02T21:15": {
+      "kind": "coupon",
+      "asin": null,
+      "store_key": "squatwolf",
+      "message_id": 2016,
+      "event_id": null,
+      "ts": "2026-12-02T21:15:06+03:00"
     }
   }
 }
