@@ -979,24 +979,33 @@
       "url": "https://www.amazon.sa/dp/B0CP46F1DX?tag=pmme06-21",
       "price": 63.0,
       "was_price": 77.97
+    },
+    {
+      "asin": "B0H4RSMY6J",
+      "ts": "2026-12-02T10:40:07+00:00",
+      "discount_percent": 63,
+      "name": "مكنسة كهربائية روبوتية من إيكوفاكس",
+      "url": "https://www.amazon.sa/dp/B0H4RSMY6J?tag=pmme06-21",
+      "price": 2.0,
+      "was_price": 5.0
     }
   ],
   "last_draft": {
-    "asin": "B0CP46F1DX",
-    "template": 6,
+    "asin": "B0H4RSMY6J",
+    "template": 5,
     "cta": null,
     "product_type": null,
-    "discount_percent": 19,
-    "name": "رغوة للشعر 5% مينوكسيدل للرجال من ريجين",
-    "url": "https://www.amazon.sa/dp/B0CP46F1DX?tag=pmme06-21",
-    "fee_bucket": "baby_beauty_health_sports_auto",
-    "fee_rate": 0.07,
-    "estimated_commission": 4.41,
-    "ts": "2026-12-02T10:20:06+00:00",
-    "price": 63.0,
-    "was_price": 77.97
+    "discount_percent": 63,
+    "name": "مكنسة كهربائية روبوتية من إيكوفاكس",
+    "url": "https://www.amazon.sa/dp/B0H4RSMY6J?tag=pmme06-21",
+    "fee_bucket": "electronics_pc_wireless_camera_video_games_giftcard",
+    "fee_rate": 0.02,
+    "estimated_commission": 0.04,
+    "ts": "2026-12-02T10:40:06+00:00",
+    "price": 2.0,
+    "was_price": 5.0
   },
-  "last_template": 6,
+  "last_template": 5,
   "last_type": null,
-  "last_fee_bucket": "baby_beauty_health_sports_auto"
+  "last_fee_bucket": "electronics_pc_wireless_camera_video_games_giftcard"
 }
