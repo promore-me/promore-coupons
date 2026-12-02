@@ -916,24 +916,33 @@
       "url": "https://www.amazon.sa/dp/B0B1249JDF?tag=pmme06-21",
       "price": 899.99,
       "was_price": 1399.0
+    },
+    {
+      "asin": "B0GZW64F4L",
+      "ts": "2026-12-02T07:20:07+00:00",
+      "discount_percent": 35,
+      "name": "جهاز مشي كهربائي 8275 للياقة البدنية من التيس",
+      "url": "https://www.amazon.sa/dp/B0GZW64F4L?tag=pmme06-21",
+      "price": 449.0,
+      "was_price": 691.0
     }
   ],
   "last_draft": {
-    "asin": "B0B1249JDF",
-    "template": 3,
+    "asin": "B0GZW64F4L",
+    "template": 1,
     "cta": null,
-    "product_type": "CHAIR",
-    "discount_percent": 36,
-    "name": "كرسي من إيفوماو للمكتب المنزلي",
-    "url": "https://www.amazon.sa/dp/B0B1249JDF?tag=pmme06-21",
-    "fee_bucket": "furniture_music_office_tools",
-    "fee_rate": 0.05,
-    "estimated_commission": 44.9995,
-    "ts": "2026-12-02T06:40:06+00:00",
-    "price": 899.99,
-    "was_price": 1399.0
+    "product_type": null,
+    "discount_percent": 35,
+    "name": "جهاز مشي كهربائي 8275 للياقة البدنية من التيس",
+    "url": "https://www.amazon.sa/dp/B0GZW64F4L?tag=pmme06-21",
+    "fee_bucket": "luggage_apparel_shoes",
+    "fee_rate": 0.09,
+    "estimated_commission": 40.41,
+    "ts": "2026-12-02T07:20:06+00:00",
+    "price": 449.0,
+    "was_price": 691.0
   },
-  "last_template": 3,
-  "last_type": "CHAIR",
-  "last_fee_bucket": "furniture_music_office_tools"
+  "last_template": 1,
+  "last_type": null,
+  "last_fee_bucket": "luggage_apparel_shoes"
 }
