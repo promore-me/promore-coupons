@@ -1,28 +1,12 @@
 {
   "posted_slots": {
-    "2026-12-02T20:55": {
+    "2026-12-02T21:10": {
       "kind": "amazon",
-      "asin": "B0H1RTFR3P",
+      "asin": "B0HCYTHVY7",
       "store_key": null,
-      "message_id": 2009,
+      "message_id": 2015,
       "event_id": null,
-      "ts": "2026-12-02T20:55:06+03:00"
-    },
-    "2026-12-02T21:00": {
-      "kind": "coupon",
-      "asin": null,
-      "store_key": "victorias-secret",
-      "message_id": 2011,
-      "event_id": null,
-      "ts": "2026-12-02T21:00:06+03:00"
-    },
-    "2026-12-02T21:05": {
-      "kind": "amazon",
-      "asin": "B0H95KRWDM",
-      "store_key": null,
-      "message_id": 2014,
-      "event_id": null,
-      "ts": "2026-12-02T21:05:09+03:00"
+      "ts": "2026-12-02T21:10:07+03:00"
     }
   }
 }
