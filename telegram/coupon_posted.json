@@ -1,5 +1,5 @@
 {
-  "last_template_id": 0,
+  "last_template_id": 1,
   "history": [
     {
       "store_key": "vogacloset",
@@ -702,6 +702,12 @@
       "posted_at": "2026-12-02T12:50:08+0300",
       "template_id": 0,
       "code": "EST36"
+    },
+    {
+      "store_key": "foot-locker",
+      "posted_at": "2026-12-02T13:10:09+0300",
+      "template_id": 1,
+      "code": "DG7J"
     }
   ]
 }
