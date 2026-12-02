@@ -1775,6 +1775,14 @@
       "message_id": 1972,
       "event_id": null,
       "ts": "2026-12-02T14:00:06+03:00"
+    },
+    "2026-12-02T14:20": {
+      "kind": "coupon",
+      "asin": null,
+      "store_key": "muji",
+      "message_id": 1973,
+      "event_id": null,
+      "ts": "2026-12-02T14:20:06+03:00"
     }
   }
 }
