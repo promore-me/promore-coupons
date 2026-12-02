@@ -961,24 +961,33 @@
       "url": "https://www.amazon.sa/dp/B0DDTCZT4L?tag=pmme06-21",
       "price": 1486.65,
       "was_price": 1749.0
+    },
+    {
+      "asin": "B0GRKCFSTP",
+      "ts": "2026-12-02T10:00:07+00:00",
+      "discount_percent": 20,
+      "name": "خاتم ذكي Oura Ring 5",
+      "url": "https://www.amazon.sa/dp/B0GRKCFSTP?tag=pmme06-21",
+      "price": 1769.0,
+      "was_price": 2199.0
     }
   ],
   "last_draft": {
-    "asin": "B0DDTCZT4L",
-    "template": 6,
+    "asin": "B0GRKCFSTP",
+    "template": 5,
     "cta": null,
-    "product_type": "ONBOARD_CAMERA",
-    "discount_percent": 15,
-    "name": "جارمين كاميرا تابلوه X310",
-    "url": "https://www.amazon.sa/dp/B0DDTCZT4L?tag=pmme06-21",
+    "product_type": "WEARABLE_COMPUTER",
+    "discount_percent": 20,
+    "name": "خاتم ذكي Oura Ring 5",
+    "url": "https://www.amazon.sa/dp/B0GRKCFSTP?tag=pmme06-21",
     "fee_bucket": "baby_beauty_health_sports_auto",
     "fee_rate": 0.07,
-    "estimated_commission": 104.0655,
-    "ts": "2026-12-02T09:40:27+00:00",
-    "price": 1486.65,
-    "was_price": 1749.0
+    "estimated_commission": 123.83,
+    "ts": "2026-12-02T10:00:06+00:00",
+    "price": 1769.0,
+    "was_price": 2199.0
   },
-  "last_template": 6,
-  "last_type": "ONBOARD_CAMERA",
+  "last_template": 5,
+  "last_type": "WEARABLE_COMPUTER",
   "last_fee_bucket": "baby_beauty_health_sports_auto"
 }
