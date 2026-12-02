@@ -8,29 +8,38 @@
       "url": "https://www.amazon.sa/dp/B0GLGKCVYD?tag=pmme06-21",
       "price": 5197.0,
       "was_price": 7999.0
+    },
+    {
+      "asin": "B0HCYTHVY7",
+      "ts": "2026-12-02T18:05:08+00:00",
+      "discount_percent": 44,
+      "name": "غسالة ملابس من هاير",
+      "url": "https://www.amazon.sa/dp/B0HCYTHVY7?tag=pmme06-21",
+      "price": 1119.0,
+      "was_price": 1999.0
     }
   ],
   "last_draft": {
-    "asin": "B0GLGKCVYD",
-    "template": 4,
+    "asin": "B0HCYTHVY7",
+    "template": 1,
     "cta": null,
-    "product_type": "ROBOTIC_VACUUM_CLEANER",
-    "discount_percent": 35,
-    "name": "دريمي X60 Ultra Complete",
-    "url": "https://www.amazon.sa/dp/B0GLGKCVYD?tag=pmme06-21",
-    "fee_bucket": "home_grocery_outdoor_appliances_pets_toys",
-    "fee_rate": 0.04,
-    "estimated_commission": 207.88,
-    "ts": "2026-12-02T18:00:09+00:00",
+    "product_type": null,
+    "discount_percent": 44,
+    "name": "غسالة ملابس من هاير",
+    "url": "https://www.amazon.sa/dp/B0HCYTHVY7?tag=pmme06-21",
+    "fee_bucket": "luggage_apparel_shoes",
+    "fee_rate": 0.09,
+    "estimated_commission": 100.71,
+    "ts": "2026-12-02T18:05:06+00:00",
     "promo_codes": [
-      "NEW20",
-      "SUPER20"
+      "SUPER20",
+      "APPX30"
     ],
-    "promo_line": "🎟️ كود إضافي: <b>NEW20</b> (للعملاء الجدد، 20% حتى 30 ريال) و<b>SUPER20</b> (برايم، 20% حتى 75 ريال)",
-    "price": 5197.0,
-    "was_price": 7999.0
+    "promo_line": "🎟️ كود إضافي: <b>SUPER20</b> (برايم، 20% حتى 75 ريال) و<b>APPX30</b> (التطبيق، 10% حتى 30 ريال)",
+    "price": 1119.0,
+    "was_price": 1999.0
   },
-  "last_template": 4,
-  "last_type": "ROBOTIC_VACUUM_CLEANER",
-  "last_fee_bucket": "home_grocery_outdoor_appliances_pets_toys"
+  "last_template": 1,
+  "last_type": null,
+  "last_fee_bucket": "luggage_apparel_shoes"
 }
