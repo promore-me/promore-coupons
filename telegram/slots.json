@@ -51,6 +51,14 @@
       "message_id": 2021,
       "event_id": null,
       "ts": "2026-12-02T21:40:06+03:00"
+    },
+    "2026-12-02T21:45": {
+      "kind": "coupon",
+      "asin": null,
+      "store_key": "right-bite-ksa",
+      "message_id": 2022,
+      "event_id": null,
+      "ts": "2026-12-02T21:45:06+03:00"
     }
   }
 }
