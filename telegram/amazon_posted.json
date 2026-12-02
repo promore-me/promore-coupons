@@ -1105,29 +1105,38 @@
       "url": "https://www.amazon.sa/dp/B0F9YXVLL8?tag=pmme06-21",
       "price": 2298.99,
       "was_price": 3299.0
+    },
+    {
+      "asin": "B0GQVBJ3KT",
+      "ts": "2026-12-02T16:50:08+00:00",
+      "discount_percent": 17,
+      "name": "ايباد اير من آبل",
+      "url": "https://www.amazon.sa/dp/B0GQVBJ3KT?tag=pmme06-21",
+      "price": 2899.0,
+      "was_price": 3499.0
     }
   ],
   "last_draft": {
-    "asin": "B0F9YXVLL8",
-    "template": 4,
+    "asin": "B0GQVBJ3KT",
+    "template": 6,
     "cta": null,
-    "product_type": null,
-    "discount_percent": 30,
-    "name": "جالكسي S25 ايدج من سامسونج",
-    "url": "https://www.amazon.sa/dp/B0F9YXVLL8?tag=pmme06-21",
+    "product_type": "TABLET_COMPUTER",
+    "discount_percent": 17,
+    "name": "ايباد اير من آبل",
+    "url": "https://www.amazon.sa/dp/B0GQVBJ3KT?tag=pmme06-21",
     "fee_bucket": "electronics_pc_wireless_camera_video_games_giftcard",
     "fee_rate": 0.02,
-    "estimated_commission": 45.9798,
-    "ts": "2026-12-02T16:30:06+00:00",
+    "estimated_commission": 57.98,
+    "ts": "2026-12-02T16:50:06+00:00",
     "promo_codes": [
-      "SUPER20",
-      "APPX30"
+      "APPX30",
+      "NEW20"
     ],
-    "promo_line": "🎟️ كود إضافي: <b>SUPER20</b> (برايم، 20% حتى 75 ريال) و<b>APPX30</b> (التطبيق، 10% حتى 30 ريال)",
-    "price": 2298.99,
-    "was_price": 3299.0
+    "promo_line": "🎟️ كود إضافي: <b>APPX30</b> (التطبيق، 10% حتى 30 ريال) و<b>NEW20</b> (للعملاء الجدد، 20% حتى 30 ريال)",
+    "price": 2899.0,
+    "was_price": 3499.0
   },
-  "last_template": 4,
-  "last_type": null,
+  "last_template": 6,
+  "last_type": "TABLET_COMPUTER",
   "last_fee_bucket": "electronics_pc_wireless_camera_video_games_giftcard"
 }
