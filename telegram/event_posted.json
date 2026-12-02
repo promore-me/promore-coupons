@@ -4,6 +4,11 @@
       "event_id": "meem-2026-meem20",
       "ts": "2026-12-01T16:20:09+03:00",
       "message_id": 1878
+    },
+    {
+      "event_id": "whitefriday-2026-whitefriday",
+      "ts": "2026-12-02T08:30:09+03:00",
+      "message_id": 1951
     }
   ]
 }

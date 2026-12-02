@@ -1599,6 +1599,14 @@
       "message_id": 1950,
       "event_id": null,
       "ts": "2026-12-02T08:00:06+03:00"
+    },
+    "2026-12-02T08:30": {
+      "kind": "event",
+      "asin": null,
+      "store_key": null,
+      "message_id": 1951,
+      "event_id": "whitefriday-2026-whitefriday",
+      "ts": "2026-12-02T08:30:06+03:00"
     }
   }
 }
