@@ -1149,29 +1149,38 @@
       "url": "https://www.amazon.sa/dp/B079GV6RX7?tag=pmme06-21",
       "price": 3499.0,
       "was_price": 4499.0
+    },
+    {
+      "asin": "B0H1RTFR3P",
+      "ts": "2026-12-02T17:55:08+00:00",
+      "discount_percent": 40,
+      "name": "لابتوب فيفوبوك بشاشة FHD عالية الدقة من اسوس",
+      "url": "https://www.amazon.sa/dp/B0H1RTFR3P?tag=pmme06-21",
+      "price": 2799.0,
+      "was_price": 4699.0
     }
   ],
   "last_draft": {
-    "asin": "B079GV6RX7",
-    "template": 1,
+    "asin": "B0H1RTFR3P",
+    "template": 6,
     "cta": null,
-    "product_type": "COFFEE_MAKER",
-    "discount_percent": 22,
-    "name": "ماكينة تحضير اسبرسو نصف اوتوماتيكية SES880BSS من سايج",
-    "url": "https://www.amazon.sa/dp/B079GV6RX7?tag=pmme06-21",
-    "fee_bucket": "home_grocery_outdoor_appliances_pets_toys",
-    "fee_rate": 0.04,
-    "estimated_commission": 139.96,
-    "ts": "2026-12-02T17:45:06+00:00",
+    "product_type": "NOTEBOOK_COMPUTER",
+    "discount_percent": 40,
+    "name": "لابتوب فيفوبوك بشاشة FHD عالية الدقة من اسوس",
+    "url": "https://www.amazon.sa/dp/B0H1RTFR3P?tag=pmme06-21",
+    "fee_bucket": "electronics_pc_wireless_camera_video_games_giftcard",
+    "fee_rate": 0.02,
+    "estimated_commission": 55.98,
+    "ts": "2026-12-02T17:55:06+00:00",
     "promo_codes": [
-      "APPX30",
-      "NEW20"
+      "NEW20",
+      "SUPER20"
     ],
-    "promo_line": "🎟️ كود إضافي: <b>APPX30</b> (التطبيق، 10% حتى 30 ريال) و<b>NEW20</b> (للعملاء الجدد، 20% حتى 30 ريال)",
-    "price": 3499.0,
-    "was_price": 4499.0
+    "promo_line": "🎟️ كود إضافي: <b>NEW20</b> (للعملاء الجدد، 20% حتى 30 ريال) و<b>SUPER20</b> (برايم، 20% حتى 75 ريال)",
+    "price": 2799.0,
+    "was_price": 4699.0
   },
-  "last_template": 1,
-  "last_type": "COFFEE_MAKER",
-  "last_fee_bucket": "home_grocery_outdoor_appliances_pets_toys"
+  "last_template": 6,
+  "last_type": "NOTEBOOK_COMPUTER",
+  "last_fee_bucket": "electronics_pc_wireless_camera_video_games_giftcard"
 }

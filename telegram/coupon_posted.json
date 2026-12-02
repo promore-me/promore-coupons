@@ -1,5 +1,9 @@
 {
+<<<<<<< HEAD
   "last_template_id": 3,
+=======
+  "last_template_id": 2,
+>>>>>>> origin/tg-state
   "history": [
     {
       "store_key": "vogacloset",
@@ -819,8 +823,13 @@
     },
     {
       "store_key": "muji",
+<<<<<<< HEAD
       "posted_at": "2026-12-02T20:50:11+0300",
       "template_id": 3,
+=======
+      "posted_at": "2026-12-02T20:50:08+0300",
+      "template_id": 2,
+>>>>>>> origin/tg-state
       "code": "D2096"
     }
   ]
