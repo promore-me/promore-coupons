@@ -1024,29 +1024,38 @@
       "url": "https://www.amazon.sa/dp/B0FH6Z5X6M?tag=pmme06-21",
       "price": 1349.98,
       "was_price": 2449.0
+    },
+    {
+      "asin": "B0H5JWXP5D",
+      "ts": "2026-12-02T13:40:44+00:00",
+      "discount_percent": 17,
+      "name": "لابتوب من مايكروسوفت",
+      "url": "https://www.amazon.sa/dp/B0H5JWXP5D?tag=pmme06-21",
+      "price": 6499.0,
+      "was_price": 7799.0
     }
   ],
   "last_draft": {
-    "asin": "B0FH6Z5X6M",
-    "template": 3,
+    "asin": "B0H5JWXP5D",
+    "template": 0,
     "cta": null,
-    "product_type": null,
-    "discount_percent": 45,
-    "name": "غسالة من إديسون إلكتريك",
-    "url": "https://www.amazon.sa/dp/B0FH6Z5X6M?tag=pmme06-21",
-    "fee_bucket": "home_grocery_outdoor_appliances_pets_toys",
-    "fee_rate": 0.04,
-    "estimated_commission": 53.9992,
-    "ts": "2026-12-02T13:00:06+00:00",
+    "product_type": "NOTEBOOK_COMPUTER",
+    "discount_percent": 17,
+    "name": "لابتوب من مايكروسوفت",
+    "url": "https://www.amazon.sa/dp/B0H5JWXP5D?tag=pmme06-21",
+    "fee_bucket": "electronics_pc_wireless_camera_video_games_giftcard",
+    "fee_rate": 0.02,
+    "estimated_commission": 129.98,
+    "ts": "2026-12-02T13:40:42+00:00",
     "promo_codes": [
-      "SUPER20",
-      "APPX30"
+      "APPX30",
+      "NEW20"
     ],
-    "promo_line": "🎟️ كود إضافي: <b>SUPER20</b> (برايم، 20% حتى 75 ريال) و<b>APPX30</b> (التطبيق، 10% حتى 30 ريال)",
-    "price": 1349.98,
-    "was_price": 2449.0
+    "promo_line": "🎟️ كود إضافي: <b>APPX30</b> (التطبيق، 10% حتى 30 ريال) و<b>NEW20</b> (للعملاء الجدد، 20% حتى 30 ريال)",
+    "price": 6499.0,
+    "was_price": 7799.0
   },
-  "last_template": 3,
-  "last_type": null,
-  "last_fee_bucket": "home_grocery_outdoor_appliances_pets_toys"
+  "last_template": 0,
+  "last_type": "NOTEBOOK_COMPUTER",
+  "last_fee_bucket": "electronics_pc_wireless_camera_video_games_giftcard"
 }
