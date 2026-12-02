@@ -1,5 +1,5 @@
 {
-  "last_template_id": 3,
+  "last_template_id": 1,
   "history": [
     {
       "store_key": "victorias-secret",
@@ -78,6 +78,12 @@
       "posted_at": "2026-12-02T23:15:09+0300",
       "template_id": 3,
       "code": "G206"
+    },
+    {
+      "store_key": "charlotte-tilbury",
+      "posted_at": "2026-12-02T23:25:09+0300",
+      "template_id": 1,
+      "code": "TT8L"
     }
   ]
 }

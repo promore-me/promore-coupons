@@ -211,6 +211,14 @@
       "message_id": 2041,
       "event_id": null,
       "ts": "2026-12-02T23:20:06+03:00"
+    },
+    "2026-12-02T23:25": {
+      "kind": "coupon",
+      "asin": null,
+      "store_key": "charlotte-tilbury",
+      "message_id": 2042,
+      "event_id": null,
+      "ts": "2026-12-02T23:25:07+03:00"
     }
   }
 }
