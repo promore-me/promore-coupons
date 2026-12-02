@@ -970,24 +970,33 @@
       "url": "https://www.amazon.sa/dp/B0GRKCFSTP?tag=pmme06-21",
       "price": 1769.0,
       "was_price": 2199.0
+    },
+    {
+      "asin": "B0CP46F1DX",
+      "ts": "2026-12-02T10:20:07+00:00",
+      "discount_percent": 19,
+      "name": "رغوة للشعر 5% مينوكسيدل للرجال من ريجين",
+      "url": "https://www.amazon.sa/dp/B0CP46F1DX?tag=pmme06-21",
+      "price": 63.0,
+      "was_price": 77.97
     }
   ],
   "last_draft": {
-    "asin": "B0GRKCFSTP",
-    "template": 5,
+    "asin": "B0CP46F1DX",
+    "template": 6,
     "cta": null,
-    "product_type": "WEARABLE_COMPUTER",
-    "discount_percent": 20,
-    "name": "خاتم ذكي Oura Ring 5",
-    "url": "https://www.amazon.sa/dp/B0GRKCFSTP?tag=pmme06-21",
+    "product_type": null,
+    "discount_percent": 19,
+    "name": "رغوة للشعر 5% مينوكسيدل للرجال من ريجين",
+    "url": "https://www.amazon.sa/dp/B0CP46F1DX?tag=pmme06-21",
     "fee_bucket": "baby_beauty_health_sports_auto",
     "fee_rate": 0.07,
-    "estimated_commission": 123.83,
-    "ts": "2026-12-02T10:00:06+00:00",
-    "price": 1769.0,
-    "was_price": 2199.0
+    "estimated_commission": 4.41,
+    "ts": "2026-12-02T10:20:06+00:00",
+    "price": 63.0,
+    "was_price": 77.97
   },
-  "last_template": 5,
-  "last_type": "WEARABLE_COMPUTER",
+  "last_template": 6,
+  "last_type": null,
   "last_fee_bucket": "baby_beauty_health_sports_auto"
 }
