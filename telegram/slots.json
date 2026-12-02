@@ -1679,6 +1679,14 @@
       "message_id": 1960,
       "event_id": null,
       "ts": "2026-12-02T11:40:06+03:00"
+    },
+    "2026-12-02T12:00": {
+      "kind": "coupon",
+      "asin": null,
+      "store_key": "hm",
+      "message_id": 1961,
+      "event_id": null,
+      "ts": "2026-12-02T12:00:06+03:00"
     }
   }
 }
