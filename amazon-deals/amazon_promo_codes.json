@@ -1,0 +1,33 @@
+{
+  "updated_at": "2026-12-02T09:30:00+03:00",
+  "rotation_index": 0,
+  "codes": [
+    {
+      "code": "APPX30",
+      "short_ar": "التطبيق، 10% حتى 30 ريال",
+      "conditions": "خصم حتى 10% بحد أقصى 30 ريال لأول 1000 عميل يشترون عبر تطبيق أمازون السعودية، على أول شراء من التطبيق. يُدخل الكود عند الدفع داخل التطبيق.",
+      "source": "https://www.amazon.sa/-/en/b?ie=UTF8&node=27968774031",
+      "last_checked": "2026-12-02",
+      "active": true,
+      "expires": null
+    },
+    {
+      "code": "NEW20",
+      "short_ar": "للعملاء الجدد، 20% حتى 30 ريال",
+      "conditions": "خصم 20% بحد أقصى 30 ريال للعملاء الجدد على أول طلب، على المنتجات المؤهلة، بدون حد أدنى للطلب.",
+      "source": "https://couponical.com/store/amazon-sa/",
+      "last_checked": "2026-12-02",
+      "active": true,
+      "expires": null
+    },
+    {
+      "code": "SUPER20",
+      "short_ar": "برايم، 20% حتى 75 ريال",
+      "conditions": "خصم 20% بحد أقصى 75 ريال لأعضاء برايم، حد أدنى للطلب 150 ريال، على مستلزمات يومية مختارة. يسري من 1 إلى 7 ديسمبر 2026. يستثني العطور وأغذية الأطفال وأجهزة العناية الشخصية.",
+      "source": "https://couponical.com/store/amazon-sa/",
+      "last_checked": "2026-12-02",
+      "active": true,
+      "expires": "2026-12-07"
+    }
+  ]
+}

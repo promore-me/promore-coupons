@@ -610,12 +610,130 @@ def asins_from_state_file(path, *, days=None, hours=None):
         return set()
     return recent_asins(load_state(path), days=days, hours=hours)
 
-def build_text(tpl, name, pct, url, extra_lines=None):
-    """Shorten the product name until body + optional extras + URL fit in 280."""
+
+# ---------------- Amazon.sa promo codes (optional extra line) ----------------
+PROMO_STATE_CANONICAL = "/workspace/social/state/amazon_promo_codes.json"
+
+
+def promo_codes_path():
+    env = os.environ.get("AMAZON_PROMO_CODES")
+    if env:
+        return env
+    candidates = [
+        PROMO_STATE_CANONICAL,
+        os.path.join(AMAZON_STATE_DIR, "amazon_promo_codes.json"),
+        os.path.join(TELEGRAM_STATE_DIR, "amazon_promo_codes.json"),
+        os.path.join(os.path.dirname(os.path.abspath(__file__)), "amazon_promo_codes.json"),
+    ]
+    for p in candidates:
+        if p and os.path.isfile(p):
+            return p
+    return PROMO_STATE_CANONICAL
+
+
+def load_promo_state():
+    path = promo_codes_path()
+    if not os.path.isfile(path):
+        return {"rotation_index": 0, "codes": []}, path
+    try:
+        with open(path, encoding="utf-8") as f:
+            data = json.load(f)
+    except (OSError, json.JSONDecodeError):
+        return {"rotation_index": 0, "codes": []}, path
+    data.setdefault("codes", [])
+    data.setdefault("rotation_index", 0)
+    return data, path
+
+
+def active_promo_codes():
+    today = datetime.datetime.now(datetime.timezone(datetime.timedelta(hours=3))).date().isoformat()
+    data, _ = load_promo_state()
+    out = []
+    for c in data.get("codes") or []:
+        if not c.get("active") or not c.get("code"):
+            continue
+        exp = c.get("expires")
+        if exp and str(exp) < today:
+            continue
+        out.append(c)
+    return out, int(data.get("rotation_index") or 0)
+
+
+def pick_promo_codes(n=2):
+    """Return up to n active codes, rotating from rotation_index. No file write."""
+    active, idx = active_promo_codes()
+    if not active:
+        return []
+    n = min(max(n, 0), len(active))
+    start = idx % len(active)
+    return [active[(start + i) % len(active)] for i in range(n)]
+
+
+def format_promo_line(codes, html=False):
+    if not codes:
+        return ""
+    bits = []
+    for c in codes:
+        code = (c.get("code") or "").strip()
+        desc = (c.get("short_ar") or "").strip()
+        if html:
+            label = f"<b>{html_escape(code)}</b>"
+            if desc:
+                label += f" ({html_escape(desc)})"
+        else:
+            label = f"{code} ({desc})" if desc else code
+        bits.append(label)
+    return "🎟️ كود إضافي: " + " و".join(bits)
+
+
+def advance_promo_rotation(used_codes):
+    """Advance rotation after a post is marked, so the next post starts at the next code."""
+    if not used_codes:
+        return
+    data, path = load_promo_state()
+    if not os.path.isfile(path):
+        return
+    today = datetime.datetime.now(datetime.timezone(datetime.timedelta(hours=3))).date().isoformat()
+    active = []
+    for c in data.get("codes") or []:
+        if not c.get("active") or not c.get("code"):
+            continue
+        exp = c.get("expires")
+        if exp and str(exp) < today:
+            continue
+        active.append(c)
+    if not active:
+        return
+    first = (used_codes[0] or "").upper()
+    start = 0
+    for i, c in enumerate(active):
+        if (c.get("code") or "").upper() == first:
+            start = i
+            break
+    data["rotation_index"] = (start + 1) % len(active)
+    try:
+        tmp = path + ".tmp"
+        with open(tmp, "w", encoding="utf-8") as f:
+            json.dump(data, f, ensure_ascii=False, indent=2)
+            f.write("\n")
+        os.replace(tmp, path)
+    except OSError:
+        pass
+
+
+def build_text(tpl, name, pct, url, extra_lines=None, mid_lines=None):
+    """Shorten the product name until body + optional mid-lines + URL + extras fit in 280.
+
+    mid_lines sit between the offer and the product URL (promo codes).
+    extra_lines stay after a blank line following the URL (Telegram CTA).
+    """
     extras = [line for line in (extra_lines or []) if line]
+    mids = [line for line in (mid_lines or []) if line]
     words = name.split()
     while True:
-        parts = [tpl.format(name=" ".join(words), pct=pct), url]
+        parts = [tpl.format(name=" ".join(words), pct=pct)]
+        parts.extend(mids)
+        parts.append(url)
         if extras:
             parts.append("")
             parts.extend(extras)
@@ -662,6 +780,8 @@ def mark(state_path, asin):
         if d.get("was_price") is not None:
             entry["was_price"] = d.get("was_price")
     s["posted"].append(entry)
+    if d.get("asin") == asin and d.get("promo_codes"):
+        advance_promo_rotation(d.get("promo_codes") or [])
     cutoff = now_utc() - datetime.timedelta(days=30)
     s["posted"] = [p for p in s["posted"] if datetime.datetime.fromisoformat(p["ts"]) >= cutoff]
     save_state(state_path, s)
@@ -670,14 +790,16 @@ def mark(state_path, asin):
     print(json.dumps({"marked": asin, "posted_count": len(s["posted"])}, ensure_ascii=False))
 
 
-def build_telegram_text(name, pct, url, follow=False, price=None, was_price=None):
-    """HTML body for Telegram: offer, before/after prices, product link, then coupon-page CTA."""
+def build_telegram_text(name, pct, url, follow=False, price=None, was_price=None, promo_line=None):
+    """HTML body for Telegram: offer, before/after prices, optional promo code, product link, then coupon-page CTA."""
     safe = html_escape(name)
     body = random.choice(TG_BODY_TEMPLATES).format(name=safe, pct=int(pct))
     parts = [body]
     prices = telegram_price_html(price, was_price)
     if prices:
         parts.append(prices)
+    if promo_line:
+        parts.append(promo_line)
     parts.extend([url, "", "كوبونات خصم للمزيد من المتاجر 👇", COUPON_PAGE_LINK])
     if follow:
         parts.extend(["", random.choice(X_FOLLOW_CTA_VARIANTS)])
@@ -799,18 +921,32 @@ def draft(state_path):
 
     extra = []
     cta_i = None
+    used_promo = []
+    promo_line = ""
     if using_telegram:
+        used_promo = pick_promo_codes(2)
+        promo_line = format_promo_line(used_promo, html=True)
         follow = random.random() < 0.3
         text = build_telegram_text(
             name, pick["discount_percent"], url, follow=follow,
             price=pick.get("price"), was_price=pick.get("was_price"),
+            promo_line=promo_line or None,
         )
     else:
         avoid_cta = {s.get("last_cta"), (s.get("last_draft") or {}).get("cta")}
         cta_choices = [i for i in range(len(TG_CTA_VARIANTS)) if i not in avoid_cta] or list(range(len(TG_CTA_VARIANTS)))
         cta_i = random.choice(cta_choices)
         extra = [TG_CTA_VARIANTS[cta_i]]
-        text = build_text(TEMPLATES[ti], name, pick["discount_percent"], url, extra_lines=extra)
+        # Prefer 1 code on X so the 280-char budget usually still fits.
+        used_promo = pick_promo_codes(1)
+        promo_line = format_promo_line(used_promo)
+        text = build_text(
+            TEMPLATES[ti], name, pick["discount_percent"], url,
+            extra_lines=extra, mid_lines=[promo_line] if promo_line else None,
+        )
+        if promo_line and x_len(text) > MAX_LEN:
+            text = build_text(TEMPLATES[ti], name, pick["discount_percent"], url, extra_lines=extra)
+            used_promo, promo_line = [], ""
 
     s["last_draft"] = {
         "asin": pick["asin"], "template": ti, "cta": cta_i,
@@ -822,6 +958,8 @@ def draft(state_path):
         "fee_rate": fee_info["fee_rate"],
         "estimated_commission": fee_info["estimated_commission"],
         "ts": now_utc().isoformat(timespec="seconds"),
+        "promo_codes": [c.get("code") for c in used_promo if c.get("code")],
+        "promo_line": promo_line,
     }
     if using_telegram:
         if pick.get("price") is not None:
@@ -839,6 +977,8 @@ def draft(state_path):
         "discount_percent": pick["discount_percent"],
         "image_url": pick.get("image"),
         "x_len": x_len(text),
+        "promo_line": promo_line,
+        "promo_codes": [c.get("code") for c in used_promo if c.get("code")],
     }
 
 def rank_candidates(state_path, limit=12, telegram=False):

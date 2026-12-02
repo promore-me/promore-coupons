@@ -1,6 +1,6 @@
 #!/bin/bash
-# Push X marks (amazon-deals/posted.json, coupons/posted.json) and the Amazon
-# pool cache to the tg-state branch of promore-me/promore-coupons.
+# Push X marks (amazon-deals/posted.json, coupons/posted.json), the Amazon
+# pool cache, and amazon_promo_codes.json to the tg-state branch of promore-me/promore-coupons.
 # Safe to run after an X --mark or a pool refresh. Never prints tokens.
 # Skips itself when running inside GitHub Actions.
 set -euo pipefail
@@ -48,6 +48,9 @@ copy_if() {
 }
 copy_if "$AMAZON_SRC/posted.json" "$WORKDIR/amazon-deals/posted.json"
 copy_if "$AMAZON_SRC/pool_cache.json" "$WORKDIR/amazon-deals/pool_cache.json"
+# Active Amazon.sa promo codes for deal posts (no secrets). Canonical file lives on the box.
+PROMO_SRC="${AMAZON_PROMO_CODES:-/workspace/social/state/amazon_promo_codes.json}"
+copy_if "$PROMO_SRC" "$WORKDIR/amazon-deals/amazon_promo_codes.json"
 copy_if "$COUPONS_SRC/posted.json" "$WORKDIR/coupons/posted.json"
 copy_if "$COUPONS_SRC/demand.json" "$WORKDIR/coupons/demand.json"
 
@@ -77,7 +80,7 @@ fi
 cd "$WORKDIR"
 git config user.name "ProMore sync"
 git config user.email "promore-me@users.noreply.github.com"
-git add amazon-deals/posted.json amazon-deals/pool_cache.json coupons/posted.json coupons/demand.json telegram/event_pending.json 2>/dev/null || true
+git add amazon-deals/posted.json amazon-deals/pool_cache.json amazon-deals/amazon_promo_codes.json coupons/posted.json coupons/demand.json telegram/event_pending.json 2>/dev/null || true
 if git diff --cached --quiet; then
   exit 0
 fi
