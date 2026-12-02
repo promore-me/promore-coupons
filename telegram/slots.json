@@ -83,6 +83,14 @@
       "message_id": 2025,
       "event_id": null,
       "ts": "2026-12-02T22:00:06+03:00"
+    },
+    "2026-12-02T22:05": {
+      "kind": "coupon",
+      "asin": null,
+      "store_key": "sun-and-sand-sports",
+      "message_id": 2026,
+      "event_id": null,
+      "ts": "2026-12-02T22:05:06+03:00"
     }
   }
 }
