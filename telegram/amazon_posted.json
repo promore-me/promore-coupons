@@ -70,29 +70,38 @@
       "url": "https://www.amazon.sa/dp/B0B7P3JS25?tag=pmme06-21",
       "price": 3689.0,
       "was_price": 6499.0
+    },
+    {
+      "asin": "B0F4QXKWZ9",
+      "ts": "2026-12-02T19:30:08+00:00",
+      "discount_percent": 39,
+      "name": "كرسي ألعاب من إيفوماو للمكتب و الألعاب",
+      "url": "https://www.amazon.sa/dp/B0F4QXKWZ9?tag=pmme06-21",
+      "price": 914.0,
+      "was_price": 1499.0
     }
   ],
   "last_draft": {
-    "asin": "B0B7P3JS25",
-    "template": 0,
+    "asin": "B0F4QXKWZ9",
+    "template": 3,
     "cta": null,
-    "product_type": "WASHER",
-    "discount_percent": 43,
-    "name": "غسالة من سامسونج",
-    "url": "https://www.amazon.sa/dp/B0B7P3JS25?tag=pmme06-21",
-    "fee_bucket": "home_grocery_outdoor_appliances_pets_toys",
-    "fee_rate": 0.04,
-    "estimated_commission": 147.56,
-    "ts": "2026-12-02T19:20:06+00:00",
+    "product_type": "CHAIR",
+    "discount_percent": 39,
+    "name": "كرسي ألعاب من إيفوماو للمكتب و الألعاب",
+    "url": "https://www.amazon.sa/dp/B0F4QXKWZ9?tag=pmme06-21",
+    "fee_bucket": "furniture_music_office_tools",
+    "fee_rate": 0.05,
+    "estimated_commission": 45.7,
+    "ts": "2026-12-02T19:30:06+00:00",
     "promo_codes": [
-      "NEW20",
-      "SUPER20"
+      "SUPER20",
+      "APPX30"
     ],
-    "promo_line": "🎟️ كود إضافي: <b>NEW20</b> (للعملاء الجدد، 20% حتى 30 ريال) و<b>SUPER20</b> (برايم، 20% حتى 75 ريال)",
-    "price": 3689.0,
-    "was_price": 6499.0
+    "promo_line": "🎟️ كود إضافي: <b>SUPER20</b> (برايم، 20% حتى 75 ريال) و<b>APPX30</b> (التطبيق، 10% حتى 30 ريال)",
+    "price": 914.0,
+    "was_price": 1499.0
   },
-  "last_template": 0,
-  "last_type": "WASHER",
-  "last_fee_bucket": "home_grocery_outdoor_appliances_pets_toys"
+  "last_template": 3,
+  "last_type": "CHAIR",
+  "last_fee_bucket": "furniture_music_office_tools"
 }
