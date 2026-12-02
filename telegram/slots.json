@@ -2043,6 +2043,14 @@
       "message_id": 2006,
       "event_id": null,
       "ts": "2026-12-02T20:45:06+03:00"
+    },
+    "2026-12-02T20:50": {
+      "kind": "coupon",
+      "asin": null,
+      "store_key": "muji",
+      "message_id": 2007,
+      "event_id": null,
+      "ts": "2026-12-02T20:50:06+03:00"
     }
   }
 }
