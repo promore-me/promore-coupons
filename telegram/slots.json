@@ -1607,6 +1607,14 @@
       "message_id": 1951,
       "event_id": "whitefriday-2026-whitefriday",
       "ts": "2026-12-02T08:30:06+03:00"
+    },
+    "2026-12-02T09:00": {
+      "kind": "amazon",
+      "asin": "B0HHJXKZSX",
+      "store_key": null,
+      "message_id": 1952,
+      "event_id": null,
+      "ts": "2026-12-02T09:00:06+03:00"
     }
   }
 }
