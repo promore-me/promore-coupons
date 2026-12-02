@@ -1069,29 +1069,38 @@
       "url": "https://www.amazon.sa/dp/B0DR8YG2Q7?tag=pmme06-21",
       "price": 2339.0,
       "was_price": 3699.0
+    },
+    {
+      "asin": "B0F4QXKWZ9",
+      "ts": "2026-12-02T15:30:28+00:00",
+      "discount_percent": 39,
+      "name": "كرسي ألعاب من إيفوماو للمكتب و الألعاب",
+      "url": "https://www.amazon.sa/dp/B0F4QXKWZ9?tag=pmme06-21",
+      "price": 914.0,
+      "was_price": 1499.0
     }
   ],
   "last_draft": {
-    "asin": "B0DR8YG2Q7",
-    "template": 0,
+    "asin": "B0F4QXKWZ9",
+    "template": 1,
     "cta": null,
-    "product_type": null,
-    "discount_percent": 37,
-    "name": "مكنسة كهربائية روبوتية من يوفي 2 في 1",
-    "url": "https://www.amazon.sa/dp/B0DR8YG2Q7?tag=pmme06-21",
-    "fee_bucket": "electronics_pc_wireless_camera_video_games_giftcard",
-    "fee_rate": 0.02,
-    "estimated_commission": 46.78,
-    "ts": "2026-12-02T15:10:06+00:00",
+    "product_type": "CHAIR",
+    "discount_percent": 39,
+    "name": "كرسي ألعاب من إيفوماو للمكتب و الألعاب",
+    "url": "https://www.amazon.sa/dp/B0F4QXKWZ9?tag=pmme06-21",
+    "fee_bucket": "furniture_music_office_tools",
+    "fee_rate": 0.05,
+    "estimated_commission": 45.7,
+    "ts": "2026-12-02T15:30:27+00:00",
     "promo_codes": [
-      "NEW20",
-      "SUPER20"
+      "SUPER20",
+      "APPX30"
     ],
-    "promo_line": "🎟️ كود إضافي: <b>NEW20</b> (للعملاء الجدد، 20% حتى 30 ريال) و<b>SUPER20</b> (برايم، 20% حتى 75 ريال)",
-    "price": 2339.0,
-    "was_price": 3699.0
+    "promo_line": "🎟️ كود إضافي: <b>SUPER20</b> (برايم، 20% حتى 75 ريال) و<b>APPX30</b> (التطبيق، 10% حتى 30 ريال)",
+    "price": 914.0,
+    "was_price": 1499.0
   },
-  "last_template": 0,
-  "last_type": null,
-  "last_fee_bucket": "electronics_pc_wireless_camera_video_games_giftcard"
+  "last_template": 1,
+  "last_type": "CHAIR",
+  "last_fee_bucket": "furniture_music_office_tools"
 }
