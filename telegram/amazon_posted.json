@@ -106,29 +106,38 @@
       "url": "https://www.amazon.sa/dp/B0FY6X7Y4S?tag=pmme06-21",
       "price": 1324.0,
       "was_price": 1599.0
+    },
+    {
+      "asin": "B086LDJFCN",
+      "ts": "2026-12-02T20:10:08+00:00",
+      "discount_percent": 28,
+      "name": "ليفويت منقي هواء للمنزل والغبار والدخان وشعر الحيوانات",
+      "url": "https://www.amazon.sa/dp/B086LDJFCN?tag=pmme06-21",
+      "price": 322.67,
+      "was_price": 449.0
     }
   ],
   "last_draft": {
-    "asin": "B0FY6X7Y4S",
-    "template": 5,
+    "asin": "B086LDJFCN",
+    "template": 1,
     "cta": null,
-    "product_type": "CELLULAR_PHONE",
-    "discount_percent": 17,
-    "name": "هاتف HONOR X9d 5G",
-    "url": "https://www.amazon.sa/dp/B0FY6X7Y4S?tag=pmme06-21",
-    "fee_bucket": "electronics_pc_wireless_camera_video_games_giftcard",
-    "fee_rate": 0.02,
-    "estimated_commission": 26.48,
-    "ts": "2026-12-02T20:00:07+00:00",
+    "product_type": null,
+    "discount_percent": 28,
+    "name": "ليفويت منقي هواء للمنزل والغبار والدخان وشعر الحيوانات",
+    "url": "https://www.amazon.sa/dp/B086LDJFCN?tag=pmme06-21",
+    "fee_bucket": "furniture_music_office_tools",
+    "fee_rate": 0.05,
+    "estimated_commission": 16.1335,
+    "ts": "2026-12-02T20:10:06+00:00",
     "promo_codes": [
-      "SUPER20",
-      "APPX30"
+      "APPX30",
+      "NEW20"
     ],
-    "promo_line": "🎟️ كود إضافي: <b>SUPER20</b> (برايم، 20% حتى 75 ريال) و<b>APPX30</b> (التطبيق، 10% حتى 30 ريال)",
-    "price": 1324.0,
-    "was_price": 1599.0
+    "promo_line": "🎟️ كود إضافي: <b>APPX30</b> (التطبيق، 10% حتى 30 ريال) و<b>NEW20</b> (للعملاء الجدد، 20% حتى 30 ريال)",
+    "price": 322.67,
+    "was_price": 449.0
   },
-  "last_template": 5,
-  "last_type": "CELLULAR_PHONE",
-  "last_fee_bucket": "electronics_pc_wireless_camera_video_games_giftcard"
+  "last_template": 1,
+  "last_type": null,
+  "last_fee_bucket": "furniture_music_office_tools"
 }
