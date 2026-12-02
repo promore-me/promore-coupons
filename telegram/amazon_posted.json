@@ -1114,29 +1114,36 @@
       "url": "https://www.amazon.sa/dp/B0GQVBJ3KT?tag=pmme06-21",
       "price": 2899.0,
       "was_price": 3499.0
+    },
+    {
+      "asin": "B0DSLS4MN7",
+      "ts": "2026-12-02T17:05:28+00:00",
+      "discount_percent": 44,
+      "name": "جوال سامسونج جالكسي S25 الترا",
+      "url": "https://www.amazon.sa/dp/B0DSLS4MN7?tag=pmme06-21",
+      "price": 2948.0
     }
   ],
   "last_draft": {
-    "asin": "B0GQVBJ3KT",
-    "template": 6,
+    "asin": "B0DSLS4MN7",
+    "template": 5,
     "cta": null,
-    "product_type": "TABLET_COMPUTER",
-    "discount_percent": 17,
-    "name": "ايباد اير من آبل",
-    "url": "https://www.amazon.sa/dp/B0GQVBJ3KT?tag=pmme06-21",
+    "product_type": "CELLULAR_PHONE",
+    "discount_percent": 44,
+    "name": "جوال سامسونج جالكسي S25 الترا",
+    "url": "https://www.amazon.sa/dp/B0DSLS4MN7?tag=pmme06-21",
     "fee_bucket": "electronics_pc_wireless_camera_video_games_giftcard",
     "fee_rate": 0.02,
-    "estimated_commission": 57.98,
-    "ts": "2026-12-02T16:50:06+00:00",
+    "estimated_commission": 58.96,
+    "ts": "2026-12-02T17:05:27+00:00",
     "promo_codes": [
       "APPX30",
       "NEW20"
     ],
     "promo_line": "🎟️ كود إضافي: <b>APPX30</b> (التطبيق، 10% حتى 30 ريال) و<b>NEW20</b> (للعملاء الجدد، 20% حتى 30 ريال)",
-    "price": 2899.0,
-    "was_price": 3499.0
+    "price": 2948.0
   },
-  "last_template": 6,
-  "last_type": "TABLET_COMPUTER",
+  "last_template": 5,
+  "last_type": "CELLULAR_PHONE",
   "last_fee_bucket": "electronics_pc_wireless_camera_video_games_giftcard"
 }
