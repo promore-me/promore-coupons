@@ -925,24 +925,33 @@
       "url": "https://www.amazon.sa/dp/B0GZW64F4L?tag=pmme06-21",
       "price": 449.0,
       "was_price": 691.0
+    },
+    {
+      "asin": "B0DX1T7JQ3",
+      "ts": "2026-12-02T08:00:43+00:00",
+      "discount_percent": 20,
+      "name": "جارمين ديسنت جي 2",
+      "url": "https://www.amazon.sa/dp/B0DX1T7JQ3?tag=pmme06-21",
+      "price": 2575.0,
+      "was_price": 3219.0
     }
   ],
   "last_draft": {
-    "asin": "B0GZW64F4L",
-    "template": 1,
+    "asin": "B0DX1T7JQ3",
+    "template": 5,
     "cta": null,
-    "product_type": null,
-    "discount_percent": 35,
-    "name": "جهاز مشي كهربائي 8275 للياقة البدنية من التيس",
-    "url": "https://www.amazon.sa/dp/B0GZW64F4L?tag=pmme06-21",
-    "fee_bucket": "luggage_apparel_shoes",
-    "fee_rate": 0.09,
-    "estimated_commission": 40.41,
-    "ts": "2026-12-02T07:20:06+00:00",
-    "price": 449.0,
-    "was_price": 691.0
+    "product_type": "WEARABLE_COMPUTER",
+    "discount_percent": 20,
+    "name": "جارمين ديسنت جي 2",
+    "url": "https://www.amazon.sa/dp/B0DX1T7JQ3?tag=pmme06-21",
+    "fee_bucket": "baby_beauty_health_sports_auto",
+    "fee_rate": 0.07,
+    "estimated_commission": 180.25,
+    "ts": "2026-12-02T08:00:42+00:00",
+    "price": 2575.0,
+    "was_price": 3219.0
   },
-  "last_template": 1,
-  "last_type": null,
-  "last_fee_bucket": "luggage_apparel_shoes"
+  "last_template": 5,
+  "last_type": "WEARABLE_COMPUTER",
+  "last_fee_bucket": "baby_beauty_health_sports_auto"
 }
