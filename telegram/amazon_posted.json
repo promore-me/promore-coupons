@@ -2186,29 +2186,38 @@
       "url": "https://www.amazon.sa/dp/B0DC6ZD31R?tag=pmme06-21",
       "price": 3879.0,
       "was_price": 4849.0
+    },
+    {
+      "asin": "B0BM9WN59L",
+      "ts": "2026-12-03T08:20:09+00:00",
+      "discount_percent": 39,
+      "name": "كنبة سرير 2 في 1 من ان هاوس",
+      "url": "https://www.amazon.sa/dp/B0BM9WN59L?tag=pmme06-21",
+      "price": 737.1,
+      "was_price": 1199.0
     }
   ],
   "last_draft": {
-    "asin": "B0DC6ZD31R",
-    "template": 5,
+    "asin": "B0BM9WN59L",
+    "template": 6,
     "cta": null,
-    "product_type": "WEARABLE_COMPUTER",
-    "discount_percent": 20,
-    "name": "جارمين فينكس 8",
-    "url": "https://www.amazon.sa/dp/B0DC6ZD31R?tag=pmme06-21",
-    "fee_bucket": "baby_beauty_health_sports_auto",
-    "fee_rate": 0.07,
-    "estimated_commission": 271.53,
-    "ts": "2026-12-03T08:00:28+00:00",
+    "product_type": null,
+    "discount_percent": 39,
+    "name": "كنبة سرير 2 في 1 من ان هاوس",
+    "url": "https://www.amazon.sa/dp/B0BM9WN59L?tag=pmme06-21",
+    "fee_bucket": "furniture_music_office_tools",
+    "fee_rate": 0.05,
+    "estimated_commission": 36.855,
+    "ts": "2026-12-03T08:20:07+00:00",
     "promo_codes": [
-      "NEW20",
-      "SUPER20"
+      "SUPER20",
+      "APPX30"
     ],
-    "promo_line": "🎟️ كود إضافي: <b>NEW20</b> (للعملاء الجدد، 20% حتى 30 ريال) و<b>SUPER20</b> (برايم، 20% حتى 75 ريال)",
-    "price": 3879.0,
-    "was_price": 4849.0
+    "promo_line": "🎟️ كود إضافي: <b>SUPER20</b> (برايم، 20% حتى 75 ريال) و<b>APPX30</b> (التطبيق، 10% حتى 30 ريال)",
+    "price": 737.1,
+    "was_price": 1199.0
   },
-  "last_template": 5,
+  "last_template": 6,
   "last_type": "WEARABLE_COMPUTER",
-  "last_fee_bucket": "baby_beauty_health_sports_auto"
+  "last_fee_bucket": "furniture_music_office_tools"
 }
