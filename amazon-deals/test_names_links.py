@@ -25,6 +25,10 @@ PROBLEMS = [
      "BIOMETRIC_MONITOR", "ووب"),
     ("سماعات اذن فري كليب 2 لاسلكية من هواوي، سماعات اذن بلوتوث، متوافقة مع ايفون 17", "HEADPHONES", "هواوي"),
     ("مجموعة ذاكرة PUSKILL DDR4 سعة 32GB (2×16GB) | مجموعة ذاكرة لأجهزة الكمبيوتر المكتبية من إنتل", None, "PUSKILL"),
+    # t217: never drop "10 واط" and leave a dangling "بقدرة من <brand>"
+    ("ماكينة نقش وقطع بالليزر M2 بقدرة 10 واط، كاميرتين مدمجتين، تصميم مغلق آمن من الفئة الأولى "
+     "للأعمال اليدوية والمشروعات المنزلية، تدعم النقش بالليزر على الخشب والجلد واللباد والأقمشة والورق من xTool",
+     None, "xTool"),
 ]
 for title, pt, must in PROBLEMS:
     n = mp.product_name({"title": title, "product_type": pt})
@@ -32,6 +36,25 @@ for title, pt, must in PROBLEMS:
     if n:
         check(not n.startswith(("التخفي", "أسود", "المقاس")), f"variant lead: {n!r}")
         check("سماعة سماعات" not in n, f"dup type: {n!r}")
+# t217: number+unit stay with "بقدرة"; no mid-phrase cut
+_XTOOL = ("ماكينة نقش وقطع بالليزر M2 بقدرة 10 واط، كاميرتين مدمجتين، تصميم مغلق آمن من الفئة الأولى "
+          "للأعمال اليدوية والمشروعات المنزلية، تدعم النقش بالليزر على الخشب والجلد واللباد والأقمشة والورق من xTool")
+_xname = mp.product_name({"title": _XTOOL})
+check(_xname == "ماكينة نقش وقطع بالليزر M2 بقدرة 10 واط من xTool", f"xtool name {_xname!r}")
+check("بقدرة من" not in (_xname or ""), f"dangling قدرة من: {_xname!r}")
+check("10 واط" in (_xname or ""), f"wattage dropped: {_xname!r}")
+# mid-phrase cuts must not leave "بقدرة" / "من", and must keep number+unit together
+for raw, expect in [
+    (["ماكينة", "نقش", "وقطع", "بالليزر", "M2", "بقدرة", "10", "واط"],
+     ["ماكينة", "نقش", "وقطع", "بالليزر", "M2", "بقدرة", "10", "واط"]),
+    (["ماكينة", "نقش", "وقطع", "بالليزر", "M2", "بقدرة", "10", "واط", "مغلقة"],
+     ["ماكينة", "نقش", "وقطع", "بالليزر", "M2", "بقدرة", "10", "واط"]),
+]:
+    got = mp._snap_cut(raw, 8)
+    check(got == expect, f"snap_cut {raw} -> {got} expected {expect}")
+    check(got[-1:] != ["بقدرة"] and got[-1:] != ["من"] and got[-2:] != ["بقدرة", "10"],
+          f"snap left a dangling measure: {got}")
+
 for title in ["MSI PRO MP273Q E7 ضمان و دعم", "التخفي - المقاس 12", "Owala FreeSip - Stainless Steel - 32-oz.",
               "ماكينة حلاقة الكل في واحد سلسلة 7000 13 في 1 للرجال MG7922/15",   # no brand in title -> skip
               "مكتب كهربائي قائم بارتفاع قابل للتعديل 120 × 60 سم"]:

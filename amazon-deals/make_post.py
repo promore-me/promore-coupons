@@ -289,6 +289,50 @@ MAX_NAME_CHARS = 70
 TRAIL_INCOMPLETE = {"الجيل", "جيل", "شبكة", "نظام", "بنظام", "تقنية", "بتقنية", "طراز", "إصدار", "الإصدار",
                     "المقاوم", "مقاوم", "قابل", "قابلة", "حتى", "يصل", "تصل", "بدرجة", "درجة", "الغاء", "إلغاء",
                     "سلسلة", "للمنصات", "متعددة"}
+# Qualifiers that must stay with the following number + unit ("بقدرة 10 واط"),
+# or be dropped as a whole — never left dangling before "من <brand>".
+_MEASURE_HEADS = {
+    "بقدرة", "بقوة", "بسعة", "بوزن", "بحجم", "بمقاس", "بسرعة", "بعدد",
+    "بطول", "بعرض", "بارتفاع", "بقطر", "بسمك", "بعمق", "بدرجة", "بستطاعة",
+    "بتيار", "بجهد", "بدقة", "بتردد", "بذاكرة", "بكثافة", "بتدفق", "بضغط",
+    "بسماكة", "بمساحة", "بقياس",
+}
+
+
+def _is_unit(tok):
+    return bool(re.fullmatch(rf"{_UNIT}", tok, re.I))
+
+
+def _group_spans(words):
+    """Spans that must stay together: [measure head] + number + optional unit."""
+    spans, i, n = [], 0, len(words)
+    while i < n:
+        if words[i] in _MEASURE_HEADS and i + 1 < n and _numeric(words[i + 1]):
+            j = i + 2
+            if j < n and _is_unit(words[j]):
+                j += 1
+            spans.append((i, j))
+            i = j
+            continue
+        if _numeric(words[i]) and i + 1 < n and _is_unit(words[i + 1]):
+            spans.append((i, i + 2))
+            i += 2
+            continue
+        i += 1
+    return spans
+
+
+def _snap_cut(words, limit):
+    """Cut on a word limit without splitting a number+unit (may keep up to 2 extra)."""
+    words = list(words)
+    if len(words) <= limit:
+        return words
+    cut = limit
+    for a, b in _group_spans(words):
+        if a < limit < b:
+            cut = b if b <= limit + 2 else a
+            break
+    return words[:cut]
 
 
 def _norm_title(title):
@@ -329,14 +373,17 @@ def _trim_tail(words):
             words.pop(); changed = True
             if len(words) >= 3 and _numeric(words[-1]):
                 words.pop()                      # "... 80 ×" -> "..."
-        elif last in DANGLING or last.lower() in STOP_WORDS or last in TRAIL_INCOMPLETE:
+        elif last in DANGLING or last.lower() in STOP_WORDS or last in TRAIL_INCOMPLETE or last in _MEASURE_HEADS:
             words.pop(); changed = True
         elif len(words) >= 3 and _numeric(last) and words[-2] in ("من", "x", "×"):
             words.pop(); words.pop(); changed = True  # "مناديل وجه من 50" -> "مناديل وجه"
         elif len(words) >= 3 and _numeric(last) and _numeric(words[-2]):
             words.pop(); changed = True          # "سلسلة 7000 13" -> "سلسلة 7000"
-        elif re.fullmatch(rf"{_UNIT}", last, re.I) and len(words) >= 3 and _numeric(words[-2]):
-            words.pop(); words.pop(); changed = True  # trailing "13.6 لتر"
+        elif _is_unit(last) and len(words) >= 3 and _numeric(words[-2]):
+            # Keep "بقدرة 10 واط"; only drop a trailing pack size like "13.6 لتر".
+            if len(words) >= 4 and words[-3] in _MEASURE_HEADS:
+                break
+            words.pop(); words.pop(); changed = True
     return words
 
 
@@ -349,16 +396,21 @@ def _trim_cut_tail(words):
     while len(words) > 2:
         last = words[-1]
         prev = words[-2]
-        if re.fullmatch(rf"{_UNIT}", last, re.I) and _numeric(prev):
-            words.pop(); words.pop(); continue      # "... 45 ملم"
+        if _is_unit(last) and _numeric(prev):
+            # Keep a complete "بقدرة 10 واط"; drop a bare trailing "... 45 ملم".
+            if len(words) >= 3 and words[-3] in _MEASURE_HEADS:
+                break
+            words.pop(); words.pop(); continue
         if last in {"x", "×", "*", "+", "/"}:
             words.pop()
             if len(words) > 2 and _numeric(words[-1]):
                 words.pop()
             continue
-        if _numeric(last) and (_numeric(prev) or (_has_ar(prev) and prev[0] in "وب" and prev not in _KEEP_B_WORDS)):
+        if last in _MEASURE_HEADS:
+            words.pop(); continue
+        if _numeric(last) and (_numeric(prev) or (_has_ar(prev) and prev[0] in "وب" and prev not in _KEEP_B_WORDS and prev not in _MEASURE_HEADS)):
             words.pop(); continue                    # "... وشاشة 14.2"; keep model numbers like "إيبيل 9"
-        if (_has_ar(last) and len(last) > 3 and last[0] in "وب" and last not in _KEEP_B_WORDS) \
+        if (_has_ar(last) and len(last) > 3 and last[0] in "وب" and last not in _KEEP_B_WORDS and last not in _MEASURE_HEADS) \
                 or last in TRAIL_INCOMPLETE or last in DANGLING:
             words.pop(); continue
         break
@@ -400,7 +452,7 @@ def clean_name(title, ptype):
             break
     limit_cut = cut > MAX_NAME_WORDS or (cut == len(words) and len(words) > MAX_NAME_WORDS)
     truncated = cut < len(words) or len(words) > MAX_NAME_WORDS
-    words = words[:min(cut, MAX_NAME_WORDS)]
+    words = _snap_cut(words, min(cut, MAX_NAME_WORDS))
     words = _trim_cut_tail(words) if limit_cut else _trim_tail(words)
     # keep the brand when truncation dropped a trailing "من <brand>"
     if truncated and "من" not in words:
@@ -440,7 +492,7 @@ def name_problems(name):
         probs.append("starts with colour/size/number")
     if _VARIANT_KW.search(n):
         probs.append("contains size/colour wording")
-    if w and (w[-1] in DANGLING or w[-1].lower() in STOP_WORDS or w[-1] in TRAIL_INCOMPLETE):
+    if w and (w[-1] in DANGLING or w[-1].lower() in STOP_WORDS or w[-1] in TRAIL_INCOMPLETE or w[-1] in _MEASURE_HEADS):
         probs.append("dangling last word")
     if re.search(r"[\u200e\u200f\u202a-\u202e\u2066-\u2069]", n):
         probs.append("bidi control chars")
@@ -619,13 +671,18 @@ def product_name(d):
     if not _has_brand(name, brand):
         bw = brand.split()
         words = name.split()
-        keep = max(2, MAX_NAME_WORDS - len(bw) - 1)
-        words = _trim_cut_tail(words[:keep]) if len(words) > keep else words
-        if "من" in words[-3:]:
-            # drop a trailing "من X" that is not the brand (e.g. material)
-            i = len(words) - 1 - words[::-1].index("من")
-            words = _trim_tail(words[:i]) or words
-        name = " ".join(words + ["من"] + bw)
+        suffix = ["من"] + bw
+        candidate = " ".join(words + suffix)
+        if name_problems(candidate):
+            # Make room on complete phrase boundaries (never "بقدرة" without "10 واط").
+            keep = max(2, MAX_NAME_WORDS - len(suffix))
+            words = _trim_cut_tail(_snap_cut(words, keep)) if len(words) > keep else words
+            if "من" in words[-3:]:
+                # drop a trailing "من X" that is not the brand (e.g. material)
+                i = len(words) - 1 - words[::-1].index("من")
+                words = _trim_tail(words[:i]) or words
+            candidate = " ".join(words + suffix)
+        name = candidate
     if name_problems(name) or not _has_brand(name, brand):
         return None
     return name
@@ -833,9 +890,15 @@ def build_text(tpl, name, pct, url, extra_lines=None, mid_lines=None):
         text = "\n".join(parts)
         if x_len(text) <= MAX_LEN or len(words) <= 1:
             return text
+        dropped = words[-1]
         words = words[:-1]
-        while len(words) > 1 and words[-1] in DANGLING:
+        while len(words) > 1 and (words[-1] in DANGLING or words[-1] in _MEASURE_HEADS):
             words = words[:-1]
+        if len(words) > 1 and _is_unit(dropped) and _numeric(words[-1]):
+            # popped a unit; drop the number (and a measure head) too
+            words = words[:-1]
+            if len(words) > 1 and words[-1] in _MEASURE_HEADS:
+                words = words[:-1]
 
 # ---------------- main ----------------
 
