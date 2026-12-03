@@ -2123,29 +2123,38 @@
       "url": "https://www.amazon.sa/dp/B0DPP6C5YP?tag=pmme06-21",
       "price": 2349.0,
       "was_price": 3499.0
+    },
+    {
+      "asin": "B0G7XW9YCT",
+      "ts": "2026-12-03T05:30:08+00:00",
+      "discount_percent": 40,
+      "name": "جهاز عرض ذكي صغير P28B من سالانج",
+      "url": "https://www.amazon.sa/dp/B0G7XW9YCT?tag=pmme06-21",
+      "price": 240.82,
+      "was_price": 399.0
     }
   ],
   "last_draft": {
-    "asin": "B0DPP6C5YP",
-    "template": 1,
+    "asin": "B0G7XW9YCT",
+    "template": 5,
     "cta": null,
-    "product_type": "VACUUM_CLEANER",
-    "discount_percent": 33,
-    "name": "مكنسة كهربائية فلور ون S9 ارتيست من تينيكو",
-    "url": "https://www.amazon.sa/dp/B0DPP6C5YP?tag=pmme06-21",
-    "fee_bucket": "home_grocery_outdoor_appliances_pets_toys",
-    "fee_rate": 0.04,
-    "estimated_commission": 93.96,
-    "ts": "2026-12-03T05:00:07+00:00",
+    "product_type": "VIDEO_PROJECTOR",
+    "discount_percent": 40,
+    "name": "جهاز عرض ذكي صغير P28B من سالانج",
+    "url": "https://www.amazon.sa/dp/B0G7XW9YCT?tag=pmme06-21",
+    "fee_bucket": "electronics_pc_wireless_camera_video_games_giftcard",
+    "fee_rate": 0.02,
+    "estimated_commission": 4.8164,
+    "ts": "2026-12-03T05:30:07+00:00",
     "promo_codes": [
-      "SUPER20",
-      "APPX30"
+      "APPX30",
+      "NEW20"
     ],
-    "promo_line": "🎟️ كود إضافي: <b>SUPER20</b> (برايم، 20% حتى 75 ريال) و<b>APPX30</b> (التطبيق، 10% حتى 30 ريال)",
-    "price": 2349.0,
-    "was_price": 3499.0
+    "promo_line": "🎟️ كود إضافي: <b>APPX30</b> (التطبيق، 10% حتى 30 ريال) و<b>NEW20</b> (للعملاء الجدد، 20% حتى 30 ريال)",
+    "price": 240.82,
+    "was_price": 399.0
   },
-  "last_template": 1,
-  "last_type": "VACUUM_CLEANER",
-  "last_fee_bucket": "home_grocery_outdoor_appliances_pets_toys"
+  "last_template": 5,
+  "last_type": "VIDEO_PROJECTOR",
+  "last_fee_bucket": "electronics_pc_wireless_camera_video_games_giftcard"
 }
