@@ -2150,29 +2150,38 @@
       "url": "https://www.amazon.sa/dp/B0H95JJZJ7?tag=pmme06-21",
       "price": 319.0,
       "was_price": 419.0
+    },
+    {
+      "asin": "B0FN48R2B5",
+      "ts": "2026-12-03T07:00:09+00:00",
+      "discount_percent": 17,
+      "name": "تابلت جالكسي تاب S10 لايت من سامسونج",
+      "url": "https://www.amazon.sa/dp/B0FN48R2B5?tag=pmme06-21",
+      "price": 1244.0,
+      "was_price": 1499.0
     }
   ],
   "last_draft": {
-    "asin": "B0H95JJZJ7",
-    "template": 4,
+    "asin": "B0FN48R2B5",
+    "template": 2,
     "cta": null,
-    "product_type": "VACUUM_CLEANER",
-    "discount_percent": 24,
-    "name": "مكنسة PowerPro الكهربائية من فيليبس",
-    "url": "https://www.amazon.sa/dp/B0H95JJZJ7?tag=pmme06-21",
-    "fee_bucket": "home_grocery_outdoor_appliances_pets_toys",
-    "fee_rate": 0.04,
-    "estimated_commission": 12.76,
-    "ts": "2026-12-03T06:40:06+00:00",
+    "product_type": null,
+    "discount_percent": 17,
+    "name": "تابلت جالكسي تاب S10 لايت من سامسونج",
+    "url": "https://www.amazon.sa/dp/B0FN48R2B5?tag=pmme06-21",
+    "fee_bucket": "electronics_pc_wireless_camera_video_games_giftcard",
+    "fee_rate": 0.02,
+    "estimated_commission": 24.88,
+    "ts": "2026-12-03T07:00:07+00:00",
     "promo_codes": [
-      "SUPER20",
-      "APPX30"
+      "APPX30",
+      "NEW20"
     ],
-    "promo_line": "🎟️ كود إضافي: <b>SUPER20</b> (برايم، 20% حتى 75 ريال) و<b>APPX30</b> (التطبيق، 10% حتى 30 ريال)",
-    "price": 319.0,
-    "was_price": 419.0
+    "promo_line": "🎟️ كود إضافي: <b>APPX30</b> (التطبيق، 10% حتى 30 ريال) و<b>NEW20</b> (للعملاء الجدد، 20% حتى 30 ريال)",
+    "price": 1244.0,
+    "was_price": 1499.0
   },
-  "last_template": 4,
+  "last_template": 2,
   "last_type": "VACUUM_CLEANER",
-  "last_fee_bucket": "home_grocery_outdoor_appliances_pets_toys"
+  "last_fee_bucket": "electronics_pc_wireless_camera_video_games_giftcard"
 }
