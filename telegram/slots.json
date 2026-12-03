@@ -2367,6 +2367,15 @@
       "message_id": 2050,
       "event_id": null,
       "ts": "2026-12-03T09:00:06+03:00"
+    },
+    "2026-12-03T09:20": {
+      "kind": "coupon",
+      "asin": null,
+      "store_key": "namshi",
+      "code": null,
+      "message_id": 2051,
+      "event_id": null,
+      "ts": "2026-12-03T09:20:06+03:00"
     }
   }
 }
