@@ -2240,29 +2240,38 @@
       "url": "https://www.amazon.sa/dp/B0CHFMFX7H?tag=pmme06-21",
       "price": 1649.34,
       "was_price": 2399.0
+    },
+    {
+      "asin": "B0DR8WHJQ8",
+      "ts": "2026-12-03T09:50:08+00:00",
+      "discount_percent": 25,
+      "name": "مكنسة كهربائية روبوتية من يوفي بنظام هيدروجيت",
+      "url": "https://www.amazon.sa/dp/B0DR8WHJQ8?tag=pmme06-21",
+      "price": 2999.0,
+      "was_price": 3999.0
     }
   ],
   "last_draft": {
-    "asin": "B0CHFMFX7H",
-    "template": 1,
+    "asin": "B0DR8WHJQ8",
+    "template": 2,
     "cta": null,
-    "product_type": "VACUUM_CLEANER",
-    "discount_percent": 31,
-    "name": "مكنسة كهربائية لاسلكية ديتكت سليم ابسولوت من دايسون",
-    "url": "https://www.amazon.sa/dp/B0CHFMFX7H?tag=pmme06-21",
-    "fee_bucket": "home_grocery_outdoor_appliances_pets_toys",
-    "fee_rate": 0.04,
-    "estimated_commission": 65.9736,
-    "ts": "2026-12-03T09:40:44+00:00",
+    "product_type": null,
+    "discount_percent": 25,
+    "name": "مكنسة كهربائية روبوتية من يوفي بنظام هيدروجيت",
+    "url": "https://www.amazon.sa/dp/B0DR8WHJQ8?tag=pmme06-21",
+    "fee_bucket": "electronics_pc_wireless_camera_video_games_giftcard",
+    "fee_rate": 0.02,
+    "estimated_commission": 59.98,
+    "ts": "2026-12-03T09:50:07+00:00",
     "promo_codes": [
-      "NEW20",
-      "SUPER20"
+      "SUPER20",
+      "APPX30"
     ],
-    "promo_line": "🎟️ كود إضافي: <b>NEW20</b> (للعملاء الجدد، 20% حتى 30 ريال) و<b>SUPER20</b> (برايم، 20% حتى 75 ريال)",
-    "price": 1649.34,
-    "was_price": 2399.0
+    "promo_line": "🎟️ كود إضافي: <b>SUPER20</b> (برايم، 20% حتى 75 ريال) و<b>APPX30</b> (التطبيق، 10% حتى 30 ريال)",
+    "price": 2999.0,
+    "was_price": 3999.0
   },
-  "last_template": 1,
+  "last_template": 2,
   "last_type": "VACUUM_CLEANER",
-  "last_fee_bucket": "home_grocery_outdoor_appliances_pets_toys"
+  "last_fee_bucket": "electronics_pc_wireless_camera_video_games_giftcard"
 }
