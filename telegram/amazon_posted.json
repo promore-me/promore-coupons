@@ -2204,29 +2204,38 @@
       "url": "https://www.amazon.sa/dp/B0DSLFJNG4?tag=pmme06-21",
       "price": 1579.0,
       "was_price": 1979.0
+    },
+    {
+      "asin": "B0D2HHDKTD",
+      "ts": "2026-12-03T09:00:08+00:00",
+      "discount_percent": 20,
+      "name": "سماعات SHOKZ OpenRun Pro 2 Mini الرياضية",
+      "url": "https://www.amazon.sa/dp/B0D2HHDKTD?tag=pmme06-21",
+      "price": 639.0,
+      "was_price": 799.0
     }
   ],
   "last_draft": {
-    "asin": "B0DSLFJNG4",
-    "template": 2,
+    "asin": "B0D2HHDKTD",
+    "template": 1,
     "cta": null,
-    "product_type": "CHAIR",
+    "product_type": null,
     "discount_percent": 20,
-    "name": "كرسي مكتب E3 اير مزود من هبادا",
-    "url": "https://www.amazon.sa/dp/B0DSLFJNG4?tag=pmme06-21",
-    "fee_bucket": "furniture_music_office_tools",
-    "fee_rate": 0.05,
-    "estimated_commission": 78.95,
-    "ts": "2026-12-03T08:40:07+00:00",
+    "name": "سماعات SHOKZ OpenRun Pro 2 Mini الرياضية",
+    "url": "https://www.amazon.sa/dp/B0D2HHDKTD?tag=pmme06-21",
+    "fee_bucket": "electronics_pc_wireless_camera_video_games_giftcard",
+    "fee_rate": 0.02,
+    "estimated_commission": 12.78,
+    "ts": "2026-12-03T09:00:07+00:00",
     "promo_codes": [
-      "APPX30",
-      "NEW20"
+      "NEW20",
+      "SUPER20"
     ],
-    "promo_line": "🎟️ كود إضافي: <b>APPX30</b> (التطبيق، 10% حتى 30 ريال) و<b>NEW20</b> (للعملاء الجدد، 20% حتى 30 ريال)",
-    "price": 1579.0,
-    "was_price": 1979.0
+    "promo_line": "🎟️ كود إضافي: <b>NEW20</b> (للعملاء الجدد، 20% حتى 30 ريال) و<b>SUPER20</b> (برايم، 20% حتى 75 ريال)",
+    "price": 639.0,
+    "was_price": 799.0
   },
-  "last_template": 2,
+  "last_template": 1,
   "last_type": "CHAIR",
-  "last_fee_bucket": "furniture_music_office_tools"
+  "last_fee_bucket": "electronics_pc_wireless_camera_video_games_giftcard"
 }
