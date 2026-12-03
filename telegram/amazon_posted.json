@@ -2195,29 +2195,38 @@
       "url": "https://www.amazon.sa/dp/B0BM9WN59L?tag=pmme06-21",
       "price": 737.1,
       "was_price": 1199.0
+    },
+    {
+      "asin": "B0DSLFJNG4",
+      "ts": "2026-12-03T08:40:08+00:00",
+      "discount_percent": 20,
+      "name": "كرسي مكتب E3 اير مزود من هبادا",
+      "url": "https://www.amazon.sa/dp/B0DSLFJNG4?tag=pmme06-21",
+      "price": 1579.0,
+      "was_price": 1979.0
     }
   ],
   "last_draft": {
-    "asin": "B0BM9WN59L",
-    "template": 6,
+    "asin": "B0DSLFJNG4",
+    "template": 2,
     "cta": null,
-    "product_type": null,
-    "discount_percent": 39,
-    "name": "كنبة سرير 2 في 1 من ان هاوس",
-    "url": "https://www.amazon.sa/dp/B0BM9WN59L?tag=pmme06-21",
+    "product_type": "CHAIR",
+    "discount_percent": 20,
+    "name": "كرسي مكتب E3 اير مزود من هبادا",
+    "url": "https://www.amazon.sa/dp/B0DSLFJNG4?tag=pmme06-21",
     "fee_bucket": "furniture_music_office_tools",
     "fee_rate": 0.05,
-    "estimated_commission": 36.855,
-    "ts": "2026-12-03T08:20:07+00:00",
+    "estimated_commission": 78.95,
+    "ts": "2026-12-03T08:40:07+00:00",
     "promo_codes": [
-      "SUPER20",
-      "APPX30"
+      "APPX30",
+      "NEW20"
     ],
-    "promo_line": "🎟️ كود إضافي: <b>SUPER20</b> (برايم، 20% حتى 75 ريال) و<b>APPX30</b> (التطبيق، 10% حتى 30 ريال)",
-    "price": 737.1,
-    "was_price": 1199.0
+    "promo_line": "🎟️ كود إضافي: <b>APPX30</b> (التطبيق، 10% حتى 30 ريال) و<b>NEW20</b> (للعملاء الجدد، 20% حتى 30 ريال)",
+    "price": 1579.0,
+    "was_price": 1979.0
   },
-  "last_template": 6,
-  "last_type": "WEARABLE_COMPUTER",
+  "last_template": 2,
+  "last_type": "CHAIR",
   "last_fee_bucket": "furniture_music_office_tools"
 }
