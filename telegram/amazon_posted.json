@@ -2339,29 +2339,38 @@
       "url": "https://www.amazon.sa/dp/B0B129KTPF?tag=pmme06-21",
       "price": 949.99,
       "was_price": 1399.0
+    },
+    {
+      "asin": "B0GHTCPX8F",
+      "ts": "2026-12-03T13:40:08+00:00",
+      "discount_percent": 15,
+      "name": "مصباح طاولة من الرخام الطبيعي من مارمور",
+      "url": "https://www.amazon.sa/dp/B0GHTCPX8F?tag=pmme06-21",
+      "price": 188.0,
+      "was_price": 220.0
     }
   ],
   "last_draft": {
-    "asin": "B0B129KTPF",
-    "template": 6,
+    "asin": "B0GHTCPX8F",
+    "template": 4,
     "cta": null,
-    "product_type": "CHAIR",
-    "discount_percent": 32,
-    "name": "كرسي تنفيذي من إيفوماو للمكتب",
-    "url": "https://www.amazon.sa/dp/B0B129KTPF?tag=pmme06-21",
-    "fee_bucket": "furniture_music_office_tools",
-    "fee_rate": 0.05,
-    "estimated_commission": 47.4995,
-    "ts": "2026-12-03T13:20:08+00:00",
+    "product_type": "LAMP",
+    "discount_percent": 15,
+    "name": "مصباح طاولة من الرخام الطبيعي من مارمور",
+    "url": "https://www.amazon.sa/dp/B0GHTCPX8F?tag=pmme06-21",
+    "fee_bucket": "home_grocery_outdoor_appliances_pets_toys",
+    "fee_rate": 0.04,
+    "estimated_commission": 7.52,
+    "ts": "2026-12-03T13:40:07+00:00",
     "promo_codes": [
-      "APPX30",
-      "NEW20"
+      "NEW20",
+      "SUPER20"
     ],
-    "promo_line": "🎟️ كود إضافي: <b>APPX30</b> (التطبيق، 10% حتى 30 ريال) و<b>NEW20</b> (للعملاء الجدد، 20% حتى 30 ريال)",
-    "price": 949.99,
-    "was_price": 1399.0
+    "promo_line": "🎟️ كود إضافي: <b>NEW20</b> (للعملاء الجدد، 20% حتى 30 ريال) و<b>SUPER20</b> (برايم، 20% حتى 75 ريال)",
+    "price": 188.0,
+    "was_price": 220.0
   },
-  "last_template": 6,
-  "last_type": "CHAIR",
-  "last_fee_bucket": "furniture_music_office_tools"
+  "last_template": 4,
+  "last_type": "LAMP",
+  "last_fee_bucket": "home_grocery_outdoor_appliances_pets_toys"
 }
