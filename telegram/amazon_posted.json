@@ -2096,29 +2096,38 @@
       "asin": "B0G6ZRMMZT",
       "ts": "2026-12-02T23:20:06+03:00",
       "message_id": 2041
+    },
+    {
+      "asin": "B0CPDVV72T",
+      "ts": "2026-12-03T04:00:30+00:00",
+      "discount_percent": 20,
+      "name": "مكنسة وممسحة روبوتية X10 برو اومني من يوفي",
+      "url": "https://www.amazon.sa/dp/B0CPDVV72T?tag=pmme06-21",
+      "price": 1598.9,
+      "was_price": 1999.0
     }
   ],
   "last_draft": {
-    "asin": "B0HFNL8N41",
-    "template": 2,
+    "asin": "B0CPDVV72T",
+    "template": 5,
     "cta": null,
-    "product_type": "TELEVISION",
-    "discount_percent": 30,
-    "name": "تلفزيون سامسونج OLED",
-    "url": "https://www.amazon.sa/dp/B0HFNL8N41?tag=pmme06-21",
-    "fee_bucket": "electronics_pc_wireless_camera_video_games_giftcard",
-    "fee_rate": 0.02,
-    "estimated_commission": 93.98,
-    "ts": "2026-12-02T22:10:28+00:00",
+    "product_type": null,
+    "discount_percent": 20,
+    "name": "مكنسة وممسحة روبوتية X10 برو اومني من يوفي",
+    "url": "https://www.amazon.sa/dp/B0CPDVV72T?tag=pmme06-21",
+    "fee_bucket": "home_grocery_outdoor_appliances_pets_toys",
+    "fee_rate": 0.04,
+    "estimated_commission": 63.956,
+    "ts": "2026-12-03T04:00:29+00:00",
     "promo_codes": [
-      "SUPER20",
-      "APPX30"
+      "APPX30",
+      "NEW20"
     ],
-    "promo_line": "🎟️ كود إضافي: <b>SUPER20</b> (برايم، 20% حتى 75 ريال) و<b>APPX30</b> (التطبيق، 10% حتى 30 ريال)",
-    "price": 4699.0,
-    "was_price": 6699.0
+    "promo_line": "🎟️ كود إضافي: <b>APPX30</b> (التطبيق، 10% حتى 30 ريال) و<b>NEW20</b> (للعملاء الجدد، 20% حتى 30 ريال)",
+    "price": 1598.9,
+    "was_price": 1999.0
   },
-  "last_template": 2,
+  "last_template": 5,
   "last_type": "TELEVISION",
-  "last_fee_bucket": "electronics_pc_wireless_camera_video_games_giftcard"
+  "last_fee_bucket": "home_grocery_outdoor_appliances_pets_toys"
 }
