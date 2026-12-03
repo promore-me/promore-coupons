@@ -2357,29 +2357,38 @@
       "url": "https://www.amazon.sa/dp/B00FGKH6CO?tag=pmme06-21",
       "price": 67.0,
       "was_price": 95.0
+    },
+    {
+      "asin": "B0CC56W8P6",
+      "ts": "2026-12-03T14:40:27+00:00",
+      "discount_percent": 22,
+      "name": "آلة نقش بالليزر مزدوجة F1 من اكس تول",
+      "url": "https://www.amazon.sa/dp/B0CC56W8P6?tag=pmme06-21",
+      "price": 3369.0,
+      "was_price": 4299.0
     }
   ],
   "last_draft": {
-    "asin": "B00FGKH6CO",
-    "template": 1,
+    "asin": "B0CC56W8P6",
+    "template": 6,
     "cta": null,
     "product_type": null,
-    "discount_percent": 29,
-    "name": "خزانة ملابس من سونجميكس",
-    "url": "https://www.amazon.sa/dp/B00FGKH6CO?tag=pmme06-21",
-    "fee_bucket": "luggage_apparel_shoes",
-    "fee_rate": 0.09,
-    "estimated_commission": 6.03,
-    "ts": "2026-12-03T14:00:06+00:00",
+    "discount_percent": 22,
+    "name": "آلة نقش بالليزر مزدوجة F1 من اكس تول",
+    "url": "https://www.amazon.sa/dp/B0CC56W8P6?tag=pmme06-21",
+    "fee_bucket": "book_jewelry_watch",
+    "fee_rate": 0.08,
+    "estimated_commission": 269.52,
+    "ts": "2026-12-03T14:40:26+00:00",
     "promo_codes": [
-      "SUPER20",
-      "APPX30"
+      "APPX30",
+      "NEW20"
     ],
-    "promo_line": "🎟️ كود إضافي: <b>SUPER20</b> (برايم، 20% حتى 75 ريال) و<b>APPX30</b> (التطبيق، 10% حتى 30 ريال)",
-    "price": 67.0,
-    "was_price": 95.0
+    "promo_line": "🎟️ كود إضافي: <b>APPX30</b> (التطبيق، 10% حتى 30 ريال) و<b>NEW20</b> (للعملاء الجدد، 20% حتى 30 ريال)",
+    "price": 3369.0,
+    "was_price": 4299.0
   },
-  "last_template": 1,
+  "last_template": 6,
   "last_type": "LAMP",
-  "last_fee_bucket": "luggage_apparel_shoes"
+  "last_fee_bucket": "book_jewelry_watch"
 }
