@@ -2222,29 +2222,38 @@
       "url": "https://www.amazon.sa/dp/B0GT8WVCBS?tag=pmme06-21",
       "price": 622.76,
       "was_price": 999.0
+    },
+    {
+      "asin": "B098JLTX4W",
+      "ts": "2026-12-03T09:20:09+00:00",
+      "discount_percent": 22,
+      "name": "كابل HDMI من سنيوكو بطول 3 متر",
+      "url": "https://www.amazon.sa/dp/B098JLTX4W?tag=pmme06-21",
+      "price": 44.43,
+      "was_price": 56.95
     }
   ],
   "last_draft": {
-    "asin": "B0GT8WVCBS",
-    "template": 6,
+    "asin": "B098JLTX4W",
+    "template": 3,
     "cta": null,
-    "product_type": null,
-    "discount_percent": 38,
-    "name": "مكنسة كهربائية روبوتية من روبوروك بملاحة LiDAR",
-    "url": "https://www.amazon.sa/dp/B0GT8WVCBS?tag=pmme06-21",
+    "product_type": "ELECTRONIC_CABLE",
+    "discount_percent": 22,
+    "name": "كابل HDMI من سنيوكو بطول 3 متر",
+    "url": "https://www.amazon.sa/dp/B098JLTX4W?tag=pmme06-21",
     "fee_bucket": "electronics_pc_wireless_camera_video_games_giftcard",
     "fee_rate": 0.02,
-    "estimated_commission": 12.4552,
-    "ts": "2026-12-03T09:10:07+00:00",
+    "estimated_commission": 0.8886,
+    "ts": "2026-12-03T09:20:08+00:00",
     "promo_codes": [
-      "SUPER20",
-      "APPX30"
+      "APPX30",
+      "NEW20"
     ],
-    "promo_line": "🎟️ كود إضافي: <b>SUPER20</b> (برايم، 20% حتى 75 ريال) و<b>APPX30</b> (التطبيق، 10% حتى 30 ريال)",
-    "price": 622.76,
-    "was_price": 999.0
+    "promo_line": "🎟️ كود إضافي: <b>APPX30</b> (التطبيق، 10% حتى 30 ريال) و<b>NEW20</b> (للعملاء الجدد، 20% حتى 30 ريال)",
+    "price": 44.43,
+    "was_price": 56.95
   },
-  "last_template": 6,
-  "last_type": "CHAIR",
+  "last_template": 3,
+  "last_type": "ELECTRONIC_CABLE",
   "last_fee_bucket": "electronics_pc_wireless_camera_video_games_giftcard"
 }
