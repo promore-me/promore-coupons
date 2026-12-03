@@ -2366,29 +2366,38 @@
       "url": "https://www.amazon.sa/dp/B0CC56W8P6?tag=pmme06-21",
       "price": 3369.0,
       "was_price": 4299.0
+    },
+    {
+      "asin": "B0BY5FTXLM",
+      "ts": "2026-12-03T14:50:07+00:00",
+      "discount_percent": 36,
+      "name": "كرسي تنفيذي من إيفوماو للمكتب و الألعاب",
+      "url": "https://www.amazon.sa/dp/B0BY5FTXLM?tag=pmme06-21",
+      "price": 899.99,
+      "was_price": 1399.0
     }
   ],
   "last_draft": {
-    "asin": "B0CC56W8P6",
-    "template": 6,
+    "asin": "B0BY5FTXLM",
+    "template": 3,
     "cta": null,
-    "product_type": null,
-    "discount_percent": 22,
-    "name": "آلة نقش بالليزر مزدوجة F1 من اكس تول",
-    "url": "https://www.amazon.sa/dp/B0CC56W8P6?tag=pmme06-21",
-    "fee_bucket": "book_jewelry_watch",
-    "fee_rate": 0.08,
-    "estimated_commission": 269.52,
-    "ts": "2026-12-03T14:40:26+00:00",
+    "product_type": "CHAIR",
+    "discount_percent": 36,
+    "name": "كرسي تنفيذي من إيفوماو للمكتب و الألعاب",
+    "url": "https://www.amazon.sa/dp/B0BY5FTXLM?tag=pmme06-21",
+    "fee_bucket": "furniture_music_office_tools",
+    "fee_rate": 0.05,
+    "estimated_commission": 44.9995,
+    "ts": "2026-12-03T14:50:06+00:00",
     "promo_codes": [
-      "APPX30",
-      "NEW20"
+      "NEW20",
+      "SUPER20"
     ],
-    "promo_line": "🎟️ كود إضافي: <b>APPX30</b> (التطبيق، 10% حتى 30 ريال) و<b>NEW20</b> (للعملاء الجدد، 20% حتى 30 ريال)",
-    "price": 3369.0,
-    "was_price": 4299.0
+    "promo_line": "🎟️ كود إضافي: <b>NEW20</b> (للعملاء الجدد، 20% حتى 30 ريال) و<b>SUPER20</b> (برايم، 20% حتى 75 ريال)",
+    "price": 899.99,
+    "was_price": 1399.0
   },
-  "last_template": 6,
-  "last_type": "LAMP",
-  "last_fee_bucket": "book_jewelry_watch"
+  "last_template": 3,
+  "last_type": "CHAIR",
+  "last_fee_bucket": "furniture_music_office_tools"
 }
