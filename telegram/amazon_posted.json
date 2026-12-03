@@ -2420,29 +2420,38 @@
       "url": "https://www.amazon.sa/dp/B09GTRVJQM?tag=pmme06-21",
       "price": 178.0,
       "was_price": 299.0
+    },
+    {
+      "asin": "B0F5HHRCXZ",
+      "ts": "2026-12-03T19:35:30+00:00",
+      "discount_percent": 58,
+      "name": "روبوت كنس ومسح إيكوفاكس ديبوت T30C أومني",
+      "url": "https://www.amazon.sa/dp/B0F5HHRCXZ?tag=pmme06-21",
+      "price": 1699.0,
+      "was_price": 3999.0
     }
   ],
   "last_draft": {
-    "asin": "B09GTRVJQM",
-    "template": 1,
+    "asin": "B0F5HHRCXZ",
+    "template": 5,
     "cta": null,
-    "product_type": null,
-    "discount_percent": 40,
-    "name": "منقي الهواء كور ميني من ليفويت لغرفة النوم",
-    "url": "https://www.amazon.sa/dp/B09GTRVJQM?tag=pmme06-21",
-    "fee_bucket": "baby_beauty_health_sports_auto",
-    "fee_rate": 0.07,
-    "estimated_commission": 12.46,
-    "ts": "2026-12-03T18:05:07+00:00",
+    "product_type": "ROBOTIC_VACUUM_CLEANER",
+    "discount_percent": 58,
+    "name": "روبوت كنس ومسح إيكوفاكس ديبوت T30C أومني",
+    "url": "https://www.amazon.sa/dp/B0F5HHRCXZ?tag=pmme06-21",
+    "fee_bucket": "home_grocery_outdoor_appliances_pets_toys",
+    "fee_rate": 0.04,
+    "estimated_commission": 67.96,
+    "ts": "2026-12-03T19:35:28+00:00",
     "promo_codes": [
       "APPX30",
       "NEW20"
     ],
     "promo_line": "🎟️ كود إضافي: <b>APPX30</b> (التطبيق، 10% حتى 30 ريال) و<b>NEW20</b> (للعملاء الجدد، 20% حتى 30 ريال)",
-    "price": 178.0,
-    "was_price": 299.0
+    "price": 1699.0,
+    "was_price": 3999.0
   },
-  "last_template": 1,
-  "last_type": "CHAIR",
-  "last_fee_bucket": "baby_beauty_health_sports_auto"
+  "last_template": 5,
+  "last_type": "ROBOTIC_VACUUM_CLEANER",
+  "last_fee_bucket": "home_grocery_outdoor_appliances_pets_toys"
 }
