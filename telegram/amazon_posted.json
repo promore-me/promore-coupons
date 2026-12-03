@@ -2303,29 +2303,38 @@
       "url": "https://www.amazon.sa/dp/B0H955YV9V?tag=pmme06-21",
       "price": 1098.99,
       "was_price": 3119.0
+    },
+    {
+      "asin": "B0DGGFWH6R",
+      "ts": "2026-12-03T12:20:08+00:00",
+      "discount_percent": 25,
+      "name": "كرسي حديث من إن هاوس للسينما المنزلية",
+      "url": "https://www.amazon.sa/dp/B0DGGFWH6R?tag=pmme06-21",
+      "price": 599.25,
+      "was_price": 797.0
     }
   ],
   "last_draft": {
-    "asin": "B0H955YV9V",
-    "template": 1,
+    "asin": "B0DGGFWH6R",
+    "template": 6,
     "cta": null,
-    "product_type": "COFFEE_MAKER",
-    "discount_percent": 65,
-    "name": "ماكينة تحضير القهوة الأوتوماتيكية بالكامل من فيليبس",
-    "url": "https://www.amazon.sa/dp/B0H955YV9V?tag=pmme06-21",
-    "fee_bucket": "home_grocery_outdoor_appliances_pets_toys",
-    "fee_rate": 0.04,
-    "estimated_commission": 43.9596,
-    "ts": "2026-12-03T12:00:07+00:00",
+    "product_type": null,
+    "discount_percent": 25,
+    "name": "كرسي حديث من إن هاوس للسينما المنزلية",
+    "url": "https://www.amazon.sa/dp/B0DGGFWH6R?tag=pmme06-21",
+    "fee_bucket": "electronics_pc_wireless_camera_video_games_giftcard",
+    "fee_rate": 0.02,
+    "estimated_commission": 11.985,
+    "ts": "2026-12-03T12:20:07+00:00",
     "promo_codes": [
-      "SUPER20",
-      "APPX30"
+      "APPX30",
+      "NEW20"
     ],
-    "promo_line": "🎟️ كود إضافي: <b>SUPER20</b> (برايم، 20% حتى 75 ريال) و<b>APPX30</b> (التطبيق، 10% حتى 30 ريال)",
-    "price": 1098.99,
-    "was_price": 3119.0
+    "promo_line": "🎟️ كود إضافي: <b>APPX30</b> (التطبيق، 10% حتى 30 ريال) و<b>NEW20</b> (للعملاء الجدد، 20% حتى 30 ريال)",
+    "price": 599.25,
+    "was_price": 797.0
   },
-  "last_template": 1,
+  "last_template": 6,
   "last_type": "COFFEE_MAKER",
-  "last_fee_bucket": "home_grocery_outdoor_appliances_pets_toys"
+  "last_fee_bucket": "electronics_pc_wireless_camera_video_games_giftcard"
 }
