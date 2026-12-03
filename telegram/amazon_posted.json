@@ -2114,29 +2114,38 @@
       "url": "https://www.amazon.sa/dp/B0G3X7HX1V?tag=pmme06-21",
       "price": 1709.0,
       "was_price": 2299.0
+    },
+    {
+      "asin": "B0DPP6C5YP",
+      "ts": "2026-12-03T05:00:08+00:00",
+      "discount_percent": 33,
+      "name": "مكنسة كهربائية فلور ون S9 ارتيست من تينيكو",
+      "url": "https://www.amazon.sa/dp/B0DPP6C5YP?tag=pmme06-21",
+      "price": 2349.0,
+      "was_price": 3499.0
     }
   ],
   "last_draft": {
-    "asin": "B0G3X7HX1V",
-    "template": 3,
+    "asin": "B0DPP6C5YP",
+    "template": 1,
     "cta": null,
-    "product_type": null,
-    "discount_percent": 26,
-    "name": "مكنسة كهربائية روبوتية من يوفي بممسحة ذاتية التنظيف",
-    "url": "https://www.amazon.sa/dp/B0G3X7HX1V?tag=pmme06-21",
-    "fee_bucket": "electronics_pc_wireless_camera_video_games_giftcard",
-    "fee_rate": 0.02,
-    "estimated_commission": 34.18,
-    "ts": "2026-12-03T04:30:07+00:00",
+    "product_type": "VACUUM_CLEANER",
+    "discount_percent": 33,
+    "name": "مكنسة كهربائية فلور ون S9 ارتيست من تينيكو",
+    "url": "https://www.amazon.sa/dp/B0DPP6C5YP?tag=pmme06-21",
+    "fee_bucket": "home_grocery_outdoor_appliances_pets_toys",
+    "fee_rate": 0.04,
+    "estimated_commission": 93.96,
+    "ts": "2026-12-03T05:00:07+00:00",
     "promo_codes": [
-      "NEW20",
-      "SUPER20"
+      "SUPER20",
+      "APPX30"
     ],
-    "promo_line": "🎟️ كود إضافي: <b>NEW20</b> (للعملاء الجدد، 20% حتى 30 ريال) و<b>SUPER20</b> (برايم، 20% حتى 75 ريال)",
-    "price": 1709.0,
-    "was_price": 2299.0
+    "promo_line": "🎟️ كود إضافي: <b>SUPER20</b> (برايم، 20% حتى 75 ريال) و<b>APPX30</b> (التطبيق، 10% حتى 30 ريال)",
+    "price": 2349.0,
+    "was_price": 3499.0
   },
-  "last_template": 3,
-  "last_type": "TELEVISION",
-  "last_fee_bucket": "electronics_pc_wireless_camera_video_games_giftcard"
+  "last_template": 1,
+  "last_type": "VACUUM_CLEANER",
+  "last_fee_bucket": "home_grocery_outdoor_appliances_pets_toys"
 }
