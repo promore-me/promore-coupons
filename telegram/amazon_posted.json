@@ -2267,29 +2267,38 @@
       "url": "https://www.amazon.sa/dp/B0CKHL1VMM?tag=pmme06-21",
       "price": 2098.0,
       "was_price": 3499.0
+    },
+    {
+      "asin": "B0GRJVBPH3",
+      "ts": "2026-12-03T10:20:08+00:00",
+      "discount_percent": 25,
+      "name": "خاتم ذكي Oura Ring 5",
+      "url": "https://www.amazon.sa/dp/B0GRJVBPH3?tag=pmme06-21",
+      "price": 1269.0,
+      "was_price": 1699.0
     }
   ],
   "last_draft": {
-    "asin": "B0CKHL1VMM",
-    "template": 2,
+    "asin": "B0GRJVBPH3",
+    "template": 4,
     "cta": null,
     "product_type": null,
-    "discount_percent": 40,
-    "name": "نيبولا جهاز عرض صغير مارس 3 من انكر",
-    "url": "https://www.amazon.sa/dp/B0CKHL1VMM?tag=pmme06-21",
+    "discount_percent": 25,
+    "name": "خاتم ذكي Oura Ring 5",
+    "url": "https://www.amazon.sa/dp/B0GRJVBPH3?tag=pmme06-21",
     "fee_bucket": "electronics_pc_wireless_camera_video_games_giftcard",
     "fee_rate": 0.02,
-    "estimated_commission": 41.96,
-    "ts": "2026-12-03T10:10:07+00:00",
+    "estimated_commission": 25.38,
+    "ts": "2026-12-03T10:20:07+00:00",
     "promo_codes": [
-      "NEW20",
-      "SUPER20"
+      "SUPER20",
+      "APPX30"
     ],
-    "promo_line": "🎟️ كود إضافي: <b>NEW20</b> (للعملاء الجدد، 20% حتى 30 ريال) و<b>SUPER20</b> (برايم، 20% حتى 75 ريال)",
-    "price": 2098.0,
-    "was_price": 3499.0
+    "promo_line": "🎟️ كود إضافي: <b>SUPER20</b> (برايم، 20% حتى 75 ريال) و<b>APPX30</b> (التطبيق، 10% حتى 30 ريال)",
+    "price": 1269.0,
+    "was_price": 1699.0
   },
-  "last_template": 2,
+  "last_template": 4,
   "last_type": "WEARABLE_COMPUTER",
   "last_fee_bucket": "electronics_pc_wireless_camera_video_games_giftcard"
 }
