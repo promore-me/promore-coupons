@@ -2411,29 +2411,38 @@
       "url": "https://www.amazon.sa/dp/B0CQLTZ5W7?tag=pmme06-21",
       "price": 2699.99,
       "was_price": 3999.99
+    },
+    {
+      "asin": "B09GTRVJQM",
+      "ts": "2026-12-03T18:05:09+00:00",
+      "discount_percent": 40,
+      "name": "منقي الهواء كور ميني من ليفويت لغرفة النوم",
+      "url": "https://www.amazon.sa/dp/B09GTRVJQM?tag=pmme06-21",
+      "price": 178.0,
+      "was_price": 299.0
     }
   ],
   "last_draft": {
-    "asin": "B0CQLTZ5W7",
-    "template": 0,
+    "asin": "B09GTRVJQM",
+    "template": 1,
     "cta": null,
     "product_type": null,
-    "discount_percent": 33,
-    "name": "كرسي جيمنج من سيهو للمكتب و الألعاب",
-    "url": "https://www.amazon.sa/dp/B0CQLTZ5W7?tag=pmme06-21",
-    "fee_bucket": "furniture_music_office_tools",
-    "fee_rate": 0.05,
-    "estimated_commission": 134.9995,
-    "ts": "2026-12-03T18:00:26+00:00",
+    "discount_percent": 40,
+    "name": "منقي الهواء كور ميني من ليفويت لغرفة النوم",
+    "url": "https://www.amazon.sa/dp/B09GTRVJQM?tag=pmme06-21",
+    "fee_bucket": "baby_beauty_health_sports_auto",
+    "fee_rate": 0.07,
+    "estimated_commission": 12.46,
+    "ts": "2026-12-03T18:05:07+00:00",
     "promo_codes": [
-      "SUPER20",
-      "APPX30"
+      "APPX30",
+      "NEW20"
     ],
-    "promo_line": "🎟️ كود إضافي: <b>SUPER20</b> (برايم، 20% حتى 75 ريال) و<b>APPX30</b> (التطبيق، 10% حتى 30 ريال)",
-    "price": 2699.99,
-    "was_price": 3999.99
+    "promo_line": "🎟️ كود إضافي: <b>APPX30</b> (التطبيق، 10% حتى 30 ريال) و<b>NEW20</b> (للعملاء الجدد، 20% حتى 30 ريال)",
+    "price": 178.0,
+    "was_price": 299.0
   },
-  "last_template": 0,
+  "last_template": 1,
   "last_type": "CHAIR",
-  "last_fee_bucket": "furniture_music_office_tools"
+  "last_fee_bucket": "baby_beauty_health_sports_auto"
 }
