@@ -106,7 +106,7 @@ PRIORITY_WEIGHTS = [20, 16, 14, 12, 10, 8, 8, 8]
 OTHER_WEIGHT = 2
 
 # Always skipped, even if the API still lists them.
-SKIP_STORE_KEYS = {"avantcha", "right-bite-uae", "ticketstodo"}
+SKIP_STORE_KEYS = {"avantcha", "right-bite-uae", "ticketstodo", "charlotte-tilbury"}
 
 STORE_KEY_ALIASES = {
     "h&m": "hm",
