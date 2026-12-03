@@ -2276,29 +2276,38 @@
       "url": "https://www.amazon.sa/dp/B0GRJVBPH3?tag=pmme06-21",
       "price": 1269.0,
       "was_price": 1699.0
+    },
+    {
+      "asin": "B0C2QH534B",
+      "ts": "2026-12-03T11:20:29+00:00",
+      "discount_percent": 30,
+      "name": "جارمين ساعة ذكية للجري من فوررنر 965",
+      "url": "https://www.amazon.sa/dp/B0C2QH534B?tag=pmme06-21",
+      "price": 1931.0,
+      "was_price": 2759.0
     }
   ],
   "last_draft": {
-    "asin": "B0GRJVBPH3",
-    "template": 4,
+    "asin": "B0C2QH534B",
+    "template": 6,
     "cta": null,
-    "product_type": null,
-    "discount_percent": 25,
-    "name": "خاتم ذكي Oura Ring 5",
-    "url": "https://www.amazon.sa/dp/B0GRJVBPH3?tag=pmme06-21",
-    "fee_bucket": "electronics_pc_wireless_camera_video_games_giftcard",
-    "fee_rate": 0.02,
-    "estimated_commission": 25.38,
-    "ts": "2026-12-03T10:20:07+00:00",
+    "product_type": "WEARABLE_COMPUTER",
+    "discount_percent": 30,
+    "name": "جارمين ساعة ذكية للجري من فوررنر 965",
+    "url": "https://www.amazon.sa/dp/B0C2QH534B?tag=pmme06-21",
+    "fee_bucket": "baby_beauty_health_sports_auto",
+    "fee_rate": 0.07,
+    "estimated_commission": 135.17,
+    "ts": "2026-12-03T11:20:27+00:00",
     "promo_codes": [
-      "SUPER20",
-      "APPX30"
+      "APPX30",
+      "NEW20"
     ],
-    "promo_line": "🎟️ كود إضافي: <b>SUPER20</b> (برايم، 20% حتى 75 ريال) و<b>APPX30</b> (التطبيق، 10% حتى 30 ريال)",
-    "price": 1269.0,
-    "was_price": 1699.0
+    "promo_line": "🎟️ كود إضافي: <b>APPX30</b> (التطبيق، 10% حتى 30 ريال) و<b>NEW20</b> (للعملاء الجدد، 20% حتى 30 ريال)",
+    "price": 1931.0,
+    "was_price": 2759.0
   },
-  "last_template": 4,
+  "last_template": 6,
   "last_type": "WEARABLE_COMPUTER",
-  "last_fee_bucket": "electronics_pc_wireless_camera_video_games_giftcard"
+  "last_fee_bucket": "baby_beauty_health_sports_auto"
 }
