@@ -2375,29 +2375,38 @@
       "url": "https://www.amazon.sa/dp/B0BY5FTXLM?tag=pmme06-21",
       "price": 899.99,
       "was_price": 1399.0
+    },
+    {
+      "asin": "B0DRFR4NQL",
+      "ts": "2026-12-03T15:00:07+00:00",
+      "discount_percent": 24,
+      "name": "مكتب كهربائي قائم بإطار أبيض من إيرجوميكر",
+      "url": "https://www.amazon.sa/dp/B0DRFR4NQL?tag=pmme06-21",
+      "price": 496.5,
+      "was_price": 649.99
     }
   ],
   "last_draft": {
-    "asin": "B0BY5FTXLM",
-    "template": 3,
+    "asin": "B0DRFR4NQL",
+    "template": 5,
     "cta": null,
-    "product_type": "CHAIR",
-    "discount_percent": 36,
-    "name": "كرسي تنفيذي من إيفوماو للمكتب و الألعاب",
-    "url": "https://www.amazon.sa/dp/B0BY5FTXLM?tag=pmme06-21",
-    "fee_bucket": "furniture_music_office_tools",
-    "fee_rate": 0.05,
-    "estimated_commission": 44.9995,
-    "ts": "2026-12-03T14:50:06+00:00",
+    "product_type": null,
+    "discount_percent": 24,
+    "name": "مكتب كهربائي قائم بإطار أبيض من إيرجوميكر",
+    "url": "https://www.amazon.sa/dp/B0DRFR4NQL?tag=pmme06-21",
+    "fee_bucket": "electronics_pc_wireless_camera_video_games_giftcard",
+    "fee_rate": 0.02,
+    "estimated_commission": 9.93,
+    "ts": "2026-12-03T15:00:06+00:00",
     "promo_codes": [
-      "NEW20",
-      "SUPER20"
+      "SUPER20",
+      "APPX30"
     ],
-    "promo_line": "🎟️ كود إضافي: <b>NEW20</b> (للعملاء الجدد، 20% حتى 30 ريال) و<b>SUPER20</b> (برايم، 20% حتى 75 ريال)",
-    "price": 899.99,
-    "was_price": 1399.0
+    "promo_line": "🎟️ كود إضافي: <b>SUPER20</b> (برايم، 20% حتى 75 ريال) و<b>APPX30</b> (التطبيق، 10% حتى 30 ريال)",
+    "price": 496.5,
+    "was_price": 649.99
   },
-  "last_template": 3,
+  "last_template": 5,
   "last_type": "CHAIR",
-  "last_fee_bucket": "furniture_music_office_tools"
+  "last_fee_bucket": "electronics_pc_wireless_camera_video_games_giftcard"
 }
