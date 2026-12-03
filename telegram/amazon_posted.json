@@ -2456,29 +2456,38 @@
       "url": "https://www.amazon.sa/dp/B08KV2RM3Y?tag=pmme06-21",
       "price": 59.89,
       "was_price": 114.95
+    },
+    {
+      "asin": "B0H2BHRTTP",
+      "ts": "2026-12-03T21:20:07+00:00",
+      "discount_percent": 26,
+      "name": "سماعة أذن لاسلكية تشويس كليب 2 برو من هونر",
+      "url": "https://www.amazon.sa/dp/B0H2BHRTTP?tag=pmme06-21",
+      "price": 222.0,
+      "was_price": 299.0
     }
   ],
   "last_draft": {
-    "asin": "B08KV2RM3Y",
-    "template": 1,
+    "asin": "B0H2BHRTTP",
+    "template": 0,
     "cta": null,
-    "product_type": "INCONTINENCE_PROTECTOR",
-    "discount_percent": 48,
-    "name": "هجيز العناية الفائقة حفائض بشريط لاصق",
-    "url": "https://www.amazon.sa/dp/B08KV2RM3Y?tag=pmme06-21",
-    "fee_bucket": "baby_beauty_health_sports_auto",
-    "fee_rate": 0.07,
-    "estimated_commission": 4.1923,
-    "ts": "2026-12-03T21:15:07+00:00",
+    "product_type": null,
+    "discount_percent": 26,
+    "name": "سماعة أذن لاسلكية تشويس كليب 2 برو من هونر",
+    "url": "https://www.amazon.sa/dp/B0H2BHRTTP?tag=pmme06-21",
+    "fee_bucket": "electronics_pc_wireless_camera_video_games_giftcard",
+    "fee_rate": 0.02,
+    "estimated_commission": 4.44,
+    "ts": "2026-12-03T21:20:06+00:00",
     "promo_codes": [
-      "NEW20",
-      "SUPER20"
+      "SUPER20",
+      "APPX30"
     ],
-    "promo_line": "🎟️ كود إضافي: <b>NEW20</b> (للعملاء الجدد، 20% حتى 30 ريال) و<b>SUPER20</b> (برايم، 20% حتى 75 ريال)",
-    "price": 59.89,
-    "was_price": 114.95
+    "promo_line": "🎟️ كود إضافي: <b>SUPER20</b> (برايم، 20% حتى 75 ريال) و<b>APPX30</b> (التطبيق، 10% حتى 30 ريال)",
+    "price": 222.0,
+    "was_price": 299.0
   },
-  "last_template": 1,
+  "last_template": 0,
   "last_type": "INCONTINENCE_PROTECTOR",
-  "last_fee_bucket": "baby_beauty_health_sports_auto"
+  "last_fee_bucket": "electronics_pc_wireless_camera_video_games_giftcard"
 }
