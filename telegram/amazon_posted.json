@@ -2159,29 +2159,38 @@
       "url": "https://www.amazon.sa/dp/B0FN48R2B5?tag=pmme06-21",
       "price": 1244.0,
       "was_price": 1499.0
+    },
+    {
+      "asin": "B0D9FN3FMY",
+      "ts": "2026-12-03T07:20:08+00:00",
+      "discount_percent": 40,
+      "name": "منقّي ومُرطّب هواء ذكي AC3420/10 من فيليبس",
+      "url": "https://www.amazon.sa/dp/B0D9FN3FMY?tag=pmme06-21",
+      "price": 1379.0,
+      "was_price": 2299.0
     }
   ],
   "last_draft": {
-    "asin": "B0FN48R2B5",
-    "template": 2,
+    "asin": "B0D9FN3FMY",
+    "template": 1,
     "cta": null,
-    "product_type": null,
-    "discount_percent": 17,
-    "name": "تابلت جالكسي تاب S10 لايت من سامسونج",
-    "url": "https://www.amazon.sa/dp/B0FN48R2B5?tag=pmme06-21",
-    "fee_bucket": "electronics_pc_wireless_camera_video_games_giftcard",
-    "fee_rate": 0.02,
-    "estimated_commission": 24.88,
-    "ts": "2026-12-03T07:00:07+00:00",
+    "product_type": "AIR_PURIFIER",
+    "discount_percent": 40,
+    "name": "منقّي ومُرطّب هواء ذكي AC3420/10 من فيليبس",
+    "url": "https://www.amazon.sa/dp/B0D9FN3FMY?tag=pmme06-21",
+    "fee_bucket": "home_grocery_outdoor_appliances_pets_toys",
+    "fee_rate": 0.04,
+    "estimated_commission": 55.16,
+    "ts": "2026-12-03T07:20:06+00:00",
     "promo_codes": [
-      "APPX30",
-      "NEW20"
+      "NEW20",
+      "SUPER20"
     ],
-    "promo_line": "🎟️ كود إضافي: <b>APPX30</b> (التطبيق، 10% حتى 30 ريال) و<b>NEW20</b> (للعملاء الجدد، 20% حتى 30 ريال)",
-    "price": 1244.0,
-    "was_price": 1499.0
+    "promo_line": "🎟️ كود إضافي: <b>NEW20</b> (للعملاء الجدد، 20% حتى 30 ريال) و<b>SUPER20</b> (برايم، 20% حتى 75 ريال)",
+    "price": 1379.0,
+    "was_price": 2299.0
   },
-  "last_template": 2,
-  "last_type": "VACUUM_CLEANER",
-  "last_fee_bucket": "electronics_pc_wireless_camera_video_games_giftcard"
+  "last_template": 1,
+  "last_type": "AIR_PURIFIER",
+  "last_fee_bucket": "home_grocery_outdoor_appliances_pets_toys"
 }
