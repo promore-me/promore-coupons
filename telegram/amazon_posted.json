@@ -2105,29 +2105,38 @@
       "url": "https://www.amazon.sa/dp/B0CPDVV72T?tag=pmme06-21",
       "price": 1598.9,
       "was_price": 1999.0
+    },
+    {
+      "asin": "B0G3X7HX1V",
+      "ts": "2026-12-03T04:30:08+00:00",
+      "discount_percent": 26,
+      "name": "مكنسة كهربائية روبوتية من يوفي بممسحة ذاتية التنظيف",
+      "url": "https://www.amazon.sa/dp/B0G3X7HX1V?tag=pmme06-21",
+      "price": 1709.0,
+      "was_price": 2299.0
     }
   ],
   "last_draft": {
-    "asin": "B0CPDVV72T",
-    "template": 5,
+    "asin": "B0G3X7HX1V",
+    "template": 3,
     "cta": null,
     "product_type": null,
-    "discount_percent": 20,
-    "name": "مكنسة وممسحة روبوتية X10 برو اومني من يوفي",
-    "url": "https://www.amazon.sa/dp/B0CPDVV72T?tag=pmme06-21",
-    "fee_bucket": "home_grocery_outdoor_appliances_pets_toys",
-    "fee_rate": 0.04,
-    "estimated_commission": 63.956,
-    "ts": "2026-12-03T04:00:29+00:00",
+    "discount_percent": 26,
+    "name": "مكنسة كهربائية روبوتية من يوفي بممسحة ذاتية التنظيف",
+    "url": "https://www.amazon.sa/dp/B0G3X7HX1V?tag=pmme06-21",
+    "fee_bucket": "electronics_pc_wireless_camera_video_games_giftcard",
+    "fee_rate": 0.02,
+    "estimated_commission": 34.18,
+    "ts": "2026-12-03T04:30:07+00:00",
     "promo_codes": [
-      "APPX30",
-      "NEW20"
+      "NEW20",
+      "SUPER20"
     ],
-    "promo_line": "🎟️ كود إضافي: <b>APPX30</b> (التطبيق، 10% حتى 30 ريال) و<b>NEW20</b> (للعملاء الجدد، 20% حتى 30 ريال)",
-    "price": 1598.9,
-    "was_price": 1999.0
+    "promo_line": "🎟️ كود إضافي: <b>NEW20</b> (للعملاء الجدد، 20% حتى 30 ريال) و<b>SUPER20</b> (برايم، 20% حتى 75 ريال)",
+    "price": 1709.0,
+    "was_price": 2299.0
   },
-  "last_template": 5,
+  "last_template": 3,
   "last_type": "TELEVISION",
-  "last_fee_bucket": "home_grocery_outdoor_appliances_pets_toys"
+  "last_fee_bucket": "electronics_pc_wireless_camera_video_games_giftcard"
 }
