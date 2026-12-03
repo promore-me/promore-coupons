@@ -2474,29 +2474,38 @@
       "url": "https://www.amazon.sa/dp/B0GG77WR2P?tag=pmme06-21",
       "price": 4079.15,
       "was_price": 4799.0
+    },
+    {
+      "asin": "B0H1SBLL46",
+      "ts": "2026-12-03T23:00:08+00:00",
+      "discount_percent": 24,
+      "name": "فيفو بوك 14 بوصة WUXGA من اسوس",
+      "url": "https://www.amazon.sa/dp/B0H1SBLL46?tag=pmme06-21",
+      "price": 3099.0,
+      "was_price": 4089.0
     }
   ],
   "last_draft": {
-    "asin": "B0GG77WR2P",
-    "template": 2,
+    "asin": "B0H1SBLL46",
+    "template": 1,
     "cta": null,
-    "product_type": null,
-    "discount_percent": 15,
-    "name": "غسالة من ايسنس",
-    "url": "https://www.amazon.sa/dp/B0GG77WR2P?tag=pmme06-21",
-    "fee_bucket": "home_grocery_outdoor_appliances_pets_toys",
-    "fee_rate": 0.04,
-    "estimated_commission": 163.166,
-    "ts": "2026-12-03T22:50:27+00:00",
+    "product_type": "NOTEBOOK_COMPUTER",
+    "discount_percent": 24,
+    "name": "فيفو بوك 14 بوصة WUXGA من اسوس",
+    "url": "https://www.amazon.sa/dp/B0H1SBLL46?tag=pmme06-21",
+    "fee_bucket": "electronics_pc_wireless_camera_video_games_giftcard",
+    "fee_rate": 0.02,
+    "estimated_commission": 61.98,
+    "ts": "2026-12-03T23:00:07+00:00",
     "promo_codes": [
-      "APPX30",
-      "NEW20"
+      "NEW20",
+      "SUPER20"
     ],
-    "promo_line": "🎟️ كود إضافي: <b>APPX30</b> (التطبيق، 10% حتى 30 ريال) و<b>NEW20</b> (للعملاء الجدد، 20% حتى 30 ريال)",
-    "price": 4079.15,
-    "was_price": 4799.0
+    "promo_line": "🎟️ كود إضافي: <b>NEW20</b> (للعملاء الجدد، 20% حتى 30 ريال) و<b>SUPER20</b> (برايم، 20% حتى 75 ريال)",
+    "price": 3099.0,
+    "was_price": 4089.0
   },
-  "last_template": 2,
-  "last_type": "INCONTINENCE_PROTECTOR",
-  "last_fee_bucket": "home_grocery_outdoor_appliances_pets_toys"
+  "last_template": 1,
+  "last_type": "NOTEBOOK_COMPUTER",
+  "last_fee_bucket": "electronics_pc_wireless_camera_video_games_giftcard"
 }
