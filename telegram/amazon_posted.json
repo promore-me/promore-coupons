@@ -2330,29 +2330,38 @@
       "url": "https://www.amazon.sa/dp/B0GRK1N94H?tag=pmme06-21",
       "price": 1269.0,
       "was_price": 1699.0
+    },
+    {
+      "asin": "B0B129KTPF",
+      "ts": "2026-12-03T13:20:09+00:00",
+      "discount_percent": 32,
+      "name": "كرسي تنفيذي من إيفوماو للمكتب",
+      "url": "https://www.amazon.sa/dp/B0B129KTPF?tag=pmme06-21",
+      "price": 949.99,
+      "was_price": 1399.0
     }
   ],
   "last_draft": {
-    "asin": "B0GRK1N94H",
-    "template": 1,
+    "asin": "B0B129KTPF",
+    "template": 6,
     "cta": null,
-    "product_type": null,
-    "discount_percent": 25,
-    "name": "خاتم ذكي Oura Ring 5",
-    "url": "https://www.amazon.sa/dp/B0GRK1N94H?tag=pmme06-21",
-    "fee_bucket": "electronics_pc_wireless_camera_video_games_giftcard",
-    "fee_rate": 0.02,
-    "estimated_commission": 25.38,
-    "ts": "2026-12-03T13:00:28+00:00",
+    "product_type": "CHAIR",
+    "discount_percent": 32,
+    "name": "كرسي تنفيذي من إيفوماو للمكتب",
+    "url": "https://www.amazon.sa/dp/B0B129KTPF?tag=pmme06-21",
+    "fee_bucket": "furniture_music_office_tools",
+    "fee_rate": 0.05,
+    "estimated_commission": 47.4995,
+    "ts": "2026-12-03T13:20:08+00:00",
     "promo_codes": [
-      "SUPER20",
-      "APPX30"
+      "APPX30",
+      "NEW20"
     ],
-    "promo_line": "🎟️ كود إضافي: <b>SUPER20</b> (برايم، 20% حتى 75 ريال) و<b>APPX30</b> (التطبيق، 10% حتى 30 ريال)",
-    "price": 1269.0,
-    "was_price": 1699.0
+    "promo_line": "🎟️ كود إضافي: <b>APPX30</b> (التطبيق، 10% حتى 30 ريال) و<b>NEW20</b> (للعملاء الجدد، 20% حتى 30 ريال)",
+    "price": 949.99,
+    "was_price": 1399.0
   },
-  "last_template": 1,
-  "last_type": "INCONTINENCE_PROTECTOR",
-  "last_fee_bucket": "electronics_pc_wireless_camera_video_games_giftcard"
+  "last_template": 6,
+  "last_type": "CHAIR",
+  "last_fee_bucket": "furniture_music_office_tools"
 }
