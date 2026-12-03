@@ -2177,29 +2177,38 @@
       "url": "https://www.amazon.sa/dp/B0BY5H47YM?tag=pmme06-21",
       "price": 929.99,
       "was_price": 1399.0
+    },
+    {
+      "asin": "B0DC6ZD31R",
+      "ts": "2026-12-03T08:00:29+00:00",
+      "discount_percent": 20,
+      "name": "جارمين فينكس 8",
+      "url": "https://www.amazon.sa/dp/B0DC6ZD31R?tag=pmme06-21",
+      "price": 3879.0,
+      "was_price": 4849.0
     }
   ],
   "last_draft": {
-    "asin": "B0BY5H47YM",
-    "template": 4,
+    "asin": "B0DC6ZD31R",
+    "template": 5,
     "cta": null,
-    "product_type": null,
-    "discount_percent": 34,
-    "name": "كرسي تنفيذي من إيفوماو للمكتب و الألعاب",
-    "url": "https://www.amazon.sa/dp/B0BY5H47YM?tag=pmme06-21",
-    "fee_bucket": "furniture_music_office_tools",
-    "fee_rate": 0.05,
-    "estimated_commission": 46.4995,
-    "ts": "2026-12-03T07:40:43+00:00",
+    "product_type": "WEARABLE_COMPUTER",
+    "discount_percent": 20,
+    "name": "جارمين فينكس 8",
+    "url": "https://www.amazon.sa/dp/B0DC6ZD31R?tag=pmme06-21",
+    "fee_bucket": "baby_beauty_health_sports_auto",
+    "fee_rate": 0.07,
+    "estimated_commission": 271.53,
+    "ts": "2026-12-03T08:00:28+00:00",
     "promo_codes": [
-      "APPX30",
-      "NEW20"
+      "NEW20",
+      "SUPER20"
     ],
-    "promo_line": "🎟️ كود إضافي: <b>APPX30</b> (التطبيق، 10% حتى 30 ريال) و<b>NEW20</b> (للعملاء الجدد، 20% حتى 30 ريال)",
-    "price": 929.99,
-    "was_price": 1399.0
+    "promo_line": "🎟️ كود إضافي: <b>NEW20</b> (للعملاء الجدد، 20% حتى 30 ريال) و<b>SUPER20</b> (برايم، 20% حتى 75 ريال)",
+    "price": 3879.0,
+    "was_price": 4849.0
   },
-  "last_template": 4,
-  "last_type": "AIR_PURIFIER",
-  "last_fee_bucket": "furniture_music_office_tools"
+  "last_template": 5,
+  "last_type": "WEARABLE_COMPUTER",
+  "last_fee_bucket": "baby_beauty_health_sports_auto"
 }
