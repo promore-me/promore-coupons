@@ -2141,29 +2141,38 @@
       "url": "https://www.amazon.sa/dp/B0B12B2S9X?tag=pmme06-21",
       "price": 849.99,
       "was_price": 1399.0
+    },
+    {
+      "asin": "B0H95JJZJ7",
+      "ts": "2026-12-03T06:40:08+00:00",
+      "discount_percent": 24,
+      "name": "مكنسة PowerPro الكهربائية من فيليبس",
+      "url": "https://www.amazon.sa/dp/B0H95JJZJ7?tag=pmme06-21",
+      "price": 319.0,
+      "was_price": 419.0
     }
   ],
   "last_draft": {
-    "asin": "B0B12B2S9X",
-    "template": 1,
+    "asin": "B0H95JJZJ7",
+    "template": 4,
     "cta": null,
-    "product_type": "CHAIR",
-    "discount_percent": 39,
-    "name": "كرسي من إيفوماو للمكتب المنزلي والألعاب والدراسة والعمل",
-    "url": "https://www.amazon.sa/dp/B0B12B2S9X?tag=pmme06-21",
-    "fee_bucket": "furniture_music_office_tools",
-    "fee_rate": 0.05,
-    "estimated_commission": 42.4995,
-    "ts": "2026-12-03T06:00:28+00:00",
+    "product_type": "VACUUM_CLEANER",
+    "discount_percent": 24,
+    "name": "مكنسة PowerPro الكهربائية من فيليبس",
+    "url": "https://www.amazon.sa/dp/B0H95JJZJ7?tag=pmme06-21",
+    "fee_bucket": "home_grocery_outdoor_appliances_pets_toys",
+    "fee_rate": 0.04,
+    "estimated_commission": 12.76,
+    "ts": "2026-12-03T06:40:06+00:00",
     "promo_codes": [
-      "NEW20",
-      "SUPER20"
+      "SUPER20",
+      "APPX30"
     ],
-    "promo_line": "🎟️ كود إضافي: <b>NEW20</b> (للعملاء الجدد، 20% حتى 30 ريال) و<b>SUPER20</b> (برايم، 20% حتى 75 ريال)",
-    "price": 849.99,
-    "was_price": 1399.0
+    "promo_line": "🎟️ كود إضافي: <b>SUPER20</b> (برايم، 20% حتى 75 ريال) و<b>APPX30</b> (التطبيق، 10% حتى 30 ريال)",
+    "price": 319.0,
+    "was_price": 419.0
   },
-  "last_template": 1,
-  "last_type": "CHAIR",
-  "last_fee_bucket": "furniture_music_office_tools"
+  "last_template": 4,
+  "last_type": "VACUUM_CLEANER",
+  "last_fee_bucket": "home_grocery_outdoor_appliances_pets_toys"
 }
