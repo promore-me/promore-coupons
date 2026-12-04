@@ -3121,6 +3121,15 @@
       "message_id": 2136,
       "event_id": null,
       "ts": "2026-12-04T22:50:06+03:00"
+    },
+    "2026-12-04T23:00": {
+      "kind": "coupon",
+      "asin": null,
+      "store_key": "kanaa",
+      "code": null,
+      "message_id": 2137,
+      "event_id": null,
+      "ts": "2026-12-04T23:00:06+03:00"
     }
   }
 }
