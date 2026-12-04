@@ -2689,29 +2689,38 @@
       "url": "https://www.amazon.sa/dp/B0BWYTRWNW?tag=pmme06-21",
       "price": 1344.85,
       "was_price": 2069.0
+    },
+    {
+      "asin": "B0H11412HQ",
+      "ts": "2026-12-04T17:15:08+00:00",
+      "discount_percent": 25,
+      "name": "كرسي مكتب دورو C300 برو V2 من سيهو",
+      "url": "https://www.amazon.sa/dp/B0H11412HQ?tag=pmme06-21",
+      "price": 3149.99,
+      "was_price": 4199.99
     }
   ],
   "last_draft": {
-    "asin": "B0BWYTRWNW",
-    "template": 4,
+    "asin": "B0H11412HQ",
+    "template": 3,
     "cta": null,
-    "product_type": "WEARABLE_COMPUTER",
-    "discount_percent": 35,
-    "name": "جارمين ساعة ذكية للجري من فوررنر 265",
-    "url": "https://www.amazon.sa/dp/B0BWYTRWNW?tag=pmme06-21",
-    "fee_bucket": "baby_beauty_health_sports_auto",
-    "fee_rate": 0.07,
-    "estimated_commission": 94.1395,
-    "ts": "2026-12-04T17:10:07+00:00",
+    "product_type": "CHAIR",
+    "discount_percent": 25,
+    "name": "كرسي مكتب دورو C300 برو V2 من سيهو",
+    "url": "https://www.amazon.sa/dp/B0H11412HQ?tag=pmme06-21",
+    "fee_bucket": "furniture_music_office_tools",
+    "fee_rate": 0.05,
+    "estimated_commission": 157.4995,
+    "ts": "2026-12-04T17:15:06+00:00",
     "promo_codes": [
-      "SUPER20",
-      "APPX30"
+      "APPX30",
+      "NEW20"
     ],
-    "promo_line": "🎟️ كود إضافي: <b>SUPER20</b> (برايم، 20% حتى 75 ريال) و<b>APPX30</b> (التطبيق، 10% حتى 30 ريال)",
-    "price": 1344.85,
-    "was_price": 2069.0
+    "promo_line": "🎟️ كود إضافي: <b>APPX30</b> (التطبيق، 10% حتى 30 ريال) و<b>NEW20</b> (للعملاء الجدد، 20% حتى 30 ريال)",
+    "price": 3149.99,
+    "was_price": 4199.99
   },
-  "last_template": 4,
-  "last_type": "WEARABLE_COMPUTER",
-  "last_fee_bucket": "baby_beauty_health_sports_auto"
+  "last_template": 3,
+  "last_type": "CHAIR",
+  "last_fee_bucket": "furniture_music_office_tools"
 }
