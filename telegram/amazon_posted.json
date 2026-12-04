@@ -2564,29 +2564,36 @@
       "url": "https://www.amazon.sa/dp/B0H7XKZ6MM?tag=pmme06-21",
       "price": 429.99,
       "was_price": 529.99
+    },
+    {
+      "asin": "B0GS2KWCQM",
+      "ts": "2026-12-04T10:45:45+00:00",
+      "discount_percent": 21,
+      "name": "جوال ذكي 600 لايت 5G من اونر",
+      "url": "https://www.amazon.sa/dp/B0GS2KWCQM?tag=pmme06-21",
+      "price": 1099.0
     }
   ],
   "last_draft": {
-    "asin": "B0H7XKZ6MM",
-    "template": 4,
+    "asin": "B0GS2KWCQM",
+    "template": 6,
     "cta": null,
-    "product_type": null,
-    "discount_percent": 19,
-    "name": "سجادة فينتاج لغرفة المعيشة قابلة للغسل من بيور كوزي",
-    "url": "https://www.amazon.sa/dp/B0H7XKZ6MM?tag=pmme06-21",
-    "fee_bucket": "furniture_music_office_tools",
-    "fee_rate": 0.05,
-    "estimated_commission": 21.4995,
-    "ts": "2026-12-04T10:30:07+00:00",
+    "product_type": "CELLULAR_PHONE",
+    "discount_percent": 21,
+    "name": "جوال ذكي 600 لايت 5G من اونر",
+    "url": "https://www.amazon.sa/dp/B0GS2KWCQM?tag=pmme06-21",
+    "fee_bucket": "electronics_pc_wireless_camera_video_games_giftcard",
+    "fee_rate": 0.02,
+    "estimated_commission": 21.98,
+    "ts": "2026-12-04T10:45:44+00:00",
     "promo_codes": [
-      "SUPER20",
-      "APPX30"
+      "APPX30",
+      "NEW20"
     ],
-    "promo_line": "🎟️ كود إضافي: <b>SUPER20</b> (برايم، 20% حتى 75 ريال) و<b>APPX30</b> (التطبيق، 10% حتى 30 ريال)",
-    "price": 429.99,
-    "was_price": 529.99
+    "promo_line": "🎟️ كود إضافي: <b>APPX30</b> (التطبيق، 10% حتى 30 ريال) و<b>NEW20</b> (للعملاء الجدد، 20% حتى 30 ريال)",
+    "price": 1099.0
   },
-  "last_template": 4,
-  "last_type": "WEARABLE_COMPUTER",
-  "last_fee_bucket": "furniture_music_office_tools"
+  "last_template": 6,
+  "last_type": "CELLULAR_PHONE",
+  "last_fee_bucket": "electronics_pc_wireless_camera_video_games_giftcard"
 }
