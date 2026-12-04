@@ -2537,29 +2537,38 @@
       "url": "https://www.amazon.sa/dp/B0DDZF2YQK?tag=pmme06-21",
       "price": 4699.0,
       "was_price": 5899.0
+    },
+    {
+      "asin": "B0FRG18TLS",
+      "ts": "2026-12-04T09:30:08+00:00",
+      "discount_percent": 19,
+      "name": "جارمين ساعة ذكية فينو 4",
+      "url": "https://www.amazon.sa/dp/B0FRG18TLS?tag=pmme06-21",
+      "price": 2149.0,
+      "was_price": 2646.0
     }
   ],
   "last_draft": {
-    "asin": "B0DDZF2YQK",
-    "template": 0,
+    "asin": "B0FRG18TLS",
+    "template": 5,
     "cta": null,
-    "product_type": "SPEAKERS",
-    "discount_percent": 20,
-    "name": "مكبر صوت آرك الترا مقوس من سونوس",
-    "url": "https://www.amazon.sa/dp/B0DDZF2YQK?tag=pmme06-21",
-    "fee_bucket": "electronics_pc_wireless_camera_video_games_giftcard",
-    "fee_rate": 0.02,
-    "estimated_commission": 93.98,
-    "ts": "2026-12-04T09:00:29+00:00",
+    "product_type": "WEARABLE_COMPUTER",
+    "discount_percent": 19,
+    "name": "جارمين ساعة ذكية فينو 4",
+    "url": "https://www.amazon.sa/dp/B0FRG18TLS?tag=pmme06-21",
+    "fee_bucket": "baby_beauty_health_sports_auto",
+    "fee_rate": 0.07,
+    "estimated_commission": 150.43,
+    "ts": "2026-12-04T09:30:07+00:00",
     "promo_codes": [
-      "SUPER20",
-      "APPX30"
+      "APPX30",
+      "NEW20"
     ],
-    "promo_line": "🎟️ كود إضافي: <b>SUPER20</b> (برايم، 20% حتى 75 ريال) و<b>APPX30</b> (التطبيق، 10% حتى 30 ريال)",
-    "price": 4699.0,
-    "was_price": 5899.0
+    "promo_line": "🎟️ كود إضافي: <b>APPX30</b> (التطبيق، 10% حتى 30 ريال) و<b>NEW20</b> (للعملاء الجدد، 20% حتى 30 ريال)",
+    "price": 2149.0,
+    "was_price": 2646.0
   },
-  "last_template": 0,
-  "last_type": "SPEAKERS",
-  "last_fee_bucket": "electronics_pc_wireless_camera_video_games_giftcard"
+  "last_template": 5,
+  "last_type": "WEARABLE_COMPUTER",
+  "last_fee_bucket": "baby_beauty_health_sports_auto"
 }
