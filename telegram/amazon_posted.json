@@ -2581,29 +2581,38 @@
       "url": "https://www.amazon.sa/dp/B0HMCJRL9Y?tag=pmme06-21",
       "price": 1998.0,
       "was_price": 3299.0
+    },
+    {
+      "asin": "B0H6829WC9",
+      "ts": "2026-12-04T11:30:08+00:00",
+      "discount_percent": 34,
+      "name": "فيليبس مقلاة هوائية بسلة مزدوجة XXL",
+      "url": "https://www.amazon.sa/dp/B0H6829WC9?tag=pmme06-21",
+      "price": 1185.0,
+      "was_price": 1799.0
     }
   ],
   "last_draft": {
-    "asin": "B0HMCJRL9Y",
-    "template": 2,
+    "asin": "B0H6829WC9",
+    "template": 4,
     "cta": null,
-    "product_type": "ROBOTIC_VACUUM_CLEANER",
-    "discount_percent": 39,
-    "name": "D30 Ultra CE مكنسة وممسحة روبوتية من دريمي",
-    "url": "https://www.amazon.sa/dp/B0HMCJRL9Y?tag=pmme06-21",
+    "product_type": "DEEP_FRYER",
+    "discount_percent": 34,
+    "name": "فيليبس مقلاة هوائية بسلة مزدوجة XXL",
+    "url": "https://www.amazon.sa/dp/B0H6829WC9?tag=pmme06-21",
     "fee_bucket": "home_grocery_outdoor_appliances_pets_toys",
     "fee_rate": 0.04,
-    "estimated_commission": 79.92,
-    "ts": "2026-12-04T11:15:27+00:00",
+    "estimated_commission": 47.4,
+    "ts": "2026-12-04T11:30:06+00:00",
     "promo_codes": [
-      "NEW20",
-      "SUPER20"
+      "SUPER20",
+      "APPX30"
     ],
-    "promo_line": "🎟️ كود إضافي: <b>NEW20</b> (للعملاء الجدد، 20% حتى 30 ريال) و<b>SUPER20</b> (برايم، 20% حتى 75 ريال)",
-    "price": 1998.0,
-    "was_price": 3299.0
+    "promo_line": "🎟️ كود إضافي: <b>SUPER20</b> (برايم، 20% حتى 75 ريال) و<b>APPX30</b> (التطبيق، 10% حتى 30 ريال)",
+    "price": 1185.0,
+    "was_price": 1799.0
   },
-  "last_template": 2,
-  "last_type": "ROBOTIC_VACUUM_CLEANER",
+  "last_template": 4,
+  "last_type": "DEEP_FRYER",
   "last_fee_bucket": "home_grocery_outdoor_appliances_pets_toys"
 }
