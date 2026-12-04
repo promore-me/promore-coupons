@@ -2725,29 +2725,38 @@
       "url": "https://www.amazon.sa/dp/B08HMWZBXC?tag=pmme06-21",
       "price": 169.0,
       "was_price": 208.89
+    },
+    {
+      "asin": "B0DQJM91W4",
+      "ts": "2026-12-04T18:30:28+00:00",
+      "discount_percent": 15,
+      "name": "طقم كنبة لغرفة المعيشة من هومي",
+      "url": "https://www.amazon.sa/dp/B0DQJM91W4?tag=pmme06-21",
+      "price": 2198.0,
+      "was_price": 2599.0
     }
   ],
   "last_draft": {
-    "asin": "B08HMWZBXC",
-    "template": 3,
+    "asin": "B0DQJM91W4",
+    "template": 5,
     "cta": null,
-    "product_type": "HEADPHONES",
-    "discount_percent": 19,
-    "name": "سماعة راس بلوتوث ساوند كور لايف Q30 من انكر",
-    "url": "https://www.amazon.sa/dp/B08HMWZBXC?tag=pmme06-21",
-    "fee_bucket": "baby_beauty_health_sports_auto",
-    "fee_rate": 0.07,
-    "estimated_commission": 11.83,
-    "ts": "2026-12-04T18:00:07+00:00",
+    "product_type": null,
+    "discount_percent": 15,
+    "name": "طقم كنبة لغرفة المعيشة من هومي",
+    "url": "https://www.amazon.sa/dp/B0DQJM91W4?tag=pmme06-21",
+    "fee_bucket": "all_other",
+    "fee_rate": 0.08,
+    "estimated_commission": 175.84,
+    "ts": "2026-12-04T18:30:27+00:00",
     "promo_codes": [
-      "APPX30",
-      "NEW20"
+      "NEW20",
+      "SUPER20"
     ],
-    "promo_line": "🎟️ كود إضافي: <b>APPX30</b> (التطبيق، 10% حتى 30 ريال) و<b>NEW20</b> (للعملاء الجدد، 20% حتى 30 ريال)",
-    "price": 169.0,
-    "was_price": 208.89
+    "promo_line": "🎟️ كود إضافي: <b>NEW20</b> (للعملاء الجدد، 20% حتى 30 ريال) و<b>SUPER20</b> (برايم، 20% حتى 75 ريال)",
+    "price": 2198.0,
+    "was_price": 2599.0
   },
-  "last_template": 3,
+  "last_template": 5,
   "last_type": "HEADPHONES",
-  "last_fee_bucket": "baby_beauty_health_sports_auto"
+  "last_fee_bucket": "all_other"
 }
