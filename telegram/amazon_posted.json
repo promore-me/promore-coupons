@@ -2635,29 +2635,38 @@
       "url": "https://www.amazon.sa/dp/B0FZVVLR9D?tag=pmme06-21",
       "price": 9100.0,
       "was_price": 13699.0
+    },
+    {
+      "asin": "B0GYPFGFNL",
+      "ts": "2026-12-04T14:40:28+00:00",
+      "discount_percent": 15,
+      "name": "مكنسة F25 الترا رطب وجاف من روبوروك",
+      "url": "https://www.amazon.sa/dp/B0GYPFGFNL?tag=pmme06-21",
+      "price": 1699.0,
+      "was_price": 1999.0
     }
   ],
   "last_draft": {
-    "asin": "B0FZVVLR9D",
-    "template": 4,
+    "asin": "B0GYPFGFNL",
+    "template": 3,
     "cta": null,
-    "product_type": "CAMERA_DIGITAL",
-    "discount_percent": 34,
-    "name": "هيكل كاميرا اي او اس R6 من كانون",
-    "url": "https://www.amazon.sa/dp/B0FZVVLR9D?tag=pmme06-21",
-    "fee_bucket": "electronics_pc_wireless_camera_video_games_giftcard",
-    "fee_rate": 0.02,
-    "estimated_commission": 182.0,
-    "ts": "2026-12-04T13:15:07+00:00",
+    "product_type": null,
+    "discount_percent": 15,
+    "name": "مكنسة F25 الترا رطب وجاف من روبوروك",
+    "url": "https://www.amazon.sa/dp/B0GYPFGFNL?tag=pmme06-21",
+    "fee_bucket": "home_grocery_outdoor_appliances_pets_toys",
+    "fee_rate": 0.04,
+    "estimated_commission": 67.96,
+    "ts": "2026-12-04T14:40:27+00:00",
     "promo_codes": [
-      "NEW20",
-      "SUPER20"
+      "APPX30",
+      "NEW20"
     ],
-    "promo_line": "🎟️ كود إضافي: <b>NEW20</b> (للعملاء الجدد، 20% حتى 30 ريال) و<b>SUPER20</b> (برايم، 20% حتى 75 ريال)",
-    "price": 9100.0,
-    "was_price": 13699.0
+    "promo_line": "🎟️ كود إضافي: <b>APPX30</b> (التطبيق، 10% حتى 30 ريال) و<b>NEW20</b> (للعملاء الجدد، 20% حتى 30 ريال)",
+    "price": 1699.0,
+    "was_price": 1999.0
   },
-  "last_template": 4,
+  "last_template": 3,
   "last_type": "CAMERA_DIGITAL",
-  "last_fee_bucket": "electronics_pc_wireless_camera_video_games_giftcard"
+  "last_fee_bucket": "home_grocery_outdoor_appliances_pets_toys"
 }
