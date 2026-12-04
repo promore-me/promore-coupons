@@ -2806,29 +2806,38 @@
       "url": "https://www.amazon.sa/dp/B0C8HYSXQH?tag=pmme06-21",
       "price": 548.99,
       "was_price": 649.0
+    },
+    {
+      "asin": "B0FH2SWM2B",
+      "ts": "2026-12-04T21:50:08+00:00",
+      "discount_percent": 15,
+      "name": "غسالة من إل جي",
+      "url": "https://www.amazon.sa/dp/B0FH2SWM2B?tag=pmme06-21",
+      "price": 2846.65,
+      "was_price": 3349.0
     }
   ],
   "last_draft": {
-    "asin": "B0C8HYSXQH",
-    "template": 0,
+    "asin": "B0FH2SWM2B",
+    "template": 2,
     "cta": null,
-    "product_type": "FOOD_BLENDER",
+    "product_type": null,
     "discount_percent": 15,
-    "name": "خلاط يدوي 3 في 1 من نينجا",
-    "url": "https://www.amazon.sa/dp/B0C8HYSXQH?tag=pmme06-21",
+    "name": "غسالة من إل جي",
+    "url": "https://www.amazon.sa/dp/B0FH2SWM2B?tag=pmme06-21",
     "fee_bucket": "home_grocery_outdoor_appliances_pets_toys",
     "fee_rate": 0.04,
-    "estimated_commission": 21.9596,
-    "ts": "2026-12-04T21:40:27+00:00",
+    "estimated_commission": 113.866,
+    "ts": "2026-12-04T21:50:07+00:00",
     "promo_codes": [
-      "APPX30",
-      "NEW20"
+      "NEW20",
+      "SUPER20"
     ],
-    "promo_line": "🎟️ كود إضافي: <b>APPX30</b> (التطبيق، 10% حتى 30 ريال) و<b>NEW20</b> (للعملاء الجدد، 20% حتى 30 ريال)",
-    "price": 548.99,
-    "was_price": 649.0
+    "promo_line": "🎟️ كود إضافي: <b>NEW20</b> (للعملاء الجدد، 20% حتى 30 ريال) و<b>SUPER20</b> (برايم، 20% حتى 75 ريال)",
+    "price": 2846.65,
+    "was_price": 3349.0
   },
-  "last_template": 0,
+  "last_template": 2,
   "last_type": "FOOD_BLENDER",
   "last_fee_bucket": "home_grocery_outdoor_appliances_pets_toys"
 }
