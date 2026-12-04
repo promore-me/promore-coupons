@@ -3067,6 +3067,15 @@
       "message_id": 2130,
       "event_id": null,
       "ts": "2026-12-04T22:10:06+03:00"
+    },
+    "2026-12-04T22:20": {
+      "kind": "coupon",
+      "asin": null,
+      "store_key": "jeeny",
+      "code": null,
+      "message_id": 2131,
+      "event_id": null,
+      "ts": "2026-12-04T22:20:06+03:00"
     }
   }
 }
