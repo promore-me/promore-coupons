@@ -2788,29 +2788,38 @@
       "url": "https://www.amazon.sa/dp/B0GWPMPKLT?tag=pmme06-21",
       "price": 998.0,
       "was_price": 1399.0
+    },
+    {
+      "asin": "B0CXDXP8VR",
+      "ts": "2026-12-04T20:15:07+00:00",
+      "discount_percent": 58,
+      "name": "انكر باور بانك من سامسونج",
+      "url": "https://www.amazon.sa/dp/B0CXDXP8VR?tag=pmme06-21",
+      "price": 168.83,
+      "was_price": 399.0
     }
   ],
   "last_draft": {
-    "asin": "B0GWPMPKLT",
-    "template": 4,
+    "asin": "B0CXDXP8VR",
+    "template": 1,
     "cta": null,
-    "product_type": "CHAIR",
-    "discount_percent": 29,
-    "name": "كرسي تنفيذي من إيفوماو للمكتب و الألعاب",
-    "url": "https://www.amazon.sa/dp/B0GWPMPKLT?tag=pmme06-21",
-    "fee_bucket": "furniture_music_office_tools",
-    "fee_rate": 0.05,
-    "estimated_commission": 49.9,
-    "ts": "2026-12-04T20:10:07+00:00",
+    "product_type": null,
+    "discount_percent": 58,
+    "name": "انكر باور بانك من سامسونج",
+    "url": "https://www.amazon.sa/dp/B0CXDXP8VR?tag=pmme06-21",
+    "fee_bucket": "electronics_pc_wireless_camera_video_games_giftcard",
+    "fee_rate": 0.02,
+    "estimated_commission": 3.3766,
+    "ts": "2026-12-04T20:15:06+00:00",
     "promo_codes": [
-      "NEW20",
-      "SUPER20"
+      "SUPER20",
+      "APPX30"
     ],
-    "promo_line": "🎟️ كود إضافي: <b>NEW20</b> (للعملاء الجدد، 20% حتى 30 ريال) و<b>SUPER20</b> (برايم، 20% حتى 75 ريال)",
-    "price": 998.0,
-    "was_price": 1399.0
+    "promo_line": "🎟️ كود إضافي: <b>SUPER20</b> (برايم، 20% حتى 75 ريال) و<b>APPX30</b> (التطبيق، 10% حتى 30 ريال)",
+    "price": 168.83,
+    "was_price": 399.0
   },
-  "last_template": 4,
+  "last_template": 1,
   "last_type": "CHAIR",
-  "last_fee_bucket": "furniture_music_office_tools"
+  "last_fee_bucket": "electronics_pc_wireless_camera_video_games_giftcard"
 }
