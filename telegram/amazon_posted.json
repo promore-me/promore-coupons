@@ -2707,29 +2707,38 @@
       "url": "https://www.amazon.sa/dp/B0HC7B1LQ6?tag=pmme06-21",
       "price": 2299.0,
       "was_price": 2699.0
+    },
+    {
+      "asin": "B0GS2QXW4Z",
+      "ts": "2026-12-04T17:25:07+00:00",
+      "discount_percent": 45,
+      "name": "ثلاجة من هاير",
+      "url": "https://www.amazon.sa/dp/B0GS2QXW4Z?tag=pmme06-21",
+      "price": 1399.0,
+      "was_price": 2549.0
     }
   ],
   "last_draft": {
-    "asin": "B0HC7B1LQ6",
-    "template": 5,
+    "asin": "B0GS2QXW4Z",
+    "template": 6,
     "cta": null,
     "product_type": null,
-    "discount_percent": 15,
-    "name": "مكنسة روبوت يوفي اومني C30 من انكر",
-    "url": "https://www.amazon.sa/dp/B0HC7B1LQ6?tag=pmme06-21",
+    "discount_percent": 45,
+    "name": "ثلاجة من هاير",
+    "url": "https://www.amazon.sa/dp/B0GS2QXW4Z?tag=pmme06-21",
     "fee_bucket": "home_grocery_outdoor_appliances_pets_toys",
     "fee_rate": 0.04,
-    "estimated_commission": 91.96,
-    "ts": "2026-12-04T17:20:06+00:00",
+    "estimated_commission": 55.96,
+    "ts": "2026-12-04T17:25:06+00:00",
     "promo_codes": [
-      "NEW20",
-      "SUPER20"
+      "SUPER20",
+      "APPX30"
     ],
-    "promo_line": "🎟️ كود إضافي: <b>NEW20</b> (للعملاء الجدد، 20% حتى 30 ريال) و<b>SUPER20</b> (برايم، 20% حتى 75 ريال)",
-    "price": 2299.0,
-    "was_price": 2699.0
+    "promo_line": "🎟️ كود إضافي: <b>SUPER20</b> (برايم، 20% حتى 75 ريال) و<b>APPX30</b> (التطبيق، 10% حتى 30 ريال)",
+    "price": 1399.0,
+    "was_price": 2549.0
   },
-  "last_template": 5,
+  "last_template": 6,
   "last_type": "CHAIR",
   "last_fee_bucket": "home_grocery_outdoor_appliances_pets_toys"
 }
