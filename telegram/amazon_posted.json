@@ -2734,29 +2734,38 @@
       "url": "https://www.amazon.sa/dp/B0DQJM91W4?tag=pmme06-21",
       "price": 2198.0,
       "was_price": 2599.0
+    },
+    {
+      "asin": "B0GRK562TP",
+      "ts": "2026-12-04T18:40:07+00:00",
+      "discount_percent": 20,
+      "name": "فضة مصقولة من Oura",
+      "url": "https://www.amazon.sa/dp/B0GRK562TP?tag=pmme06-21",
+      "price": 1769.0,
+      "was_price": 2199.0
     }
   ],
   "last_draft": {
-    "asin": "B0DQJM91W4",
-    "template": 5,
+    "asin": "B0GRK562TP",
+    "template": 2,
     "cta": null,
-    "product_type": null,
-    "discount_percent": 15,
-    "name": "طقم كنبة لغرفة المعيشة من هومي",
-    "url": "https://www.amazon.sa/dp/B0DQJM91W4?tag=pmme06-21",
-    "fee_bucket": "all_other",
-    "fee_rate": 0.08,
-    "estimated_commission": 175.84,
-    "ts": "2026-12-04T18:30:27+00:00",
+    "product_type": "WEARABLE_COMPUTER",
+    "discount_percent": 20,
+    "name": "فضة مصقولة من Oura",
+    "url": "https://www.amazon.sa/dp/B0GRK562TP?tag=pmme06-21",
+    "fee_bucket": "baby_beauty_health_sports_auto",
+    "fee_rate": 0.07,
+    "estimated_commission": 123.83,
+    "ts": "2026-12-04T18:40:06+00:00",
     "promo_codes": [
-      "NEW20",
-      "SUPER20"
+      "SUPER20",
+      "APPX30"
     ],
-    "promo_line": "🎟️ كود إضافي: <b>NEW20</b> (للعملاء الجدد، 20% حتى 30 ريال) و<b>SUPER20</b> (برايم، 20% حتى 75 ريال)",
-    "price": 2198.0,
-    "was_price": 2599.0
+    "promo_line": "🎟️ كود إضافي: <b>SUPER20</b> (برايم، 20% حتى 75 ريال) و<b>APPX30</b> (التطبيق، 10% حتى 30 ريال)",
+    "price": 1769.0,
+    "was_price": 2199.0
   },
-  "last_template": 5,
-  "last_type": "HEADPHONES",
-  "last_fee_bucket": "all_other"
+  "last_template": 2,
+  "last_type": "WEARABLE_COMPUTER",
+  "last_fee_bucket": "baby_beauty_health_sports_auto"
 }
