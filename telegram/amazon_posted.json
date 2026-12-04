@@ -2546,29 +2546,38 @@
       "url": "https://www.amazon.sa/dp/B0FRG18TLS?tag=pmme06-21",
       "price": 2149.0,
       "was_price": 2646.0
+    },
+    {
+      "asin": "B0F4MJ211H",
+      "ts": "2026-12-04T10:00:08+00:00",
+      "discount_percent": 20,
+      "name": "ماكينة تشذيب شعر للرجال والنساء ذا من مانسكيبد",
+      "url": "https://www.amazon.sa/dp/B0F4MJ211H?tag=pmme06-21",
+      "price": 344.0,
+      "was_price": 430.0
     }
   ],
   "last_draft": {
-    "asin": "B0FRG18TLS",
-    "template": 5,
+    "asin": "B0F4MJ211H",
+    "template": 2,
     "cta": null,
-    "product_type": "WEARABLE_COMPUTER",
-    "discount_percent": 19,
-    "name": "جارمين ساعة ذكية فينو 4",
-    "url": "https://www.amazon.sa/dp/B0FRG18TLS?tag=pmme06-21",
-    "fee_bucket": "baby_beauty_health_sports_auto",
-    "fee_rate": 0.07,
-    "estimated_commission": 150.43,
-    "ts": "2026-12-04T09:30:07+00:00",
+    "product_type": null,
+    "discount_percent": 20,
+    "name": "ماكينة تشذيب شعر للرجال والنساء ذا من مانسكيبد",
+    "url": "https://www.amazon.sa/dp/B0F4MJ211H?tag=pmme06-21",
+    "fee_bucket": "all_other",
+    "fee_rate": 0.08,
+    "estimated_commission": 27.52,
+    "ts": "2026-12-04T10:00:07+00:00",
     "promo_codes": [
-      "APPX30",
-      "NEW20"
+      "NEW20",
+      "SUPER20"
     ],
-    "promo_line": "🎟️ كود إضافي: <b>APPX30</b> (التطبيق، 10% حتى 30 ريال) و<b>NEW20</b> (للعملاء الجدد، 20% حتى 30 ريال)",
-    "price": 2149.0,
-    "was_price": 2646.0
+    "promo_line": "🎟️ كود إضافي: <b>NEW20</b> (للعملاء الجدد، 20% حتى 30 ريال) و<b>SUPER20</b> (برايم، 20% حتى 75 ريال)",
+    "price": 344.0,
+    "was_price": 430.0
   },
-  "last_template": 5,
+  "last_template": 2,
   "last_type": "WEARABLE_COMPUTER",
-  "last_fee_bucket": "baby_beauty_health_sports_auto"
+  "last_fee_bucket": "all_other"
 }
