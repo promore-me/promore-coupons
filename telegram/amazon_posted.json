@@ -2815,29 +2815,38 @@
       "url": "https://www.amazon.sa/dp/B0FH2SWM2B?tag=pmme06-21",
       "price": 2846.65,
       "was_price": 3349.0
+    },
+    {
+      "asin": "B0GRK9KZ2P",
+      "ts": "2026-12-04T22:10:07+00:00",
+      "discount_percent": 20,
+      "name": "Oura Ring 5 ذهب",
+      "url": "https://www.amazon.sa/dp/B0GRK9KZ2P?tag=pmme06-21",
+      "price": 1769.0,
+      "was_price": 2199.0
     }
   ],
   "last_draft": {
-    "asin": "B0FH2SWM2B",
-    "template": 2,
+    "asin": "B0GRK9KZ2P",
+    "template": 0,
     "cta": null,
-    "product_type": null,
-    "discount_percent": 15,
-    "name": "غسالة من إل جي",
-    "url": "https://www.amazon.sa/dp/B0FH2SWM2B?tag=pmme06-21",
-    "fee_bucket": "home_grocery_outdoor_appliances_pets_toys",
-    "fee_rate": 0.04,
-    "estimated_commission": 113.866,
-    "ts": "2026-12-04T21:50:07+00:00",
+    "product_type": "WEARABLE_COMPUTER",
+    "discount_percent": 20,
+    "name": "Oura Ring 5 ذهب",
+    "url": "https://www.amazon.sa/dp/B0GRK9KZ2P?tag=pmme06-21",
+    "fee_bucket": "baby_beauty_health_sports_auto",
+    "fee_rate": 0.07,
+    "estimated_commission": 123.83,
+    "ts": "2026-12-04T22:10:06+00:00",
     "promo_codes": [
-      "NEW20",
-      "SUPER20"
+      "SUPER20",
+      "APPX30"
     ],
-    "promo_line": "🎟️ كود إضافي: <b>NEW20</b> (للعملاء الجدد، 20% حتى 30 ريال) و<b>SUPER20</b> (برايم، 20% حتى 75 ريال)",
-    "price": 2846.65,
-    "was_price": 3349.0
+    "promo_line": "🎟️ كود إضافي: <b>SUPER20</b> (برايم، 20% حتى 75 ريال) و<b>APPX30</b> (التطبيق، 10% حتى 30 ريال)",
+    "price": 1769.0,
+    "was_price": 2199.0
   },
-  "last_template": 2,
-  "last_type": "FOOD_BLENDER",
-  "last_fee_bucket": "home_grocery_outdoor_appliances_pets_toys"
+  "last_template": 0,
+  "last_type": "WEARABLE_COMPUTER",
+  "last_fee_bucket": "baby_beauty_health_sports_auto"
 }
