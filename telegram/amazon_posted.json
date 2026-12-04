@@ -2671,29 +2671,38 @@
       "url": "https://www.amazon.sa/dp/B07ZJGPMBV?tag=pmme06-21",
       "price": 8250.0,
       "was_price": 11199.0
+    },
+    {
+      "asin": "B07D47V2KM",
+      "ts": "2026-12-04T17:05:08+00:00",
+      "discount_percent": 39,
+      "name": "خلاط قائم فاخر ارتيزان من كيتشن ايد",
+      "url": "https://www.amazon.sa/dp/B07D47V2KM?tag=pmme06-21",
+      "price": 2298.9,
+      "was_price": 3750.0
     }
   ],
   "last_draft": {
-    "asin": "B07ZJGPMBV",
-    "template": 4,
+    "asin": "B07D47V2KM",
+    "template": 2,
     "cta": null,
-    "product_type": "CAMERA_LENSES",
-    "discount_percent": 26,
-    "name": "كانون RF 70-200 ملم f/2.8 L IS USM",
-    "url": "https://www.amazon.sa/dp/B07ZJGPMBV?tag=pmme06-21",
-    "fee_bucket": "electronics_pc_wireless_camera_video_games_giftcard",
-    "fee_rate": 0.02,
-    "estimated_commission": 165.0,
-    "ts": "2026-12-04T17:00:10+00:00",
+    "product_type": null,
+    "discount_percent": 39,
+    "name": "خلاط قائم فاخر ارتيزان من كيتشن ايد",
+    "url": "https://www.amazon.sa/dp/B07D47V2KM?tag=pmme06-21",
+    "fee_bucket": "home_grocery_outdoor_appliances_pets_toys",
+    "fee_rate": 0.04,
+    "estimated_commission": 91.956,
+    "ts": "2026-12-04T17:05:06+00:00",
     "promo_codes": [
-      "APPX30",
-      "NEW20"
+      "NEW20",
+      "SUPER20"
     ],
-    "promo_line": "🎟️ كود إضافي: <b>APPX30</b> (التطبيق، 10% حتى 30 ريال) و<b>NEW20</b> (للعملاء الجدد، 20% حتى 30 ريال)",
-    "price": 8250.0,
-    "was_price": 11199.0
+    "promo_line": "🎟️ كود إضافي: <b>NEW20</b> (للعملاء الجدد، 20% حتى 30 ريال) و<b>SUPER20</b> (برايم، 20% حتى 75 ريال)",
+    "price": 2298.9,
+    "was_price": 3750.0
   },
-  "last_template": 4,
+  "last_template": 2,
   "last_type": "CAMERA_LENSES",
-  "last_fee_bucket": "electronics_pc_wireless_camera_video_games_giftcard"
+  "last_fee_bucket": "home_grocery_outdoor_appliances_pets_toys"
 }
