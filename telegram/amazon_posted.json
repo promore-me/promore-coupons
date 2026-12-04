@@ -2626,29 +2626,38 @@
       "url": "https://www.amazon.sa/dp/B0GT1H19BY?tag=pmme06-21",
       "price": 2518.8,
       "was_price": 3330.0
+    },
+    {
+      "asin": "B0FZVVLR9D",
+      "ts": "2026-12-04T13:15:09+00:00",
+      "discount_percent": 34,
+      "name": "هيكل كاميرا اي او اس R6 من كانون",
+      "url": "https://www.amazon.sa/dp/B0FZVVLR9D?tag=pmme06-21",
+      "price": 9100.0,
+      "was_price": 13699.0
     }
   ],
   "last_draft": {
-    "asin": "B0GT1H19BY",
-    "template": 3,
+    "asin": "B0FZVVLR9D",
+    "template": 4,
     "cta": null,
-    "product_type": null,
-    "discount_percent": 24,
-    "name": "سير مشي كهربائي منزلي AM-C4 من ماي لايف",
-    "url": "https://www.amazon.sa/dp/B0GT1H19BY?tag=pmme06-21",
+    "product_type": "CAMERA_DIGITAL",
+    "discount_percent": 34,
+    "name": "هيكل كاميرا اي او اس R6 من كانون",
+    "url": "https://www.amazon.sa/dp/B0FZVVLR9D?tag=pmme06-21",
     "fee_bucket": "electronics_pc_wireless_camera_video_games_giftcard",
     "fee_rate": 0.02,
-    "estimated_commission": 50.376,
-    "ts": "2026-12-04T13:00:27+00:00",
+    "estimated_commission": 182.0,
+    "ts": "2026-12-04T13:15:07+00:00",
     "promo_codes": [
-      "APPX30",
-      "NEW20"
+      "NEW20",
+      "SUPER20"
     ],
-    "promo_line": "🎟️ كود إضافي: <b>APPX30</b> (التطبيق، 10% حتى 30 ريال) و<b>NEW20</b> (للعملاء الجدد، 20% حتى 30 ريال)",
-    "price": 2518.8,
-    "was_price": 3330.0
+    "promo_line": "🎟️ كود إضافي: <b>NEW20</b> (للعملاء الجدد، 20% حتى 30 ريال) و<b>SUPER20</b> (برايم، 20% حتى 75 ريال)",
+    "price": 9100.0,
+    "was_price": 13699.0
   },
-  "last_template": 3,
-  "last_type": "FACIAL_TISSUE",
+  "last_template": 4,
+  "last_type": "CAMERA_DIGITAL",
   "last_fee_bucket": "electronics_pc_wireless_camera_video_games_giftcard"
 }
