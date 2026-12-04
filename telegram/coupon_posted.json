@@ -1860,6 +1860,12 @@
       "posted_at": "2026-12-04T22:30:08+0300",
       "template_id": 4,
       "code": "MEALS6"
+    },
+    {
+      "store_key": "cartlow",
+      "posted_at": "2026-12-04T22:35:08+0300",
+      "template_id": 4,
+      "code": "ZZ92"
     }
   ]
 }

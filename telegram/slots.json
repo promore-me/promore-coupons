@@ -3094,6 +3094,15 @@
       "message_id": 2133,
       "event_id": null,
       "ts": "2026-12-04T22:30:06+03:00"
+    },
+    "2026-12-04T22:35": {
+      "kind": "coupon",
+      "asin": null,
+      "store_key": "cartlow",
+      "code": null,
+      "message_id": 2134,
+      "event_id": null,
+      "ts": "2026-12-04T22:35:06+03:00"
     }
   }
 }
