@@ -3058,6 +3058,15 @@
       "message_id": 2129,
       "event_id": null,
       "ts": "2026-12-04T22:05:06+03:00"
+    },
+    "2026-12-04T22:10": {
+      "kind": "coupon",
+      "asin": null,
+      "store_key": "ezhire",
+      "code": null,
+      "message_id": 2130,
+      "event_id": null,
+      "ts": "2026-12-04T22:10:06+03:00"
     }
   }
 }

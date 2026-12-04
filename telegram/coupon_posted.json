@@ -1836,6 +1836,12 @@
       "posted_at": "2026-12-04T22:05:08+0300",
       "template_id": 0,
       "code": "TAKE15"
+    },
+    {
+      "store_key": "ezhire",
+      "posted_at": "2026-12-04T22:10:08+0300",
+      "template_id": 2,
+      "code": "ARABIC"
     }
   ]
 }
