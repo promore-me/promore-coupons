@@ -2599,29 +2599,38 @@
       "url": "https://www.amazon.sa/dp/B00JELF11O?tag=pmme06-21",
       "price": 157.91,
       "was_price": 303.41
+    },
+    {
+      "asin": "B081MDCFB5",
+      "ts": "2026-12-04T12:00:09+00:00",
+      "discount_percent": 50,
+      "name": "كلينكس مناديل حمام رول فائقة الجفاف 3 طبقات",
+      "url": "https://www.amazon.sa/dp/B081MDCFB5?tag=pmme06-21",
+      "price": 15.95,
+      "was_price": 31.95
     }
   ],
   "last_draft": {
-    "asin": "B00JELF11O",
-    "template": 2,
+    "asin": "B081MDCFB5",
+    "template": 0,
     "cta": null,
-    "product_type": null,
-    "discount_percent": 48,
-    "name": "مستحضر اعادة انبات الشعر للرجال من روجين",
-    "url": "https://www.amazon.sa/dp/B00JELF11O?tag=pmme06-21",
-    "fee_bucket": "all_other",
-    "fee_rate": 0.08,
-    "estimated_commission": 12.6328,
-    "ts": "2026-12-04T11:45:07+00:00",
+    "product_type": "TOILET_PAPER",
+    "discount_percent": 50,
+    "name": "كلينكس مناديل حمام رول فائقة الجفاف 3 طبقات",
+    "url": "https://www.amazon.sa/dp/B081MDCFB5?tag=pmme06-21",
+    "fee_bucket": "baby_beauty_health_sports_auto",
+    "fee_rate": 0.07,
+    "estimated_commission": 1.1165,
+    "ts": "2026-12-04T12:00:07+00:00",
     "promo_codes": [
-      "APPX30",
-      "NEW20"
+      "NEW20",
+      "SUPER20"
     ],
-    "promo_line": "🎟️ كود إضافي: <b>APPX30</b> (التطبيق، 10% حتى 30 ريال) و<b>NEW20</b> (للعملاء الجدد، 20% حتى 30 ريال)",
-    "price": 157.91,
-    "was_price": 303.41
+    "promo_line": "🎟️ كود إضافي: <b>NEW20</b> (للعملاء الجدد، 20% حتى 30 ريال) و<b>SUPER20</b> (برايم، 20% حتى 75 ريال)",
+    "price": 15.95,
+    "was_price": 31.95
   },
-  "last_template": 2,
-  "last_type": "DEEP_FRYER",
-  "last_fee_bucket": "all_other"
+  "last_template": 0,
+  "last_type": "TOILET_PAPER",
+  "last_fee_bucket": "baby_beauty_health_sports_auto"
 }
