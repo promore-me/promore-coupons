@@ -2744,6 +2744,15 @@
       "message_id": 2093,
       "event_id": null,
       "ts": "2026-12-04T10:20:06+03:00"
+    },
+    "2026-12-04T10:40": {
+      "kind": "amazon",
+      "asin": "B0FRGDGRXY",
+      "store_key": null,
+      "code": null,
+      "message_id": 2094,
+      "event_id": null,
+      "ts": "2026-12-04T10:40:06+03:00"
     }
   }
 }
