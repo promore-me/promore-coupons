@@ -2770,29 +2770,38 @@
       "url": "https://www.amazon.sa/dp/B0FD8NP2DC?tag=pmme06-21",
       "price": 1099.0,
       "was_price": 2199.0
+    },
+    {
+      "asin": "B0BCWG85TB",
+      "ts": "2026-12-04T20:05:42+00:00",
+      "discount_percent": 19,
+      "name": "عطر سوفاج اليكسير من ديور",
+      "url": "https://www.amazon.sa/dp/B0BCWG85TB?tag=pmme06-21",
+      "price": 534.96,
+      "was_price": 659.0
     }
   ],
   "last_draft": {
-    "asin": "B0FD8NP2DC",
-    "template": 4,
+    "asin": "B0BCWG85TB",
+    "template": 0,
     "cta": null,
-    "product_type": "CONSUMER_ELECTRONICS",
-    "discount_percent": 50,
-    "name": "نظارة لوما برو اكس ار/ ايه من فيتشر",
-    "url": "https://www.amazon.sa/dp/B0FD8NP2DC?tag=pmme06-21",
-    "fee_bucket": "electronics_pc_wireless_camera_video_games_giftcard",
-    "fee_rate": 0.02,
-    "estimated_commission": 21.98,
-    "ts": "2026-12-04T18:55:06+00:00",
+    "product_type": null,
+    "discount_percent": 19,
+    "name": "عطر سوفاج اليكسير من ديور",
+    "url": "https://www.amazon.sa/dp/B0BCWG85TB?tag=pmme06-21",
+    "fee_bucket": "baby_beauty_health_sports_auto",
+    "fee_rate": 0.07,
+    "estimated_commission": 37.4472,
+    "ts": "2026-12-04T20:05:41+00:00",
     "promo_codes": [
-      "SUPER20",
-      "APPX30"
+      "APPX30",
+      "NEW20"
     ],
-    "promo_line": "🎟️ كود إضافي: <b>SUPER20</b> (برايم، 20% حتى 75 ريال) و<b>APPX30</b> (التطبيق، 10% حتى 30 ريال)",
-    "price": 1099.0,
-    "was_price": 2199.0
+    "promo_line": "🎟️ كود إضافي: <b>APPX30</b> (التطبيق، 10% حتى 30 ريال) و<b>NEW20</b> (للعملاء الجدد، 20% حتى 30 ريال)",
+    "price": 534.96,
+    "was_price": 659.0
   },
-  "last_template": 4,
+  "last_template": 0,
   "last_type": "CONSUMER_ELECTRONICS",
-  "last_fee_bucket": "electronics_pc_wireless_camera_video_games_giftcard"
+  "last_fee_bucket": "baby_beauty_health_sports_auto"
 }
