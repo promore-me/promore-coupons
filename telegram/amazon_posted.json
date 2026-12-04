@@ -2590,29 +2590,38 @@
       "url": "https://www.amazon.sa/dp/B0H6829WC9?tag=pmme06-21",
       "price": 1185.0,
       "was_price": 1799.0
+    },
+    {
+      "asin": "B00JELF11O",
+      "ts": "2026-12-04T11:45:09+00:00",
+      "discount_percent": 48,
+      "name": "مستحضر اعادة انبات الشعر للرجال من روجين",
+      "url": "https://www.amazon.sa/dp/B00JELF11O?tag=pmme06-21",
+      "price": 157.91,
+      "was_price": 303.41
     }
   ],
   "last_draft": {
-    "asin": "B0H6829WC9",
-    "template": 4,
+    "asin": "B00JELF11O",
+    "template": 2,
     "cta": null,
-    "product_type": "DEEP_FRYER",
-    "discount_percent": 34,
-    "name": "فيليبس مقلاة هوائية بسلة مزدوجة XXL",
-    "url": "https://www.amazon.sa/dp/B0H6829WC9?tag=pmme06-21",
-    "fee_bucket": "home_grocery_outdoor_appliances_pets_toys",
-    "fee_rate": 0.04,
-    "estimated_commission": 47.4,
-    "ts": "2026-12-04T11:30:06+00:00",
+    "product_type": null,
+    "discount_percent": 48,
+    "name": "مستحضر اعادة انبات الشعر للرجال من روجين",
+    "url": "https://www.amazon.sa/dp/B00JELF11O?tag=pmme06-21",
+    "fee_bucket": "all_other",
+    "fee_rate": 0.08,
+    "estimated_commission": 12.6328,
+    "ts": "2026-12-04T11:45:07+00:00",
     "promo_codes": [
-      "SUPER20",
-      "APPX30"
+      "APPX30",
+      "NEW20"
     ],
-    "promo_line": "🎟️ كود إضافي: <b>SUPER20</b> (برايم، 20% حتى 75 ريال) و<b>APPX30</b> (التطبيق، 10% حتى 30 ريال)",
-    "price": 1185.0,
-    "was_price": 1799.0
+    "promo_line": "🎟️ كود إضافي: <b>APPX30</b> (التطبيق، 10% حتى 30 ريال) و<b>NEW20</b> (للعملاء الجدد، 20% حتى 30 ريال)",
+    "price": 157.91,
+    "was_price": 303.41
   },
-  "last_template": 4,
+  "last_template": 2,
   "last_type": "DEEP_FRYER",
-  "last_fee_bucket": "home_grocery_outdoor_appliances_pets_toys"
+  "last_fee_bucket": "all_other"
 }

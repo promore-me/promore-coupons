@@ -2843,6 +2843,15 @@
       "message_id": 2104,
       "event_id": null,
       "ts": "2026-12-04T14:30:06+03:00"
+    },
+    "2026-12-04T14:45": {
+      "kind": "amazon",
+      "asin": "B00JELF11O",
+      "store_key": null,
+      "code": null,
+      "message_id": 2105,
+      "event_id": null,
+      "ts": "2026-12-04T14:45:06+03:00"
     }
   }
 }
