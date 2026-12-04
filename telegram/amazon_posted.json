@@ -2501,29 +2501,38 @@
       "url": "https://www.amazon.sa/dp/B0FRGDGRXY?tag=pmme06-21",
       "price": 2149.0,
       "was_price": 2528.99
+    },
+    {
+      "asin": "B0BVZFQ4DF",
+      "ts": "2026-12-04T08:00:08+00:00",
+      "discount_percent": 19,
+      "name": "مروحة كهربائية أرضية من ليفويت",
+      "url": "https://www.amazon.sa/dp/B0BVZFQ4DF?tag=pmme06-21",
+      "price": 322.2,
+      "was_price": 399.99
     }
   ],
   "last_draft": {
-    "asin": "B0FRGDGRXY",
-    "template": 1,
+    "asin": "B0BVZFQ4DF",
+    "template": 4,
     "cta": null,
-    "product_type": "WEARABLE_COMPUTER",
-    "discount_percent": 15,
-    "name": "جارمين ساعة ذكية فينو 4",
-    "url": "https://www.amazon.sa/dp/B0FRGDGRXY?tag=pmme06-21",
-    "fee_bucket": "baby_beauty_health_sports_auto",
-    "fee_rate": 0.07,
-    "estimated_commission": 150.43,
-    "ts": "2026-12-04T07:40:07+00:00",
+    "product_type": null,
+    "discount_percent": 19,
+    "name": "مروحة كهربائية أرضية من ليفويت",
+    "url": "https://www.amazon.sa/dp/B0BVZFQ4DF?tag=pmme06-21",
+    "fee_bucket": "book_jewelry_watch",
+    "fee_rate": 0.08,
+    "estimated_commission": 25.776,
+    "ts": "2026-12-04T08:00:07+00:00",
     "promo_codes": [
-      "NEW20",
-      "SUPER20"
+      "SUPER20",
+      "APPX30"
     ],
-    "promo_line": "🎟️ كود إضافي: <b>NEW20</b> (للعملاء الجدد، 20% حتى 30 ريال) و<b>SUPER20</b> (برايم، 20% حتى 75 ريال)",
-    "price": 2149.0,
-    "was_price": 2528.99
+    "promo_line": "🎟️ كود إضافي: <b>SUPER20</b> (برايم، 20% حتى 75 ريال) و<b>APPX30</b> (التطبيق، 10% حتى 30 ريال)",
+    "price": 322.2,
+    "was_price": 399.99
   },
-  "last_template": 1,
+  "last_template": 4,
   "last_type": "WEARABLE_COMPUTER",
-  "last_fee_bucket": "baby_beauty_health_sports_auto"
+  "last_fee_bucket": "book_jewelry_watch"
 }
