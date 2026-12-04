@@ -2743,29 +2743,56 @@
       "url": "https://www.amazon.sa/dp/B0GRK562TP?tag=pmme06-21",
       "price": 1769.0,
       "was_price": 2199.0
+    },
+    {
+      "asin": "B0HG61DKC8",
+      "ts": "2026-12-04T18:45:08+00:00",
+      "discount_percent": 22,
+      "name": "فيت بيت Edge من جوجل",
+      "url": "https://www.amazon.sa/dp/B0HG61DKC8?tag=pmme06-21",
+      "price": 779.0,
+      "was_price": 999.0
+    },
+    {
+      "asin": "B0H9LSMHWC",
+      "ts": "2026-12-04T18:50:08+00:00",
+      "discount_percent": 20,
+      "name": "لابتوب ACEMAGIC 15.6\" من جيجابايت",
+      "url": "https://www.amazon.sa/dp/B0H9LSMHWC?tag=pmme06-21",
+      "price": 1599.98,
+      "was_price": 1999.99
+    },
+    {
+      "asin": "B0FD8NP2DC",
+      "ts": "2026-12-04T18:55:08+00:00",
+      "discount_percent": 50,
+      "name": "نظارة لوما برو اكس ار/ ايه من فيتشر",
+      "url": "https://www.amazon.sa/dp/B0FD8NP2DC?tag=pmme06-21",
+      "price": 1099.0,
+      "was_price": 2199.0
     }
   ],
   "last_draft": {
-    "asin": "B0GRK562TP",
-    "template": 2,
+    "asin": "B0FD8NP2DC",
+    "template": 4,
     "cta": null,
-    "product_type": "WEARABLE_COMPUTER",
-    "discount_percent": 20,
-    "name": "فضة مصقولة من Oura",
-    "url": "https://www.amazon.sa/dp/B0GRK562TP?tag=pmme06-21",
-    "fee_bucket": "baby_beauty_health_sports_auto",
-    "fee_rate": 0.07,
-    "estimated_commission": 123.83,
-    "ts": "2026-12-04T18:40:06+00:00",
+    "product_type": "CONSUMER_ELECTRONICS",
+    "discount_percent": 50,
+    "name": "نظارة لوما برو اكس ار/ ايه من فيتشر",
+    "url": "https://www.amazon.sa/dp/B0FD8NP2DC?tag=pmme06-21",
+    "fee_bucket": "electronics_pc_wireless_camera_video_games_giftcard",
+    "fee_rate": 0.02,
+    "estimated_commission": 21.98,
+    "ts": "2026-12-04T18:55:06+00:00",
     "promo_codes": [
       "SUPER20",
       "APPX30"
     ],
     "promo_line": "🎟️ كود إضافي: <b>SUPER20</b> (برايم، 20% حتى 75 ريال) و<b>APPX30</b> (التطبيق، 10% حتى 30 ريال)",
-    "price": 1769.0,
+    "price": 1099.0,
     "was_price": 2199.0
   },
-  "last_template": 2,
-  "last_type": "WEARABLE_COMPUTER",
-  "last_fee_bucket": "baby_beauty_health_sports_auto"
+  "last_template": 4,
+  "last_type": "CONSUMER_ELECTRONICS",
+  "last_fee_bucket": "electronics_pc_wireless_camera_video_games_giftcard"
 }
