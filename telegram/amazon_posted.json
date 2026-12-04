@@ -2572,28 +2572,38 @@
       "name": "جوال ذكي 600 لايت 5G من اونر",
       "url": "https://www.amazon.sa/dp/B0GS2KWCQM?tag=pmme06-21",
       "price": 1099.0
+    },
+    {
+      "asin": "B0HMCJRL9Y",
+      "ts": "2026-12-04T11:15:29+00:00",
+      "discount_percent": 39,
+      "name": "D30 Ultra CE مكنسة وممسحة روبوتية من دريمي",
+      "url": "https://www.amazon.sa/dp/B0HMCJRL9Y?tag=pmme06-21",
+      "price": 1998.0,
+      "was_price": 3299.0
     }
   ],
   "last_draft": {
-    "asin": "B0GS2KWCQM",
-    "template": 6,
+    "asin": "B0HMCJRL9Y",
+    "template": 2,
     "cta": null,
-    "product_type": "CELLULAR_PHONE",
-    "discount_percent": 21,
-    "name": "جوال ذكي 600 لايت 5G من اونر",
-    "url": "https://www.amazon.sa/dp/B0GS2KWCQM?tag=pmme06-21",
-    "fee_bucket": "electronics_pc_wireless_camera_video_games_giftcard",
-    "fee_rate": 0.02,
-    "estimated_commission": 21.98,
-    "ts": "2026-12-04T10:45:44+00:00",
+    "product_type": "ROBOTIC_VACUUM_CLEANER",
+    "discount_percent": 39,
+    "name": "D30 Ultra CE مكنسة وممسحة روبوتية من دريمي",
+    "url": "https://www.amazon.sa/dp/B0HMCJRL9Y?tag=pmme06-21",
+    "fee_bucket": "home_grocery_outdoor_appliances_pets_toys",
+    "fee_rate": 0.04,
+    "estimated_commission": 79.92,
+    "ts": "2026-12-04T11:15:27+00:00",
     "promo_codes": [
-      "APPX30",
-      "NEW20"
+      "NEW20",
+      "SUPER20"
     ],
-    "promo_line": "🎟️ كود إضافي: <b>APPX30</b> (التطبيق، 10% حتى 30 ريال) و<b>NEW20</b> (للعملاء الجدد، 20% حتى 30 ريال)",
-    "price": 1099.0
+    "promo_line": "🎟️ كود إضافي: <b>NEW20</b> (للعملاء الجدد، 20% حتى 30 ريال) و<b>SUPER20</b> (برايم، 20% حتى 75 ريال)",
+    "price": 1998.0,
+    "was_price": 3299.0
   },
-  "last_template": 6,
-  "last_type": "CELLULAR_PHONE",
-  "last_fee_bucket": "electronics_pc_wireless_camera_video_games_giftcard"
+  "last_template": 2,
+  "last_type": "ROBOTIC_VACUUM_CLEANER",
+  "last_fee_bucket": "home_grocery_outdoor_appliances_pets_toys"
 }
