@@ -2653,29 +2653,38 @@
       "url": "https://www.amazon.sa/dp/B0B87W6L9X?tag=pmme06-21",
       "price": 1299.0,
       "was_price": 1899.0
+    },
+    {
+      "asin": "B0FH2NHYGZ",
+      "ts": "2026-12-04T16:50:58+00:00",
+      "discount_percent": 15,
+      "name": "ثلاجة من إل جي",
+      "url": "https://www.amazon.sa/dp/B0FH2NHYGZ?tag=pmme06-21",
+      "price": 5524.15,
+      "was_price": 6499.0
     }
   ],
   "last_draft": {
-    "asin": "B0B87W6L9X",
-    "template": 0,
+    "asin": "B0FH2NHYGZ",
+    "template": 5,
     "cta": null,
-    "product_type": "SECURITY_CAMERA",
-    "discount_percent": 32,
-    "name": "كاميرا مراقبة لاسلكية خارجية يوفي كام 3 بـ4",
-    "url": "https://www.amazon.sa/dp/B0B87W6L9X?tag=pmme06-21",
-    "fee_bucket": "electronics_pc_wireless_camera_video_games_giftcard",
-    "fee_rate": 0.02,
-    "estimated_commission": 25.98,
-    "ts": "2026-12-04T14:50:06+00:00",
+    "product_type": "REFRIGERATOR",
+    "discount_percent": 15,
+    "name": "ثلاجة من إل جي",
+    "url": "https://www.amazon.sa/dp/B0FH2NHYGZ?tag=pmme06-21",
+    "fee_bucket": "home_grocery_outdoor_appliances_pets_toys",
+    "fee_rate": 0.04,
+    "estimated_commission": 220.966,
+    "ts": "2026-12-04T16:50:41+00:00",
     "promo_codes": [
-      "NEW20",
-      "SUPER20"
+      "SUPER20",
+      "APPX30"
     ],
-    "promo_line": "🎟️ كود إضافي: <b>NEW20</b> (للعملاء الجدد، 20% حتى 30 ريال) و<b>SUPER20</b> (برايم، 20% حتى 75 ريال)",
-    "price": 1299.0,
-    "was_price": 1899.0
+    "promo_line": "🎟️ كود إضافي: <b>SUPER20</b> (برايم، 20% حتى 75 ريال) و<b>APPX30</b> (التطبيق، 10% حتى 30 ريال)",
+    "price": 5524.15,
+    "was_price": 6499.0
   },
-  "last_template": 0,
-  "last_type": "SECURITY_CAMERA",
-  "last_fee_bucket": "electronics_pc_wireless_camera_video_games_giftcard"
+  "last_template": 5,
+  "last_type": "REFRIGERATOR",
+  "last_fee_bucket": "home_grocery_outdoor_appliances_pets_toys"
 }
