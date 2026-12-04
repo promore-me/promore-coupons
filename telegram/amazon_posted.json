@@ -2617,29 +2617,38 @@
       "url": "https://www.amazon.sa/dp/B0882QLRT2?tag=pmme06-21",
       "price": 14.5,
       "was_price": 33.95
+    },
+    {
+      "asin": "B0GT1H19BY",
+      "ts": "2026-12-04T13:00:28+00:00",
+      "discount_percent": 24,
+      "name": "سير مشي كهربائي منزلي AM-C4 من ماي لايف",
+      "url": "https://www.amazon.sa/dp/B0GT1H19BY?tag=pmme06-21",
+      "price": 2518.8,
+      "was_price": 3330.0
     }
   ],
   "last_draft": {
-    "asin": "B0882QLRT2",
-    "template": 4,
+    "asin": "B0GT1H19BY",
+    "template": 3,
     "cta": null,
-    "product_type": "FACIAL_TISSUE",
-    "discount_percent": 57,
-    "name": "كلينكس مناديل وجه نايلون فائق القوة طبقتان",
-    "url": "https://www.amazon.sa/dp/B0882QLRT2?tag=pmme06-21",
-    "fee_bucket": "baby_beauty_health_sports_auto",
-    "fee_rate": 0.07,
-    "estimated_commission": 1.015,
-    "ts": "2026-12-04T12:15:07+00:00",
+    "product_type": null,
+    "discount_percent": 24,
+    "name": "سير مشي كهربائي منزلي AM-C4 من ماي لايف",
+    "url": "https://www.amazon.sa/dp/B0GT1H19BY?tag=pmme06-21",
+    "fee_bucket": "electronics_pc_wireless_camera_video_games_giftcard",
+    "fee_rate": 0.02,
+    "estimated_commission": 50.376,
+    "ts": "2026-12-04T13:00:27+00:00",
     "promo_codes": [
-      "SUPER20",
-      "APPX30"
+      "APPX30",
+      "NEW20"
     ],
-    "promo_line": "🎟️ كود إضافي: <b>SUPER20</b> (برايم، 20% حتى 75 ريال) و<b>APPX30</b> (التطبيق، 10% حتى 30 ريال)",
-    "price": 14.5,
-    "was_price": 33.95
+    "promo_line": "🎟️ كود إضافي: <b>APPX30</b> (التطبيق، 10% حتى 30 ريال) و<b>NEW20</b> (للعملاء الجدد، 20% حتى 30 ريال)",
+    "price": 2518.8,
+    "was_price": 3330.0
   },
-  "last_template": 4,
+  "last_template": 3,
   "last_type": "FACIAL_TISSUE",
-  "last_fee_bucket": "baby_beauty_health_sports_auto"
+  "last_fee_bucket": "electronics_pc_wireless_camera_video_games_giftcard"
 }
