@@ -2510,29 +2510,38 @@
       "url": "https://www.amazon.sa/dp/B0BVZFQ4DF?tag=pmme06-21",
       "price": 322.2,
       "was_price": 399.99
+    },
+    {
+      "asin": "B0DP51QB2G",
+      "ts": "2026-12-04T08:20:08+00:00",
+      "discount_percent": 33,
+      "name": "قفل ذكي EZVIZ Y2000",
+      "url": "https://www.amazon.sa/dp/B0DP51QB2G?tag=pmme06-21",
+      "price": 403.99,
+      "was_price": 599.99
     }
   ],
   "last_draft": {
-    "asin": "B0BVZFQ4DF",
-    "template": 4,
+    "asin": "B0DP51QB2G",
+    "template": 0,
     "cta": null,
-    "product_type": null,
-    "discount_percent": 19,
-    "name": "مروحة كهربائية أرضية من ليفويت",
-    "url": "https://www.amazon.sa/dp/B0BVZFQ4DF?tag=pmme06-21",
-    "fee_bucket": "book_jewelry_watch",
-    "fee_rate": 0.08,
-    "estimated_commission": 25.776,
-    "ts": "2026-12-04T08:00:07+00:00",
+    "product_type": "LOCK",
+    "discount_percent": 33,
+    "name": "قفل ذكي EZVIZ Y2000",
+    "url": "https://www.amazon.sa/dp/B0DP51QB2G?tag=pmme06-21",
+    "fee_bucket": "furniture_music_office_tools",
+    "fee_rate": 0.05,
+    "estimated_commission": 20.1995,
+    "ts": "2026-12-04T08:20:07+00:00",
     "promo_codes": [
-      "SUPER20",
-      "APPX30"
+      "APPX30",
+      "NEW20"
     ],
-    "promo_line": "🎟️ كود إضافي: <b>SUPER20</b> (برايم، 20% حتى 75 ريال) و<b>APPX30</b> (التطبيق، 10% حتى 30 ريال)",
-    "price": 322.2,
-    "was_price": 399.99
+    "promo_line": "🎟️ كود إضافي: <b>APPX30</b> (التطبيق، 10% حتى 30 ريال) و<b>NEW20</b> (للعملاء الجدد، 20% حتى 30 ريال)",
+    "price": 403.99,
+    "was_price": 599.99
   },
-  "last_template": 4,
-  "last_type": "WEARABLE_COMPUTER",
-  "last_fee_bucket": "book_jewelry_watch"
+  "last_template": 0,
+  "last_type": "LOCK",
+  "last_fee_bucket": "furniture_music_office_tools"
 }
