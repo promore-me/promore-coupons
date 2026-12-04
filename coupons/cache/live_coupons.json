@@ -754,5 +754,25 @@
     "logo": "https://media.go2speed.org/brand/files/dcm/2043/thumbnails_100/Kanaa-logo.jpeg",
     "updated_at": "2026-12-01T13:39:58.877Z",
     "campaign_id": 1662
+  },
+  {
+    "store_name": "The Entertainer",
+    "store_key": "the-entertainer",
+    "code": "BB27",
+    "desc": "10% off all subscriptions for new users",
+    "terms": "10% off on all subscriptions for new users",
+    "countries": [
+      "Bahrain",
+      "Kuwait",
+      "Oman",
+      "Qatar",
+      "Saudi Arabia",
+      "Singapore",
+      "United Arab Emirates"
+    ],
+    "end_date": "2027-01-30T20:00:00.000Z",
+    "logo": "https://media.go2speed.org/brand/files/dcm/1918/thumbnails_100/5be711e086ea.jpg",
+    "updated_at": "2026-12-04T21:54:47.406Z",
+    "campaign_id": 1600
   }
 ]
