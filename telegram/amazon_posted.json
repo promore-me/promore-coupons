@@ -2779,29 +2779,38 @@
       "url": "https://www.amazon.sa/dp/B0BCWG85TB?tag=pmme06-21",
       "price": 534.96,
       "was_price": 659.0
+    },
+    {
+      "asin": "B0GWPMPKLT",
+      "ts": "2026-12-04T20:10:08+00:00",
+      "discount_percent": 29,
+      "name": "كرسي تنفيذي من إيفوماو للمكتب و الألعاب",
+      "url": "https://www.amazon.sa/dp/B0GWPMPKLT?tag=pmme06-21",
+      "price": 998.0,
+      "was_price": 1399.0
     }
   ],
   "last_draft": {
-    "asin": "B0BCWG85TB",
-    "template": 0,
+    "asin": "B0GWPMPKLT",
+    "template": 4,
     "cta": null,
-    "product_type": null,
-    "discount_percent": 19,
-    "name": "عطر سوفاج اليكسير من ديور",
-    "url": "https://www.amazon.sa/dp/B0BCWG85TB?tag=pmme06-21",
-    "fee_bucket": "baby_beauty_health_sports_auto",
-    "fee_rate": 0.07,
-    "estimated_commission": 37.4472,
-    "ts": "2026-12-04T20:05:41+00:00",
+    "product_type": "CHAIR",
+    "discount_percent": 29,
+    "name": "كرسي تنفيذي من إيفوماو للمكتب و الألعاب",
+    "url": "https://www.amazon.sa/dp/B0GWPMPKLT?tag=pmme06-21",
+    "fee_bucket": "furniture_music_office_tools",
+    "fee_rate": 0.05,
+    "estimated_commission": 49.9,
+    "ts": "2026-12-04T20:10:07+00:00",
     "promo_codes": [
-      "APPX30",
-      "NEW20"
+      "NEW20",
+      "SUPER20"
     ],
-    "promo_line": "🎟️ كود إضافي: <b>APPX30</b> (التطبيق، 10% حتى 30 ريال) و<b>NEW20</b> (للعملاء الجدد، 20% حتى 30 ريال)",
-    "price": 534.96,
-    "was_price": 659.0
+    "promo_line": "🎟️ كود إضافي: <b>NEW20</b> (للعملاء الجدد، 20% حتى 30 ريال) و<b>SUPER20</b> (برايم، 20% حتى 75 ريال)",
+    "price": 998.0,
+    "was_price": 1399.0
   },
-  "last_template": 0,
-  "last_type": "CONSUMER_ELECTRONICS",
-  "last_fee_bucket": "baby_beauty_health_sports_auto"
+  "last_template": 4,
+  "last_type": "CHAIR",
+  "last_fee_bucket": "furniture_music_office_tools"
 }
