@@ -1908,6 +1908,12 @@
       "posted_at": "2026-12-05T17:30:07+0300",
       "template_id": 4,
       "code": "DWCPI"
+    },
+    {
+      "store_key": "osma",
+      "posted_at": "2026-12-05T18:00:14+0300",
+      "template_id": 3,
+      "code": "GRR2"
     }
   ]
 }
