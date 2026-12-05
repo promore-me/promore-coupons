@@ -3669,6 +3669,15 @@
       "message_id": 2198,
       "event_id": null,
       "ts": "2026-12-05T22:40:06+03:00"
+    },
+    "2026-12-05T22:45": {
+      "kind": "coupon",
+      "asin": null,
+      "store_key": "under-armour",
+      "code": null,
+      "message_id": 2199,
+      "event_id": null,
+      "ts": "2026-12-05T22:45:06+03:00"
     }
   }
 }
