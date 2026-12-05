@@ -3246,29 +3246,38 @@
       "url": "https://www.amazon.sa/dp/B0DPR95VCG?tag=pmme06-21",
       "price": 1996.65,
       "was_price": 2349.0
+    },
+    {
+      "asin": "B0FWY4Z964",
+      "ts": "2026-12-05T21:20:08+00:00",
+      "discount_percent": 33,
+      "name": "كرسي مكتب كبير وطويل من القماش للمكتب المنزلي من ايفوماو",
+      "url": "https://www.amazon.sa/dp/B0FWY4Z964?tag=pmme06-21",
+      "price": 999.0,
+      "was_price": 1499.0
     }
   ],
   "last_draft": {
-    "asin": "B0DPR95VCG",
-    "template": 3,
+    "asin": "B0FWY4Z964",
+    "template": 5,
     "cta": null,
-    "product_type": null,
-    "discount_percent": 15,
-    "name": "غسالة من إل جي",
-    "url": "https://www.amazon.sa/dp/B0DPR95VCG?tag=pmme06-21",
-    "fee_bucket": "home_grocery_outdoor_appliances_pets_toys",
-    "fee_rate": 0.04,
-    "estimated_commission": 79.866,
-    "ts": "2026-12-05T21:10:07+00:00",
+    "product_type": "CHAIR",
+    "discount_percent": 33,
+    "name": "كرسي مكتب كبير وطويل من القماش للمكتب المنزلي من ايفوماو",
+    "url": "https://www.amazon.sa/dp/B0FWY4Z964?tag=pmme06-21",
+    "fee_bucket": "furniture_music_office_tools",
+    "fee_rate": 0.05,
+    "estimated_commission": 49.95,
+    "ts": "2026-12-05T21:20:07+00:00",
     "promo_codes": [
-      "APPX30",
-      "NEW20"
+      "NEW20",
+      "SUPER20"
     ],
-    "promo_line": "🎟️ كود إضافي: <b>APPX30</b> (التطبيق، 10% حتى 30 ريال) و<b>NEW20</b> (للعملاء الجدد، 20% حتى 30 ريال)",
-    "price": 1996.65,
-    "was_price": 2349.0
+    "promo_line": "🎟️ كود إضافي: <b>NEW20</b> (للعملاء الجدد، 20% حتى 30 ريال) و<b>SUPER20</b> (برايم، 20% حتى 75 ريال)",
+    "price": 999.0,
+    "was_price": 1499.0
   },
-  "last_template": 3,
+  "last_template": 5,
   "last_type": "CHAIR",
-  "last_fee_bucket": "home_grocery_outdoor_appliances_pets_toys"
+  "last_fee_bucket": "furniture_music_office_tools"
 }
