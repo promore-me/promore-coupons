@@ -3183,29 +3183,38 @@
       "url": "https://www.amazon.sa/dp/B079GV6RX7?tag=pmme06-21",
       "price": 3499.0,
       "was_price": 4499.0
+    },
+    {
+      "asin": "B0CPSBYPJ8",
+      "ts": "2026-12-05T20:10:09+00:00",
+      "discount_percent": 32,
+      "name": "كرسي حديث من إيفوماو للمكتب",
+      "url": "https://www.amazon.sa/dp/B0CPSBYPJ8?tag=pmme06-21",
+      "price": 949.99,
+      "was_price": 1399.0
     }
   ],
   "last_draft": {
-    "asin": "B079GV6RX7",
-    "template": 4,
+    "asin": "B0CPSBYPJ8",
+    "template": 2,
     "cta": null,
-    "product_type": "COFFEE_MAKER",
-    "discount_percent": 22,
-    "name": "ماكينة تحضير اسبرسو نصف اوتوماتيكية SES880BSS من سايج",
-    "url": "https://www.amazon.sa/dp/B079GV6RX7?tag=pmme06-21",
-    "fee_bucket": "home_grocery_outdoor_appliances_pets_toys",
-    "fee_rate": 0.04,
-    "estimated_commission": 139.96,
-    "ts": "2026-12-05T20:00:07+00:00",
+    "product_type": null,
+    "discount_percent": 32,
+    "name": "كرسي حديث من إيفوماو للمكتب",
+    "url": "https://www.amazon.sa/dp/B0CPSBYPJ8?tag=pmme06-21",
+    "fee_bucket": "furniture_music_office_tools",
+    "fee_rate": 0.05,
+    "estimated_commission": 47.4995,
+    "ts": "2026-12-05T20:10:07+00:00",
     "promo_codes": [
-      "SUPER20",
-      "APPX30"
+      "APPX30",
+      "NEW20"
     ],
-    "promo_line": "🎟️ كود إضافي: <b>SUPER20</b> (برايم، 20% حتى 75 ريال) و<b>APPX30</b> (التطبيق، 10% حتى 30 ريال)",
-    "price": 3499.0,
-    "was_price": 4499.0
+    "promo_line": "🎟️ كود إضافي: <b>APPX30</b> (التطبيق، 10% حتى 30 ريال) و<b>NEW20</b> (للعملاء الجدد، 20% حتى 30 ريال)",
+    "price": 949.99,
+    "was_price": 1399.0
   },
-  "last_template": 4,
+  "last_template": 2,
   "last_type": "COFFEE_MAKER",
-  "last_fee_bucket": "home_grocery_outdoor_appliances_pets_toys"
+  "last_fee_bucket": "furniture_music_office_tools"
 }
