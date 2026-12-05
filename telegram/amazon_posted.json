@@ -3210,29 +3210,38 @@
       "url": "https://www.amazon.sa/dp/B0DJBWW6NJ?tag=pmme06-21",
       "price": 4499.0,
       "was_price": 5599.0
+    },
+    {
+      "asin": "B0G6ZRMMZT",
+      "ts": "2026-12-05T20:35:08+00:00",
+      "discount_percent": 33,
+      "name": "كرسي مكتب كبير وطويل من القماش للمكتب المنزلي من ايفوماو",
+      "url": "https://www.amazon.sa/dp/B0G6ZRMMZT?tag=pmme06-21",
+      "price": 999.0,
+      "was_price": 1499.0
     }
   ],
   "last_draft": {
-    "asin": "B0DJBWW6NJ",
-    "template": 4,
+    "asin": "B0G6ZRMMZT",
+    "template": 3,
     "cta": null,
-    "product_type": "TELEVISION",
-    "discount_percent": 20,
-    "name": "تلفزيون ذكي 98UT90006LA من ال جي",
-    "url": "https://www.amazon.sa/dp/B0DJBWW6NJ?tag=pmme06-21",
-    "fee_bucket": "electronics_pc_wireless_camera_video_games_giftcard",
-    "fee_rate": 0.02,
-    "estimated_commission": 89.98,
-    "ts": "2026-12-05T20:30:06+00:00",
+    "product_type": "CHAIR",
+    "discount_percent": 33,
+    "name": "كرسي مكتب كبير وطويل من القماش للمكتب المنزلي من ايفوماو",
+    "url": "https://www.amazon.sa/dp/B0G6ZRMMZT?tag=pmme06-21",
+    "fee_bucket": "furniture_music_office_tools",
+    "fee_rate": 0.05,
+    "estimated_commission": 49.95,
+    "ts": "2026-12-05T20:35:07+00:00",
     "promo_codes": [
-      "SUPER20",
-      "APPX30"
+      "APPX30",
+      "NEW20"
     ],
-    "promo_line": "🎟️ كود إضافي: <b>SUPER20</b> (برايم، 20% حتى 75 ريال) و<b>APPX30</b> (التطبيق، 10% حتى 30 ريال)",
-    "price": 4499.0,
-    "was_price": 5599.0
+    "promo_line": "🎟️ كود إضافي: <b>APPX30</b> (التطبيق، 10% حتى 30 ريال) و<b>NEW20</b> (للعملاء الجدد، 20% حتى 30 ريال)",
+    "price": 999.0,
+    "was_price": 1499.0
   },
-  "last_template": 4,
-  "last_type": "TELEVISION",
-  "last_fee_bucket": "electronics_pc_wireless_camera_video_games_giftcard"
+  "last_template": 3,
+  "last_type": "CHAIR",
+  "last_fee_bucket": "furniture_music_office_tools"
 }
