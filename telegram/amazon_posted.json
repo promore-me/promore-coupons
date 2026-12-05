@@ -3147,29 +3147,38 @@
       "url": "https://www.amazon.sa/dp/B0HCYTHVY7?tag=pmme06-21",
       "price": 1119.0,
       "was_price": 1999.0
+    },
+    {
+      "asin": "B0FRG2P3DB",
+      "ts": "2026-12-05T19:30:11+00:00",
+      "discount_percent": 15,
+      "name": "غسالة من إل جي",
+      "url": "https://www.amazon.sa/dp/B0FRG2P3DB?tag=pmme06-21",
+      "price": 1274.15,
+      "was_price": 1499.0
     }
   ],
   "last_draft": {
-    "asin": "B0HCYTHVY7",
-    "template": 1,
+    "asin": "B0FRG2P3DB",
+    "template": 4,
     "cta": null,
     "product_type": null,
-    "discount_percent": 44,
-    "name": "غسالة ملابس من هاير",
-    "url": "https://www.amazon.sa/dp/B0HCYTHVY7?tag=pmme06-21",
-    "fee_bucket": "luggage_apparel_shoes",
-    "fee_rate": 0.09,
-    "estimated_commission": 100.71,
-    "ts": "2026-12-05T19:20:43+00:00",
+    "discount_percent": 15,
+    "name": "غسالة من إل جي",
+    "url": "https://www.amazon.sa/dp/B0FRG2P3DB?tag=pmme06-21",
+    "fee_bucket": "home_grocery_outdoor_appliances_pets_toys",
+    "fee_rate": 0.04,
+    "estimated_commission": 50.966,
+    "ts": "2026-12-05T19:30:10+00:00",
     "promo_codes": [
-      "NEW20",
-      "SUPER20"
+      "SUPER20",
+      "APPX30"
     ],
-    "promo_line": "🎟️ كود إضافي: <b>NEW20</b> (للعملاء الجدد، 20% حتى 30 ريال) و<b>SUPER20</b> (برايم، 20% حتى 75 ريال)",
-    "price": 1119.0,
-    "was_price": 1999.0
+    "promo_line": "🎟️ كود إضافي: <b>SUPER20</b> (برايم، 20% حتى 75 ريال) و<b>APPX30</b> (التطبيق، 10% حتى 30 ريال)",
+    "price": 1274.15,
+    "was_price": 1499.0
   },
-  "last_template": 1,
+  "last_template": 4,
   "last_type": "WEARABLE_COMPUTER",
-  "last_fee_bucket": "luggage_apparel_shoes"
+  "last_fee_bucket": "home_grocery_outdoor_appliances_pets_toys"
 }
