@@ -2886,29 +2886,38 @@
       "url": "https://www.amazon.sa/dp/B0FH9WR3RW?tag=pmme06-21",
       "price": 997.0,
       "was_price": 1349.0
+    },
+    {
+      "asin": "B0F2LZJR1P",
+      "ts": "2026-12-05T08:40:07+00:00",
+      "discount_percent": 19,
+      "name": "مكنسة كهربائية للتنظيف الرطب والجاف I6 ستريتش بلس من تينيكو",
+      "url": "https://www.amazon.sa/dp/B0F2LZJR1P?tag=pmme06-21",
+      "price": 1298.98,
+      "was_price": 1599.0
     }
   ],
   "last_draft": {
-    "asin": "B0FH9WR3RW",
-    "template": 1,
+    "asin": "B0F2LZJR1P",
+    "template": 2,
     "cta": null,
-    "product_type": null,
-    "discount_percent": 26,
-    "name": "يوفي سيكيوريتي كاميرا مراقبة لاسلكية تعمل بالطاقة الشمسية",
-    "url": "https://www.amazon.sa/dp/B0FH9WR3RW?tag=pmme06-21",
-    "fee_bucket": "electronics_pc_wireless_camera_video_games_giftcard",
-    "fee_rate": 0.02,
-    "estimated_commission": 19.94,
-    "ts": "2026-12-05T08:20:06+00:00",
+    "product_type": "VACUUM_CLEANER",
+    "discount_percent": 19,
+    "name": "مكنسة كهربائية للتنظيف الرطب والجاف I6 ستريتش بلس من تينيكو",
+    "url": "https://www.amazon.sa/dp/B0F2LZJR1P?tag=pmme06-21",
+    "fee_bucket": "home_grocery_outdoor_appliances_pets_toys",
+    "fee_rate": 0.04,
+    "estimated_commission": 51.9592,
+    "ts": "2026-12-05T08:40:06+00:00",
     "promo_codes": [
-      "SUPER20",
-      "APPX30"
+      "APPX30",
+      "NEW20"
     ],
-    "promo_line": "🎟️ كود إضافي: <b>SUPER20</b> (برايم، 20% حتى 75 ريال) و<b>APPX30</b> (التطبيق، 10% حتى 30 ريال)",
-    "price": 997.0,
-    "was_price": 1349.0
+    "promo_line": "🎟️ كود إضافي: <b>APPX30</b> (التطبيق، 10% حتى 30 ريال) و<b>NEW20</b> (للعملاء الجدد، 20% حتى 30 ريال)",
+    "price": 1298.98,
+    "was_price": 1599.0
   },
-  "last_template": 1,
-  "last_type": "WEARABLE_COMPUTER",
-  "last_fee_bucket": "electronics_pc_wireless_camera_video_games_giftcard"
+  "last_template": 2,
+  "last_type": "VACUUM_CLEANER",
+  "last_fee_bucket": "home_grocery_outdoor_appliances_pets_toys"
 }
