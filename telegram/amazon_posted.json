@@ -3057,29 +3057,38 @@
       "url": "https://www.amazon.sa/dp/B0HHSLW6WP?tag=pmme06-21",
       "price": 530.0,
       "was_price": 1415.0
+    },
+    {
+      "asin": "B0BLJNVXK4",
+      "ts": "2026-12-05T16:20:09+00:00",
+      "discount_percent": 35,
+      "name": "كاميرا اي او اس ار 6 مارك من كانون",
+      "url": "https://www.amazon.sa/dp/B0BLJNVXK4?tag=pmme06-21",
+      "price": 6299.0,
+      "was_price": 9690.0
     }
   ],
   "last_draft": {
-    "asin": "B0HHSLW6WP",
-    "template": 3,
+    "asin": "B0BLJNVXK4",
+    "template": 5,
     "cta": null,
-    "product_type": null,
-    "discount_percent": 63,
-    "name": "خزانة ملابس ارلين بـ3 ابواب من بان هوم",
-    "url": "https://www.amazon.sa/dp/B0HHSLW6WP?tag=pmme06-21",
-    "fee_bucket": "luggage_apparel_shoes",
-    "fee_rate": 0.09,
-    "estimated_commission": 47.7,
-    "ts": "2026-12-05T16:10:26+00:00",
+    "product_type": "CAMERA_DIGITAL",
+    "discount_percent": 35,
+    "name": "كاميرا اي او اس ار 6 مارك من كانون",
+    "url": "https://www.amazon.sa/dp/B0BLJNVXK4?tag=pmme06-21",
+    "fee_bucket": "electronics_pc_wireless_camera_video_games_giftcard",
+    "fee_rate": 0.02,
+    "estimated_commission": 125.98,
+    "ts": "2026-12-05T16:20:06+00:00",
     "promo_codes": [
-      "NEW20",
-      "SUPER20"
+      "SUPER20",
+      "APPX30"
     ],
-    "promo_line": "🎟️ كود إضافي: <b>NEW20</b> (للعملاء الجدد، 20% حتى 30 ريال) و<b>SUPER20</b> (برايم، 20% حتى 75 ريال)",
-    "price": 530.0,
-    "was_price": 1415.0
+    "promo_line": "🎟️ كود إضافي: <b>SUPER20</b> (برايم، 20% حتى 75 ريال) و<b>APPX30</b> (التطبيق، 10% حتى 30 ريال)",
+    "price": 6299.0,
+    "was_price": 9690.0
   },
-  "last_template": 3,
-  "last_type": "LAUNDRY_DETERGENT",
-  "last_fee_bucket": "luggage_apparel_shoes"
+  "last_template": 5,
+  "last_type": "CAMERA_DIGITAL",
+  "last_fee_bucket": "electronics_pc_wireless_camera_video_games_giftcard"
 }
