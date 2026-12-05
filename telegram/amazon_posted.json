@@ -3111,29 +3111,38 @@
       "url": "https://www.amazon.sa/dp/B0DR5JTK7C?tag=pmme06-21",
       "price": 409.95,
       "was_price": 551.0
+    },
+    {
+      "asin": "B0GT8W8GJ1",
+      "ts": "2026-12-05T17:55:08+00:00",
+      "discount_percent": 36,
+      "name": "مكنسة كهربائية روبوتية من روبوروك بتفريغ ذاتي",
+      "url": "https://www.amazon.sa/dp/B0GT8W8GJ1?tag=pmme06-21",
+      "price": 899.0,
+      "was_price": 1399.0
     }
   ],
   "last_draft": {
-    "asin": "B0DR5JTK7C",
-    "template": 1,
+    "asin": "B0GT8W8GJ1",
+    "template": 0,
     "cta": null,
     "product_type": null,
-    "discount_percent": 26,
-    "name": "مجلس أرضي تراثي للسفر والرحلات العائلية والحديقة من سمارت هوم",
-    "url": "https://www.amazon.sa/dp/B0DR5JTK7C?tag=pmme06-21",
-    "fee_bucket": "all_other",
-    "fee_rate": 0.08,
-    "estimated_commission": 32.796,
-    "ts": "2026-12-05T17:50:10+00:00",
+    "discount_percent": 36,
+    "name": "مكنسة كهربائية روبوتية من روبوروك بتفريغ ذاتي",
+    "url": "https://www.amazon.sa/dp/B0GT8W8GJ1?tag=pmme06-21",
+    "fee_bucket": "electronics_pc_wireless_camera_video_games_giftcard",
+    "fee_rate": 0.02,
+    "estimated_commission": 17.98,
+    "ts": "2026-12-05T17:55:07+00:00",
     "promo_codes": [
-      "APPX30",
-      "NEW20"
+      "NEW20",
+      "SUPER20"
     ],
-    "promo_line": "🎟️ كود إضافي: <b>APPX30</b> (التطبيق، 10% حتى 30 ريال) و<b>NEW20</b> (للعملاء الجدد، 20% حتى 30 ريال)",
-    "price": 409.95,
-    "was_price": 551.0
+    "promo_line": "🎟️ كود إضافي: <b>NEW20</b> (للعملاء الجدد، 20% حتى 30 ريال) و<b>SUPER20</b> (برايم، 20% حتى 75 ريال)",
+    "price": 899.0,
+    "was_price": 1399.0
   },
-  "last_template": 1,
+  "last_template": 0,
   "last_type": "CHAIR",
-  "last_fee_bucket": "all_other"
+  "last_fee_bucket": "electronics_pc_wireless_camera_video_games_giftcard"
 }
