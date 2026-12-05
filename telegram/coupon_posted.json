@@ -1986,6 +1986,12 @@
       "posted_at": "2026-12-05T22:55:08+0300",
       "template_id": 2,
       "code": "EST36"
+    },
+    {
+      "store_key": "crocs",
+      "posted_at": "2026-12-05T23:05:12+0300",
+      "template_id": 0,
+      "code": "RN"
     }
   ]
 }

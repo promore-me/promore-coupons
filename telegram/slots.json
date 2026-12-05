@@ -3705,6 +3705,15 @@
       "message_id": 2202,
       "event_id": null,
       "ts": "2026-12-05T23:00:07+03:00"
+    },
+    "2026-12-05T23:05": {
+      "kind": "coupon",
+      "asin": null,
+      "store_key": "crocs",
+      "code": null,
+      "message_id": 2203,
+      "event_id": null,
+      "ts": "2026-12-05T23:05:09+03:00"
     }
   }
 }
