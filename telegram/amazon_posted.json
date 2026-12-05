@@ -3021,29 +3021,38 @@
       "url": "https://www.amazon.sa/dp/B0GRKGYQ1R?tag=pmme06-21",
       "price": 1769.0,
       "was_price": 2199.0
+    },
+    {
+      "asin": "B0GDXT7YVN",
+      "ts": "2026-12-05T13:45:07+00:00",
+      "discount_percent": 15,
+      "name": "مكنسة كهربائية روبوتية من شياومي بممسحة قابلة للرفع",
+      "url": "https://www.amazon.sa/dp/B0GDXT7YVN?tag=pmme06-21",
+      "price": 1699.0,
+      "was_price": 1999.0
     }
   ],
   "last_draft": {
-    "asin": "B0GRKGYQ1R",
-    "template": 2,
+    "asin": "B0GDXT7YVN",
+    "template": 4,
     "cta": null,
-    "product_type": "WEARABLE_COMPUTER",
-    "discount_percent": 20,
-    "name": "Oura Ring 5 فضة مصقولة",
-    "url": "https://www.amazon.sa/dp/B0GRKGYQ1R?tag=pmme06-21",
-    "fee_bucket": "baby_beauty_health_sports_auto",
-    "fee_rate": 0.07,
-    "estimated_commission": 123.83,
-    "ts": "2026-12-05T13:15:07+00:00",
+    "product_type": null,
+    "discount_percent": 15,
+    "name": "مكنسة كهربائية روبوتية من شياومي بممسحة قابلة للرفع",
+    "url": "https://www.amazon.sa/dp/B0GDXT7YVN?tag=pmme06-21",
+    "fee_bucket": "electronics_pc_wireless_camera_video_games_giftcard",
+    "fee_rate": 0.02,
+    "estimated_commission": 33.98,
+    "ts": "2026-12-05T13:45:06+00:00",
     "promo_codes": [
-      "APPX30",
-      "NEW20"
+      "NEW20",
+      "SUPER20"
     ],
-    "promo_line": "🎟️ كود إضافي: <b>APPX30</b> (التطبيق، 10% حتى 30 ريال) و<b>NEW20</b> (للعملاء الجدد، 20% حتى 30 ريال)",
-    "price": 1769.0,
-    "was_price": 2199.0
+    "promo_line": "🎟️ كود إضافي: <b>NEW20</b> (للعملاء الجدد، 20% حتى 30 ريال) و<b>SUPER20</b> (برايم، 20% حتى 75 ريال)",
+    "price": 1699.0,
+    "was_price": 1999.0
   },
-  "last_template": 2,
+  "last_template": 4,
   "last_type": "WEARABLE_COMPUTER",
-  "last_fee_bucket": "baby_beauty_health_sports_auto"
+  "last_fee_bucket": "electronics_pc_wireless_camera_video_games_giftcard"
 }
