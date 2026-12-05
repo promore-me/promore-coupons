@@ -3454,6 +3454,15 @@
       "message_id": 2173,
       "event_id": null,
       "ts": "2026-12-05T18:00:13+03:00"
+    },
+    "2026-12-05T18:50": {
+      "kind": "coupon",
+      "asin": null,
+      "store_key": "ubuy",
+      "code": null,
+      "message_id": 2174,
+      "event_id": null,
+      "ts": "2026-12-05T18:50:06+03:00"
     }
   }
 }

@@ -1914,6 +1914,12 @@
       "posted_at": "2026-12-05T18:00:14+0300",
       "template_id": 3,
       "code": "GRR2"
+    },
+    {
+      "store_key": "ubuy",
+      "posted_at": "2026-12-05T18:50:07+0300",
+      "template_id": 4,
+      "code": "UBUD425"
     }
   ]
 }
