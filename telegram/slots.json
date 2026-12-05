@@ -3723,6 +3723,15 @@
       "message_id": 2204,
       "event_id": null,
       "ts": "2026-12-05T23:10:07+03:00"
+    },
+    "2026-12-05T23:15": {
+      "kind": "coupon",
+      "asin": null,
+      "store_key": "muji",
+      "code": null,
+      "message_id": 2205,
+      "event_id": null,
+      "ts": "2026-12-05T23:15:07+03:00"
     }
   }
 }
