@@ -3048,29 +3048,38 @@
       "url": "https://www.amazon.sa/dp/B0FJRRYLJR?tag=pmme06-21",
       "price": 44.95,
       "was_price": 60.0
+    },
+    {
+      "asin": "B0HHSLW6WP",
+      "ts": "2026-12-05T16:10:28+00:00",
+      "discount_percent": 63,
+      "name": "خزانة ملابس ارلين بـ3 ابواب من بان هوم",
+      "url": "https://www.amazon.sa/dp/B0HHSLW6WP?tag=pmme06-21",
+      "price": 530.0,
+      "was_price": 1415.0
     }
   ],
   "last_draft": {
-    "asin": "B0FJRRYLJR",
-    "template": 2,
+    "asin": "B0HHSLW6WP",
+    "template": 3,
     "cta": null,
-    "product_type": "LAUNDRY_DETERGENT",
-    "discount_percent": 25,
-    "name": "جينتو سائل غسيل باور جل",
-    "url": "https://www.amazon.sa/dp/B0FJRRYLJR?tag=pmme06-21",
-    "fee_bucket": "baby_beauty_health_sports_auto",
-    "fee_rate": 0.07,
-    "estimated_commission": 3.1465,
-    "ts": "2026-12-05T14:10:06+00:00",
+    "product_type": null,
+    "discount_percent": 63,
+    "name": "خزانة ملابس ارلين بـ3 ابواب من بان هوم",
+    "url": "https://www.amazon.sa/dp/B0HHSLW6WP?tag=pmme06-21",
+    "fee_bucket": "luggage_apparel_shoes",
+    "fee_rate": 0.09,
+    "estimated_commission": 47.7,
+    "ts": "2026-12-05T16:10:26+00:00",
     "promo_codes": [
-      "APPX30",
-      "NEW20"
+      "NEW20",
+      "SUPER20"
     ],
-    "promo_line": "🎟️ كود إضافي: <b>APPX30</b> (التطبيق، 10% حتى 30 ريال) و<b>NEW20</b> (للعملاء الجدد، 20% حتى 30 ريال)",
-    "price": 44.95,
-    "was_price": 60.0
+    "promo_line": "🎟️ كود إضافي: <b>NEW20</b> (للعملاء الجدد، 20% حتى 30 ريال) و<b>SUPER20</b> (برايم، 20% حتى 75 ريال)",
+    "price": 530.0,
+    "was_price": 1415.0
   },
-  "last_template": 2,
+  "last_template": 3,
   "last_type": "LAUNDRY_DETERGENT",
-  "last_fee_bucket": "baby_beauty_health_sports_auto"
+  "last_fee_bucket": "luggage_apparel_shoes"
 }
