@@ -2949,29 +2949,38 @@
       "url": "https://www.amazon.sa/dp/B0H4RSMY6J?tag=pmme06-21",
       "price": 2099.0,
       "was_price": 5599.0
+    },
+    {
+      "asin": "B0FG7ZX6WM",
+      "ts": "2026-12-05T11:15:07+00:00",
+      "discount_percent": 26,
+      "name": "EZVIZ قفل باب ذكي 8 في 1",
+      "url": "https://www.amazon.sa/dp/B0FG7ZX6WM?tag=pmme06-21",
+      "price": 1259.99,
+      "was_price": 1699.99
     }
   ],
   "last_draft": {
-    "asin": "B0H4RSMY6J",
-    "template": 3,
+    "asin": "B0FG7ZX6WM",
+    "template": 0,
     "cta": null,
     "product_type": null,
-    "discount_percent": 63,
-    "name": "مكنسة كهربائية روبوتية من إيكوفاكس",
-    "url": "https://www.amazon.sa/dp/B0H4RSMY6J?tag=pmme06-21",
-    "fee_bucket": "electronics_pc_wireless_camera_video_games_giftcard",
-    "fee_rate": 0.02,
-    "estimated_commission": 41.98,
-    "ts": "2026-12-05T11:00:27+00:00",
+    "discount_percent": 26,
+    "name": "EZVIZ قفل باب ذكي 8 في 1",
+    "url": "https://www.amazon.sa/dp/B0FG7ZX6WM?tag=pmme06-21",
+    "fee_bucket": "all_other",
+    "fee_rate": 0.08,
+    "estimated_commission": 100.7992,
+    "ts": "2026-12-05T11:15:06+00:00",
     "promo_codes": [
-      "APPX30",
-      "NEW20"
+      "NEW20",
+      "SUPER20"
     ],
-    "promo_line": "🎟️ كود إضافي: <b>APPX30</b> (التطبيق، 10% حتى 30 ريال) و<b>NEW20</b> (للعملاء الجدد، 20% حتى 30 ريال)",
-    "price": 2099.0,
-    "was_price": 5599.0
+    "promo_line": "🎟️ كود إضافي: <b>NEW20</b> (للعملاء الجدد، 20% حتى 30 ريال) و<b>SUPER20</b> (برايم، 20% حتى 75 ريال)",
+    "price": 1259.99,
+    "was_price": 1699.99
   },
-  "last_template": 3,
+  "last_template": 0,
   "last_type": "FACIAL_TISSUE",
-  "last_fee_bucket": "electronics_pc_wireless_camera_video_games_giftcard"
+  "last_fee_bucket": "all_other"
 }
