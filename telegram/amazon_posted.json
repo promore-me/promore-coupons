@@ -2994,29 +2994,38 @@
       "url": "https://www.amazon.sa/dp/B0BM9K7VDY?tag=pmme06-21",
       "price": 1449.0,
       "was_price": 1799.0
+    },
+    {
+      "asin": "B0DSMKX15R",
+      "ts": "2026-12-05T12:45:27+00:00",
+      "discount_percent": 38,
+      "name": "جهاز عرض ليزر برو 2 من فيجن ماستر",
+      "url": "https://www.amazon.sa/dp/B0DSMKX15R?tag=pmme06-21",
+      "price": 6999.0,
+      "was_price": 11199.0
     }
   ],
   "last_draft": {
-    "asin": "B0BM9K7VDY",
-    "template": 0,
+    "asin": "B0DSMKX15R",
+    "template": 2,
     "cta": null,
-    "product_type": "VIRTUAL_REALITY_HEADSET",
-    "discount_percent": 19,
-    "name": "جهاز الواقع الافتراضي بلاي ستيشن في ار 2 من سوني",
-    "url": "https://www.amazon.sa/dp/B0BM9K7VDY?tag=pmme06-21",
+    "product_type": "VIDEO_PROJECTOR",
+    "discount_percent": 38,
+    "name": "جهاز عرض ليزر برو 2 من فيجن ماستر",
+    "url": "https://www.amazon.sa/dp/B0DSMKX15R?tag=pmme06-21",
     "fee_bucket": "electronics_pc_wireless_camera_video_games_giftcard",
     "fee_rate": 0.02,
-    "estimated_commission": 28.98,
-    "ts": "2026-12-05T12:15:07+00:00",
+    "estimated_commission": 139.98,
+    "ts": "2026-12-05T12:45:26+00:00",
     "promo_codes": [
-      "APPX30",
-      "NEW20"
+      "NEW20",
+      "SUPER20"
     ],
-    "promo_line": "🎟️ كود إضافي: <b>APPX30</b> (التطبيق، 10% حتى 30 ريال) و<b>NEW20</b> (للعملاء الجدد، 20% حتى 30 ريال)",
-    "price": 1449.0,
-    "was_price": 1799.0
+    "promo_line": "🎟️ كود إضافي: <b>NEW20</b> (للعملاء الجدد، 20% حتى 30 ريال) و<b>SUPER20</b> (برايم، 20% حتى 75 ريال)",
+    "price": 6999.0,
+    "was_price": 11199.0
   },
-  "last_template": 0,
-  "last_type": "VIRTUAL_REALITY_HEADSET",
+  "last_template": 2,
+  "last_type": "VIDEO_PROJECTOR",
   "last_fee_bucket": "electronics_pc_wireless_camera_video_games_giftcard"
 }
