@@ -3093,29 +3093,38 @@
       "url": "https://www.amazon.sa/dp/B0GRK1TQMZ?tag=pmme06-21",
       "price": 1769.0,
       "was_price": 2199.0
+    },
+    {
+      "asin": "B0C5RKH5M4",
+      "ts": "2026-12-05T17:45:50+00:00",
+      "discount_percent": 39,
+      "name": "كرسي مكتب مريح من سيهو",
+      "url": "https://www.amazon.sa/dp/B0C5RKH5M4?tag=pmme06-21",
+      "price": 969.99,
+      "was_price": 1599.99
     }
   ],
   "last_draft": {
-    "asin": "B0GRK1TQMZ",
-    "template": 0,
+    "asin": "B0C5RKH5M4",
+    "template": 3,
     "cta": null,
-    "product_type": "WEARABLE_COMPUTER",
-    "discount_percent": 20,
-    "name": "خاتم ذكي Oura Ring 5",
-    "url": "https://www.amazon.sa/dp/B0GRK1TQMZ?tag=pmme06-21",
-    "fee_bucket": "baby_beauty_health_sports_auto",
-    "fee_rate": 0.07,
-    "estimated_commission": 123.83,
-    "ts": "2026-12-05T17:40:09+00:00",
+    "product_type": "CHAIR",
+    "discount_percent": 39,
+    "name": "كرسي مكتب مريح من سيهو",
+    "url": "https://www.amazon.sa/dp/B0C5RKH5M4?tag=pmme06-21",
+    "fee_bucket": "furniture_music_office_tools",
+    "fee_rate": 0.05,
+    "estimated_commission": 48.4995,
+    "ts": "2026-12-05T17:45:48+00:00",
     "promo_codes": [
-      "NEW20",
-      "SUPER20"
+      "SUPER20",
+      "APPX30"
     ],
-    "promo_line": "🎟️ كود إضافي: <b>NEW20</b> (للعملاء الجدد، 20% حتى 30 ريال) و<b>SUPER20</b> (برايم، 20% حتى 75 ريال)",
-    "price": 1769.0,
-    "was_price": 2199.0
+    "promo_line": "🎟️ كود إضافي: <b>SUPER20</b> (برايم، 20% حتى 75 ريال) و<b>APPX30</b> (التطبيق، 10% حتى 30 ريال)",
+    "price": 969.99,
+    "was_price": 1599.99
   },
-  "last_template": 0,
-  "last_type": "WEARABLE_COMPUTER",
-  "last_fee_bucket": "baby_beauty_health_sports_auto"
+  "last_template": 3,
+  "last_type": "CHAIR",
+  "last_fee_bucket": "furniture_music_office_tools"
 }
