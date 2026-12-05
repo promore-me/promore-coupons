@@ -2904,29 +2904,38 @@
       "url": "https://www.amazon.sa/dp/B0F29J6H1V?tag=pmme06-21",
       "price": 179.0,
       "was_price": 229.0
+    },
+    {
+      "asin": "B0H956ZX9Q",
+      "ts": "2026-12-05T09:20:43+00:00",
+      "discount_percent": 54,
+      "name": "ماكينة تحضير القهوة الأوتوماتيكية بالكامل من فيليبس",
+      "url": "https://www.amazon.sa/dp/B0H956ZX9Q?tag=pmme06-21",
+      "price": 2989.99,
+      "was_price": 6468.0
     }
   ],
   "last_draft": {
-    "asin": "B0F29J6H1V",
-    "template": 4,
+    "asin": "B0H956ZX9Q",
+    "template": 6,
     "cta": null,
-    "product_type": null,
-    "discount_percent": 22,
-    "name": "باور بانك من أنكر 5000 مللي امبير 3",
-    "url": "https://www.amazon.sa/dp/B0F29J6H1V?tag=pmme06-21",
-    "fee_bucket": "electronics_pc_wireless_camera_video_games_giftcard",
-    "fee_rate": 0.02,
-    "estimated_commission": 3.58,
-    "ts": "2026-12-05T09:00:06+00:00",
+    "product_type": "COFFEE_MAKER",
+    "discount_percent": 54,
+    "name": "ماكينة تحضير القهوة الأوتوماتيكية بالكامل من فيليبس",
+    "url": "https://www.amazon.sa/dp/B0H956ZX9Q?tag=pmme06-21",
+    "fee_bucket": "home_grocery_outdoor_appliances_pets_toys",
+    "fee_rate": 0.04,
+    "estimated_commission": 119.5996,
+    "ts": "2026-12-05T09:20:42+00:00",
     "promo_codes": [
-      "NEW20",
-      "SUPER20"
+      "SUPER20",
+      "APPX30"
     ],
-    "promo_line": "🎟️ كود إضافي: <b>NEW20</b> (للعملاء الجدد، 20% حتى 30 ريال) و<b>SUPER20</b> (برايم، 20% حتى 75 ريال)",
-    "price": 179.0,
-    "was_price": 229.0
+    "promo_line": "🎟️ كود إضافي: <b>SUPER20</b> (برايم، 20% حتى 75 ريال) و<b>APPX30</b> (التطبيق، 10% حتى 30 ريال)",
+    "price": 2989.99,
+    "was_price": 6468.0
   },
-  "last_template": 4,
-  "last_type": "VACUUM_CLEANER",
-  "last_fee_bucket": "electronics_pc_wireless_camera_video_games_giftcard"
+  "last_template": 6,
+  "last_type": "COFFEE_MAKER",
+  "last_fee_bucket": "home_grocery_outdoor_appliances_pets_toys"
 }
