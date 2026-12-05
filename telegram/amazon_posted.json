@@ -2913,29 +2913,38 @@
       "url": "https://www.amazon.sa/dp/B0H956ZX9Q?tag=pmme06-21",
       "price": 2989.99,
       "was_price": 6468.0
+    },
+    {
+      "asin": "B0FRG54M5R",
+      "ts": "2026-12-05T09:40:07+00:00",
+      "discount_percent": 15,
+      "name": "جارمين فينو 4",
+      "url": "https://www.amazon.sa/dp/B0FRG54M5R?tag=pmme06-21",
+      "price": 2149.0,
+      "was_price": 2529.0
     }
   ],
   "last_draft": {
-    "asin": "B0H956ZX9Q",
-    "template": 6,
+    "asin": "B0FRG54M5R",
+    "template": 1,
     "cta": null,
-    "product_type": "COFFEE_MAKER",
-    "discount_percent": 54,
-    "name": "ماكينة تحضير القهوة الأوتوماتيكية بالكامل من فيليبس",
-    "url": "https://www.amazon.sa/dp/B0H956ZX9Q?tag=pmme06-21",
-    "fee_bucket": "home_grocery_outdoor_appliances_pets_toys",
-    "fee_rate": 0.04,
-    "estimated_commission": 119.5996,
-    "ts": "2026-12-05T09:20:42+00:00",
+    "product_type": "WEARABLE_COMPUTER",
+    "discount_percent": 15,
+    "name": "جارمين فينو 4",
+    "url": "https://www.amazon.sa/dp/B0FRG54M5R?tag=pmme06-21",
+    "fee_bucket": "baby_beauty_health_sports_auto",
+    "fee_rate": 0.07,
+    "estimated_commission": 150.43,
+    "ts": "2026-12-05T09:40:06+00:00",
     "promo_codes": [
-      "SUPER20",
-      "APPX30"
+      "APPX30",
+      "NEW20"
     ],
-    "promo_line": "🎟️ كود إضافي: <b>SUPER20</b> (برايم، 20% حتى 75 ريال) و<b>APPX30</b> (التطبيق، 10% حتى 30 ريال)",
-    "price": 2989.99,
-    "was_price": 6468.0
+    "promo_line": "🎟️ كود إضافي: <b>APPX30</b> (التطبيق، 10% حتى 30 ريال) و<b>NEW20</b> (للعملاء الجدد، 20% حتى 30 ريال)",
+    "price": 2149.0,
+    "was_price": 2529.0
   },
-  "last_template": 6,
-  "last_type": "COFFEE_MAKER",
-  "last_fee_bucket": "home_grocery_outdoor_appliances_pets_toys"
+  "last_template": 1,
+  "last_type": "WEARABLE_COMPUTER",
+  "last_fee_bucket": "baby_beauty_health_sports_auto"
 }
