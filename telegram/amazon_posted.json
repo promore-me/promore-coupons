@@ -2877,29 +2877,38 @@
       "url": "https://www.amazon.sa/dp/B0CT3VBDTV?tag=pmme06-21",
       "price": 909.3,
       "was_price": 1299.0
+    },
+    {
+      "asin": "B0FH9WR3RW",
+      "ts": "2026-12-05T08:20:07+00:00",
+      "discount_percent": 26,
+      "name": "يوفي سيكيوريتي كاميرا مراقبة لاسلكية تعمل بالطاقة الشمسية",
+      "url": "https://www.amazon.sa/dp/B0FH9WR3RW?tag=pmme06-21",
+      "price": 997.0,
+      "was_price": 1349.0
     }
   ],
   "last_draft": {
-    "asin": "B0CT3VBDTV",
-    "template": 5,
+    "asin": "B0FH9WR3RW",
+    "template": 1,
     "cta": null,
-    "product_type": "WEARABLE_COMPUTER",
-    "discount_percent": 30,
-    "name": "جارمين ساعة ذكية للجري من فوررانر® 165",
-    "url": "https://www.amazon.sa/dp/B0CT3VBDTV?tag=pmme06-21",
-    "fee_bucket": "baby_beauty_health_sports_auto",
-    "fee_rate": 0.07,
-    "estimated_commission": 63.651,
-    "ts": "2026-12-05T08:00:06+00:00",
+    "product_type": null,
+    "discount_percent": 26,
+    "name": "يوفي سيكيوريتي كاميرا مراقبة لاسلكية تعمل بالطاقة الشمسية",
+    "url": "https://www.amazon.sa/dp/B0FH9WR3RW?tag=pmme06-21",
+    "fee_bucket": "electronics_pc_wireless_camera_video_games_giftcard",
+    "fee_rate": 0.02,
+    "estimated_commission": 19.94,
+    "ts": "2026-12-05T08:20:06+00:00",
     "promo_codes": [
-      "NEW20",
-      "SUPER20"
+      "SUPER20",
+      "APPX30"
     ],
-    "promo_line": "🎟️ كود إضافي: <b>NEW20</b> (للعملاء الجدد، 20% حتى 30 ريال) و<b>SUPER20</b> (برايم، 20% حتى 75 ريال)",
-    "price": 909.3,
-    "was_price": 1299.0
+    "promo_line": "🎟️ كود إضافي: <b>SUPER20</b> (برايم، 20% حتى 75 ريال) و<b>APPX30</b> (التطبيق، 10% حتى 30 ريال)",
+    "price": 997.0,
+    "was_price": 1349.0
   },
-  "last_template": 5,
+  "last_template": 1,
   "last_type": "WEARABLE_COMPUTER",
-  "last_fee_bucket": "baby_beauty_health_sports_auto"
+  "last_fee_bucket": "electronics_pc_wireless_camera_video_games_giftcard"
 }
