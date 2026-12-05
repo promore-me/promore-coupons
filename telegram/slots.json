@@ -3584,6 +3584,15 @@
       "message_id": 2188,
       "event_id": null,
       "ts": "2026-12-05T21:20:06+03:00"
+    },
+    "2026-12-05T21:30": {
+      "kind": "coupon",
+      "asin": null,
+      "store_key": "hm",
+      "code": null,
+      "message_id": 2189,
+      "event_id": null,
+      "ts": "2026-12-05T21:30:06+03:00"
     }
   }
 }
