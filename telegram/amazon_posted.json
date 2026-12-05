@@ -2922,29 +2922,38 @@
       "url": "https://www.amazon.sa/dp/B0FRG54M5R?tag=pmme06-21",
       "price": 2149.0,
       "was_price": 2529.0
+    },
+    {
+      "asin": "B0HHJXKZSX",
+      "ts": "2026-12-05T10:00:07+00:00",
+      "discount_percent": 18,
+      "name": "لابتوب فيفوبوك 16\" WUXGA من اسوس",
+      "url": "https://www.amazon.sa/dp/B0HHJXKZSX?tag=pmme06-21",
+      "price": 2299.0,
+      "was_price": 2799.0
     }
   ],
   "last_draft": {
-    "asin": "B0FRG54M5R",
-    "template": 1,
+    "asin": "B0HHJXKZSX",
+    "template": 3,
     "cta": null,
-    "product_type": "WEARABLE_COMPUTER",
-    "discount_percent": 15,
-    "name": "جارمين فينو 4",
-    "url": "https://www.amazon.sa/dp/B0FRG54M5R?tag=pmme06-21",
-    "fee_bucket": "baby_beauty_health_sports_auto",
-    "fee_rate": 0.07,
-    "estimated_commission": 150.43,
-    "ts": "2026-12-05T09:40:06+00:00",
+    "product_type": "NOTEBOOK_COMPUTER",
+    "discount_percent": 18,
+    "name": "لابتوب فيفوبوك 16\" WUXGA من اسوس",
+    "url": "https://www.amazon.sa/dp/B0HHJXKZSX?tag=pmme06-21",
+    "fee_bucket": "electronics_pc_wireless_camera_video_games_giftcard",
+    "fee_rate": 0.02,
+    "estimated_commission": 45.98,
+    "ts": "2026-12-05T10:00:07+00:00",
     "promo_codes": [
-      "APPX30",
-      "NEW20"
+      "NEW20",
+      "SUPER20"
     ],
-    "promo_line": "🎟️ كود إضافي: <b>APPX30</b> (التطبيق، 10% حتى 30 ريال) و<b>NEW20</b> (للعملاء الجدد، 20% حتى 30 ريال)",
-    "price": 2149.0,
-    "was_price": 2529.0
+    "promo_line": "🎟️ كود إضافي: <b>NEW20</b> (للعملاء الجدد، 20% حتى 30 ريال) و<b>SUPER20</b> (برايم، 20% حتى 75 ريال)",
+    "price": 2299.0,
+    "was_price": 2799.0
   },
-  "last_template": 1,
-  "last_type": "WEARABLE_COMPUTER",
-  "last_fee_bucket": "baby_beauty_health_sports_auto"
+  "last_template": 3,
+  "last_type": "NOTEBOOK_COMPUTER",
+  "last_fee_bucket": "electronics_pc_wireless_camera_video_games_giftcard"
 }
