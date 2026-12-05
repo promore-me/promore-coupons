@@ -3039,29 +3039,38 @@
       "url": "https://www.amazon.sa/dp/B07QRB9XDD?tag=pmme06-21",
       "price": 518.9,
       "was_price": 719.0
+    },
+    {
+      "asin": "B0FJRRYLJR",
+      "ts": "2026-12-05T14:10:07+00:00",
+      "discount_percent": 25,
+      "name": "جينتو سائل غسيل باور جل",
+      "url": "https://www.amazon.sa/dp/B0FJRRYLJR?tag=pmme06-21",
+      "price": 44.95,
+      "was_price": 60.0
     }
   ],
   "last_draft": {
-    "asin": "B07QRB9XDD",
-    "template": 6,
+    "asin": "B0FJRRYLJR",
+    "template": 2,
     "cta": null,
-    "product_type": null,
-    "discount_percent": 28,
-    "name": "مدفأة تعمل من بلاك اند ديكر",
-    "url": "https://www.amazon.sa/dp/B07QRB9XDD?tag=pmme06-21",
-    "fee_bucket": "all_other",
-    "fee_rate": 0.08,
-    "estimated_commission": 41.512,
-    "ts": "2026-12-05T14:00:06+00:00",
+    "product_type": "LAUNDRY_DETERGENT",
+    "discount_percent": 25,
+    "name": "جينتو سائل غسيل باور جل",
+    "url": "https://www.amazon.sa/dp/B0FJRRYLJR?tag=pmme06-21",
+    "fee_bucket": "baby_beauty_health_sports_auto",
+    "fee_rate": 0.07,
+    "estimated_commission": 3.1465,
+    "ts": "2026-12-05T14:10:06+00:00",
     "promo_codes": [
-      "SUPER20",
-      "APPX30"
+      "APPX30",
+      "NEW20"
     ],
-    "promo_line": "🎟️ كود إضافي: <b>SUPER20</b> (برايم، 20% حتى 75 ريال) و<b>APPX30</b> (التطبيق، 10% حتى 30 ريال)",
-    "price": 518.9,
-    "was_price": 719.0
+    "promo_line": "🎟️ كود إضافي: <b>APPX30</b> (التطبيق، 10% حتى 30 ريال) و<b>NEW20</b> (للعملاء الجدد، 20% حتى 30 ريال)",
+    "price": 44.95,
+    "was_price": 60.0
   },
-  "last_template": 6,
-  "last_type": "WEARABLE_COMPUTER",
-  "last_fee_bucket": "all_other"
+  "last_template": 2,
+  "last_type": "LAUNDRY_DETERGENT",
+  "last_fee_bucket": "baby_beauty_health_sports_auto"
 }
