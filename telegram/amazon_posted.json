@@ -3003,29 +3003,38 @@
       "url": "https://www.amazon.sa/dp/B0DSMKX15R?tag=pmme06-21",
       "price": 6999.0,
       "was_price": 11199.0
+    },
+    {
+      "asin": "B0GZKVZW9K",
+      "ts": "2026-12-05T13:00:07+00:00",
+      "discount_percent": 31,
+      "name": "تلفزيون سامسونج 75 بوصة 4K مايكرو ار جي",
+      "url": "https://www.amazon.sa/dp/B0GZKVZW9K?tag=pmme06-21",
+      "price": 7199.0,
+      "was_price": 10499.0
     }
   ],
   "last_draft": {
-    "asin": "B0DSMKX15R",
-    "template": 2,
+    "asin": "B0GZKVZW9K",
+    "template": 0,
     "cta": null,
-    "product_type": "VIDEO_PROJECTOR",
-    "discount_percent": 38,
-    "name": "جهاز عرض ليزر برو 2 من فيجن ماستر",
-    "url": "https://www.amazon.sa/dp/B0DSMKX15R?tag=pmme06-21",
+    "product_type": "TELEVISION",
+    "discount_percent": 31,
+    "name": "تلفزيون سامسونج 75 بوصة 4K مايكرو ار جي",
+    "url": "https://www.amazon.sa/dp/B0GZKVZW9K?tag=pmme06-21",
     "fee_bucket": "electronics_pc_wireless_camera_video_games_giftcard",
     "fee_rate": 0.02,
-    "estimated_commission": 139.98,
-    "ts": "2026-12-05T12:45:26+00:00",
+    "estimated_commission": 143.98,
+    "ts": "2026-12-05T13:00:06+00:00",
     "promo_codes": [
-      "NEW20",
-      "SUPER20"
+      "SUPER20",
+      "APPX30"
     ],
-    "promo_line": "🎟️ كود إضافي: <b>NEW20</b> (للعملاء الجدد، 20% حتى 30 ريال) و<b>SUPER20</b> (برايم، 20% حتى 75 ريال)",
-    "price": 6999.0,
-    "was_price": 11199.0
+    "promo_line": "🎟️ كود إضافي: <b>SUPER20</b> (برايم، 20% حتى 75 ريال) و<b>APPX30</b> (التطبيق، 10% حتى 30 ريال)",
+    "price": 7199.0,
+    "was_price": 10499.0
   },
-  "last_template": 2,
-  "last_type": "VIDEO_PROJECTOR",
+  "last_template": 0,
+  "last_type": "TELEVISION",
   "last_fee_bucket": "electronics_pc_wireless_camera_video_games_giftcard"
 }
