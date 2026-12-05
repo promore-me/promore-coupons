@@ -1968,6 +1968,12 @@
       "posted_at": "2026-12-05T22:25:11+0300",
       "template_id": 4,
       "code": "NDC50"
+    },
+    {
+      "store_key": "foot-locker",
+      "posted_at": "2026-12-05T22:35:09+0300",
+      "template_id": 2,
+      "code": "DG7J"
     }
   ]
 }
