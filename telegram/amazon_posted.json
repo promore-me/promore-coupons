@@ -2940,29 +2940,38 @@
       "url": "https://www.amazon.sa/dp/B0882PBKZT?tag=pmme06-21",
       "price": 77.95,
       "was_price": 162.95
+    },
+    {
+      "asin": "B0H4RSMY6J",
+      "ts": "2026-12-05T11:00:28+00:00",
+      "discount_percent": 63,
+      "name": "مكنسة كهربائية روبوتية من إيكوفاكس",
+      "url": "https://www.amazon.sa/dp/B0H4RSMY6J?tag=pmme06-21",
+      "price": 2099.0,
+      "was_price": 5599.0
     }
   ],
   "last_draft": {
-    "asin": "B0882PBKZT",
-    "template": 1,
+    "asin": "B0H4RSMY6J",
+    "template": 3,
     "cta": null,
-    "product_type": "FACIAL_TISSUE",
-    "discount_percent": 52,
-    "name": "كلينكس مناديل وجه نايلون فائق القوة طبقتان",
-    "url": "https://www.amazon.sa/dp/B0882PBKZT?tag=pmme06-21",
-    "fee_bucket": "baby_beauty_health_sports_auto",
-    "fee_rate": 0.07,
-    "estimated_commission": 5.4565,
-    "ts": "2026-12-05T10:15:06+00:00",
+    "product_type": null,
+    "discount_percent": 63,
+    "name": "مكنسة كهربائية روبوتية من إيكوفاكس",
+    "url": "https://www.amazon.sa/dp/B0H4RSMY6J?tag=pmme06-21",
+    "fee_bucket": "electronics_pc_wireless_camera_video_games_giftcard",
+    "fee_rate": 0.02,
+    "estimated_commission": 41.98,
+    "ts": "2026-12-05T11:00:27+00:00",
     "promo_codes": [
-      "SUPER20",
-      "APPX30"
+      "APPX30",
+      "NEW20"
     ],
-    "promo_line": "🎟️ كود إضافي: <b>SUPER20</b> (برايم، 20% حتى 75 ريال) و<b>APPX30</b> (التطبيق، 10% حتى 30 ريال)",
-    "price": 77.95,
-    "was_price": 162.95
+    "promo_line": "🎟️ كود إضافي: <b>APPX30</b> (التطبيق، 10% حتى 30 ريال) و<b>NEW20</b> (للعملاء الجدد، 20% حتى 30 ريال)",
+    "price": 2099.0,
+    "was_price": 5599.0
   },
-  "last_template": 1,
+  "last_template": 3,
   "last_type": "FACIAL_TISSUE",
-  "last_fee_bucket": "baby_beauty_health_sports_auto"
+  "last_fee_bucket": "electronics_pc_wireless_camera_video_games_giftcard"
 }
