@@ -3228,29 +3228,38 @@
       "url": "https://www.amazon.sa/dp/B0F55J9F1V?tag=pmme06-21",
       "price": 1879.2,
       "was_price": 4299.0
+    },
+    {
+      "asin": "B0DYDPHYSF",
+      "ts": "2026-12-05T21:00:16+00:00",
+      "discount_percent": 34,
+      "name": "دراجة اوربتراك المتطورة 4 في 1 من التيس",
+      "url": "https://www.amazon.sa/dp/B0DYDPHYSF?tag=pmme06-21",
+      "price": 495.0,
+      "was_price": 749.0
     }
   ],
   "last_draft": {
-    "asin": "B0F55J9F1V",
-    "template": 6,
+    "asin": "B0DYDPHYSF",
+    "template": 2,
     "cta": null,
     "product_type": null,
-    "discount_percent": 56,
-    "name": "LG غسالة صحون بـ14 مكان",
-    "url": "https://www.amazon.sa/dp/B0F55J9F1V?tag=pmme06-21",
-    "fee_bucket": "home_grocery_outdoor_appliances_pets_toys",
-    "fee_rate": 0.04,
-    "estimated_commission": 75.168,
-    "ts": "2026-12-05T20:55:27+00:00",
+    "discount_percent": 34,
+    "name": "دراجة اوربتراك المتطورة 4 في 1 من التيس",
+    "url": "https://www.amazon.sa/dp/B0DYDPHYSF?tag=pmme06-21",
+    "fee_bucket": "baby_beauty_health_sports_auto",
+    "fee_rate": 0.07,
+    "estimated_commission": 34.65,
+    "ts": "2026-12-05T21:00:15+00:00",
     "promo_codes": [
-      "NEW20",
-      "SUPER20"
+      "SUPER20",
+      "APPX30"
     ],
-    "promo_line": "🎟️ كود إضافي: <b>NEW20</b> (للعملاء الجدد، 20% حتى 30 ريال) و<b>SUPER20</b> (برايم، 20% حتى 75 ريال)",
-    "price": 1879.2,
-    "was_price": 4299.0
+    "promo_line": "🎟️ كود إضافي: <b>SUPER20</b> (برايم، 20% حتى 75 ريال) و<b>APPX30</b> (التطبيق، 10% حتى 30 ريال)",
+    "price": 495.0,
+    "was_price": 749.0
   },
-  "last_template": 6,
+  "last_template": 2,
   "last_type": "CHAIR",
-  "last_fee_bucket": "home_grocery_outdoor_appliances_pets_toys"
+  "last_fee_bucket": "baby_beauty_health_sports_auto"
 }

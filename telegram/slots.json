@@ -3777,6 +3777,15 @@
       "message_id": 2210,
       "event_id": null,
       "ts": "2026-12-05T23:55:06+03:00"
+    },
+    "2026-12-06T00:00": {
+      "kind": "amazon",
+      "asin": "B0DYDPHYSF",
+      "store_key": null,
+      "code": null,
+      "message_id": 2211,
+      "event_id": null,
+      "ts": "2026-12-06T00:00:14+03:00"
     }
   }
 }
