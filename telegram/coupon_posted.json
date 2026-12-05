@@ -1980,6 +1980,12 @@
       "posted_at": "2026-12-05T22:45:08+0300",
       "template_id": 4,
       "code": "BH54"
+    },
+    {
+      "store_key": "estaie",
+      "posted_at": "2026-12-05T22:55:08+0300",
+      "template_id": 2,
+      "code": "EST36"
     }
   ]
 }

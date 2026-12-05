@@ -3687,6 +3687,15 @@
       "message_id": 2200,
       "event_id": null,
       "ts": "2026-12-05T22:50:06+03:00"
+    },
+    "2026-12-05T22:55": {
+      "kind": "coupon",
+      "asin": null,
+      "store_key": "estaie",
+      "code": null,
+      "message_id": 2201,
+      "event_id": null,
+      "ts": "2026-12-05T22:55:06+03:00"
     }
   }
 }
