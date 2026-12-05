@@ -3129,29 +3129,38 @@
       "url": "https://www.amazon.sa/dp/B0F8QZ7233?tag=pmme06-21",
       "price": 2931.0,
       "was_price": 3449.0
+    },
+    {
+      "asin": "B0DY7V5YZ7",
+      "ts": "2026-12-05T18:10:08+00:00",
+      "discount_percent": 39,
+      "name": "صندوق تخزين من كونسبت هوم بتصميم نمط ماسي",
+      "url": "https://www.amazon.sa/dp/B0DY7V5YZ7?tag=pmme06-21",
+      "price": 39.0,
+      "was_price": 64.0
     }
   ],
   "last_draft": {
-    "asin": "B0F8QZ7233",
-    "template": 3,
+    "asin": "B0DY7V5YZ7",
+    "template": 5,
     "cta": null,
-    "product_type": "WEARABLE_COMPUTER",
-    "discount_percent": 15,
-    "name": "جارمين ساعة ذكية فاخرة 970 بنظام تحديد المواقع",
-    "url": "https://www.amazon.sa/dp/B0F8QZ7233?tag=pmme06-21",
-    "fee_bucket": "baby_beauty_health_sports_auto",
-    "fee_rate": 0.07,
-    "estimated_commission": 205.17,
-    "ts": "2026-12-05T18:00:07+00:00",
+    "product_type": null,
+    "discount_percent": 39,
+    "name": "صندوق تخزين من كونسبت هوم بتصميم نمط ماسي",
+    "url": "https://www.amazon.sa/dp/B0DY7V5YZ7?tag=pmme06-21",
+    "fee_bucket": "all_other",
+    "fee_rate": 0.08,
+    "estimated_commission": 3.12,
+    "ts": "2026-12-05T18:10:06+00:00",
     "promo_codes": [
-      "SUPER20",
-      "APPX30"
+      "APPX30",
+      "NEW20"
     ],
-    "promo_line": "🎟️ كود إضافي: <b>SUPER20</b> (برايم، 20% حتى 75 ريال) و<b>APPX30</b> (التطبيق، 10% حتى 30 ريال)",
-    "price": 2931.0,
-    "was_price": 3449.0
+    "promo_line": "🎟️ كود إضافي: <b>APPX30</b> (التطبيق، 10% حتى 30 ريال) و<b>NEW20</b> (للعملاء الجدد، 20% حتى 30 ريال)",
+    "price": 39.0,
+    "was_price": 64.0
   },
-  "last_template": 3,
+  "last_template": 5,
   "last_type": "WEARABLE_COMPUTER",
-  "last_fee_bucket": "baby_beauty_health_sports_auto"
+  "last_fee_bucket": "all_other"
 }
