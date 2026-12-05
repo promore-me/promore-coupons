@@ -3075,29 +3075,38 @@
       "url": "https://www.amazon.sa/dp/B0CF8R2P24?tag=pmme06-21",
       "price": 569.0,
       "was_price": 699.0
+    },
+    {
+      "asin": "B0GQVBJ3KT",
+      "ts": "2026-12-05T16:50:11+00:00",
+      "discount_percent": 17,
+      "name": "ايباد اير من آبل",
+      "url": "https://www.amazon.sa/dp/B0GQVBJ3KT?tag=pmme06-21",
+      "price": 2899.0,
+      "was_price": 3499.0
     }
   ],
   "last_draft": {
-    "asin": "B0CF8R2P24",
-    "template": 4,
+    "asin": "B0GQVBJ3KT",
+    "template": 3,
     "cta": null,
-    "product_type": null,
-    "discount_percent": 19,
-    "name": "كاميرا مراقبة سولو كام S340 من يوفي سيكيوريتي",
-    "url": "https://www.amazon.sa/dp/B0CF8R2P24?tag=pmme06-21",
+    "product_type": "TABLET_COMPUTER",
+    "discount_percent": 17,
+    "name": "ايباد اير من آبل",
+    "url": "https://www.amazon.sa/dp/B0GQVBJ3KT?tag=pmme06-21",
     "fee_bucket": "electronics_pc_wireless_camera_video_games_giftcard",
     "fee_rate": 0.02,
-    "estimated_commission": 11.38,
-    "ts": "2026-12-05T16:30:06+00:00",
+    "estimated_commission": 57.98,
+    "ts": "2026-12-05T16:50:09+00:00",
     "promo_codes": [
       "APPX30",
       "NEW20"
     ],
     "promo_line": "🎟️ كود إضافي: <b>APPX30</b> (التطبيق، 10% حتى 30 ريال) و<b>NEW20</b> (للعملاء الجدد، 20% حتى 30 ريال)",
-    "price": 569.0,
-    "was_price": 699.0
+    "price": 2899.0,
+    "was_price": 3499.0
   },
-  "last_template": 4,
-  "last_type": "CAMERA_DIGITAL",
+  "last_template": 3,
+  "last_type": "TABLET_COMPUTER",
   "last_fee_bucket": "electronics_pc_wireless_camera_video_games_giftcard"
 }

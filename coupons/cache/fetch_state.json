@@ -1,11 +1,5 @@
 {
-<<<<<<< HEAD
   "last_page": 1,
-  "fetched_at": "2026-12-05T19:43:39+0300",
+  "fetched_at": "2026-12-05T19:50:09+0300",
   "page_count": 25
-=======
-  "last_page": 2,
-  "fetched_at": "2026-12-05T19:40:06+0300",
-  "page_count": 19
->>>>>>> origin/tg-state
 }
