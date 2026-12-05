@@ -2958,29 +2958,38 @@
       "url": "https://www.amazon.sa/dp/B0FG7ZX6WM?tag=pmme06-21",
       "price": 1259.99,
       "was_price": 1699.99
+    },
+    {
+      "asin": "B0FY6QBXBX",
+      "ts": "2026-12-05T11:30:07+00:00",
+      "discount_percent": 18,
+      "name": "هاتف HONOR X9d 5G",
+      "url": "https://www.amazon.sa/dp/B0FY6QBXBX?tag=pmme06-21",
+      "price": 1315.0,
+      "was_price": 1599.0
     }
   ],
   "last_draft": {
-    "asin": "B0FG7ZX6WM",
-    "template": 0,
+    "asin": "B0FY6QBXBX",
+    "template": 5,
     "cta": null,
-    "product_type": null,
-    "discount_percent": 26,
-    "name": "EZVIZ قفل باب ذكي 8 في 1",
-    "url": "https://www.amazon.sa/dp/B0FG7ZX6WM?tag=pmme06-21",
-    "fee_bucket": "all_other",
-    "fee_rate": 0.08,
-    "estimated_commission": 100.7992,
-    "ts": "2026-12-05T11:15:06+00:00",
+    "product_type": "CELLULAR_PHONE",
+    "discount_percent": 18,
+    "name": "هاتف HONOR X9d 5G",
+    "url": "https://www.amazon.sa/dp/B0FY6QBXBX?tag=pmme06-21",
+    "fee_bucket": "electronics_pc_wireless_camera_video_games_giftcard",
+    "fee_rate": 0.02,
+    "estimated_commission": 26.3,
+    "ts": "2026-12-05T11:30:06+00:00",
     "promo_codes": [
-      "NEW20",
-      "SUPER20"
+      "APPX30",
+      "NEW20"
     ],
-    "promo_line": "🎟️ كود إضافي: <b>NEW20</b> (للعملاء الجدد، 20% حتى 30 ريال) و<b>SUPER20</b> (برايم، 20% حتى 75 ريال)",
-    "price": 1259.99,
-    "was_price": 1699.99
+    "promo_line": "🎟️ كود إضافي: <b>APPX30</b> (التطبيق، 10% حتى 30 ريال) و<b>NEW20</b> (للعملاء الجدد، 20% حتى 30 ريال)",
+    "price": 1315.0,
+    "was_price": 1599.0
   },
-  "last_template": 0,
-  "last_type": "FACIAL_TISSUE",
-  "last_fee_bucket": "all_other"
+  "last_template": 5,
+  "last_type": "CELLULAR_PHONE",
+  "last_fee_bucket": "electronics_pc_wireless_camera_video_games_giftcard"
 }
