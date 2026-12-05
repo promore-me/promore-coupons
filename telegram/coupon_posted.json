@@ -1962,6 +1962,12 @@
       "posted_at": "2026-12-05T22:05:10+0300",
       "template_id": 4,
       "code": "GFD40"
+    },
+    {
+      "store_key": "noon",
+      "posted_at": "2026-12-05T22:25:11+0300",
+      "template_id": 4,
+      "code": "NDC50"
     }
   ]
 }

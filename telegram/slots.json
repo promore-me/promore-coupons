@@ -3633,6 +3633,15 @@
       "message_id": 2194,
       "event_id": null,
       "ts": "2026-12-05T22:20:06+03:00"
+    },
+    "2026-12-05T22:25": {
+      "kind": "coupon",
+      "asin": null,
+      "store_key": "noon",
+      "code": null,
+      "message_id": 2195,
+      "event_id": null,
+      "ts": "2026-12-05T22:25:09+03:00"
     }
   }
 }
