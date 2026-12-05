@@ -3102,29 +3102,38 @@
       "url": "https://www.amazon.sa/dp/B0C5RKH5M4?tag=pmme06-21",
       "price": 969.99,
       "was_price": 1599.99
+    },
+    {
+      "asin": "B0DR5JTK7C",
+      "ts": "2026-12-05T17:50:11+00:00",
+      "discount_percent": 26,
+      "name": "مجلس أرضي تراثي للسفر والرحلات العائلية والحديقة من سمارت هوم",
+      "url": "https://www.amazon.sa/dp/B0DR5JTK7C?tag=pmme06-21",
+      "price": 409.95,
+      "was_price": 551.0
     }
   ],
   "last_draft": {
-    "asin": "B0C5RKH5M4",
-    "template": 3,
+    "asin": "B0DR5JTK7C",
+    "template": 1,
     "cta": null,
-    "product_type": "CHAIR",
-    "discount_percent": 39,
-    "name": "كرسي مكتب مريح من سيهو",
-    "url": "https://www.amazon.sa/dp/B0C5RKH5M4?tag=pmme06-21",
-    "fee_bucket": "furniture_music_office_tools",
-    "fee_rate": 0.05,
-    "estimated_commission": 48.4995,
-    "ts": "2026-12-05T17:45:48+00:00",
+    "product_type": null,
+    "discount_percent": 26,
+    "name": "مجلس أرضي تراثي للسفر والرحلات العائلية والحديقة من سمارت هوم",
+    "url": "https://www.amazon.sa/dp/B0DR5JTK7C?tag=pmme06-21",
+    "fee_bucket": "all_other",
+    "fee_rate": 0.08,
+    "estimated_commission": 32.796,
+    "ts": "2026-12-05T17:50:10+00:00",
     "promo_codes": [
-      "SUPER20",
-      "APPX30"
+      "APPX30",
+      "NEW20"
     ],
-    "promo_line": "🎟️ كود إضافي: <b>SUPER20</b> (برايم، 20% حتى 75 ريال) و<b>APPX30</b> (التطبيق، 10% حتى 30 ريال)",
-    "price": 969.99,
-    "was_price": 1599.99
+    "promo_line": "🎟️ كود إضافي: <b>APPX30</b> (التطبيق، 10% حتى 30 ريال) و<b>NEW20</b> (للعملاء الجدد، 20% حتى 30 ريال)",
+    "price": 409.95,
+    "was_price": 551.0
   },
-  "last_template": 3,
+  "last_template": 1,
   "last_type": "CHAIR",
-  "last_fee_bucket": "furniture_music_office_tools"
+  "last_fee_bucket": "all_other"
 }
