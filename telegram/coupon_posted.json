@@ -1944,6 +1944,12 @@
       "posted_at": "2026-12-05T21:30:08+0300",
       "template_id": 0,
       "code": "DIP7"
+    },
+    {
+      "store_key": "right-bite-ksa",
+      "posted_at": "2026-12-05T21:45:09+0300",
+      "template_id": 4,
+      "code": "RSA94"
     }
   ]
 }
