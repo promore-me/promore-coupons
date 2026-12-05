@@ -3238,6 +3238,15 @@
       "message_id": 2149,
       "event_id": null,
       "ts": "2026-12-05T10:00:06+03:00"
+    },
+    "2026-12-05T10:40": {
+      "kind": "amazon",
+      "asin": "B0BLVNFVM1",
+      "store_key": null,
+      "code": null,
+      "message_id": 2150,
+      "event_id": null,
+      "ts": "2026-12-05T10:40:06+03:00"
     }
   }
 }

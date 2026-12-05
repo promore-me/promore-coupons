@@ -2859,28 +2859,38 @@
       "name": "انكر باور بانك من سامسونج",
       "url": "https://www.amazon.sa/dp/B0DCBB2YTR?tag=pmme06-21",
       "price": 249.14
+    },
+    {
+      "asin": "B0BLVNFVM1",
+      "ts": "2026-12-05T07:40:43+00:00",
+      "discount_percent": 25,
+      "name": "Sparnod Fitness STH-3060 من HP",
+      "url": "https://www.amazon.sa/dp/B0BLVNFVM1?tag=pmme06-21",
+      "price": 749.0,
+      "was_price": 999.0
     }
   ],
   "last_draft": {
-    "asin": "B0DCBB2YTR",
-    "template": 5,
+    "asin": "B0BLVNFVM1",
+    "template": 6,
     "cta": null,
-    "product_type": "POWER_BANK",
-    "discount_percent": 26,
-    "name": "انكر باور بانك من سامسونج",
-    "url": "https://www.amazon.sa/dp/B0DCBB2YTR?tag=pmme06-21",
-    "fee_bucket": "electronics_pc_wireless_camera_video_games_giftcard",
-    "fee_rate": 0.02,
-    "estimated_commission": 4.9828,
-    "ts": "2026-12-04T23:10:06+00:00",
+    "product_type": null,
+    "discount_percent": 25,
+    "name": "Sparnod Fitness STH-3060 من HP",
+    "url": "https://www.amazon.sa/dp/B0BLVNFVM1?tag=pmme06-21",
+    "fee_bucket": "furniture_music_office_tools",
+    "fee_rate": 0.05,
+    "estimated_commission": 37.45,
+    "ts": "2026-12-05T07:40:41+00:00",
     "promo_codes": [
       "APPX30",
       "NEW20"
     ],
     "promo_line": "🎟️ كود إضافي: <b>APPX30</b> (التطبيق، 10% حتى 30 ريال) و<b>NEW20</b> (للعملاء الجدد، 20% حتى 30 ريال)",
-    "price": 249.14
+    "price": 749.0,
+    "was_price": 999.0
   },
-  "last_template": 5,
+  "last_template": 6,
   "last_type": "POWER_BANK",
-  "last_fee_bucket": "electronics_pc_wireless_camera_video_games_giftcard"
+  "last_fee_bucket": "furniture_music_office_tools"
 }
