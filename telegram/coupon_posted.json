@@ -1950,6 +1950,12 @@
       "posted_at": "2026-12-05T21:45:09+0300",
       "template_id": 4,
       "code": "RSA94"
+    },
+    {
+      "store_key": "new-balance",
+      "posted_at": "2026-12-05T22:00:10+0300",
+      "template_id": 2,
+      "code": "D1NV"
     }
   ]
 }
