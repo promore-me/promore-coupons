@@ -2868,29 +2868,38 @@
       "url": "https://www.amazon.sa/dp/B0BLVNFVM1?tag=pmme06-21",
       "price": 749.0,
       "was_price": 999.0
+    },
+    {
+      "asin": "B0CT3VBDTV",
+      "ts": "2026-12-05T08:00:07+00:00",
+      "discount_percent": 30,
+      "name": "جارمين ساعة ذكية للجري من فوررانر® 165",
+      "url": "https://www.amazon.sa/dp/B0CT3VBDTV?tag=pmme06-21",
+      "price": 909.3,
+      "was_price": 1299.0
     }
   ],
   "last_draft": {
-    "asin": "B0BLVNFVM1",
-    "template": 6,
+    "asin": "B0CT3VBDTV",
+    "template": 5,
     "cta": null,
-    "product_type": null,
-    "discount_percent": 25,
-    "name": "Sparnod Fitness STH-3060 من HP",
-    "url": "https://www.amazon.sa/dp/B0BLVNFVM1?tag=pmme06-21",
-    "fee_bucket": "furniture_music_office_tools",
-    "fee_rate": 0.05,
-    "estimated_commission": 37.45,
-    "ts": "2026-12-05T07:40:41+00:00",
+    "product_type": "WEARABLE_COMPUTER",
+    "discount_percent": 30,
+    "name": "جارمين ساعة ذكية للجري من فوررانر® 165",
+    "url": "https://www.amazon.sa/dp/B0CT3VBDTV?tag=pmme06-21",
+    "fee_bucket": "baby_beauty_health_sports_auto",
+    "fee_rate": 0.07,
+    "estimated_commission": 63.651,
+    "ts": "2026-12-05T08:00:06+00:00",
     "promo_codes": [
-      "APPX30",
-      "NEW20"
+      "NEW20",
+      "SUPER20"
     ],
-    "promo_line": "🎟️ كود إضافي: <b>APPX30</b> (التطبيق، 10% حتى 30 ريال) و<b>NEW20</b> (للعملاء الجدد، 20% حتى 30 ريال)",
-    "price": 749.0,
-    "was_price": 999.0
+    "promo_line": "🎟️ كود إضافي: <b>NEW20</b> (للعملاء الجدد، 20% حتى 30 ريال) و<b>SUPER20</b> (برايم، 20% حتى 75 ريال)",
+    "price": 909.3,
+    "was_price": 1299.0
   },
-  "last_template": 6,
-  "last_type": "POWER_BANK",
-  "last_fee_bucket": "furniture_music_office_tools"
+  "last_template": 5,
+  "last_type": "WEARABLE_COMPUTER",
+  "last_fee_bucket": "baby_beauty_health_sports_auto"
 }
