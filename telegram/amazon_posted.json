@@ -3201,29 +3201,38 @@
       "url": "https://www.amazon.sa/dp/B0FY6X7Y4S?tag=pmme06-21",
       "price": 1324.0,
       "was_price": 1599.0
+    },
+    {
+      "asin": "B0DJBWW6NJ",
+      "ts": "2026-12-05T20:30:08+00:00",
+      "discount_percent": 20,
+      "name": "تلفزيون ذكي 98UT90006LA من ال جي",
+      "url": "https://www.amazon.sa/dp/B0DJBWW6NJ?tag=pmme06-21",
+      "price": 4499.0,
+      "was_price": 5599.0
     }
   ],
   "last_draft": {
-    "asin": "B0FY6X7Y4S",
-    "template": 1,
+    "asin": "B0DJBWW6NJ",
+    "template": 4,
     "cta": null,
-    "product_type": "CELLULAR_PHONE",
-    "discount_percent": 17,
-    "name": "هاتف HONOR X9d 5G",
-    "url": "https://www.amazon.sa/dp/B0FY6X7Y4S?tag=pmme06-21",
+    "product_type": "TELEVISION",
+    "discount_percent": 20,
+    "name": "تلفزيون ذكي 98UT90006LA من ال جي",
+    "url": "https://www.amazon.sa/dp/B0DJBWW6NJ?tag=pmme06-21",
     "fee_bucket": "electronics_pc_wireless_camera_video_games_giftcard",
     "fee_rate": 0.02,
-    "estimated_commission": 26.48,
-    "ts": "2026-12-05T20:20:06+00:00",
+    "estimated_commission": 89.98,
+    "ts": "2026-12-05T20:30:06+00:00",
     "promo_codes": [
-      "NEW20",
-      "SUPER20"
+      "SUPER20",
+      "APPX30"
     ],
-    "promo_line": "🎟️ كود إضافي: <b>NEW20</b> (للعملاء الجدد، 20% حتى 30 ريال) و<b>SUPER20</b> (برايم، 20% حتى 75 ريال)",
-    "price": 1324.0,
-    "was_price": 1599.0
+    "promo_line": "🎟️ كود إضافي: <b>SUPER20</b> (برايم، 20% حتى 75 ريال) و<b>APPX30</b> (التطبيق، 10% حتى 30 ريال)",
+    "price": 4499.0,
+    "was_price": 5599.0
   },
-  "last_template": 1,
-  "last_type": "CELLULAR_PHONE",
+  "last_template": 4,
+  "last_type": "TELEVISION",
   "last_fee_bucket": "electronics_pc_wireless_camera_video_games_giftcard"
 }
