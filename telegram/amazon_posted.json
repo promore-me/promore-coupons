@@ -3192,29 +3192,38 @@
       "url": "https://www.amazon.sa/dp/B0CPSBYPJ8?tag=pmme06-21",
       "price": 949.99,
       "was_price": 1399.0
+    },
+    {
+      "asin": "B0FY6X7Y4S",
+      "ts": "2026-12-05T20:20:07+00:00",
+      "discount_percent": 17,
+      "name": "هاتف HONOR X9d 5G",
+      "url": "https://www.amazon.sa/dp/B0FY6X7Y4S?tag=pmme06-21",
+      "price": 1324.0,
+      "was_price": 1599.0
     }
   ],
   "last_draft": {
-    "asin": "B0CPSBYPJ8",
-    "template": 2,
+    "asin": "B0FY6X7Y4S",
+    "template": 1,
     "cta": null,
-    "product_type": null,
-    "discount_percent": 32,
-    "name": "كرسي حديث من إيفوماو للمكتب",
-    "url": "https://www.amazon.sa/dp/B0CPSBYPJ8?tag=pmme06-21",
-    "fee_bucket": "furniture_music_office_tools",
-    "fee_rate": 0.05,
-    "estimated_commission": 47.4995,
-    "ts": "2026-12-05T20:10:07+00:00",
+    "product_type": "CELLULAR_PHONE",
+    "discount_percent": 17,
+    "name": "هاتف HONOR X9d 5G",
+    "url": "https://www.amazon.sa/dp/B0FY6X7Y4S?tag=pmme06-21",
+    "fee_bucket": "electronics_pc_wireless_camera_video_games_giftcard",
+    "fee_rate": 0.02,
+    "estimated_commission": 26.48,
+    "ts": "2026-12-05T20:20:06+00:00",
     "promo_codes": [
-      "APPX30",
-      "NEW20"
+      "NEW20",
+      "SUPER20"
     ],
-    "promo_line": "🎟️ كود إضافي: <b>APPX30</b> (التطبيق، 10% حتى 30 ريال) و<b>NEW20</b> (للعملاء الجدد، 20% حتى 30 ريال)",
-    "price": 949.99,
-    "was_price": 1399.0
+    "promo_line": "🎟️ كود إضافي: <b>NEW20</b> (للعملاء الجدد، 20% حتى 30 ريال) و<b>SUPER20</b> (برايم، 20% حتى 75 ريال)",
+    "price": 1324.0,
+    "was_price": 1599.0
   },
-  "last_template": 2,
-  "last_type": "COFFEE_MAKER",
-  "last_fee_bucket": "furniture_music_office_tools"
+  "last_template": 1,
+  "last_type": "CELLULAR_PHONE",
+  "last_fee_bucket": "electronics_pc_wireless_camera_video_games_giftcard"
 }
