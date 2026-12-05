@@ -3012,29 +3012,38 @@
       "url": "https://www.amazon.sa/dp/B0GZKVZW9K?tag=pmme06-21",
       "price": 7199.0,
       "was_price": 10499.0
+    },
+    {
+      "asin": "B0GRKGYQ1R",
+      "ts": "2026-12-05T13:15:08+00:00",
+      "discount_percent": 20,
+      "name": "Oura Ring 5 فضة مصقولة",
+      "url": "https://www.amazon.sa/dp/B0GRKGYQ1R?tag=pmme06-21",
+      "price": 1769.0,
+      "was_price": 2199.0
     }
   ],
   "last_draft": {
-    "asin": "B0GZKVZW9K",
-    "template": 0,
+    "asin": "B0GRKGYQ1R",
+    "template": 2,
     "cta": null,
-    "product_type": "TELEVISION",
-    "discount_percent": 31,
-    "name": "تلفزيون سامسونج 75 بوصة 4K مايكرو ار جي",
-    "url": "https://www.amazon.sa/dp/B0GZKVZW9K?tag=pmme06-21",
-    "fee_bucket": "electronics_pc_wireless_camera_video_games_giftcard",
-    "fee_rate": 0.02,
-    "estimated_commission": 143.98,
-    "ts": "2026-12-05T13:00:06+00:00",
+    "product_type": "WEARABLE_COMPUTER",
+    "discount_percent": 20,
+    "name": "Oura Ring 5 فضة مصقولة",
+    "url": "https://www.amazon.sa/dp/B0GRKGYQ1R?tag=pmme06-21",
+    "fee_bucket": "baby_beauty_health_sports_auto",
+    "fee_rate": 0.07,
+    "estimated_commission": 123.83,
+    "ts": "2026-12-05T13:15:07+00:00",
     "promo_codes": [
-      "SUPER20",
-      "APPX30"
+      "APPX30",
+      "NEW20"
     ],
-    "promo_line": "🎟️ كود إضافي: <b>SUPER20</b> (برايم، 20% حتى 75 ريال) و<b>APPX30</b> (التطبيق، 10% حتى 30 ريال)",
-    "price": 7199.0,
-    "was_price": 10499.0
+    "promo_line": "🎟️ كود إضافي: <b>APPX30</b> (التطبيق، 10% حتى 30 ريال) و<b>NEW20</b> (للعملاء الجدد، 20% حتى 30 ريال)",
+    "price": 1769.0,
+    "was_price": 2199.0
   },
-  "last_template": 0,
-  "last_type": "TELEVISION",
-  "last_fee_bucket": "electronics_pc_wireless_camera_video_games_giftcard"
+  "last_template": 2,
+  "last_type": "WEARABLE_COMPUTER",
+  "last_fee_bucket": "baby_beauty_health_sports_auto"
 }
