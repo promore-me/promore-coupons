@@ -3156,29 +3156,38 @@
       "url": "https://www.amazon.sa/dp/B0FRG2P3DB?tag=pmme06-21",
       "price": 1274.15,
       "was_price": 1499.0
+    },
+    {
+      "asin": "B0H1WP5DXR",
+      "ts": "2026-12-05T19:40:07+00:00",
+      "discount_percent": 20,
+      "name": "مكنسة وممسحة روبوت كيو فيو 2 برو 20000 من روبوروك",
+      "url": "https://www.amazon.sa/dp/B0H1WP5DXR?tag=pmme06-21",
+      "price": 2399.0,
+      "was_price": 2999.0
     }
   ],
   "last_draft": {
-    "asin": "B0FRG2P3DB",
-    "template": 4,
+    "asin": "B0H1WP5DXR",
+    "template": 1,
     "cta": null,
     "product_type": null,
-    "discount_percent": 15,
-    "name": "غسالة من إل جي",
-    "url": "https://www.amazon.sa/dp/B0FRG2P3DB?tag=pmme06-21",
+    "discount_percent": 20,
+    "name": "مكنسة وممسحة روبوت كيو فيو 2 برو 20000 من روبوروك",
+    "url": "https://www.amazon.sa/dp/B0H1WP5DXR?tag=pmme06-21",
     "fee_bucket": "home_grocery_outdoor_appliances_pets_toys",
     "fee_rate": 0.04,
-    "estimated_commission": 50.966,
-    "ts": "2026-12-05T19:30:10+00:00",
+    "estimated_commission": 95.96,
+    "ts": "2026-12-05T19:40:06+00:00",
     "promo_codes": [
-      "SUPER20",
-      "APPX30"
+      "APPX30",
+      "NEW20"
     ],
-    "promo_line": "🎟️ كود إضافي: <b>SUPER20</b> (برايم، 20% حتى 75 ريال) و<b>APPX30</b> (التطبيق، 10% حتى 30 ريال)",
-    "price": 1274.15,
-    "was_price": 1499.0
+    "promo_line": "🎟️ كود إضافي: <b>APPX30</b> (التطبيق، 10% حتى 30 ريال) و<b>NEW20</b> (للعملاء الجدد، 20% حتى 30 ريال)",
+    "price": 2399.0,
+    "was_price": 2999.0
   },
-  "last_template": 4,
+  "last_template": 1,
   "last_type": "WEARABLE_COMPUTER",
   "last_fee_bucket": "home_grocery_outdoor_appliances_pets_toys"
 }
