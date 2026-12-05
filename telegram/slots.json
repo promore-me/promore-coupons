@@ -3400,6 +3400,15 @@
       "message_id": 2167,
       "event_id": null,
       "ts": "2026-12-05T16:15:06+03:00"
+    },
+    "2026-12-05T16:30": {
+      "kind": "coupon",
+      "asin": null,
+      "store_key": "columbia",
+      "code": null,
+      "message_id": 2168,
+      "event_id": null,
+      "ts": "2026-12-05T16:30:06+03:00"
     }
   }
 }
