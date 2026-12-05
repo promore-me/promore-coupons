@@ -2895,29 +2895,38 @@
       "url": "https://www.amazon.sa/dp/B0F2LZJR1P?tag=pmme06-21",
       "price": 1298.98,
       "was_price": 1599.0
+    },
+    {
+      "asin": "B0F29J6H1V",
+      "ts": "2026-12-05T09:00:07+00:00",
+      "discount_percent": 22,
+      "name": "باور بانك من أنكر 5000 مللي امبير 3",
+      "url": "https://www.amazon.sa/dp/B0F29J6H1V?tag=pmme06-21",
+      "price": 179.0,
+      "was_price": 229.0
     }
   ],
   "last_draft": {
-    "asin": "B0F2LZJR1P",
-    "template": 2,
+    "asin": "B0F29J6H1V",
+    "template": 4,
     "cta": null,
-    "product_type": "VACUUM_CLEANER",
-    "discount_percent": 19,
-    "name": "مكنسة كهربائية للتنظيف الرطب والجاف I6 ستريتش بلس من تينيكو",
-    "url": "https://www.amazon.sa/dp/B0F2LZJR1P?tag=pmme06-21",
-    "fee_bucket": "home_grocery_outdoor_appliances_pets_toys",
-    "fee_rate": 0.04,
-    "estimated_commission": 51.9592,
-    "ts": "2026-12-05T08:40:06+00:00",
+    "product_type": null,
+    "discount_percent": 22,
+    "name": "باور بانك من أنكر 5000 مللي امبير 3",
+    "url": "https://www.amazon.sa/dp/B0F29J6H1V?tag=pmme06-21",
+    "fee_bucket": "electronics_pc_wireless_camera_video_games_giftcard",
+    "fee_rate": 0.02,
+    "estimated_commission": 3.58,
+    "ts": "2026-12-05T09:00:06+00:00",
     "promo_codes": [
-      "APPX30",
-      "NEW20"
+      "NEW20",
+      "SUPER20"
     ],
-    "promo_line": "🎟️ كود إضافي: <b>APPX30</b> (التطبيق، 10% حتى 30 ريال) و<b>NEW20</b> (للعملاء الجدد، 20% حتى 30 ريال)",
-    "price": 1298.98,
-    "was_price": 1599.0
+    "promo_line": "🎟️ كود إضافي: <b>NEW20</b> (للعملاء الجدد، 20% حتى 30 ريال) و<b>SUPER20</b> (برايم، 20% حتى 75 ريال)",
+    "price": 179.0,
+    "was_price": 229.0
   },
-  "last_template": 2,
+  "last_template": 4,
   "last_type": "VACUUM_CLEANER",
-  "last_fee_bucket": "home_grocery_outdoor_appliances_pets_toys"
+  "last_fee_bucket": "electronics_pc_wireless_camera_video_games_giftcard"
 }
