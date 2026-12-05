@@ -23,6 +23,12 @@
     "x-posts": 1
    },
    "left": 0
+  },
+  "2026-12-05": {
+   "joined": {
+    "x-posts": 1
+   },
+   "left": 0
   }
  },
  "member_count": {
@@ -37,5 +43,5 @@
   "count": 59,
   "date": "2026-12-05"
  },
- "offset": 30449366
+ "offset": 30449367
 }

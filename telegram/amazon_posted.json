@@ -2985,29 +2985,38 @@
       "url": "https://www.amazon.sa/dp/B08KFJNFTZ?tag=pmme06-21",
       "price": 530.25,
       "was_price": 699.0
+    },
+    {
+      "asin": "B0BM9K7VDY",
+      "ts": "2026-12-05T12:15:08+00:00",
+      "discount_percent": 19,
+      "name": "جهاز الواقع الافتراضي بلاي ستيشن في ار 2 من سوني",
+      "url": "https://www.amazon.sa/dp/B0BM9K7VDY?tag=pmme06-21",
+      "price": 1449.0,
+      "was_price": 1799.0
     }
   ],
   "last_draft": {
-    "asin": "B08KFJNFTZ",
-    "template": 2,
+    "asin": "B0BM9K7VDY",
+    "template": 0,
     "cta": null,
-    "product_type": null,
-    "discount_percent": 24,
-    "name": "كرسي كلاسيكي من ريجال إن هاوس لغرفة المعيشة",
-    "url": "https://www.amazon.sa/dp/B08KFJNFTZ?tag=pmme06-21",
-    "fee_bucket": "furniture_music_office_tools",
-    "fee_rate": 0.05,
-    "estimated_commission": 26.5125,
-    "ts": "2026-12-05T12:00:06+00:00",
+    "product_type": "VIRTUAL_REALITY_HEADSET",
+    "discount_percent": 19,
+    "name": "جهاز الواقع الافتراضي بلاي ستيشن في ار 2 من سوني",
+    "url": "https://www.amazon.sa/dp/B0BM9K7VDY?tag=pmme06-21",
+    "fee_bucket": "electronics_pc_wireless_camera_video_games_giftcard",
+    "fee_rate": 0.02,
+    "estimated_commission": 28.98,
+    "ts": "2026-12-05T12:15:07+00:00",
     "promo_codes": [
-      "SUPER20",
-      "APPX30"
+      "APPX30",
+      "NEW20"
     ],
-    "promo_line": "🎟️ كود إضافي: <b>SUPER20</b> (برايم، 20% حتى 75 ريال) و<b>APPX30</b> (التطبيق، 10% حتى 30 ريال)",
-    "price": 530.25,
-    "was_price": 699.0
+    "promo_line": "🎟️ كود إضافي: <b>APPX30</b> (التطبيق، 10% حتى 30 ريال) و<b>NEW20</b> (للعملاء الجدد، 20% حتى 30 ريال)",
+    "price": 1449.0,
+    "was_price": 1799.0
   },
-  "last_template": 2,
-  "last_type": "MONITOR",
-  "last_fee_bucket": "furniture_music_office_tools"
+  "last_template": 0,
+  "last_type": "VIRTUAL_REALITY_HEADSET",
+  "last_fee_bucket": "electronics_pc_wireless_camera_video_games_giftcard"
 }
