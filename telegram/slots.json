@@ -3229,6 +3229,15 @@
       "message_id": 2148,
       "event_id": null,
       "ts": "2026-12-05T02:10:06+03:00"
+    },
+    "2026-12-05T10:00": {
+      "kind": "coupon",
+      "asin": null,
+      "store_key": "metro-brazil",
+      "code": null,
+      "message_id": 2149,
+      "event_id": null,
+      "ts": "2026-12-05T10:00:06+03:00"
     }
   }
 }
