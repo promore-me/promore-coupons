@@ -2967,29 +2967,38 @@
       "url": "https://www.amazon.sa/dp/B0FY6QBXBX?tag=pmme06-21",
       "price": 1315.0,
       "was_price": 1599.0
+    },
+    {
+      "asin": "B0FY2V4P49",
+      "ts": "2026-12-05T11:45:07+00:00",
+      "discount_percent": 16,
+      "name": "KTC شاشة العاب منحنية 32 انش 240 هرتز",
+      "url": "https://www.amazon.sa/dp/B0FY2V4P49?tag=pmme06-21",
+      "price": 789.0,
+      "was_price": 939.99
     }
   ],
   "last_draft": {
-    "asin": "B0FY6QBXBX",
-    "template": 5,
+    "asin": "B0FY2V4P49",
+    "template": 6,
     "cta": null,
-    "product_type": "CELLULAR_PHONE",
-    "discount_percent": 18,
-    "name": "هاتف HONOR X9d 5G",
-    "url": "https://www.amazon.sa/dp/B0FY6QBXBX?tag=pmme06-21",
+    "product_type": "MONITOR",
+    "discount_percent": 16,
+    "name": "KTC شاشة العاب منحنية 32 انش 240 هرتز",
+    "url": "https://www.amazon.sa/dp/B0FY2V4P49?tag=pmme06-21",
     "fee_bucket": "electronics_pc_wireless_camera_video_games_giftcard",
     "fee_rate": 0.02,
-    "estimated_commission": 26.3,
-    "ts": "2026-12-05T11:30:06+00:00",
+    "estimated_commission": 15.78,
+    "ts": "2026-12-05T11:45:06+00:00",
     "promo_codes": [
-      "APPX30",
-      "NEW20"
+      "NEW20",
+      "SUPER20"
     ],
-    "promo_line": "🎟️ كود إضافي: <b>APPX30</b> (التطبيق، 10% حتى 30 ريال) و<b>NEW20</b> (للعملاء الجدد، 20% حتى 30 ريال)",
-    "price": 1315.0,
-    "was_price": 1599.0
+    "promo_line": "🎟️ كود إضافي: <b>NEW20</b> (للعملاء الجدد، 20% حتى 30 ريال) و<b>SUPER20</b> (برايم، 20% حتى 75 ريال)",
+    "price": 789.0,
+    "was_price": 939.99
   },
-  "last_template": 5,
-  "last_type": "CELLULAR_PHONE",
+  "last_template": 6,
+  "last_type": "MONITOR",
   "last_fee_bucket": "electronics_pc_wireless_camera_video_games_giftcard"
 }
