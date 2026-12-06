@@ -3389,29 +3389,38 @@
       "url": "https://www.amazon.sa/dp/B0FQBXT5WZ?tag=pmme06-21",
       "price": 1128.85,
       "was_price": 1612.99
+    },
+    {
+      "asin": "B0D6WB326J",
+      "ts": "2026-12-06T10:30:07+00:00",
+      "discount_percent": 43,
+      "name": "وسادة للنوم ناعمة الملمس من إسفنج رغوة",
+      "url": "https://www.amazon.sa/dp/B0D6WB326J?tag=pmme06-21",
+      "price": 185.0,
+      "was_price": 322.5
     }
   ],
   "last_draft": {
-    "asin": "B0FQBXT5WZ",
-    "template": 3,
+    "asin": "B0D6WB326J",
+    "template": 2,
     "cta": null,
     "product_type": null,
-    "discount_percent": 30,
-    "name": "كاميرا لوحة قيادة 4K من ولف بوكس",
-    "url": "https://www.amazon.sa/dp/B0FQBXT5WZ?tag=pmme06-21",
+    "discount_percent": 43,
+    "name": "وسادة للنوم ناعمة الملمس من إسفنج رغوة",
+    "url": "https://www.amazon.sa/dp/B0D6WB326J?tag=pmme06-21",
     "fee_bucket": "electronics_pc_wireless_camera_video_games_giftcard",
     "fee_rate": 0.02,
-    "estimated_commission": 22.577,
-    "ts": "2026-12-06T10:20:07+00:00",
+    "estimated_commission": 3.7,
+    "ts": "2026-12-06T10:30:06+00:00",
     "promo_codes": [
-      "NEW20",
-      "SUPER20"
+      "SUPER20",
+      "APPX30"
     ],
-    "promo_line": "🎟️ كود إضافي: <b>NEW20</b> (للعملاء الجدد، 20% حتى 30 ريال) و<b>SUPER20</b> (برايم، 20% حتى 75 ريال)",
-    "price": 1128.85,
-    "was_price": 1612.99
+    "promo_line": "🎟️ كود إضافي: <b>SUPER20</b> (برايم، 20% حتى 75 ريال) و<b>APPX30</b> (التطبيق، 10% حتى 30 ريال)",
+    "price": 185.0,
+    "was_price": 322.5
   },
-  "last_template": 3,
+  "last_template": 2,
   "last_type": "VACUUM_CLEANER",
   "last_fee_bucket": "electronics_pc_wireless_camera_video_games_giftcard"
 }
