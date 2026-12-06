@@ -3353,29 +3353,38 @@
       "url": "https://www.amazon.sa/dp/B07ZCM9YH1?tag=pmme06-21",
       "price": 374.84,
       "was_price": 440.99
+    },
+    {
+      "asin": "B0GZDJKPRJ",
+      "ts": "2026-12-06T09:50:07+00:00",
+      "discount_percent": 23,
+      "name": "LG فريزر علوي 21.6 قدم مكعب",
+      "url": "https://www.amazon.sa/dp/B0GZDJKPRJ?tag=pmme06-21",
+      "price": 3749.25,
+      "was_price": 4849.0
     }
   ],
   "last_draft": {
-    "asin": "B07ZCM9YH1",
-    "template": 6,
+    "asin": "B0GZDJKPRJ",
+    "template": 3,
     "cta": null,
-    "product_type": "CHAIR",
-    "discount_percent": 15,
-    "name": "كرسي حديث من سونغميكس للمكتب والدراسة",
-    "url": "https://www.amazon.sa/dp/B07ZCM9YH1?tag=pmme06-21",
-    "fee_bucket": "furniture_music_office_tools",
-    "fee_rate": 0.05,
-    "estimated_commission": 18.742,
-    "ts": "2026-12-06T09:40:27+00:00",
+    "product_type": "REFRIGERATOR",
+    "discount_percent": 23,
+    "name": "LG فريزر علوي 21.6 قدم مكعب",
+    "url": "https://www.amazon.sa/dp/B0GZDJKPRJ?tag=pmme06-21",
+    "fee_bucket": "home_grocery_outdoor_appliances_pets_toys",
+    "fee_rate": 0.04,
+    "estimated_commission": 149.97,
+    "ts": "2026-12-06T09:50:06+00:00",
     "promo_codes": [
-      "APPX30",
-      "NEW20"
+      "NEW20",
+      "SUPER20"
     ],
-    "promo_line": "🎟️ كود إضافي: <b>APPX30</b> (التطبيق، 10% حتى 30 ريال) و<b>NEW20</b> (للعملاء الجدد، 20% حتى 30 ريال)",
-    "price": 374.84,
-    "was_price": 440.99
+    "promo_line": "🎟️ كود إضافي: <b>NEW20</b> (للعملاء الجدد، 20% حتى 30 ريال) و<b>SUPER20</b> (برايم، 20% حتى 75 ريال)",
+    "price": 3749.25,
+    "was_price": 4849.0
   },
-  "last_template": 6,
-  "last_type": "CHAIR",
-  "last_fee_bucket": "furniture_music_office_tools"
+  "last_template": 3,
+  "last_type": "REFRIGERATOR",
+  "last_fee_bucket": "home_grocery_outdoor_appliances_pets_toys"
 }
