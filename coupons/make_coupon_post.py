@@ -392,42 +392,57 @@ def coupons_from_coupons_json(path: Path) -> list[dict]:
     return out
 
 
-def merge_coupons(primary: list[dict], fallback: list[dict]) -> list[dict]:
-    """API (or latest page) wins on (store_key, code); keep fallback extras."""
+MAX_WIDGET_PAGES = 100
+
+
+class CouponFetchError(Exception):
+    """Live widget fetch failed or returned no coupons; do not use the cache."""
+
+
+def fetch_all_widget_pages() -> tuple[list[dict], int]:
+    """Fetch every DCM widget page until a page returns no rows.
+
+    Raises on HTTP or parse errors. Does not read or write the cache.
+    """
     by_id: dict[tuple, dict] = {}
-    for row in fallback + primary:
-        by_id[(row["store_key"], row["code"].upper())] = row
-    return list(by_id.values())
+    pages_with_rows = 0
+    for page in range(1, MAX_WIDGET_PAGES + 1):
+        payload = http_json(API_URL.format(page=page))
+        rows = (payload.get("data") or {}).get("result") or []
+        incoming = [c for c in (normalize_coupon(r) for r in rows) if c]
+        if not incoming:
+            break
+        pages_with_rows = page
+        for row in incoming:
+            by_id[(row["store_key"], row["code"].upper())] = row
+    else:
+        log(f"stopped at widget page cap {MAX_WIDGET_PAGES}")
+    return list(by_id.values()), pages_with_rows
 
 
 def refresh_coupons() -> list[dict]:
-    cached = coupons_from_coupons_json(LIVE_CACHE) or coupons_from_coupons_json(COUPONS_JSON)
-    state = load_json(FETCH_STATE, {})
-    last_page = int(state.get("last_page") or 0)
-    page = last_page + 1
-    url = API_URL.format(page=page)
+    """Replace the coupon cache with a full live fetch. Never fall back to cache."""
     try:
-        payload = http_json(url)
-        rows = (payload.get("data") or {}).get("result") or []
-        if not rows and page != 1:
-            page = 1
-            url = API_URL.format(page=page)
-            payload = http_json(url)
-            rows = (payload.get("data") or {}).get("result") or []
-        incoming = [c for c in (normalize_coupon(r) for r in rows) if c]
+        incoming, pages = fetch_all_widget_pages()
         if not incoming:
-            raise RuntimeError("API returned no coupons")
-        merged = merge_coupons(incoming, cached)
-        save_json(LIVE_CACHE, merged)
-        save_json(FETCH_STATE, {"last_page": page, "fetched_at": iso(now_riyadh()), "page_count": len(incoming)})
-        log(f"API page {page}: {len(incoming)} coupons, merged total {len(merged)}")
-        return merged
+            raise CouponFetchError("API returned no coupons")
+    except CouponFetchError:
+        raise
     except Exception as exc:
-        log(f"API fetch failed ({exc}); falling back to cache")
-        if not cached:
-            raise RuntimeError("API failed and no coupons.json cache is available") from exc
-        log(f"using {len(cached)} cached coupons")
-        return cached
+        raise CouponFetchError(f"API fetch failed ({exc})") from exc
+
+    save_json(LIVE_CACHE, incoming)
+    save_json(
+        FETCH_STATE,
+        {
+            "last_page": pages,
+            "fetched_at": iso(now_riyadh()),
+            "page_count": pages,
+            "coupon_count": len(incoming),
+        },
+    )
+    log(f"API: {pages} page(s), {len(incoming)} coupons; cache replaced")
+    return incoming
 
 
 # ---------------------------------------------------------------------------
@@ -993,7 +1008,11 @@ def cmd_mark(store: str, state_path: Path | None = None) -> int:
 
 def cmd_generate(state_path: Path | None = None) -> int:
     state_path, last_run_path = _paths_for_state(state_path)
-    coupons = refresh_coupons()
+    try:
+        coupons = refresh_coupons()
+    except CouponFetchError as exc:
+        log(f"{exc}; skipping coupon post (not using cache)")
+        return emit({"skipped": True, "reason": str(exc)}, ok=True)
     usable = [c for c in coupons if not is_skipped(c)]
     if not usable:
         return emit({"error": "no KSA, unexpired coupons available"}, ok=False)
