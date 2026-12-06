@@ -3515,29 +3515,38 @@
       "url": "https://www.amazon.sa/dp/B0DM2K6G2D?tag=pmme06-21",
       "price": 2639.2,
       "was_price": 3299.01
+    },
+    {
+      "asin": "B0GQVRX18Z",
+      "ts": "2026-12-06T16:50:08+00:00",
+      "discount_percent": 15,
+      "name": "ايباد اير واي فاي من آبل",
+      "url": "https://www.amazon.sa/dp/B0GQVRX18Z?tag=pmme06-21",
+      "price": 3349.0,
+      "was_price": 3949.0
     }
   ],
   "last_draft": {
-    "asin": "B0DM2K6G2D",
-    "template": 2,
+    "asin": "B0GQVRX18Z",
+    "template": 4,
     "cta": null,
-    "product_type": null,
-    "discount_percent": 20,
-    "name": "غسالة ومجفف من إل جي",
-    "url": "https://www.amazon.sa/dp/B0DM2K6G2D?tag=pmme06-21",
-    "fee_bucket": "home_grocery_outdoor_appliances_pets_toys",
-    "fee_rate": 0.04,
-    "estimated_commission": 105.568,
-    "ts": "2026-12-06T16:40:26+00:00",
+    "product_type": "TABLET_COMPUTER",
+    "discount_percent": 15,
+    "name": "ايباد اير واي فاي من آبل",
+    "url": "https://www.amazon.sa/dp/B0GQVRX18Z?tag=pmme06-21",
+    "fee_bucket": "electronics_pc_wireless_camera_video_games_giftcard",
+    "fee_rate": 0.02,
+    "estimated_commission": 66.98,
+    "ts": "2026-12-06T16:50:06+00:00",
     "promo_codes": [
-      "SUPER20",
-      "APPX30"
+      "APPX30",
+      "NEW20"
     ],
-    "promo_line": "🎟️ كود إضافي: <b>SUPER20</b> (برايم، 20% حتى 75 ريال) و<b>APPX30</b> (التطبيق، 10% حتى 30 ريال)",
-    "price": 2639.2,
-    "was_price": 3299.01
+    "promo_line": "🎟️ كود إضافي: <b>APPX30</b> (التطبيق، 10% حتى 30 ريال) و<b>NEW20</b> (للعملاء الجدد، 20% حتى 30 ريال)",
+    "price": 3349.0,
+    "was_price": 3949.0
   },
-  "last_template": 2,
-  "last_type": "ROBOTIC_VACUUM_CLEANER",
-  "last_fee_bucket": "home_grocery_outdoor_appliances_pets_toys"
+  "last_template": 4,
+  "last_type": "TABLET_COMPUTER",
+  "last_fee_bucket": "electronics_pc_wireless_camera_video_games_giftcard"
 }
