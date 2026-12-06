@@ -1,0 +1,41 @@
+name: Telegram health
+
+on:
+  schedule:
+    # 12:00 and 21:00 Asia/Riyadh (UTC+3)
+    - cron: "0 9,18 * * *"
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  check:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    permissions:
+      contents: read
+      actions: write
+    steps:
+      - name: Checkout scripts
+        uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262 # v4.4.0
+        with:
+          path: app
+          persist-credentials: false
+
+      - name: Checkout state (tg-state)
+        uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262 # v4.4.0
+        with:
+          ref: tg-state
+          path: state
+          persist-credentials: false
+
+      - name: Check Telegram posting health
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+          TELEGRAM_STATE_DIR: ${{ github.workspace }}/state/telegram
+          TZ: Asia/Riyadh
+        run: |
+          set -euo pipefail
+          set +x
+          python3 app/telegram/health_check.py
