@@ -20,6 +20,7 @@ from datetime import datetime, timedelta, timezone
 from pathlib import Path
 
 import once_a_day
+import utm
 
 DIR = Path(__file__).resolve().parent
 ENV_FILE = DIR / ".env"
@@ -123,7 +124,7 @@ def welcome_with_date() -> str:
     }
     now = now_riyadh()
     stamp = f"{now.day} {months[now.month]} {now.year}"
-    return WELCOME_HTML + f"\n\n<i>آخر تحديث: {stamp}</i>"
+    return utm.tag_promore_links(WELCOME_HTML) + f"\n\n<i>آخر تحديث: {stamp}</i>"
 
 
 def apply_profile() -> dict:

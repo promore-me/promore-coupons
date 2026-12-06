@@ -173,7 +173,7 @@ jobs:
           set +x
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add -- telegram amazon-deals coupons README.md .gitignore
+          git add -- telegram amazon-deals coupons README.md .gitignore team-log.md
           if git diff --cached --quiet; then
             echo "No state changes"
             exit 0
