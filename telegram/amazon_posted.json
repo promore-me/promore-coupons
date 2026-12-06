@@ -3335,29 +3335,38 @@
       "url": "https://www.amazon.sa/dp/B0HDSQZ47H?tag=pmme06-21",
       "price": 989.9,
       "was_price": 1299.99
+    },
+    {
+      "asin": "B0GQVFZ7W7",
+      "ts": "2026-12-06T08:20:09+00:00",
+      "discount_percent": 17,
+      "name": "جهاز ايباد اير واي فاي من آبل",
+      "url": "https://www.amazon.sa/dp/B0GQVFZ7W7?tag=pmme06-21",
+      "price": 2899.0,
+      "was_price": 3499.0
     }
   ],
   "last_draft": {
-    "asin": "B0HDSQZ47H",
-    "template": 5,
+    "asin": "B0GQVFZ7W7",
+    "template": 1,
     "cta": null,
-    "product_type": "MONITOR",
-    "discount_percent": 24,
-    "name": "شاشة ألعاب 32 بوصة 16 هرتز من جوفولك",
-    "url": "https://www.amazon.sa/dp/B0HDSQZ47H?tag=pmme06-21",
+    "product_type": "TABLET_COMPUTER",
+    "discount_percent": 17,
+    "name": "جهاز ايباد اير واي فاي من آبل",
+    "url": "https://www.amazon.sa/dp/B0GQVFZ7W7?tag=pmme06-21",
     "fee_bucket": "electronics_pc_wireless_camera_video_games_giftcard",
     "fee_rate": 0.02,
-    "estimated_commission": 19.798,
-    "ts": "2026-12-06T08:00:27+00:00",
+    "estimated_commission": 57.98,
+    "ts": "2026-12-06T08:20:07+00:00",
     "promo_codes": [
-      "SUPER20",
-      "APPX30"
+      "APPX30",
+      "NEW20"
     ],
-    "promo_line": "🎟️ كود إضافي: <b>SUPER20</b> (برايم، 20% حتى 75 ريال) و<b>APPX30</b> (التطبيق، 10% حتى 30 ريال)",
-    "price": 989.9,
-    "was_price": 1299.99
+    "promo_line": "🎟️ كود إضافي: <b>APPX30</b> (التطبيق، 10% حتى 30 ريال) و<b>NEW20</b> (للعملاء الجدد، 20% حتى 30 ريال)",
+    "price": 2899.0,
+    "was_price": 3499.0
   },
-  "last_template": 5,
-  "last_type": "MONITOR",
+  "last_template": 1,
+  "last_type": "TABLET_COMPUTER",
   "last_fee_bucket": "electronics_pc_wireless_camera_video_games_giftcard"
 }
