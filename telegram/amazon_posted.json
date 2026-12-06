@@ -3371,29 +3371,38 @@
       "url": "https://www.amazon.sa/dp/B0CHFMFX7H?tag=pmme06-21",
       "price": 1632.52,
       "was_price": 2399.0
+    },
+    {
+      "asin": "B0FC6CMXCX",
+      "ts": "2026-12-06T10:10:07+00:00",
+      "discount_percent": 22,
+      "name": "ناشر العطور من نامستي",
+      "url": "https://www.amazon.sa/dp/B0FC6CMXCX?tag=pmme06-21",
+      "price": 632.66,
+      "was_price": 813.99
     }
   ],
   "last_draft": {
-    "asin": "B0CHFMFX7H",
-    "template": 5,
+    "asin": "B0FC6CMXCX",
+    "template": 6,
     "cta": null,
-    "product_type": "VACUUM_CLEANER",
-    "discount_percent": 32,
-    "name": "مكنسة كهربائية لاسلكية ديتكت سليم ابسولوت من دايسون",
-    "url": "https://www.amazon.sa/dp/B0CHFMFX7H?tag=pmme06-21",
-    "fee_bucket": "home_grocery_outdoor_appliances_pets_toys",
-    "fee_rate": 0.04,
-    "estimated_commission": 65.3008,
-    "ts": "2026-12-06T10:00:07+00:00",
+    "product_type": null,
+    "discount_percent": 22,
+    "name": "ناشر العطور من نامستي",
+    "url": "https://www.amazon.sa/dp/B0FC6CMXCX?tag=pmme06-21",
+    "fee_bucket": "all_other",
+    "fee_rate": 0.08,
+    "estimated_commission": 50.6128,
+    "ts": "2026-12-06T10:10:06+00:00",
     "promo_codes": [
-      "SUPER20",
-      "APPX30"
+      "APPX30",
+      "NEW20"
     ],
-    "promo_line": "🎟️ كود إضافي: <b>SUPER20</b> (برايم، 20% حتى 75 ريال) و<b>APPX30</b> (التطبيق، 10% حتى 30 ريال)",
-    "price": 1632.52,
-    "was_price": 2399.0
+    "promo_line": "🎟️ كود إضافي: <b>APPX30</b> (التطبيق، 10% حتى 30 ريال) و<b>NEW20</b> (للعملاء الجدد، 20% حتى 30 ريال)",
+    "price": 632.66,
+    "was_price": 813.99
   },
-  "last_template": 5,
+  "last_template": 6,
   "last_type": "VACUUM_CLEANER",
-  "last_fee_bucket": "home_grocery_outdoor_appliances_pets_toys"
+  "last_fee_bucket": "all_other"
 }
