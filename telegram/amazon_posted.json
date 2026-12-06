@@ -3542,29 +3542,38 @@
       "url": "https://www.amazon.sa/dp/B0B12B2S9X?tag=pmme06-21",
       "price": 849.99,
       "was_price": 1399.0
+    },
+    {
+      "asin": "B0GVQLB88P",
+      "ts": "2026-12-06T19:20:07+00:00",
+      "discount_percent": 51,
+      "name": "مكنسة كهربائية روبوتية من روبوروك بتفريغ ذاتي",
+      "url": "https://www.amazon.sa/dp/B0GVQLB88P?tag=pmme06-21",
+      "price": 1749.0,
+      "was_price": 3599.0
     }
   ],
   "last_draft": {
-    "asin": "B0B12B2S9X",
-    "template": 4,
+    "asin": "B0GVQLB88P",
+    "template": 3,
     "cta": null,
-    "product_type": "CHAIR",
-    "discount_percent": 39,
-    "name": "كرسي من إيفوماو للمكتب المنزلي والألعاب والدراسة والعمل",
-    "url": "https://www.amazon.sa/dp/B0B12B2S9X?tag=pmme06-21",
-    "fee_bucket": "furniture_music_office_tools",
-    "fee_rate": 0.05,
-    "estimated_commission": 42.4995,
-    "ts": "2026-12-06T18:20:06+00:00",
+    "product_type": "ROBOTIC_VACUUM_CLEANER",
+    "discount_percent": 51,
+    "name": "مكنسة كهربائية روبوتية من روبوروك بتفريغ ذاتي",
+    "url": "https://www.amazon.sa/dp/B0GVQLB88P?tag=pmme06-21",
+    "fee_bucket": "home_grocery_outdoor_appliances_pets_toys",
+    "fee_rate": 0.04,
+    "estimated_commission": 69.96,
+    "ts": "2026-12-06T19:20:06+00:00",
     "promo_codes": [
-      "SUPER20",
-      "APPX30"
+      "APPX30",
+      "NEW20"
     ],
-    "promo_line": "🎟️ كود إضافي: <b>SUPER20</b> (برايم، 20% حتى 75 ريال) و<b>APPX30</b> (التطبيق، 10% حتى 30 ريال)",
-    "price": 849.99,
-    "was_price": 1399.0
+    "promo_line": "🎟️ كود إضافي: <b>APPX30</b> (التطبيق، 10% حتى 30 ريال) و<b>NEW20</b> (للعملاء الجدد، 20% حتى 30 ريال)",
+    "price": 1749.0,
+    "was_price": 3599.0
   },
-  "last_template": 4,
-  "last_type": "CHAIR",
-  "last_fee_bucket": "furniture_music_office_tools"
+  "last_template": 3,
+  "last_type": "ROBOTIC_VACUUM_CLEANER",
+  "last_fee_bucket": "home_grocery_outdoor_appliances_pets_toys"
 }
