@@ -4069,6 +4069,15 @@
     "2026-12-06T19:00": {
       "kind": "share",
       "ts": "2026-12-06T19:00:06+03:00"
+    },
+    "2026-12-06T19:40": {
+      "kind": "amazon",
+      "asin": "B0DM2K6G2D",
+      "store_key": null,
+      "code": null,
+      "message_id": 2244,
+      "event_id": null,
+      "ts": "2026-12-06T19:40:06+03:00"
     }
   }
 }
