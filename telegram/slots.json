@@ -4109,6 +4109,15 @@
     "2026-12-06T21:35": {
       "kind": "digest",
       "ts": "2026-12-06T21:35:05+03:00"
+    },
+    "2026-12-06T22:00": {
+      "kind": "coupon",
+      "asin": null,
+      "store_key": "vogacloset",
+      "code": null,
+      "message_id": 2249,
+      "event_id": null,
+      "ts": "2026-12-06T22:00:06+03:00"
     }
   }
 }
