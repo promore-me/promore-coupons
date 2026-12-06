@@ -3380,29 +3380,38 @@
       "url": "https://www.amazon.sa/dp/B0FC6CMXCX?tag=pmme06-21",
       "price": 632.66,
       "was_price": 813.99
+    },
+    {
+      "asin": "B0FQBXT5WZ",
+      "ts": "2026-12-06T10:20:08+00:00",
+      "discount_percent": 30,
+      "name": "كاميرا لوحة قيادة 4K من ولف بوكس",
+      "url": "https://www.amazon.sa/dp/B0FQBXT5WZ?tag=pmme06-21",
+      "price": 1128.85,
+      "was_price": 1612.99
     }
   ],
   "last_draft": {
-    "asin": "B0FC6CMXCX",
-    "template": 6,
+    "asin": "B0FQBXT5WZ",
+    "template": 3,
     "cta": null,
     "product_type": null,
-    "discount_percent": 22,
-    "name": "ناشر العطور من نامستي",
-    "url": "https://www.amazon.sa/dp/B0FC6CMXCX?tag=pmme06-21",
-    "fee_bucket": "all_other",
-    "fee_rate": 0.08,
-    "estimated_commission": 50.6128,
-    "ts": "2026-12-06T10:10:06+00:00",
+    "discount_percent": 30,
+    "name": "كاميرا لوحة قيادة 4K من ولف بوكس",
+    "url": "https://www.amazon.sa/dp/B0FQBXT5WZ?tag=pmme06-21",
+    "fee_bucket": "electronics_pc_wireless_camera_video_games_giftcard",
+    "fee_rate": 0.02,
+    "estimated_commission": 22.577,
+    "ts": "2026-12-06T10:20:07+00:00",
     "promo_codes": [
-      "APPX30",
-      "NEW20"
+      "NEW20",
+      "SUPER20"
     ],
-    "promo_line": "🎟️ كود إضافي: <b>APPX30</b> (التطبيق، 10% حتى 30 ريال) و<b>NEW20</b> (للعملاء الجدد، 20% حتى 30 ريال)",
-    "price": 632.66,
-    "was_price": 813.99
+    "promo_line": "🎟️ كود إضافي: <b>NEW20</b> (للعملاء الجدد، 20% حتى 30 ريال) و<b>SUPER20</b> (برايم، 20% حتى 75 ريال)",
+    "price": 1128.85,
+    "was_price": 1612.99
   },
-  "last_template": 6,
+  "last_template": 3,
   "last_type": "VACUUM_CLEANER",
-  "last_fee_bucket": "all_other"
+  "last_fee_bucket": "electronics_pc_wireless_camera_video_games_giftcard"
 }
