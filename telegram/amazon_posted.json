@@ -3344,29 +3344,38 @@
       "url": "https://www.amazon.sa/dp/B0GQVFZ7W7?tag=pmme06-21",
       "price": 2899.0,
       "was_price": 3499.0
+    },
+    {
+      "asin": "B07ZCM9YH1",
+      "ts": "2026-12-06T09:40:29+00:00",
+      "discount_percent": 15,
+      "name": "كرسي حديث من سونغميكس للمكتب والدراسة",
+      "url": "https://www.amazon.sa/dp/B07ZCM9YH1?tag=pmme06-21",
+      "price": 374.84,
+      "was_price": 440.99
     }
   ],
   "last_draft": {
-    "asin": "B0GQVFZ7W7",
-    "template": 1,
+    "asin": "B07ZCM9YH1",
+    "template": 6,
     "cta": null,
-    "product_type": "TABLET_COMPUTER",
-    "discount_percent": 17,
-    "name": "جهاز ايباد اير واي فاي من آبل",
-    "url": "https://www.amazon.sa/dp/B0GQVFZ7W7?tag=pmme06-21",
-    "fee_bucket": "electronics_pc_wireless_camera_video_games_giftcard",
-    "fee_rate": 0.02,
-    "estimated_commission": 57.98,
-    "ts": "2026-12-06T08:20:07+00:00",
+    "product_type": "CHAIR",
+    "discount_percent": 15,
+    "name": "كرسي حديث من سونغميكس للمكتب والدراسة",
+    "url": "https://www.amazon.sa/dp/B07ZCM9YH1?tag=pmme06-21",
+    "fee_bucket": "furniture_music_office_tools",
+    "fee_rate": 0.05,
+    "estimated_commission": 18.742,
+    "ts": "2026-12-06T09:40:27+00:00",
     "promo_codes": [
       "APPX30",
       "NEW20"
     ],
     "promo_line": "🎟️ كود إضافي: <b>APPX30</b> (التطبيق، 10% حتى 30 ريال) و<b>NEW20</b> (للعملاء الجدد، 20% حتى 30 ريال)",
-    "price": 2899.0,
-    "was_price": 3499.0
+    "price": 374.84,
+    "was_price": 440.99
   },
-  "last_template": 1,
-  "last_type": "TABLET_COMPUTER",
-  "last_fee_bucket": "electronics_pc_wireless_camera_video_games_giftcard"
+  "last_template": 6,
+  "last_type": "CHAIR",
+  "last_fee_bucket": "furniture_music_office_tools"
 }
