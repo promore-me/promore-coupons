@@ -3470,29 +3470,47 @@
       "url": "https://www.amazon.sa/dp/B09WYV7L4G?tag=pmme06-21",
       "price": 620.0,
       "was_price": 799.0
+    },
+    {
+      "asin": "B0BZP6HCVS",
+      "ts": "2026-12-06T14:10:08+00:00",
+      "discount_percent": 34,
+      "name": "استرو ايه اي شاحن من جامب ستارتر",
+      "url": "https://www.amazon.sa/dp/B0BZP6HCVS?tag=pmme06-21",
+      "price": 229.44,
+      "was_price": 349.99
+    },
+    {
+      "asin": "B07TGCVT81",
+      "ts": "2026-12-06T14:20:08+00:00",
+      "discount_percent": 48,
+      "name": "هجيز العناية الفائقة حفائض بشريط لاصق",
+      "url": "https://www.amazon.sa/dp/B07TGCVT81?tag=pmme06-21",
+      "price": 98.94,
+      "was_price": 190.0
     }
   ],
   "last_draft": {
-    "asin": "B09WYV7L4G",
-    "template": 4,
+    "asin": "B07TGCVT81",
+    "template": 5,
     "cta": null,
-    "product_type": null,
-    "discount_percent": 22,
-    "name": "صندوق قفز بليومتري فوم من جي ايه تي",
-    "url": "https://www.amazon.sa/dp/B09WYV7L4G?tag=pmme06-21",
-    "fee_bucket": "all_other",
-    "fee_rate": 0.08,
-    "estimated_commission": 49.6,
-    "ts": "2026-12-06T14:00:06+00:00",
+    "product_type": "INCONTINENCE_PROTECTOR",
+    "discount_percent": 48,
+    "name": "هجيز العناية الفائقة حفائض بشريط لاصق",
+    "url": "https://www.amazon.sa/dp/B07TGCVT81?tag=pmme06-21",
+    "fee_bucket": "baby_beauty_health_sports_auto",
+    "fee_rate": 0.07,
+    "estimated_commission": 6.9258,
+    "ts": "2026-12-06T14:20:06+00:00",
     "promo_codes": [
-      "NEW20",
-      "SUPER20"
+      "APPX30",
+      "NEW20"
     ],
-    "promo_line": "🎟️ كود إضافي: <b>NEW20</b> (للعملاء الجدد، 20% حتى 30 ريال) و<b>SUPER20</b> (برايم، 20% حتى 75 ريال)",
-    "price": 620.0,
-    "was_price": 799.0
+    "promo_line": "🎟️ كود إضافي: <b>APPX30</b> (التطبيق، 10% حتى 30 ريال) و<b>NEW20</b> (للعملاء الجدد، 20% حتى 30 ريال)",
+    "price": 98.94,
+    "was_price": 190.0
   },
-  "last_template": 4,
-  "last_type": "CHAIR",
-  "last_fee_bucket": "all_other"
+  "last_template": 5,
+  "last_type": "INCONTINENCE_PROTECTOR",
+  "last_fee_bucket": "baby_beauty_health_sports_auto"
 }
