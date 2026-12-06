@@ -3569,38 +3569,29 @@
       "url": "https://www.amazon.sa/dp/B0H88F5DJL?tag=pmme06-21",
       "price": 799.0,
       "was_price": 2118.0
-    },
-    {
-      "asin": "B0DSLFJNG4",
-      "ts": "2026-12-06T19:55:28+00:00",
-      "discount_percent": 20,
-      "name": "كرسي مكتب E3 اير مزود من هبادا",
-      "url": "https://www.amazon.sa/dp/B0DSLFJNG4?tag=pmme06-21",
-      "price": 1579.0,
-      "was_price": 1979.0
     }
   ],
   "last_draft": {
-    "asin": "B0DSLFJNG4",
-    "template": 0,
+    "asin": "B0H88F5DJL",
+    "template": 3,
     "cta": null,
     "product_type": null,
-    "discount_percent": 20,
-    "name": "كرسي مكتب E3 اير مزود من هبادا",
-    "url": "https://www.amazon.sa/dp/B0DSLFJNG4?tag=pmme06-21",
-    "fee_bucket": "furniture_music_office_tools",
-    "fee_rate": 0.05,
-    "estimated_commission": 78.95,
-    "ts": "2026-12-06T19:55:27+00:00",
+    "discount_percent": 62,
+    "name": "خزانة ملابس بـ4 ابواب من بان هوم كلين",
+    "url": "https://www.amazon.sa/dp/B0H88F5DJL?tag=pmme06-21",
+    "fee_bucket": "luggage_apparel_shoes",
+    "fee_rate": 0.09,
+    "estimated_commission": 71.91,
+    "ts": "2026-12-06T19:50:27+00:00",
     "promo_codes": [
-      "APPX30",
-      "NEW20"
+      "SUPER20",
+      "APPX30"
     ],
-    "promo_line": "🎟️ كود إضافي: <b>APPX30</b> (التطبيق، 10% حتى 30 ريال) و<b>NEW20</b> (للعملاء الجدد، 20% حتى 30 ريال)",
-    "price": 1579.0,
-    "was_price": 1979.0
+    "promo_line": "🎟️ كود إضافي: <b>SUPER20</b> (برايم، 20% حتى 75 ريال) و<b>APPX30</b> (التطبيق، 10% حتى 30 ريال)",
+    "price": 799.0,
+    "was_price": 2118.0
   },
-  "last_template": 0,
+  "last_template": 3,
   "last_type": "INCONTINENCE_PROTECTOR",
-  "last_fee_bucket": "furniture_music_office_tools"
+  "last_fee_bucket": "luggage_apparel_shoes"
 }
