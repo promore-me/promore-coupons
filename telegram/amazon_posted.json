@@ -3290,29 +3290,38 @@
       "url": "https://www.amazon.sa/dp/B0F32JV6WG?tag=pmme06-21",
       "price": 235.76,
       "was_price": 349.99
+    },
+    {
+      "asin": "B0CL8R3618",
+      "ts": "2026-12-06T06:20:44+00:00",
+      "discount_percent": 17,
+      "name": "ذراع تمديد للاستخدام الشاق من اولترارم",
+      "url": "https://www.amazon.sa/dp/B0CL8R3618?tag=pmme06-21",
+      "price": 249.0,
+      "was_price": 299.0
     }
   ],
   "last_draft": {
-    "asin": "B0F32JV6WG",
-    "template": 5,
+    "asin": "B0CL8R3618",
+    "template": 6,
     "cta": null,
     "product_type": null,
-    "discount_percent": 33,
-    "name": "فرشاة فرد الشعر بالبخار برو من ويفي توك",
-    "url": "https://www.amazon.sa/dp/B0F32JV6WG?tag=pmme06-21",
-    "fee_bucket": "baby_beauty_health_sports_auto",
-    "fee_rate": 0.07,
-    "estimated_commission": 16.5032,
-    "ts": "2026-12-06T06:00:07+00:00",
+    "discount_percent": 17,
+    "name": "ذراع تمديد للاستخدام الشاق من اولترارم",
+    "url": "https://www.amazon.sa/dp/B0CL8R3618?tag=pmme06-21",
+    "fee_bucket": "book_jewelry_watch",
+    "fee_rate": 0.08,
+    "estimated_commission": 19.92,
+    "ts": "2026-12-06T06:20:42+00:00",
     "promo_codes": [
-      "APPX30",
-      "NEW20"
+      "NEW20",
+      "SUPER20"
     ],
-    "promo_line": "🎟️ كود إضافي: <b>APPX30</b> (التطبيق، 10% حتى 30 ريال) و<b>NEW20</b> (للعملاء الجدد، 20% حتى 30 ريال)",
-    "price": 235.76,
-    "was_price": 349.99
+    "promo_line": "🎟️ كود إضافي: <b>NEW20</b> (للعملاء الجدد، 20% حتى 30 ريال) و<b>SUPER20</b> (برايم، 20% حتى 75 ريال)",
+    "price": 249.0,
+    "was_price": 299.0
   },
-  "last_template": 5,
+  "last_template": 6,
   "last_type": "VIDEO_PROJECTOR",
-  "last_fee_bucket": "baby_beauty_health_sports_auto"
+  "last_fee_bucket": "book_jewelry_watch"
 }
