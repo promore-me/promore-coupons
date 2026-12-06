@@ -4029,6 +4029,15 @@
       "message_id": 2238,
       "event_id": null,
       "ts": "2026-12-06T17:00:06+03:00"
+    },
+    "2026-12-06T17:10": {
+      "kind": "amazon",
+      "asin": "B0BZP6HCVS",
+      "store_key": null,
+      "code": null,
+      "message_id": 2239,
+      "event_id": null,
+      "ts": "2026-12-06T17:10:06+03:00"
     }
   }
 }
