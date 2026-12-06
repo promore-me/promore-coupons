@@ -3281,29 +3281,38 @@
       "url": "https://www.amazon.sa/dp/B0GCLCWDR4?tag=pmme06-21",
       "price": 1327.6,
       "was_price": 1999.0
+    },
+    {
+      "asin": "B0F32JV6WG",
+      "ts": "2026-12-06T06:00:09+00:00",
+      "discount_percent": 33,
+      "name": "فرشاة فرد الشعر بالبخار برو من ويفي توك",
+      "url": "https://www.amazon.sa/dp/B0F32JV6WG?tag=pmme06-21",
+      "price": 235.76,
+      "was_price": 349.99
     }
   ],
   "last_draft": {
-    "asin": "B0GCLCWDR4",
-    "template": 4,
+    "asin": "B0F32JV6WG",
+    "template": 5,
     "cta": null,
-    "product_type": "VIDEO_PROJECTOR",
-    "discount_percent": 34,
-    "name": "جهاز العرض الذكي D1 ماكس من اورزن المطور",
-    "url": "https://www.amazon.sa/dp/B0GCLCWDR4?tag=pmme06-21",
-    "fee_bucket": "electronics_pc_wireless_camera_video_games_giftcard",
-    "fee_rate": 0.02,
-    "estimated_commission": 26.552,
-    "ts": "2026-12-06T05:30:07+00:00",
+    "product_type": null,
+    "discount_percent": 33,
+    "name": "فرشاة فرد الشعر بالبخار برو من ويفي توك",
+    "url": "https://www.amazon.sa/dp/B0F32JV6WG?tag=pmme06-21",
+    "fee_bucket": "baby_beauty_health_sports_auto",
+    "fee_rate": 0.07,
+    "estimated_commission": 16.5032,
+    "ts": "2026-12-06T06:00:07+00:00",
     "promo_codes": [
-      "SUPER20",
-      "APPX30"
+      "APPX30",
+      "NEW20"
     ],
-    "promo_line": "🎟️ كود إضافي: <b>SUPER20</b> (برايم، 20% حتى 75 ريال) و<b>APPX30</b> (التطبيق، 10% حتى 30 ريال)",
-    "price": 1327.6,
-    "was_price": 1999.0
+    "promo_line": "🎟️ كود إضافي: <b>APPX30</b> (التطبيق، 10% حتى 30 ريال) و<b>NEW20</b> (للعملاء الجدد، 20% حتى 30 ريال)",
+    "price": 235.76,
+    "was_price": 349.99
   },
-  "last_template": 4,
+  "last_template": 5,
   "last_type": "VIDEO_PROJECTOR",
-  "last_fee_bucket": "electronics_pc_wireless_camera_video_games_giftcard"
+  "last_fee_bucket": "baby_beauty_health_sports_auto"
 }
