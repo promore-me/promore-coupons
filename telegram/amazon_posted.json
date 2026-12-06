@@ -3362,29 +3362,38 @@
       "url": "https://www.amazon.sa/dp/B0GZDJKPRJ?tag=pmme06-21",
       "price": 3749.25,
       "was_price": 4849.0
+    },
+    {
+      "asin": "B0CHFMFX7H",
+      "ts": "2026-12-06T10:00:08+00:00",
+      "discount_percent": 32,
+      "name": "مكنسة كهربائية لاسلكية ديتكت سليم ابسولوت من دايسون",
+      "url": "https://www.amazon.sa/dp/B0CHFMFX7H?tag=pmme06-21",
+      "price": 1632.52,
+      "was_price": 2399.0
     }
   ],
   "last_draft": {
-    "asin": "B0GZDJKPRJ",
-    "template": 3,
+    "asin": "B0CHFMFX7H",
+    "template": 5,
     "cta": null,
-    "product_type": "REFRIGERATOR",
-    "discount_percent": 23,
-    "name": "LG فريزر علوي 21.6 قدم مكعب",
-    "url": "https://www.amazon.sa/dp/B0GZDJKPRJ?tag=pmme06-21",
+    "product_type": "VACUUM_CLEANER",
+    "discount_percent": 32,
+    "name": "مكنسة كهربائية لاسلكية ديتكت سليم ابسولوت من دايسون",
+    "url": "https://www.amazon.sa/dp/B0CHFMFX7H?tag=pmme06-21",
     "fee_bucket": "home_grocery_outdoor_appliances_pets_toys",
     "fee_rate": 0.04,
-    "estimated_commission": 149.97,
-    "ts": "2026-12-06T09:50:06+00:00",
+    "estimated_commission": 65.3008,
+    "ts": "2026-12-06T10:00:07+00:00",
     "promo_codes": [
-      "NEW20",
-      "SUPER20"
+      "SUPER20",
+      "APPX30"
     ],
-    "promo_line": "🎟️ كود إضافي: <b>NEW20</b> (للعملاء الجدد، 20% حتى 30 ريال) و<b>SUPER20</b> (برايم، 20% حتى 75 ريال)",
-    "price": 3749.25,
-    "was_price": 4849.0
+    "promo_line": "🎟️ كود إضافي: <b>SUPER20</b> (برايم، 20% حتى 75 ريال) و<b>APPX30</b> (التطبيق، 10% حتى 30 ريال)",
+    "price": 1632.52,
+    "was_price": 2399.0
   },
-  "last_template": 3,
-  "last_type": "REFRIGERATOR",
+  "last_template": 5,
+  "last_type": "VACUUM_CLEANER",
   "last_fee_bucket": "home_grocery_outdoor_appliances_pets_toys"
 }
