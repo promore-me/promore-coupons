@@ -54,6 +54,8 @@ COUPON_TG_STATE = STATE_DIR / "coupon_posted.json"
 RIYADH = timezone(timedelta(hours=3))
 sys.path.insert(0, str(CODE_DIR))
 import schedule as sched  # noqa: E402
+import team_log  # noqa: E402
+import utm  # noqa: E402
 PYTHON = sys.executable or "/usr/bin/python3"
 
 
@@ -306,7 +308,7 @@ def try_event():
     data = load_event_pending()
     if not data:
         return None
-    item = {"text": _arabic_amazon_links(data["caption"]), "image_path": None, "event_id": data["event_id"], "event": data}
+    item = {"text": utm.tag_promore_links(_arabic_amazon_links(data["caption"])), "image_path": None, "event_id": data["event_id"], "event": data}
     try:
         item["image_path"] = event_photo(data)
     except Exception as exc:
@@ -321,6 +323,7 @@ def try_kind(kind: str) -> dict:
         return {"ok": False, "kind": kind, "error": item.get("error") or "no item", "item": item}
     if kind == "coupon" and not item.get("image_path"):
         return {"ok": False, "kind": kind, "error": "coupon missing image_path", "item": item}
+    item["text"] = utm.tag_promore_links(item.get("text") or "", coupon_page_only=(kind == "coupon"))
     if kind == "amazon":
         text = item.get("text") or ""
         if len(text) <= CAPTION_LIMIT and item.get("image_url"):
@@ -447,6 +450,10 @@ def main(argv=None) -> int:
             "event_id": item.get("event_id"),
             "ts": now.isoformat(timespec="seconds"),
         })
+        try:
+            team_log.append_post(kind, posted.get("message_id"), item)
+        except Exception as exc:
+            log(f"warn: team-log: {exc}")
         log(f"posted {summary} slot={key} message_id={posted.get('message_id')}")
         return 0
     except subprocess.TimeoutExpired:

@@ -97,6 +97,8 @@ def main() -> int:
         print(json.dumps({"ok": False, "error": "missing --text or --text-json"}))
         return 1
     text = a.text if a.text else json.load(open(a.text_json, encoding="utf-8"))["text"]
+    import utm
+    text = utm.tag_promore_links(text)
     bad_links = _amazon_link_problems(text)
     if bad_links:
         print(json.dumps({"ok": False, "error": "refused: Amazon link not Arabic amazon.sa + tag: " + " | ".join(bad_links)}, ensure_ascii=False))

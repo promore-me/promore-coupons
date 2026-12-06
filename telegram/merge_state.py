@@ -257,7 +257,48 @@ def union_tree_with_origin(repo: Path, ref: str = "origin/tg-state") -> list[str
         path = repo / rel
         if union_file(path, incoming):
             changed.append(rel)
+    if union_team_log_with_origin(repo, ref):
+        changed.append("team-log.md")
     return changed
+
+
+def union_team_log_text(a: str, b: str) -> str:
+    """Keep first occurrence of each non-empty line (remote then local)."""
+    try:
+        import team_log
+        return team_log.union_text(a, b)
+    except Exception:
+        seen = set()
+        out = []
+        for src in (a or "", b or ""):
+            for raw in src.splitlines():
+                s = raw.rstrip()
+                if not s or s in seen:
+                    continue
+                seen.add(s)
+                out.append(s)
+        return ("\n".join(out) + "\n") if out else ""
+
+
+def union_team_log_with_origin(repo: Path, ref: str) -> bool:
+    rel = "team-log.md"
+    remote = show_origin(repo, ref, rel) or ""
+    path = repo / rel
+    try:
+        local = path.read_text(encoding="utf-8") if path.is_file() else ""
+    except OSError:
+        local = ""
+    merged = union_team_log_text(remote, local)
+    if not merged:
+        return False
+    current = local if local.endswith("\n") or not local else local + "\n"
+    if current == merged:
+        return False
+    path.parent.mkdir(parents=True, exist_ok=True)
+    tmp = path.with_suffix(path.suffix + ".tmp")
+    tmp.write_text(merged, encoding="utf-8")
+    tmp.replace(path)
+    return True
 
 
 def main(argv=None) -> int:

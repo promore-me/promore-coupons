@@ -25,9 +25,12 @@ from pathlib import Path
 CODE_DIR = Path(__file__).resolve().parent
 STATE_DIR = Path(os.environ.get("TELEGRAM_STATE_DIR", "/workspace/telegram")).resolve()
 sys.path.insert(0, os.environ.get("AMAZON_CODE_DIR", "/workspace/amazon-deals"))
+sys.path.insert(0, str(CODE_DIR))
 import fetch_deals  # noqa: E402
 import make_post  # noqa: E402
 import once_a_day  # noqa: E402
+import team_log  # noqa: E402
+import utm  # noqa: E402
 
 RIYADH = timezone(timedelta(hours=3))
 TAG = "pmme06-21"
@@ -156,7 +159,7 @@ def build_text(items: list[dict], today) -> str:
         lines.append(it["url"])
         lines.append("")
     lines.append("عروض مستمرة على القناة، وكوبونات المتاجر من هنا 👇")
-    lines.append(PAGE_LINK)
+    lines.append(utm.tag_url(PAGE_LINK))
     lines.append("")
     lines.append("#أمازون #عروض_السعودية")
     return "\n".join(lines)
@@ -199,7 +202,7 @@ def main(argv=None) -> int:
     if not items:
         log("skip: no deals to recap")
         return 0
-    text = build_text(items, today)
+    text = utm.tag_promore_links(build_text(items, today))
     if args.dry_run:
         print(json.dumps({
             "dry_run": True,
@@ -235,6 +238,10 @@ def main(argv=None) -> int:
         for it in fillers:
             make_post.mark(str(AMAZON_TG_STATE), it["asin"])
         lock.mark({"message_id": result.get("message_id")})
+        try:
+            team_log.append_post("amazon", result.get("message_id"))
+        except Exception as exc:
+            log(f"warn: team-log: {exc}")
         log(f"posted digest n={len(items)} message_id={result.get('message_id')}")
         return 0
 

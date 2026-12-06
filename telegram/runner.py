@@ -46,6 +46,9 @@ SHARE = APP_ROOT / "telegram" / "share_post.py"
 JOINS = APP_ROOT / "telegram" / "joins.py"
 OPS_PATH = STATE_ROOT / "telegram" / "ops.json"
 SLOTS_PATH = STATE_ROOT / "telegram" / "slots.json"
+STATE_ADD_PATHS = (
+    "telegram", "amazon-deals", "coupons", "README.md", ".gitignore", "team-log.md",
+)
 MAX_IDLE_SLEEP_SEC = int(os.environ.get("MAX_IDLE_SLEEP_SEC", "1800"))
 sys.path.insert(0, str(Path(__file__).resolve().parent))
 import schedule as sched  # noqa: E402
@@ -217,7 +220,7 @@ def pull_state() -> None:
 
 
 def push_state(message: str) -> None:
-    _git("add", "--", "telegram", "amazon-deals", "coupons", "README.md", ".gitignore", check=False)
+    _git("add", "--", *STATE_ADD_PATHS, check=False)
     dirty = _git("diff", "--cached", "--quiet", check=False)
     if dirty.returncode == 0:
         return
@@ -228,7 +231,7 @@ def push_state(message: str) -> None:
     for attempt in range(1, 4):
         _git("fetch", "origin", "tg-state", check=False)
         if _union_origin_ledgers():
-            _git("add", "--", "telegram", "amazon-deals", "coupons", check=False)
+            _git("add", "--", *STATE_ADD_PATHS, check=False)
             _git("commit", "--amend", "--no-edit", check=False)
         rb = _git("rebase", "origin/tg-state", check=False)
         if rb.returncode != 0:
@@ -241,7 +244,7 @@ def push_state(message: str) -> None:
             if merged.returncode != 0:
                 _union_origin_ledgers()
                 _git("checkout", "--ours", "--", "telegram/amazon_tmp.jpg", "telegram/event_tmp.jpg", "telegram/coupon_last_run.json", check=False)
-                _git("add", "--", "telegram", "amazon-deals", "coupons", "README.md", ".gitignore", check=False)
+                _git("add", "--", *STATE_ADD_PATHS, check=False)
                 cm = _git("commit", "-m", "merge tg-state (union ledgers)", check=False)
                 if cm.returncode != 0:
                     log(f"warn: merge commit failed: {_redact(cm.stderr or cm.stdout)}")
