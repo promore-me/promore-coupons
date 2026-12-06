@@ -3308,29 +3308,38 @@
       "url": "https://www.amazon.sa/dp/B07MPRKZ66?tag=pmme06-21",
       "price": 409.0,
       "was_price": 483.02
+    },
+    {
+      "asin": "B0B1249JDF",
+      "ts": "2026-12-06T07:20:08+00:00",
+      "discount_percent": 32,
+      "name": "كرسي من إيفوماو للمكتب المنزلي",
+      "url": "https://www.amazon.sa/dp/B0B1249JDF?tag=pmme06-21",
+      "price": 948.0,
+      "was_price": 1399.0
     }
   ],
   "last_draft": {
-    "asin": "B07MPRKZ66",
-    "template": 1,
+    "asin": "B0B1249JDF",
+    "template": 6,
     "cta": null,
-    "product_type": null,
-    "discount_percent": 15,
-    "name": "دي بارفان شانس او تاندر من شانيل",
-    "url": "https://www.amazon.sa/dp/B07MPRKZ66?tag=pmme06-21",
-    "fee_bucket": "baby_beauty_health_sports_auto",
-    "fee_rate": 0.07,
-    "estimated_commission": 28.63,
-    "ts": "2026-12-06T07:00:06+00:00",
+    "product_type": "CHAIR",
+    "discount_percent": 32,
+    "name": "كرسي من إيفوماو للمكتب المنزلي",
+    "url": "https://www.amazon.sa/dp/B0B1249JDF?tag=pmme06-21",
+    "fee_bucket": "furniture_music_office_tools",
+    "fee_rate": 0.05,
+    "estimated_commission": 47.4,
+    "ts": "2026-12-06T07:20:07+00:00",
     "promo_codes": [
-      "SUPER20",
-      "APPX30"
+      "APPX30",
+      "NEW20"
     ],
-    "promo_line": "🎟️ كود إضافي: <b>SUPER20</b> (برايم، 20% حتى 75 ريال) و<b>APPX30</b> (التطبيق، 10% حتى 30 ريال)",
-    "price": 409.0,
-    "was_price": 483.02
+    "promo_line": "🎟️ كود إضافي: <b>APPX30</b> (التطبيق، 10% حتى 30 ريال) و<b>NEW20</b> (للعملاء الجدد، 20% حتى 30 ريال)",
+    "price": 948.0,
+    "was_price": 1399.0
   },
-  "last_template": 1,
-  "last_type": "VIDEO_PROJECTOR",
-  "last_fee_bucket": "baby_beauty_health_sports_auto"
+  "last_template": 6,
+  "last_type": "CHAIR",
+  "last_fee_bucket": "furniture_music_office_tools"
 }
