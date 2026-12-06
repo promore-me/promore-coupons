@@ -3407,29 +3407,38 @@
       "url": "https://www.amazon.sa/dp/B0CT39ZSMZ?tag=pmme06-21",
       "price": 108.9,
       "was_price": 149.0
+    },
+    {
+      "asin": "B08KV4WS1B",
+      "ts": "2026-12-06T11:20:29+00:00",
+      "discount_percent": 43,
+      "name": "هجيز العناية الفائقة حفائض بشريط لاصق",
+      "url": "https://www.amazon.sa/dp/B08KV4WS1B?tag=pmme06-21",
+      "price": 100.0,
+      "was_price": 175.0
     }
   ],
   "last_draft": {
-    "asin": "B0CT39ZSMZ",
-    "template": 1,
+    "asin": "B08KV4WS1B",
+    "template": 5,
     "cta": null,
-    "product_type": "INPUT_PEN",
-    "discount_percent": 27,
-    "name": "قلم إدخال من يو جرين",
-    "url": "https://www.amazon.sa/dp/B0CT39ZSMZ?tag=pmme06-21",
-    "fee_bucket": "electronics_pc_wireless_camera_video_games_giftcard",
-    "fee_rate": 0.02,
-    "estimated_commission": 2.178,
-    "ts": "2026-12-06T10:40:06+00:00",
+    "product_type": "INCONTINENCE_PROTECTOR",
+    "discount_percent": 43,
+    "name": "هجيز العناية الفائقة حفائض بشريط لاصق",
+    "url": "https://www.amazon.sa/dp/B08KV4WS1B?tag=pmme06-21",
+    "fee_bucket": "baby_beauty_health_sports_auto",
+    "fee_rate": 0.07,
+    "estimated_commission": 7.0,
+    "ts": "2026-12-06T11:20:28+00:00",
     "promo_codes": [
-      "APPX30",
-      "NEW20"
+      "NEW20",
+      "SUPER20"
     ],
-    "promo_line": "🎟️ كود إضافي: <b>APPX30</b> (التطبيق، 10% حتى 30 ريال) و<b>NEW20</b> (للعملاء الجدد، 20% حتى 30 ريال)",
-    "price": 108.9,
-    "was_price": 149.0
+    "promo_line": "🎟️ كود إضافي: <b>NEW20</b> (للعملاء الجدد، 20% حتى 30 ريال) و<b>SUPER20</b> (برايم، 20% حتى 75 ريال)",
+    "price": 100.0,
+    "was_price": 175.0
   },
-  "last_template": 1,
-  "last_type": "INPUT_PEN",
-  "last_fee_bucket": "electronics_pc_wireless_camera_video_games_giftcard"
+  "last_template": 5,
+  "last_type": "INCONTINENCE_PROTECTOR",
+  "last_fee_bucket": "baby_beauty_health_sports_auto"
 }
