@@ -3596,29 +3596,38 @@
       "url": "https://www.amazon.sa/dp/B0G3X7HX1V?tag=pmme06-21",
       "price": 1709.0,
       "was_price": 2299.0
+    },
+    {
+      "asin": "B0G4RFKBC3",
+      "ts": "2026-12-06T21:50:27+00:00",
+      "discount_percent": 15,
+      "name": "غسالة من إل جي",
+      "url": "https://www.amazon.sa/dp/B0G4RFKBC3?tag=pmme06-21",
+      "price": 3909.15,
+      "was_price": 4599.0
     }
   ],
   "last_draft": {
-    "asin": "B0G3X7HX1V",
-    "template": 1,
+    "asin": "B0G4RFKBC3",
+    "template": 0,
     "cta": null,
     "product_type": null,
-    "discount_percent": 26,
-    "name": "مكنسة كهربائية روبوتية من يوفي بممسحة ذاتية التنظيف",
-    "url": "https://www.amazon.sa/dp/B0G3X7HX1V?tag=pmme06-21",
-    "fee_bucket": "electronics_pc_wireless_camera_video_games_giftcard",
-    "fee_rate": 0.02,
-    "estimated_commission": 34.18,
-    "ts": "2026-12-06T20:10:07+00:00",
+    "discount_percent": 15,
+    "name": "غسالة من إل جي",
+    "url": "https://www.amazon.sa/dp/B0G4RFKBC3?tag=pmme06-21",
+    "fee_bucket": "home_grocery_outdoor_appliances_pets_toys",
+    "fee_rate": 0.04,
+    "estimated_commission": 156.366,
+    "ts": "2026-12-06T21:50:26+00:00",
     "promo_codes": [
-      "APPX30",
-      "NEW20"
+      "NEW20",
+      "SUPER20"
     ],
-    "promo_line": "🎟️ كود إضافي: <b>APPX30</b> (التطبيق، 10% حتى 30 ريال) و<b>NEW20</b> (للعملاء الجدد، 20% حتى 30 ريال)",
-    "price": 1709.0,
-    "was_price": 2299.0
+    "promo_line": "🎟️ كود إضافي: <b>NEW20</b> (للعملاء الجدد، 20% حتى 30 ريال) و<b>SUPER20</b> (برايم، 20% حتى 75 ريال)",
+    "price": 3909.15,
+    "was_price": 4599.0
   },
-  "last_template": 1,
+  "last_template": 0,
   "last_type": "INCONTINENCE_PROTECTOR",
-  "last_fee_bucket": "electronics_pc_wireless_camera_video_games_giftcard"
+  "last_fee_bucket": "home_grocery_outdoor_appliances_pets_toys"
 }
