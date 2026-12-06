@@ -330,7 +330,7 @@
   {
     "store_name": "Noon Now Now - UAE KSA",
     "store_key": "noon-now",
-    "code": "TAKE15",
+    "code": "OWW6",
     "desc": "Get 10% Off & Free Delivery",
     "terms": "- 10% Off &amp; FREE delivery - Codes are only available on Noon NowNow App - Eligible Departments: Bakeries, Butcheries, Florists, Lifestyle Stores, Mini Marts, Organic Stores, Pet Stores, Pharmacies, Specialty, and Specialty Coffee - Codes will not work on groceries.",
     "countries": [
@@ -339,7 +339,7 @@
     ],
     "end_date": null,
     "logo": "https://media.go2speed.org/brand/files/dcm/1937/thumbnails_100/images.png",
-    "updated_at": "2026-09-14T05:49:20.603Z",
+    "updated_at": "2026-12-01T13:40:04.092Z",
     "campaign_id": 1604
   },
   {
@@ -369,23 +369,6 @@
     "logo": "https://media.go2speed.org/brand/files/dcm/1941/thumbnails_100/Yola_en_Logo.png",
     "updated_at": "2026-09-14T05:54:08.325Z",
     "campaign_id": 1608
-  },
-  {
-    "store_name": "Charlotte Tilbury",
-    "store_key": "charlotte-tilbury",
-    "code": "TT8L",
-    "desc": "Get 15% Off Full priced items",
-    "terms": "-Users need to be signed in to apply code",
-    "countries": [
-      "Kuwait",
-      "Qatar",
-      "Saudi Arabia",
-      "United Arab Emirates"
-    ],
-    "end_date": null,
-    "logo": "https://media.go2speed.org/brand/files/dcm/1880/thumbnails_100/charlotte_tilbury_cosmetics-logo_brandlogos.net_kht5f.png",
-    "updated_at": "2026-10-30T04:39:45.943Z",
-    "campaign_id": 1574
   },
   {
     "store_name": "H&M",
@@ -524,25 +507,6 @@
     "campaign_id": 1615
   },
   {
-    "store_name": "Estaie",
-    "store_key": "estaie",
-    "code": "EST36",
-    "desc": "20% off sitewide",
-    "terms": "20% discount code with a maximum value of AED 200.",
-    "countries": [
-      "Bahrain",
-      "Egypt",
-      "Oman",
-      "Qatar",
-      "Saudi Arabia",
-      "United Arab Emirates"
-    ],
-    "end_date": null,
-    "logo": "https://media.go2speed.org/brand/files/dcm/1967/thumbnails_100/images (1).jpeg",
-    "updated_at": "2026-09-14T06:54:28.559Z",
-    "campaign_id": 1616
-  },
-  {
     "store_name": "AVANTCHA TEA & BAR",
     "store_key": "avantcha",
     "code": "AVT04",
@@ -556,6 +520,36 @@
     "logo": "https://media.go2speed.org/brand/files/dcm/1975/thumbnails_100/avantcha-logo-xl.png",
     "updated_at": "2026-09-14T07:00:24.016Z",
     "campaign_id": 1620
+  },
+  {
+    "store_name": "Florose",
+    "store_key": "florose",
+    "code": "FL21",
+    "desc": "Get 15% off Sitewide",
+    "terms": "",
+    "countries": [
+      "American Samoa(USA)",
+      "Saudi Arabia"
+    ],
+    "end_date": null,
+    "logo": "https://media.go2speed.org/brand/files/dcm/2000/thumbnails_100/florose_logo.jpg",
+    "updated_at": "2026-12-01T13:40:15.011Z",
+    "campaign_id": 1640
+  },
+  {
+    "store_name": "Cartlow",
+    "store_key": "cartlow",
+    "code": "ZZ92",
+    "desc": "Get 15% off sitewide",
+    "terms": "code can be used once per user",
+    "countries": [
+      "Saudi Arabia",
+      "United Arab Emirates"
+    ],
+    "end_date": null,
+    "logo": "https://media.go2speed.org/brand/files/dcm/2001/thumbnails_100/unnamed.jpg",
+    "updated_at": "2026-12-01T13:40:20.561Z",
+    "campaign_id": 1641
   },
   {
     "store_name": "OSMA",
@@ -666,66 +660,6 @@
     "logo": "https://media.go2speed.org/brand/files/dcm/2032/thumbnails_100/raising-canes-logo.jpg",
     "updated_at": "2026-11-21T19:06:01.394Z",
     "campaign_id": 1656
-  },
-  {
-    "store_name": "Columbia",
-    "store_key": "columbia",
-    "code": "CLM31",
-    "desc": "Get 10% Off Sitewide",
-    "terms": "- 10% off sitewide - Minimum catr value: AED/SAR 300",
-    "countries": [
-      "Saudi Arabia",
-      "United Arab Emirates"
-    ],
-    "end_date": null,
-    "logo": "https://media.go2speed.org/brand/files/dcm/2036/thumbnails_100/Columbia.jpeg",
-    "updated_at": "2026-11-21T19:04:29.079Z",
-    "campaign_id": 1657
-  },
-  {
-    "store_name": "Noon Now Now - UAE KSA",
-    "store_key": "noon-now",
-    "code": "OWW6",
-    "desc": "Get 10% Off & Free Delivery",
-    "terms": "- 10% Off &amp; FREE delivery - Codes are only available on Noon NowNow App - Eligible Departments: Bakeries, Butcheries, Florists, Lifestyle Stores, Mini Marts, Organic Stores, Pet Stores, Pharmacies, Specialty, and Specialty Coffee - Codes will not work on groceries.",
-    "countries": [
-      "Saudi Arabia",
-      "United Arab Emirates"
-    ],
-    "end_date": null,
-    "logo": "https://media.go2speed.org/brand/files/dcm/1937/thumbnails_100/images.png",
-    "updated_at": "2026-12-01T13:40:04.092Z",
-    "campaign_id": 1604
-  },
-  {
-    "store_name": "Florose",
-    "store_key": "florose",
-    "code": "FL21",
-    "desc": "Get 15% off Sitewide",
-    "terms": "",
-    "countries": [
-      "American Samoa(USA)",
-      "Saudi Arabia"
-    ],
-    "end_date": null,
-    "logo": "https://media.go2speed.org/brand/files/dcm/2000/thumbnails_100/florose_logo.jpg",
-    "updated_at": "2026-12-01T13:40:15.011Z",
-    "campaign_id": 1640
-  },
-  {
-    "store_name": "Cartlow",
-    "store_key": "cartlow",
-    "code": "ZZ92",
-    "desc": "Get 15% off sitewide",
-    "terms": "code can be used once per user",
-    "countries": [
-      "Saudi Arabia",
-      "United Arab Emirates"
-    ],
-    "end_date": null,
-    "logo": "https://media.go2speed.org/brand/files/dcm/2001/thumbnails_100/unnamed.jpg",
-    "updated_at": "2026-12-01T13:40:20.561Z",
-    "campaign_id": 1641
   },
   {
     "store_name": "Kanaa",

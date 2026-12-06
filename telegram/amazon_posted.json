@@ -3551,29 +3551,56 @@
       "url": "https://www.amazon.sa/dp/B0GVQLB88P?tag=pmme06-21",
       "price": 1749.0,
       "was_price": 3599.0
+    },
+    {
+      "asin": "B08KV2RM4G",
+      "ts": "2026-12-06T19:45:07+00:00",
+      "discount_percent": 37,
+      "name": "هجيز العناية الفائقة حفائض بشريط لاصق",
+      "url": "https://www.amazon.sa/dp/B08KV2RM4G?tag=pmme06-21",
+      "price": 109.95,
+      "was_price": 175.0
+    },
+    {
+      "asin": "B0H88F5DJL",
+      "ts": "2026-12-06T19:50:28+00:00",
+      "discount_percent": 62,
+      "name": "خزانة ملابس بـ4 ابواب من بان هوم كلين",
+      "url": "https://www.amazon.sa/dp/B0H88F5DJL?tag=pmme06-21",
+      "price": 799.0,
+      "was_price": 2118.0
+    },
+    {
+      "asin": "B0DSLFJNG4",
+      "ts": "2026-12-06T19:55:28+00:00",
+      "discount_percent": 20,
+      "name": "كرسي مكتب E3 اير مزود من هبادا",
+      "url": "https://www.amazon.sa/dp/B0DSLFJNG4?tag=pmme06-21",
+      "price": 1579.0,
+      "was_price": 1979.0
     }
   ],
   "last_draft": {
-    "asin": "B0GVQLB88P",
-    "template": 3,
+    "asin": "B0DSLFJNG4",
+    "template": 0,
     "cta": null,
-    "product_type": "ROBOTIC_VACUUM_CLEANER",
-    "discount_percent": 51,
-    "name": "مكنسة كهربائية روبوتية من روبوروك بتفريغ ذاتي",
-    "url": "https://www.amazon.sa/dp/B0GVQLB88P?tag=pmme06-21",
-    "fee_bucket": "home_grocery_outdoor_appliances_pets_toys",
-    "fee_rate": 0.04,
-    "estimated_commission": 69.96,
-    "ts": "2026-12-06T19:20:06+00:00",
+    "product_type": null,
+    "discount_percent": 20,
+    "name": "كرسي مكتب E3 اير مزود من هبادا",
+    "url": "https://www.amazon.sa/dp/B0DSLFJNG4?tag=pmme06-21",
+    "fee_bucket": "furniture_music_office_tools",
+    "fee_rate": 0.05,
+    "estimated_commission": 78.95,
+    "ts": "2026-12-06T19:55:27+00:00",
     "promo_codes": [
       "APPX30",
       "NEW20"
     ],
     "promo_line": "🎟️ كود إضافي: <b>APPX30</b> (التطبيق، 10% حتى 30 ريال) و<b>NEW20</b> (للعملاء الجدد، 20% حتى 30 ريال)",
-    "price": 1749.0,
-    "was_price": 3599.0
+    "price": 1579.0,
+    "was_price": 1979.0
   },
-  "last_template": 3,
-  "last_type": "ROBOTIC_VACUUM_CLEANER",
-  "last_fee_bucket": "home_grocery_outdoor_appliances_pets_toys"
+  "last_template": 0,
+  "last_type": "INCONTINENCE_PROTECTOR",
+  "last_fee_bucket": "furniture_music_office_tools"
 }
