@@ -4469,6 +4469,15 @@
       "message_id": 2289,
       "event_id": null,
       "ts": "2026-12-07T17:40:06+03:00"
+    },
+    "2026-12-07T18:30": {
+      "kind": "coupon",
+      "asin": null,
+      "store_key": "ezhire",
+      "code": null,
+      "message_id": 2290,
+      "event_id": null,
+      "ts": "2026-12-07T18:31:19+03:00"
     }
   }
 }

@@ -35,3 +35,4 @@
 2026-12-07 | telegram | أمازون | https://t.me/promoredotme/2287
 2026-12-07 | telegram | أمازون | https://t.me/promoredotme/2288
 2026-12-07 | telegram | أمازون | https://t.me/promoredotme/2289
+2026-12-07 | telegram | كوبون+ezhire | https://t.me/promoredotme/2290
