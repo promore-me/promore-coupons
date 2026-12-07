@@ -3632,29 +3632,38 @@
       "url": "https://www.amazon.sa/dp/B0BY5H47YM?tag=pmme06-21",
       "price": 929.99,
       "was_price": 1399.0
+    },
+    {
+      "asin": "B0BRYP7SWH",
+      "ts": "2026-12-07T05:00:08+00:00",
+      "discount_percent": 20,
+      "name": "GHD مصفف الشعر بالهواء الساخن 2 في 1",
+      "url": "https://www.amazon.sa/dp/B0BRYP7SWH?tag=pmme06-21",
+      "price": 648.0,
+      "was_price": 809.0
     }
   ],
   "last_draft": {
-    "asin": "B0BY5H47YM",
-    "template": 4,
+    "asin": "B0BRYP7SWH",
+    "template": 3,
     "cta": null,
     "product_type": null,
-    "discount_percent": 34,
-    "name": "كرسي تنفيذي من إيفوماو للمكتب و الألعاب",
-    "url": "https://www.amazon.sa/dp/B0BY5H47YM?tag=pmme06-21",
-    "fee_bucket": "furniture_music_office_tools",
-    "fee_rate": 0.05,
-    "estimated_commission": 46.4995,
-    "ts": "2026-12-07T04:30:42+00:00",
+    "discount_percent": 20,
+    "name": "GHD مصفف الشعر بالهواء الساخن 2 في 1",
+    "url": "https://www.amazon.sa/dp/B0BRYP7SWH?tag=pmme06-21",
+    "fee_bucket": "all_other",
+    "fee_rate": 0.08,
+    "estimated_commission": 51.84,
+    "ts": "2026-12-07T05:00:07+00:00",
     "promo_codes": [
-      "NEW20",
-      "SUPER20"
+      "SUPER20",
+      "APPX30"
     ],
-    "promo_line": "🎟️ كود إضافي: <b>NEW20</b> (للعملاء الجدد، 20% حتى 30 ريال) و<b>SUPER20</b> (برايم، 20% حتى 75 ريال)",
-    "price": 929.99,
-    "was_price": 1399.0
+    "promo_line": "🎟️ كود إضافي: <b>SUPER20</b> (برايم، 20% حتى 75 ريال) و<b>APPX30</b> (التطبيق، 10% حتى 30 ريال)",
+    "price": 648.0,
+    "was_price": 809.0
   },
-  "last_template": 4,
+  "last_template": 3,
   "last_type": "INCONTINENCE_PROTECTOR",
-  "last_fee_bucket": "furniture_music_office_tools"
+  "last_fee_bucket": "all_other"
 }
