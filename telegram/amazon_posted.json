@@ -3866,29 +3866,38 @@
       "url": "https://www.amazon.sa/dp/B0CPDVV72T?tag=pmme06-21",
       "price": 1598.9,
       "was_price": 1999.0
+    },
+    {
+      "asin": "B08BBYG117",
+      "ts": "2026-12-07T13:40:09+00:00",
+      "discount_percent": 36,
+      "name": "كرسي حديث من سيهو للمكتب والألعاب بمسند رأس",
+      "url": "https://www.amazon.sa/dp/B08BBYG117?tag=pmme06-21",
+      "price": 899.99,
+      "was_price": 1409.99
     }
   ],
   "last_draft": {
-    "asin": "B0CPDVV72T",
-    "template": 5,
+    "asin": "B08BBYG117",
+    "template": 6,
     "cta": null,
-    "product_type": "ROBOTIC_VACUUM_CLEANER",
-    "discount_percent": 20,
-    "name": "مكنسة وممسحة روبوتية X10 برو اومني من يوفي",
-    "url": "https://www.amazon.sa/dp/B0CPDVV72T?tag=pmme06-21",
-    "fee_bucket": "home_grocery_outdoor_appliances_pets_toys",
-    "fee_rate": 0.04,
-    "estimated_commission": 63.956,
-    "ts": "2026-12-07T13:20:07+00:00",
+    "product_type": "CHAIR",
+    "discount_percent": 36,
+    "name": "كرسي حديث من سيهو للمكتب والألعاب بمسند رأس",
+    "url": "https://www.amazon.sa/dp/B08BBYG117?tag=pmme06-21",
+    "fee_bucket": "furniture_music_office_tools",
+    "fee_rate": 0.05,
+    "estimated_commission": 44.9995,
+    "ts": "2026-12-07T13:40:07+00:00",
     "promo_codes": [
-      "APPX30",
-      "NEW20"
+      "NEW20",
+      "SUPER20"
     ],
-    "promo_line": "🎟️ كود إضافي: <b>APPX30</b> (التطبيق، 10% حتى 30 ريال) و<b>NEW20</b> (للعملاء الجدد، 20% حتى 30 ريال)",
-    "price": 1598.9,
-    "was_price": 1999.0
+    "promo_line": "🎟️ كود إضافي: <b>NEW20</b> (للعملاء الجدد، 20% حتى 30 ريال) و<b>SUPER20</b> (برايم، 20% حتى 75 ريال)",
+    "price": 899.99,
+    "was_price": 1409.99
   },
-  "last_template": 5,
-  "last_type": "ROBOTIC_VACUUM_CLEANER",
-  "last_fee_bucket": "home_grocery_outdoor_appliances_pets_toys"
+  "last_template": 6,
+  "last_type": "CHAIR",
+  "last_fee_bucket": "furniture_music_office_tools"
 }
