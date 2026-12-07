@@ -3722,29 +3722,38 @@
       "url": "https://www.amazon.sa/dp/B0H7HXY1GQ?tag=pmme06-21",
       "price": 319.0,
       "was_price": 399.0
+    },
+    {
+      "asin": "B0DK6ZV33D",
+      "ts": "2026-12-07T08:40:07+00:00",
+      "discount_percent": 17,
+      "name": "كاميرا مراقبة داخلية E30 بدقة 4K من يوفي",
+      "url": "https://www.amazon.sa/dp/B0DK6ZV33D?tag=pmme06-21",
+      "price": 249.0,
+      "was_price": 299.0
     }
   ],
   "last_draft": {
-    "asin": "B0H7HXY1GQ",
-    "template": 6,
+    "asin": "B0DK6ZV33D",
+    "template": 4,
     "cta": null,
     "product_type": null,
-    "discount_percent": 20,
-    "name": "فرن ميكروويف سولو من توشيبا",
-    "url": "https://www.amazon.sa/dp/B0H7HXY1GQ?tag=pmme06-21",
-    "fee_bucket": "all_other",
-    "fee_rate": 0.08,
-    "estimated_commission": 25.52,
-    "ts": "2026-12-07T08:20:06+00:00",
+    "discount_percent": 17,
+    "name": "كاميرا مراقبة داخلية E30 بدقة 4K من يوفي",
+    "url": "https://www.amazon.sa/dp/B0DK6ZV33D?tag=pmme06-21",
+    "fee_bucket": "electronics_pc_wireless_camera_video_games_giftcard",
+    "fee_rate": 0.02,
+    "estimated_commission": 4.98,
+    "ts": "2026-12-07T08:40:06+00:00",
     "promo_codes": [
-      "NEW20",
-      "SUPER20"
+      "SUPER20",
+      "APPX30"
     ],
-    "promo_line": "🎟️ كود إضافي: <b>NEW20</b> (للعملاء الجدد، 20% حتى 30 ريال) و<b>SUPER20</b> (برايم، 20% حتى 75 ريال)",
-    "price": 319.0,
-    "was_price": 399.0
+    "promo_line": "🎟️ كود إضافي: <b>SUPER20</b> (برايم، 20% حتى 75 ريال) و<b>APPX30</b> (التطبيق، 10% حتى 30 ريال)",
+    "price": 249.0,
+    "was_price": 299.0
   },
-  "last_template": 6,
+  "last_template": 4,
   "last_type": "CHAIR",
-  "last_fee_bucket": "all_other"
+  "last_fee_bucket": "electronics_pc_wireless_camera_video_games_giftcard"
 }
