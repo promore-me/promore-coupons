@@ -4626,6 +4626,15 @@
       "message_id": 2307,
       "event_id": null,
       "ts": "2026-12-07T20:40:06+03:00"
+    },
+    "2026-12-07T20:45": {
+      "kind": "coupon",
+      "asin": null,
+      "store_key": "osma",
+      "code": null,
+      "message_id": 2308,
+      "event_id": null,
+      "ts": "2026-12-07T20:45:06+03:00"
     }
   }
 }
