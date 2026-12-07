@@ -3758,29 +3758,38 @@
       "url": "https://www.amazon.sa/dp/B08C5VW8MF?tag=pmme06-21",
       "price": 15.89,
       "was_price": 21.94
+    },
+    {
+      "asin": "B07QP3WK4N",
+      "ts": "2026-12-07T09:40:40+00:00",
+      "discount_percent": 25,
+      "name": "مدفأة تعمل بالزيت بـ9 من بلاك اند ديكر",
+      "url": "https://www.amazon.sa/dp/B07QP3WK4N?tag=pmme06-21",
+      "price": 388.9,
+      "was_price": 519.0
     }
   ],
   "last_draft": {
-    "asin": "B08C5VW8MF",
-    "template": 1,
+    "asin": "B07QP3WK4N",
+    "template": 2,
     "cta": null,
     "product_type": null,
-    "discount_percent": 28,
-    "name": "زيت نباتي من ساني",
-    "url": "https://www.amazon.sa/dp/B08C5VW8MF?tag=pmme06-21",
+    "discount_percent": 25,
+    "name": "مدفأة تعمل بالزيت بـ9 من بلاك اند ديكر",
+    "url": "https://www.amazon.sa/dp/B07QP3WK4N?tag=pmme06-21",
     "fee_bucket": "all_other",
     "fee_rate": 0.08,
-    "estimated_commission": 1.2712,
-    "ts": "2026-12-07T09:20:06+00:00",
+    "estimated_commission": 31.112,
+    "ts": "2026-12-07T09:40:39+00:00",
     "promo_codes": [
-      "SUPER20",
-      "APPX30"
+      "APPX30",
+      "NEW20"
     ],
-    "promo_line": "🎟️ كود إضافي: <b>SUPER20</b> (برايم، 20% حتى 75 ريال) و<b>APPX30</b> (التطبيق، 10% حتى 30 ريال)",
-    "price": 15.89,
-    "was_price": 21.94
+    "promo_line": "🎟️ كود إضافي: <b>APPX30</b> (التطبيق، 10% حتى 30 ريال) و<b>NEW20</b> (للعملاء الجدد، 20% حتى 30 ريال)",
+    "price": 388.9,
+    "was_price": 519.0
   },
-  "last_template": 1,
+  "last_template": 2,
   "last_type": "INCONTINENCE_PROTECTOR",
   "last_fee_bucket": "all_other"
 }
