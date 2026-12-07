@@ -1021,7 +1021,7 @@ def cmd_generate(state_path: Path | None = None) -> int:
     if is_telegram_state(state_path):
         # Telegram-only: 24h store + code skip (hard) + X's 3-day marks.
         blocked = cooldown_store_keys(posted, cooldown=TG_OWN_COOLDOWN)
-        hard_blocked = cooldown_store_keys(load_posted(POSTED_JSON), cooldown=COOLDOWN)
+        hard_blocked = cooldown_store_keys(load_posted(POSTED_JSON), cooldown=TG_OWN_COOLDOWN)
         log_label = "telegram"
     else:
         # X / default: 3-day own skip (soft among itself) + 12h Telegram marks
