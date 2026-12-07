@@ -58,3 +58,4 @@
 2026-12-07 | telegram | كوبون+crocs | https://t.me/promoredotme/2311
 2026-12-07 | telegram | أمازون | https://t.me/promoredotme/2312
 2026-12-07 | telegram | كوبون+foot-locker | https://t.me/promoredotme/2313
+2026-12-07 | telegram | أمازون | https://t.me/promoredotme/2315
