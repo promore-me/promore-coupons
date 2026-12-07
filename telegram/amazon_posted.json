@@ -3884,29 +3884,38 @@
       "url": "https://www.amazon.sa/dp/B0GQVB1W3H?tag=pmme06-21",
       "price": 3349.0,
       "was_price": 3949.0
+    },
+    {
+      "asin": "B0H4QPG1Z2",
+      "ts": "2026-12-07T14:40:46+00:00",
+      "discount_percent": 35,
+      "name": "بوابة G5 الذكية تي تي لوك لأقفال الأبواب من ماكايورون",
+      "url": "https://www.amazon.sa/dp/B0H4QPG1Z2?tag=pmme06-21",
+      "price": 78.09,
+      "was_price": 119.99
     }
   ],
   "last_draft": {
-    "asin": "B0GQVB1W3H",
-    "template": 0,
+    "asin": "B0H4QPG1Z2",
+    "template": 3,
     "cta": null,
-    "product_type": "TABLET_COMPUTER",
-    "discount_percent": 15,
-    "name": "ايباد اير واي فاي من آبل",
-    "url": "https://www.amazon.sa/dp/B0GQVB1W3H?tag=pmme06-21",
-    "fee_bucket": "electronics_pc_wireless_camera_video_games_giftcard",
-    "fee_rate": 0.02,
-    "estimated_commission": 66.98,
-    "ts": "2026-12-07T14:00:07+00:00",
+    "product_type": null,
+    "discount_percent": 35,
+    "name": "بوابة G5 الذكية تي تي لوك لأقفال الأبواب من ماكايورون",
+    "url": "https://www.amazon.sa/dp/B0H4QPG1Z2?tag=pmme06-21",
+    "fee_bucket": "all_other",
+    "fee_rate": 0.08,
+    "estimated_commission": 6.2472,
+    "ts": "2026-12-07T14:40:44+00:00",
     "promo_codes": [
-      "SUPER20",
-      "APPX30"
+      "APPX30",
+      "NEW20"
     ],
-    "promo_line": "🎟️ كود إضافي: <b>SUPER20</b> (برايم، 20% حتى 75 ريال) و<b>APPX30</b> (التطبيق، 10% حتى 30 ريال)",
-    "price": 3349.0,
-    "was_price": 3949.0
+    "promo_line": "🎟️ كود إضافي: <b>APPX30</b> (التطبيق، 10% حتى 30 ريال) و<b>NEW20</b> (للعملاء الجدد، 20% حتى 30 ريال)",
+    "price": 78.09,
+    "was_price": 119.99
   },
-  "last_template": 0,
+  "last_template": 3,
   "last_type": "TABLET_COMPUTER",
-  "last_fee_bucket": "electronics_pc_wireless_camera_video_games_giftcard"
+  "last_fee_bucket": "all_other"
 }
