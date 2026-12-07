@@ -65,3 +65,4 @@
 2026-12-07 | telegram | أمازون | https://t.me/promoredotme/2319
 2026-12-07 | telegram | كوبون+watsons | https://t.me/promoredotme/2320
 2026-12-07 | telegram | كوبون+toyou | https://t.me/promoredotme/2321
+2026-12-07 | telegram | كوبون+ubuy | https://t.me/promoredotme/2322

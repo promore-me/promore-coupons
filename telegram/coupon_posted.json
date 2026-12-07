@@ -2136,6 +2136,12 @@
       "posted_at": "2026-12-07T21:45:09+0300",
       "template_id": 0,
       "code": "G206"
+    },
+    {
+      "store_key": "ubuy",
+      "posted_at": "2026-12-07T21:50:09+0300",
+      "template_id": 2,
+      "code": "UBUD425"
     }
   ]
 }
