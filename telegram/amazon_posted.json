@@ -3686,29 +3686,38 @@
       "url": "https://www.amazon.sa/dp/B0DTHMFMKP?tag=pmme06-21",
       "price": 1079.0,
       "was_price": 1399.0
+    },
+    {
+      "asin": "B0GVXCKH4Q",
+      "ts": "2026-12-07T07:20:07+00:00",
+      "discount_percent": 51,
+      "name": "مكنسة كهربائية روبوتية من روبوروك بتفريغ ذاتي",
+      "url": "https://www.amazon.sa/dp/B0GVXCKH4Q?tag=pmme06-21",
+      "price": 1749.0,
+      "was_price": 3599.0
     }
   ],
   "last_draft": {
-    "asin": "B0DTHMFMKP",
-    "template": 6,
+    "asin": "B0GVXCKH4Q",
+    "template": 4,
     "cta": null,
-    "product_type": "LOCK",
-    "discount_percent": 23,
-    "name": "قفل امان ذكي فامي لوك اس من يوفي",
-    "url": "https://www.amazon.sa/dp/B0DTHMFMKP?tag=pmme06-21",
-    "fee_bucket": "electronics_pc_wireless_camera_video_games_giftcard",
-    "fee_rate": 0.02,
-    "estimated_commission": 21.58,
-    "ts": "2026-12-07T07:00:07+00:00",
+    "product_type": "ROBOTIC_VACUUM_CLEANER",
+    "discount_percent": 51,
+    "name": "مكنسة كهربائية روبوتية من روبوروك بتفريغ ذاتي",
+    "url": "https://www.amazon.sa/dp/B0GVXCKH4Q?tag=pmme06-21",
+    "fee_bucket": "home_grocery_outdoor_appliances_pets_toys",
+    "fee_rate": 0.04,
+    "estimated_commission": 69.96,
+    "ts": "2026-12-07T07:20:06+00:00",
     "promo_codes": [
-      "APPX30",
-      "NEW20"
+      "NEW20",
+      "SUPER20"
     ],
-    "promo_line": "🎟️ كود إضافي: <b>APPX30</b> (التطبيق، 10% حتى 30 ريال) و<b>NEW20</b> (للعملاء الجدد، 20% حتى 30 ريال)",
-    "price": 1079.0,
-    "was_price": 1399.0
+    "promo_line": "🎟️ كود إضافي: <b>NEW20</b> (للعملاء الجدد، 20% حتى 30 ريال) و<b>SUPER20</b> (برايم، 20% حتى 75 ريال)",
+    "price": 1749.0,
+    "was_price": 3599.0
   },
-  "last_template": 6,
-  "last_type": "LOCK",
-  "last_fee_bucket": "electronics_pc_wireless_camera_video_games_giftcard"
+  "last_template": 4,
+  "last_type": "ROBOTIC_VACUUM_CLEANER",
+  "last_fee_bucket": "home_grocery_outdoor_appliances_pets_toys"
 }
