@@ -2100,6 +2100,12 @@
       "posted_at": "2026-12-07T21:00:09+0300",
       "template_id": 2,
       "code": "RN"
+    },
+    {
+      "store_key": "foot-locker",
+      "posted_at": "2026-12-07T21:10:09+0300",
+      "template_id": 0,
+      "code": "DZP6"
     }
   ]
 }
