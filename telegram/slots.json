@@ -4536,6 +4536,15 @@
       "message_id": 2297,
       "event_id": null,
       "ts": "2026-12-07T19:40:06+03:00"
+    },
+    "2026-12-07T19:50": {
+      "kind": "coupon",
+      "asin": null,
+      "store_key": "hm",
+      "code": null,
+      "message_id": 2298,
+      "event_id": null,
+      "ts": "2026-12-07T19:50:06+03:00"
     }
   }
 }

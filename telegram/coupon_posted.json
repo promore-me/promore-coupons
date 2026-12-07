@@ -2046,6 +2046,12 @@
       "posted_at": "2026-12-07T19:30:09+0300",
       "template_id": 4,
       "code": "GFD40"
+    },
+    {
+      "store_key": "hm",
+      "posted_at": "2026-12-07T19:50:09+0300",
+      "template_id": 0,
+      "code": "DWMX"
     }
   ]
 }
