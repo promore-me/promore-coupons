@@ -4001,29 +4001,38 @@
       "url": "https://www.amazon.sa/dp/B0B129KTPF?tag=pmme06-21",
       "price": 949.0,
       "was_price": 1399.0
+    },
+    {
+      "asin": "B0H3399P28",
+      "ts": "2026-12-07T21:30:08+00:00",
+      "discount_percent": 19,
+      "name": "كاميرا سيارة M550 ماكس ثلاث قنوات من جيجابايت",
+      "url": "https://www.amazon.sa/dp/B0H3399P28?tag=pmme06-21",
+      "price": 412.29,
+      "was_price": 509.0
     }
   ],
   "last_draft": {
-    "asin": "B0B129KTPF",
-    "template": 0,
+    "asin": "B0H3399P28",
+    "template": 3,
     "cta": null,
-    "product_type": "CHAIR",
-    "discount_percent": 32,
-    "name": "كرسي تنفيذي من إيفوماو للمكتب",
-    "url": "https://www.amazon.sa/dp/B0B129KTPF?tag=pmme06-21",
-    "fee_bucket": "furniture_music_office_tools",
-    "fee_rate": 0.05,
-    "estimated_commission": 47.45,
-    "ts": "2026-12-07T21:20:07+00:00",
+    "product_type": "ONBOARD_CAMERA",
+    "discount_percent": 19,
+    "name": "كاميرا سيارة M550 ماكس ثلاث قنوات من جيجابايت",
+    "url": "https://www.amazon.sa/dp/B0H3399P28?tag=pmme06-21",
+    "fee_bucket": "electronics_pc_wireless_camera_video_games_giftcard",
+    "fee_rate": 0.02,
+    "estimated_commission": 8.2458,
+    "ts": "2026-12-07T21:30:07+00:00",
     "promo_codes": [
-      "APPX30",
-      "NEW20"
+      "NEW20",
+      "APPX30"
     ],
-    "promo_line": "🎟️ كود إضافي: <b>APPX30</b> (التطبيق، 10% حتى 30 ريال) و<b>NEW20</b> (للعملاء الجدد، 20% حتى 30 ريال)",
-    "price": 949.0,
-    "was_price": 1399.0
+    "promo_line": "🎟️ كود إضافي: <b>NEW20</b> (للعملاء الجدد، 20% حتى 30 ريال) و<b>APPX30</b> (التطبيق، 10% حتى 30 ريال)",
+    "price": 412.29,
+    "was_price": 509.0
   },
-  "last_template": 0,
-  "last_type": "CHAIR",
-  "last_fee_bucket": "furniture_music_office_tools"
+  "last_template": 3,
+  "last_type": "ONBOARD_CAMERA",
+  "last_fee_bucket": "electronics_pc_wireless_camera_video_games_giftcard"
 }
