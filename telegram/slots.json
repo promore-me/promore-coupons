@@ -4244,6 +4244,15 @@
       "message_id": 2264,
       "event_id": null,
       "ts": "2026-12-07T09:20:06+03:00"
+    },
+    "2026-12-07T09:40": {
+      "kind": "amazon",
+      "asin": "B0DVJD53KB",
+      "store_key": null,
+      "code": null,
+      "message_id": 2265,
+      "event_id": null,
+      "ts": "2026-12-07T09:40:06+03:00"
     }
   }
 }

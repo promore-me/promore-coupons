@@ -3668,29 +3668,38 @@
       "url": "https://www.amazon.sa/dp/B0GD17Y698?tag=pmme06-21",
       "price": 60.09,
       "was_price": 87.99
+    },
+    {
+      "asin": "B0DVJD53KB",
+      "ts": "2026-12-07T06:40:09+00:00",
+      "discount_percent": 15,
+      "name": "بوتجاز 5 شعلات مفاتيح جانبية من جي ال",
+      "url": "https://www.amazon.sa/dp/B0DVJD53KB?tag=pmme06-21",
+      "price": 779.0,
+      "was_price": 915.0
     }
   ],
   "last_draft": {
-    "asin": "B0GD17Y698",
-    "template": 5,
+    "asin": "B0DVJD53KB",
+    "template": 0,
     "cta": null,
     "product_type": null,
-    "discount_percent": 32,
-    "name": "بوابة جي 2 الذكية تي تي من ماكايورون",
-    "url": "https://www.amazon.sa/dp/B0GD17Y698?tag=pmme06-21",
+    "discount_percent": 15,
+    "name": "بوتجاز 5 شعلات مفاتيح جانبية من جي ال",
+    "url": "https://www.amazon.sa/dp/B0DVJD53KB?tag=pmme06-21",
     "fee_bucket": "all_other",
     "fee_rate": 0.08,
-    "estimated_commission": 4.8072,
-    "ts": "2026-12-07T06:20:28+00:00",
+    "estimated_commission": 62.32,
+    "ts": "2026-12-07T06:40:07+00:00",
     "promo_codes": [
-      "SUPER20",
-      "APPX30"
+      "APPX30",
+      "NEW20"
     ],
-    "promo_line": "🎟️ كود إضافي: <b>SUPER20</b> (برايم، 20% حتى 75 ريال) و<b>APPX30</b> (التطبيق، 10% حتى 30 ريال)",
-    "price": 60.09,
-    "was_price": 87.99
+    "promo_line": "🎟️ كود إضافي: <b>APPX30</b> (التطبيق، 10% حتى 30 ريال) و<b>NEW20</b> (للعملاء الجدد، 20% حتى 30 ريال)",
+    "price": 779.0,
+    "was_price": 915.0
   },
-  "last_template": 5,
+  "last_template": 0,
   "last_type": "STROLLER",
   "last_fee_bucket": "all_other"
 }
