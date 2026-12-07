@@ -3938,29 +3938,38 @@
       "url": "https://www.amazon.sa/dp/B0DZ62HK83?tag=pmme06-21",
       "price": 489.99,
       "was_price": 799.99
+    },
+    {
+      "asin": "B075QJRFFR",
+      "ts": "2026-12-07T17:30:08+00:00",
+      "discount_percent": 48,
+      "name": "مكنسة كهربائية باور برو مدمجة من فيليبس",
+      "url": "https://www.amazon.sa/dp/B075QJRFFR?tag=pmme06-21",
+      "price": 341.05,
+      "was_price": 658.0
     }
   ],
   "last_draft": {
-    "asin": "B0DZ62HK83",
-    "template": 6,
+    "asin": "B075QJRFFR",
+    "template": 5,
     "cta": null,
     "product_type": null,
-    "discount_percent": 39,
-    "name": "تابلت اندرويد 16 مطور 2026 من تابوي",
-    "url": "https://www.amazon.sa/dp/B0DZ62HK83?tag=pmme06-21",
-    "fee_bucket": "electronics_pc_wireless_camera_video_games_giftcard",
-    "fee_rate": 0.02,
-    "estimated_commission": 9.7998,
-    "ts": "2026-12-07T17:20:06+00:00",
+    "discount_percent": 48,
+    "name": "مكنسة كهربائية باور برو مدمجة من فيليبس",
+    "url": "https://www.amazon.sa/dp/B075QJRFFR?tag=pmme06-21",
+    "fee_bucket": "home_grocery_outdoor_appliances_pets_toys",
+    "fee_rate": 0.04,
+    "estimated_commission": 13.642,
+    "ts": "2026-12-07T17:30:06+00:00",
     "promo_codes": [
-      "NEW20",
-      "SUPER20"
+      "SUPER20",
+      "APPX30"
     ],
-    "promo_line": "🎟️ كود إضافي: <b>NEW20</b> (للعملاء الجدد، 20% حتى 30 ريال) و<b>SUPER20</b> (برايم، 20% حتى 75 ريال)",
-    "price": 489.99,
-    "was_price": 799.99
+    "promo_line": "🎟️ كود إضافي: <b>SUPER20</b> (برايم، 20% حتى 75 ريال) و<b>APPX30</b> (التطبيق، 10% حتى 30 ريال)",
+    "price": 341.05,
+    "was_price": 658.0
   },
-  "last_template": 6,
+  "last_template": 5,
   "last_type": "TABLET_COMPUTER",
-  "last_fee_bucket": "electronics_pc_wireless_camera_video_games_giftcard"
+  "last_fee_bucket": "home_grocery_outdoor_appliances_pets_toys"
 }
