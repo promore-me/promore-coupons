@@ -72,3 +72,4 @@
 2026-12-07 | telegram | كوبون+noon-now | https://t.me/promoredotme/2327
 2026-12-07 | telegram | كوبون+fashion-sa | https://t.me/promoredotme/2328
 2026-12-07 | telegram | كوبون+yola | https://t.me/promoredotme/2329
+2026-12-07 | telegram | كوبون+the-entertainer | https://t.me/promoredotme/2330
