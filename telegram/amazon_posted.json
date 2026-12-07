@@ -3785,29 +3785,38 @@
       "url": "https://www.amazon.sa/dp/B0HB38QT9R?tag=pmme06-21",
       "price": 418.77,
       "was_price": 499.99
+    },
+    {
+      "asin": "B0GH2JZNJV",
+      "ts": "2026-12-07T10:10:07+00:00",
+      "discount_percent": 15,
+      "name": "شاشة العاب منحنية 61 سم من كروا 180Hz",
+      "url": "https://www.amazon.sa/dp/B0GH2JZNJV?tag=pmme06-21",
+      "price": 389.95,
+      "was_price": 459.99
     }
   ],
   "last_draft": {
-    "asin": "B0HB38QT9R",
-    "template": 2,
+    "asin": "B0GH2JZNJV",
+    "template": 0,
     "cta": null,
-    "product_type": null,
-    "discount_percent": 16,
-    "name": "قفل باب ذكي بمغلاق 6068 من الألومنيوم من ماكايرون",
-    "url": "https://www.amazon.sa/dp/B0HB38QT9R?tag=pmme06-21",
+    "product_type": "MONITOR",
+    "discount_percent": 15,
+    "name": "شاشة العاب منحنية 61 سم من كروا 180Hz",
+    "url": "https://www.amazon.sa/dp/B0GH2JZNJV?tag=pmme06-21",
     "fee_bucket": "electronics_pc_wireless_camera_video_games_giftcard",
     "fee_rate": 0.02,
-    "estimated_commission": 8.3754,
-    "ts": "2026-12-07T10:00:06+00:00",
+    "estimated_commission": 7.799,
+    "ts": "2026-12-07T10:10:06+00:00",
     "promo_codes": [
-      "SUPER20",
-      "APPX30"
+      "APPX30",
+      "NEW20"
     ],
-    "promo_line": "🎟️ كود إضافي: <b>SUPER20</b> (برايم، 20% حتى 75 ريال) و<b>APPX30</b> (التطبيق، 10% حتى 30 ريال)",
-    "price": 418.77,
-    "was_price": 499.99
+    "promo_line": "🎟️ كود إضافي: <b>APPX30</b> (التطبيق، 10% حتى 30 ريال) و<b>NEW20</b> (للعملاء الجدد، 20% حتى 30 ريال)",
+    "price": 389.95,
+    "was_price": 459.99
   },
-  "last_template": 2,
-  "last_type": "AUTO_OIL",
+  "last_template": 0,
+  "last_type": "MONITOR",
   "last_fee_bucket": "electronics_pc_wireless_camera_video_games_giftcard"
 }
