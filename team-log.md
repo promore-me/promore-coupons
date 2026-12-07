@@ -74,3 +74,4 @@
 2026-12-07 | telegram | كوبون+yola | https://t.me/promoredotme/2329
 2026-12-07 | telegram | كوبون+the-entertainer | https://t.me/promoredotme/2330
 2026-12-07 | telegram | أمازون | https://t.me/promoredotme/2331
+2026-12-07 | telegram | كوبون+cartlow | https://t.me/promoredotme/2332
