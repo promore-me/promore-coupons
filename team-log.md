@@ -53,3 +53,4 @@
 2026-12-07 | telegram | كوبون+squatwolf | https://t.me/promoredotme/2306
 2026-12-07 | telegram | كوبون+right-bite-ksa | https://t.me/promoredotme/2307
 2026-12-07 | telegram | كوبون+osma | https://t.me/promoredotme/2308
+2026-12-07 | telegram | كوبون+under-armour | https://t.me/promoredotme/2309
