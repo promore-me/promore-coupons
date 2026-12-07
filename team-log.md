@@ -60,3 +60,4 @@
 2026-12-07 | telegram | كوبون+foot-locker | https://t.me/promoredotme/2313
 2026-12-07 | telegram | أمازون | https://t.me/promoredotme/2315
 2026-12-07 | telegram | كوبون+muji | https://t.me/promoredotme/2316
+2026-12-07 | telegram | كوبون+raising-canes | https://t.me/promoredotme/2317
