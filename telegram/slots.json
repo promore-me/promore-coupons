@@ -4478,6 +4478,15 @@
       "message_id": 2290,
       "event_id": null,
       "ts": "2026-12-07T18:31:19+03:00"
+    },
+    "2026-12-07T18:40": {
+      "kind": "coupon",
+      "asin": null,
+      "store_key": "new-balance",
+      "code": null,
+      "message_id": 2291,
+      "event_id": null,
+      "ts": "2026-12-07T18:40:06+03:00"
     }
   }
 }
