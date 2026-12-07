@@ -3794,29 +3794,38 @@
       "url": "https://www.amazon.sa/dp/B0GH2JZNJV?tag=pmme06-21",
       "price": 389.95,
       "was_price": 459.99
+    },
+    {
+      "asin": "B0DKW75VC5",
+      "ts": "2026-12-07T10:20:08+00:00",
+      "discount_percent": 26,
+      "name": "ساوند كور سماعات Q30 من انكر",
+      "url": "https://www.amazon.sa/dp/B0DKW75VC5?tag=pmme06-21",
+      "price": 169.0,
+      "was_price": 229.0
     }
   ],
   "last_draft": {
-    "asin": "B0GH2JZNJV",
-    "template": 0,
+    "asin": "B0DKW75VC5",
+    "template": 2,
     "cta": null,
-    "product_type": "MONITOR",
-    "discount_percent": 15,
-    "name": "شاشة العاب منحنية 61 سم من كروا 180Hz",
-    "url": "https://www.amazon.sa/dp/B0GH2JZNJV?tag=pmme06-21",
+    "product_type": "HEADPHONES",
+    "discount_percent": 26,
+    "name": "ساوند كور سماعات Q30 من انكر",
+    "url": "https://www.amazon.sa/dp/B0DKW75VC5?tag=pmme06-21",
     "fee_bucket": "electronics_pc_wireless_camera_video_games_giftcard",
     "fee_rate": 0.02,
-    "estimated_commission": 7.799,
-    "ts": "2026-12-07T10:10:06+00:00",
+    "estimated_commission": 3.38,
+    "ts": "2026-12-07T10:20:06+00:00",
     "promo_codes": [
-      "APPX30",
-      "NEW20"
+      "NEW20",
+      "SUPER20"
     ],
-    "promo_line": "🎟️ كود إضافي: <b>APPX30</b> (التطبيق، 10% حتى 30 ريال) و<b>NEW20</b> (للعملاء الجدد، 20% حتى 30 ريال)",
-    "price": 389.95,
-    "was_price": 459.99
+    "promo_line": "🎟️ كود إضافي: <b>NEW20</b> (للعملاء الجدد، 20% حتى 30 ريال) و<b>SUPER20</b> (برايم، 20% حتى 75 ريال)",
+    "price": 169.0,
+    "was_price": 229.0
   },
-  "last_template": 0,
-  "last_type": "MONITOR",
+  "last_template": 2,
+  "last_type": "HEADPHONES",
   "last_fee_bucket": "electronics_pc_wireless_camera_video_games_giftcard"
 }
