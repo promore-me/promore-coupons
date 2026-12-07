@@ -43,3 +43,4 @@
 2026-12-07 | telegram | كوبون+sun-and-sand-sports | https://t.me/promoredotme/2296
 2026-12-07 | telegram | أمازون | https://t.me/promoredotme/2297
 2026-12-07 | telegram | كوبون+hm | https://t.me/promoredotme/2298
+2026-12-07 | telegram | أمازون | https://t.me/promoredotme/2299
