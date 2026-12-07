@@ -3695,29 +3695,38 @@
       "url": "https://www.amazon.sa/dp/B0GVXCKH4Q?tag=pmme06-21",
       "price": 1749.0,
       "was_price": 3599.0
+    },
+    {
+      "asin": "B0CVX37Y93",
+      "ts": "2026-12-07T07:40:08+00:00",
+      "discount_percent": 16,
+      "name": "مكنسة كهربائية فلور ون ستريتش اس من تينيكو",
+      "url": "https://www.amazon.sa/dp/B0CVX37Y93?tag=pmme06-21",
+      "price": 1599.0,
+      "was_price": 1899.0
     }
   ],
   "last_draft": {
-    "asin": "B0GVXCKH4Q",
-    "template": 4,
+    "asin": "B0CVX37Y93",
+    "template": 3,
     "cta": null,
-    "product_type": "ROBOTIC_VACUUM_CLEANER",
-    "discount_percent": 51,
-    "name": "مكنسة كهربائية روبوتية من روبوروك بتفريغ ذاتي",
-    "url": "https://www.amazon.sa/dp/B0GVXCKH4Q?tag=pmme06-21",
+    "product_type": "VACUUM_CLEANER",
+    "discount_percent": 16,
+    "name": "مكنسة كهربائية فلور ون ستريتش اس من تينيكو",
+    "url": "https://www.amazon.sa/dp/B0CVX37Y93?tag=pmme06-21",
     "fee_bucket": "home_grocery_outdoor_appliances_pets_toys",
     "fee_rate": 0.04,
-    "estimated_commission": 69.96,
-    "ts": "2026-12-07T07:20:06+00:00",
+    "estimated_commission": 63.96,
+    "ts": "2026-12-07T07:40:06+00:00",
     "promo_codes": [
-      "NEW20",
-      "SUPER20"
+      "SUPER20",
+      "APPX30"
     ],
-    "promo_line": "🎟️ كود إضافي: <b>NEW20</b> (للعملاء الجدد، 20% حتى 30 ريال) و<b>SUPER20</b> (برايم، 20% حتى 75 ريال)",
-    "price": 1749.0,
-    "was_price": 3599.0
+    "promo_line": "🎟️ كود إضافي: <b>SUPER20</b> (برايم، 20% حتى 75 ريال) و<b>APPX30</b> (التطبيق، 10% حتى 30 ريال)",
+    "price": 1599.0,
+    "was_price": 1899.0
   },
-  "last_template": 4,
-  "last_type": "ROBOTIC_VACUUM_CLEANER",
+  "last_template": 3,
+  "last_type": "VACUUM_CLEANER",
   "last_fee_bucket": "home_grocery_outdoor_appliances_pets_toys"
 }
