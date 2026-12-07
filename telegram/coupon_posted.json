@@ -2154,6 +2154,12 @@
       "posted_at": "2026-12-07T22:00:10+0300",
       "template_id": 4,
       "code": "FRB"
+    },
+    {
+      "store_key": "under-500",
+      "posted_at": "2026-12-07T22:05:09+0300",
+      "template_id": 3,
+      "code": "MEALS6"
     }
   ]
 }

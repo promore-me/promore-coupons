@@ -4765,6 +4765,15 @@
       "message_id": 2325,
       "event_id": null,
       "ts": "2026-12-07T22:00:06+03:00"
+    },
+    "2026-12-07T22:05": {
+      "kind": "coupon",
+      "asin": null,
+      "store_key": "under-500",
+      "code": null,
+      "message_id": 2326,
+      "event_id": null,
+      "ts": "2026-12-07T22:05:06+03:00"
     }
   }
 }

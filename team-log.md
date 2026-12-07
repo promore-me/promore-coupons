@@ -68,3 +68,4 @@
 2026-12-07 | telegram | كوبون+ubuy | https://t.me/promoredotme/2322
 2026-12-07 | telegram | كوبون+mothercare | https://t.me/promoredotme/2324
 2026-12-07 | telegram | كوبون+vogacloset | https://t.me/promoredotme/2325
+2026-12-07 | telegram | كوبون+under-500 | https://t.me/promoredotme/2326
