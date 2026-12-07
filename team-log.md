@@ -40,3 +40,4 @@
 2026-12-07 | telegram | كوبون+jeeny | https://t.me/promoredotme/2292
 2026-12-07 | telegram | كوبون+victorias-secret | https://t.me/promoredotme/2294
 2026-12-07 | telegram | أمازون | https://t.me/promoredotme/2295
+2026-12-07 | telegram | كوبون+sun-and-sand-sports | https://t.me/promoredotme/2296

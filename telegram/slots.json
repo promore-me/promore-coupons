@@ -4518,6 +4518,15 @@
       "message_id": 2295,
       "event_id": null,
       "ts": "2026-12-07T19:20:07+03:00"
+    },
+    "2026-12-07T19:30": {
+      "kind": "coupon",
+      "asin": null,
+      "store_key": "sun-and-sand-sports",
+      "code": null,
+      "message_id": 2296,
+      "event_id": null,
+      "ts": "2026-12-07T19:30:06+03:00"
     }
   }
 }
