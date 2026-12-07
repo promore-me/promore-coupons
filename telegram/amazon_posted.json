@@ -3875,29 +3875,38 @@
       "url": "https://www.amazon.sa/dp/B08BBYG117?tag=pmme06-21",
       "price": 899.99,
       "was_price": 1409.99
+    },
+    {
+      "asin": "B0GQVB1W3H",
+      "ts": "2026-12-07T14:00:09+00:00",
+      "discount_percent": 15,
+      "name": "ايباد اير واي فاي من آبل",
+      "url": "https://www.amazon.sa/dp/B0GQVB1W3H?tag=pmme06-21",
+      "price": 3349.0,
+      "was_price": 3949.0
     }
   ],
   "last_draft": {
-    "asin": "B08BBYG117",
-    "template": 6,
+    "asin": "B0GQVB1W3H",
+    "template": 0,
     "cta": null,
-    "product_type": "CHAIR",
-    "discount_percent": 36,
-    "name": "كرسي حديث من سيهو للمكتب والألعاب بمسند رأس",
-    "url": "https://www.amazon.sa/dp/B08BBYG117?tag=pmme06-21",
-    "fee_bucket": "furniture_music_office_tools",
-    "fee_rate": 0.05,
-    "estimated_commission": 44.9995,
-    "ts": "2026-12-07T13:40:07+00:00",
+    "product_type": "TABLET_COMPUTER",
+    "discount_percent": 15,
+    "name": "ايباد اير واي فاي من آبل",
+    "url": "https://www.amazon.sa/dp/B0GQVB1W3H?tag=pmme06-21",
+    "fee_bucket": "electronics_pc_wireless_camera_video_games_giftcard",
+    "fee_rate": 0.02,
+    "estimated_commission": 66.98,
+    "ts": "2026-12-07T14:00:07+00:00",
     "promo_codes": [
-      "NEW20",
-      "SUPER20"
+      "SUPER20",
+      "APPX30"
     ],
-    "promo_line": "🎟️ كود إضافي: <b>NEW20</b> (للعملاء الجدد، 20% حتى 30 ريال) و<b>SUPER20</b> (برايم، 20% حتى 75 ريال)",
-    "price": 899.99,
-    "was_price": 1409.99
+    "promo_line": "🎟️ كود إضافي: <b>SUPER20</b> (برايم، 20% حتى 75 ريال) و<b>APPX30</b> (التطبيق، 10% حتى 30 ريال)",
+    "price": 3349.0,
+    "was_price": 3949.0
   },
-  "last_template": 6,
-  "last_type": "CHAIR",
-  "last_fee_bucket": "furniture_music_office_tools"
+  "last_template": 0,
+  "last_type": "TABLET_COMPUTER",
+  "last_fee_bucket": "electronics_pc_wireless_camera_video_games_giftcard"
 }
