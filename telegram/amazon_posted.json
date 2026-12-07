@@ -3839,29 +3839,38 @@
       "url": "https://www.amazon.sa/dp/B0D458QDVN?tag=pmme06-21",
       "price": 249.55,
       "was_price": 326.21
+    },
+    {
+      "asin": "B0882QLRT2",
+      "ts": "2026-12-07T12:40:09+00:00",
+      "discount_percent": 57,
+      "name": "كلينكس مناديل وجه نايلون فائق القوة طبقتان",
+      "url": "https://www.amazon.sa/dp/B0882QLRT2?tag=pmme06-21",
+      "price": 14.5,
+      "was_price": 33.95
     }
   ],
   "last_draft": {
-    "asin": "B0D458QDVN",
-    "template": 5,
+    "asin": "B0882QLRT2",
+    "template": 6,
     "cta": null,
-    "product_type": null,
-    "discount_percent": 24,
-    "name": "ميكروفون ديناميكي من فيفاين",
-    "url": "https://www.amazon.sa/dp/B0D458QDVN?tag=pmme06-21",
-    "fee_bucket": "electronics_pc_wireless_camera_video_games_giftcard",
-    "fee_rate": 0.02,
-    "estimated_commission": 4.991,
-    "ts": "2026-12-07T12:20:07+00:00",
+    "product_type": "FACIAL_TISSUE",
+    "discount_percent": 57,
+    "name": "كلينكس مناديل وجه نايلون فائق القوة طبقتان",
+    "url": "https://www.amazon.sa/dp/B0882QLRT2?tag=pmme06-21",
+    "fee_bucket": "baby_beauty_health_sports_auto",
+    "fee_rate": 0.07,
+    "estimated_commission": 1.015,
+    "ts": "2026-12-07T12:40:07+00:00",
     "promo_codes": [
-      "APPX30",
-      "NEW20"
+      "NEW20",
+      "SUPER20"
     ],
-    "promo_line": "🎟️ كود إضافي: <b>APPX30</b> (التطبيق، 10% حتى 30 ريال) و<b>NEW20</b> (للعملاء الجدد، 20% حتى 30 ريال)",
-    "price": 249.55,
-    "was_price": 326.21
+    "promo_line": "🎟️ كود إضافي: <b>NEW20</b> (للعملاء الجدد، 20% حتى 30 ريال) و<b>SUPER20</b> (برايم، 20% حتى 75 ريال)",
+    "price": 14.5,
+    "was_price": 33.95
   },
-  "last_template": 5,
-  "last_type": "CHAIR",
-  "last_fee_bucket": "electronics_pc_wireless_camera_video_games_giftcard"
+  "last_template": 6,
+  "last_type": "FACIAL_TISSUE",
+  "last_fee_bucket": "baby_beauty_health_sports_auto"
 }
