@@ -2058,6 +2058,12 @@
       "posted_at": "2026-12-07T20:05:09+0300",
       "template_id": 0,
       "code": "NM553"
+    },
+    {
+      "store_key": "metro-brazil",
+      "posted_at": "2026-12-07T20:15:09+0300",
+      "template_id": 3,
+      "code": "DCM43"
     }
   ]
 }
