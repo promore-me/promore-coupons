@@ -3713,29 +3713,38 @@
       "url": "https://www.amazon.sa/dp/B0C5RHJRQS?tag=pmme06-21",
       "price": 699.99,
       "was_price": 1209.99
+    },
+    {
+      "asin": "B0H7HXY1GQ",
+      "ts": "2026-12-07T08:20:07+00:00",
+      "discount_percent": 20,
+      "name": "فرن ميكروويف سولو من توشيبا",
+      "url": "https://www.amazon.sa/dp/B0H7HXY1GQ?tag=pmme06-21",
+      "price": 319.0,
+      "was_price": 399.0
     }
   ],
   "last_draft": {
-    "asin": "B0C5RHJRQS",
-    "template": 5,
+    "asin": "B0H7HXY1GQ",
+    "template": 6,
     "cta": null,
-    "product_type": "CHAIR",
-    "discount_percent": 42,
-    "name": "كرسي جيمنج من سيهو للمكتب و الألعاب",
-    "url": "https://www.amazon.sa/dp/B0C5RHJRQS?tag=pmme06-21",
-    "fee_bucket": "furniture_music_office_tools",
-    "fee_rate": 0.05,
-    "estimated_commission": 34.9995,
-    "ts": "2026-12-07T08:00:42+00:00",
+    "product_type": null,
+    "discount_percent": 20,
+    "name": "فرن ميكروويف سولو من توشيبا",
+    "url": "https://www.amazon.sa/dp/B0H7HXY1GQ?tag=pmme06-21",
+    "fee_bucket": "all_other",
+    "fee_rate": 0.08,
+    "estimated_commission": 25.52,
+    "ts": "2026-12-07T08:20:06+00:00",
     "promo_codes": [
-      "APPX30",
-      "NEW20"
+      "NEW20",
+      "SUPER20"
     ],
-    "promo_line": "🎟️ كود إضافي: <b>APPX30</b> (التطبيق، 10% حتى 30 ريال) و<b>NEW20</b> (للعملاء الجدد، 20% حتى 30 ريال)",
-    "price": 699.99,
-    "was_price": 1209.99
+    "promo_line": "🎟️ كود إضافي: <b>NEW20</b> (للعملاء الجدد، 20% حتى 30 ريال) و<b>SUPER20</b> (برايم، 20% حتى 75 ريال)",
+    "price": 319.0,
+    "was_price": 399.0
   },
-  "last_template": 5,
+  "last_template": 6,
   "last_type": "CHAIR",
-  "last_fee_bucket": "furniture_music_office_tools"
+  "last_fee_bucket": "all_other"
 }
