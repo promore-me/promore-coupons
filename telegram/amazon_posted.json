@@ -3974,29 +3974,38 @@
       "url": "https://www.amazon.sa/dp/B0BYCKB6MX?tag=pmme06-21",
       "price": 2209.15,
       "was_price": 2599.0
+    },
+    {
+      "asin": "B0HFNL8N41",
+      "ts": "2026-12-07T19:30:28+00:00",
+      "discount_percent": 45,
+      "name": "تلفزيون سامسونج OLED",
+      "url": "https://www.amazon.sa/dp/B0HFNL8N41?tag=pmme06-21",
+      "price": 3699.0,
+      "was_price": 6699.0
     }
   ],
   "last_draft": {
-    "asin": "B0BYCKB6MX",
-    "template": 2,
+    "asin": "B0HFNL8N41",
+    "template": 0,
     "cta": null,
-    "product_type": "TREADMILL",
-    "discount_percent": 15,
-    "name": "جهاز مشي ار 2 من واكينج باد",
-    "url": "https://www.amazon.sa/dp/B0BYCKB6MX?tag=pmme06-21",
-    "fee_bucket": "baby_beauty_health_sports_auto",
-    "fee_rate": 0.07,
-    "estimated_commission": 154.6405,
-    "ts": "2026-12-07T18:15:06+00:00",
+    "product_type": "TELEVISION",
+    "discount_percent": 45,
+    "name": "تلفزيون سامسونج OLED",
+    "url": "https://www.amazon.sa/dp/B0HFNL8N41?tag=pmme06-21",
+    "fee_bucket": "electronics_pc_wireless_camera_video_games_giftcard",
+    "fee_rate": 0.02,
+    "estimated_commission": 73.98,
+    "ts": "2026-12-07T19:30:27+00:00",
     "promo_codes": [
-      "SUPER20",
-      "APPX30"
+      "APPX30",
+      "NEW20"
     ],
-    "promo_line": "🎟️ كود إضافي: <b>SUPER20</b> (برايم، 20% حتى 75 ريال) و<b>APPX30</b> (التطبيق، 10% حتى 30 ريال)",
-    "price": 2209.15,
-    "was_price": 2599.0
+    "promo_line": "🎟️ كود إضافي: <b>APPX30</b> (التطبيق، 10% حتى 30 ريال) و<b>NEW20</b> (للعملاء الجدد، 20% حتى 30 ريال)",
+    "price": 3699.0,
+    "was_price": 6699.0
   },
-  "last_template": 2,
-  "last_type": "TREADMILL",
-  "last_fee_bucket": "baby_beauty_health_sports_auto"
+  "last_template": 0,
+  "last_type": "TELEVISION",
+  "last_fee_bucket": "electronics_pc_wireless_camera_video_games_giftcard"
 }
