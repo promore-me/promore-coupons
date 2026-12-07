@@ -641,7 +641,24 @@ class GoogleClient:
         return self._request(ga4_metadata_url(self.property_id), None)
 
     def ga_report(self, body: dict) -> dict:
-        return self._request(ga4_run_report_url(self.property_id), body)
+        # GA4 runReport allows at most 4 dateRanges per request; split and merge rows.
+        ranges = body.get("dateRanges") or []
+        if len(ranges) <= 4:
+            return self._request(ga4_run_report_url(self.property_id), body)
+        # Balanced chunks (5 -> 3+2) so each request has 2+ ranges and GA4 keeps the dateRange label.
+        n_parts = -(-len(ranges) // 4)
+        size = -(-len(ranges) // n_parts)
+        merged = None
+        for i in range(0, len(ranges), size):
+            part = dict(body, dateRanges=ranges[i:i + size])
+            resp = self._request(ga4_run_report_url(self.property_id), part) or {}
+            if merged is None:
+                merged = dict(resp)
+                merged["rows"] = list(resp.get("rows") or [])
+            else:
+                merged["rows"].extend(resp.get("rows") or [])
+                merged["rowCount"] = int(merged.get("rowCount") or 0) + int(resp.get("rowCount") or 0)
+        return merged
 
     def gsc_query(self, body: dict) -> dict:
         return self._request(gsc_query_url(self.site), body)
