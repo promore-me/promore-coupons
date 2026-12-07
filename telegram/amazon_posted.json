@@ -3704,29 +3704,38 @@
       "url": "https://www.amazon.sa/dp/B0CVX37Y93?tag=pmme06-21",
       "price": 1599.0,
       "was_price": 1899.0
+    },
+    {
+      "asin": "B0C5RHJRQS",
+      "ts": "2026-12-07T08:00:43+00:00",
+      "discount_percent": 42,
+      "name": "كرسي جيمنج من سيهو للمكتب و الألعاب",
+      "url": "https://www.amazon.sa/dp/B0C5RHJRQS?tag=pmme06-21",
+      "price": 699.99,
+      "was_price": 1209.99
     }
   ],
   "last_draft": {
-    "asin": "B0CVX37Y93",
-    "template": 3,
+    "asin": "B0C5RHJRQS",
+    "template": 5,
     "cta": null,
-    "product_type": "VACUUM_CLEANER",
-    "discount_percent": 16,
-    "name": "مكنسة كهربائية فلور ون ستريتش اس من تينيكو",
-    "url": "https://www.amazon.sa/dp/B0CVX37Y93?tag=pmme06-21",
-    "fee_bucket": "home_grocery_outdoor_appliances_pets_toys",
-    "fee_rate": 0.04,
-    "estimated_commission": 63.96,
-    "ts": "2026-12-07T07:40:06+00:00",
+    "product_type": "CHAIR",
+    "discount_percent": 42,
+    "name": "كرسي جيمنج من سيهو للمكتب و الألعاب",
+    "url": "https://www.amazon.sa/dp/B0C5RHJRQS?tag=pmme06-21",
+    "fee_bucket": "furniture_music_office_tools",
+    "fee_rate": 0.05,
+    "estimated_commission": 34.9995,
+    "ts": "2026-12-07T08:00:42+00:00",
     "promo_codes": [
-      "SUPER20",
-      "APPX30"
+      "APPX30",
+      "NEW20"
     ],
-    "promo_line": "🎟️ كود إضافي: <b>SUPER20</b> (برايم، 20% حتى 75 ريال) و<b>APPX30</b> (التطبيق، 10% حتى 30 ريال)",
-    "price": 1599.0,
-    "was_price": 1899.0
+    "promo_line": "🎟️ كود إضافي: <b>APPX30</b> (التطبيق، 10% حتى 30 ريال) و<b>NEW20</b> (للعملاء الجدد، 20% حتى 30 ريال)",
+    "price": 699.99,
+    "was_price": 1209.99
   },
-  "last_template": 3,
-  "last_type": "VACUUM_CLEANER",
-  "last_fee_bucket": "home_grocery_outdoor_appliances_pets_toys"
+  "last_template": 5,
+  "last_type": "CHAIR",
+  "last_fee_bucket": "furniture_music_office_tools"
 }
