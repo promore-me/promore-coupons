@@ -4774,6 +4774,15 @@
       "message_id": 2326,
       "event_id": null,
       "ts": "2026-12-07T22:05:06+03:00"
+    },
+    "2026-12-07T22:10": {
+      "kind": "coupon",
+      "asin": null,
+      "store_key": "noon-now",
+      "code": null,
+      "message_id": 2327,
+      "event_id": null,
+      "ts": "2026-12-07T22:10:06+03:00"
     }
   }
 }
