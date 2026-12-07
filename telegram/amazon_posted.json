@@ -3929,29 +3929,38 @@
       "url": "https://www.amazon.sa/dp/B09QFSCWD9?tag=pmme06-21",
       "price": 1505.0,
       "was_price": 1999.0
+    },
+    {
+      "asin": "B0DZ62HK83",
+      "ts": "2026-12-07T17:20:08+00:00",
+      "discount_percent": 39,
+      "name": "تابلت اندرويد 16 مطور 2026 من تابوي",
+      "url": "https://www.amazon.sa/dp/B0DZ62HK83?tag=pmme06-21",
+      "price": 489.99,
+      "was_price": 799.99
     }
   ],
   "last_draft": {
-    "asin": "B09QFSCWD9",
-    "template": 2,
+    "asin": "B0DZ62HK83",
+    "template": 6,
     "cta": null,
     "product_type": null,
-    "discount_percent": 25,
-    "name": "ليغو تكنيك Ferrari Daytona SP3 42143",
-    "url": "https://www.amazon.sa/dp/B09QFSCWD9?tag=pmme06-21",
-    "fee_bucket": "furniture_music_office_tools",
-    "fee_rate": 0.05,
-    "estimated_commission": 75.25,
-    "ts": "2026-12-07T17:10:06+00:00",
+    "discount_percent": 39,
+    "name": "تابلت اندرويد 16 مطور 2026 من تابوي",
+    "url": "https://www.amazon.sa/dp/B0DZ62HK83?tag=pmme06-21",
+    "fee_bucket": "electronics_pc_wireless_camera_video_games_giftcard",
+    "fee_rate": 0.02,
+    "estimated_commission": 9.7998,
+    "ts": "2026-12-07T17:20:06+00:00",
     "promo_codes": [
-      "APPX30",
-      "NEW20"
+      "NEW20",
+      "SUPER20"
     ],
-    "promo_line": "🎟️ كود إضافي: <b>APPX30</b> (التطبيق، 10% حتى 30 ريال) و<b>NEW20</b> (للعملاء الجدد، 20% حتى 30 ريال)",
-    "price": 1505.0,
-    "was_price": 1999.0
+    "promo_line": "🎟️ كود إضافي: <b>NEW20</b> (للعملاء الجدد، 20% حتى 30 ريال) و<b>SUPER20</b> (برايم، 20% حتى 75 ريال)",
+    "price": 489.99,
+    "was_price": 799.99
   },
-  "last_template": 2,
+  "last_template": 6,
   "last_type": "TABLET_COMPUTER",
-  "last_fee_bucket": "furniture_music_office_tools"
+  "last_fee_bucket": "electronics_pc_wireless_camera_video_games_giftcard"
 }
