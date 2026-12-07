@@ -51,11 +51,11 @@ LAST_RUN_JSON = DIR / "last_run.json"
 # 3-day X per-store cooldown. X still skips a Telegram store for 12h (dropped
 # only if every remaining store would be blocked). Telegram always honors X's
 # 3-day marks and never relaxes into them. Telegram does not repost the same
-# store offer or the same coupon code within 72 hours.
+# store offer or the same coupon code within 24 hours (owner, 2026-12-07).
 TG_POSTED_JSON = TG_DIR / "coupon_posted.json"
 TG_LAST_RUN_JSON = TG_DIR / "coupon_last_run.json"
-TG_OWN_COOLDOWN = timedelta(hours=72)
-TG_CODE_COOLDOWN = timedelta(hours=72)
+TG_OWN_COOLDOWN = timedelta(hours=24)
+TG_CODE_COOLDOWN = timedelta(hours=24)
 TG_CROSS_COOLDOWN = timedelta(hours=12)
 LOGOS_DIR = DIR / "logos" / "cache"
 OUT_DIR = DIR / "out"
@@ -1019,7 +1019,7 @@ def cmd_generate(state_path: Path | None = None) -> int:
     grouped = group_one_per_store(usable)
     posted = load_posted(state_path)
     if is_telegram_state(state_path):
-        # Telegram-only: 72h store + code skip (hard) + X's 3-day marks.
+        # Telegram-only: 24h store + code skip (hard) + X's 3-day marks.
         blocked = cooldown_store_keys(posted, cooldown=TG_OWN_COOLDOWN)
         hard_blocked = cooldown_store_keys(load_posted(POSTED_JSON), cooldown=COOLDOWN)
         log_label = "telegram"
