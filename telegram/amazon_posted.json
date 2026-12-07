@@ -3812,29 +3812,38 @@
       "url": "https://www.amazon.sa/dp/B0G6ZSSFYY?tag=pmme06-21",
       "price": 999.0,
       "was_price": 1499.0
+    },
+    {
+      "asin": "B0GTVKDV62",
+      "ts": "2026-12-07T11:40:08+00:00",
+      "discount_percent": 19,
+      "name": "مكنسة كهربائية روبوتية من إيكوفاكس بشفط 10000 باسكال",
+      "url": "https://www.amazon.sa/dp/B0GTVKDV62?tag=pmme06-21",
+      "price": 1299.0,
+      "was_price": 1599.0
     }
   ],
   "last_draft": {
-    "asin": "B0G6ZSSFYY",
-    "template": 0,
+    "asin": "B0GTVKDV62",
+    "template": 6,
     "cta": null,
-    "product_type": "CHAIR",
-    "discount_percent": 33,
-    "name": "كرسي مكتب كبير وطويل من القماش للمكتب المنزلي من ايفوماو",
-    "url": "https://www.amazon.sa/dp/B0G6ZSSFYY?tag=pmme06-21",
-    "fee_bucket": "furniture_music_office_tools",
-    "fee_rate": 0.05,
-    "estimated_commission": 49.95,
-    "ts": "2026-12-07T11:20:41+00:00",
+    "product_type": null,
+    "discount_percent": 19,
+    "name": "مكنسة كهربائية روبوتية من إيكوفاكس بشفط 10000 باسكال",
+    "url": "https://www.amazon.sa/dp/B0GTVKDV62?tag=pmme06-21",
+    "fee_bucket": "electronics_pc_wireless_camera_video_games_giftcard",
+    "fee_rate": 0.02,
+    "estimated_commission": 25.98,
+    "ts": "2026-12-07T11:40:07+00:00",
     "promo_codes": [
-      "SUPER20",
-      "APPX30"
+      "APPX30",
+      "NEW20"
     ],
-    "promo_line": "🎟️ كود إضافي: <b>SUPER20</b> (برايم، 20% حتى 75 ريال) و<b>APPX30</b> (التطبيق، 10% حتى 30 ريال)",
-    "price": 999.0,
-    "was_price": 1499.0
+    "promo_line": "🎟️ كود إضافي: <b>APPX30</b> (التطبيق، 10% حتى 30 ريال) و<b>NEW20</b> (للعملاء الجدد، 20% حتى 30 ريال)",
+    "price": 1299.0,
+    "was_price": 1599.0
   },
-  "last_template": 0,
+  "last_template": 6,
   "last_type": "CHAIR",
-  "last_fee_bucket": "furniture_music_office_tools"
+  "last_fee_bucket": "electronics_pc_wireless_camera_video_games_giftcard"
 }
