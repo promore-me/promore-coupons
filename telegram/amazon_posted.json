@@ -3920,29 +3920,38 @@
       "url": "https://www.amazon.sa/dp/B0GQW9LGQF?tag=pmme06-21",
       "price": 3299.0,
       "was_price": 3949.0
+    },
+    {
+      "asin": "B09QFSCWD9",
+      "ts": "2026-12-07T17:10:07+00:00",
+      "discount_percent": 25,
+      "name": "ليغو تكنيك Ferrari Daytona SP3 42143",
+      "url": "https://www.amazon.sa/dp/B09QFSCWD9?tag=pmme06-21",
+      "price": 1505.0,
+      "was_price": 1999.0
     }
   ],
   "last_draft": {
-    "asin": "B0GQW9LGQF",
-    "template": 3,
+    "asin": "B09QFSCWD9",
+    "template": 2,
     "cta": null,
-    "product_type": "TABLET_COMPUTER",
-    "discount_percent": 16,
-    "name": "جهاز ايباد اير واي فاي من آبل",
-    "url": "https://www.amazon.sa/dp/B0GQW9LGQF?tag=pmme06-21",
-    "fee_bucket": "electronics_pc_wireless_camera_video_games_giftcard",
-    "fee_rate": 0.02,
-    "estimated_commission": 65.98,
-    "ts": "2026-12-07T17:00:06+00:00",
+    "product_type": null,
+    "discount_percent": 25,
+    "name": "ليغو تكنيك Ferrari Daytona SP3 42143",
+    "url": "https://www.amazon.sa/dp/B09QFSCWD9?tag=pmme06-21",
+    "fee_bucket": "furniture_music_office_tools",
+    "fee_rate": 0.05,
+    "estimated_commission": 75.25,
+    "ts": "2026-12-07T17:10:06+00:00",
     "promo_codes": [
-      "SUPER20",
-      "APPX30"
+      "APPX30",
+      "NEW20"
     ],
-    "promo_line": "🎟️ كود إضافي: <b>SUPER20</b> (برايم، 20% حتى 75 ريال) و<b>APPX30</b> (التطبيق، 10% حتى 30 ريال)",
-    "price": 3299.0,
-    "was_price": 3949.0
+    "promo_line": "🎟️ كود إضافي: <b>APPX30</b> (التطبيق، 10% حتى 30 ريال) و<b>NEW20</b> (للعملاء الجدد، 20% حتى 30 ريال)",
+    "price": 1505.0,
+    "was_price": 1999.0
   },
-  "last_template": 3,
+  "last_template": 2,
   "last_type": "TABLET_COMPUTER",
-  "last_fee_bucket": "electronics_pc_wireless_camera_video_games_giftcard"
+  "last_fee_bucket": "furniture_music_office_tools"
 }
