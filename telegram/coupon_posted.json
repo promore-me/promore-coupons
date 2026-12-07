@@ -2172,6 +2172,12 @@
       "posted_at": "2026-12-07T22:15:09+0300",
       "template_id": 0,
       "code": "DEXU"
+    },
+    {
+      "store_key": "yola",
+      "posted_at": "2026-12-07T22:20:10+0300",
+      "template_id": 3,
+      "code": "DENQ"
     }
   ]
 }
