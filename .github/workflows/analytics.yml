@@ -1,0 +1,90 @@
+name: Analytics pull
+
+# No AI. Pulls GA4 + Search Console into data/analytics for bots to read.
+# Fails before any Google call when GOOGLE_SA_JSON is missing.
+# This repo's Telegram secret posts to the public channel; it is not an alert
+# channel, so a failure is only the non-zero job result.
+
+on:
+  schedule:
+    # 09:30 Asia/Riyadh (UTC+3)
+    - cron: "30 6 * * *"
+  workflow_dispatch:
+  pull_request:
+    paths:
+      - "analytics/**"
+      - "data/analytics/**"
+      - "docs/analytics-setup.md"
+      - ".github/workflows/analytics.yml"
+
+permissions:
+  contents: read
+
+jobs:
+  test:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - name: Checkout
+        uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262 # v4.4.0
+        with:
+          persist-credentials: false
+
+      - name: Check summary formatter on sample data
+        run: |
+          set -euo pipefail
+          python3 analytics/test_summary.py
+
+  pull:
+    needs: test
+    if: ${{ github.event_name == 'schedule' || github.event_name == 'workflow_dispatch' }}
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    concurrency:
+      group: analytics-pull
+      cancel-in-progress: false
+    permissions:
+      contents: write
+    steps:
+      - name: Checkout
+        uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262 # v4.4.0
+        with:
+          ref: ${{ github.ref_name }}
+          persist-credentials: true
+
+      - name: Pull GA4 and Search Console
+        env:
+          GOOGLE_SA_JSON: ${{ secrets.GOOGLE_SA_JSON }}
+          GA4_PROPERTY_ID: ${{ vars.GA4_PROPERTY_ID || secrets.GA4_PROPERTY_ID }}
+          GSC_SITE_URL: ${{ vars.GSC_SITE_URL || secrets.GSC_SITE_URL }}
+        run: |
+          set -euo pipefail
+          set +x
+          if [ -z "${GOOGLE_SA_JSON:-}" ]; then
+            echo "ERROR: GOOGLE_SA_JSON secret is missing or empty."
+            echo "Add the Google service account JSON key as repository secret GOOGLE_SA_JSON."
+            echo "Enable the Google Analytics Data API and the Google Search Console API,"
+            echo "grant the service account Viewer on GA4 property 375820265, and add it as a Search Console user."
+            echo "Steps: docs/analytics-setup.md"
+            echo "::error::GOOGLE_SA_JSON secret is missing or empty. See docs/analytics-setup.md"
+            exit 1
+          fi
+          python3 analytics/pull.py
+
+      - name: Commit analytics outputs when changed
+        run: |
+          set -euo pipefail
+          set +x
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add -- data/analytics/summary.md data/analytics/daily.csv
+          if git diff --cached --quiet; then
+            echo "No analytics changes"
+            exit 0
+          fi
+          git commit -m "chore(analytics): daily pull $(date -u +%Y-%m-%d)"
+          if ! git push origin "HEAD:${GITHUB_REF_NAME}"; then
+            echo "ERROR: could not push analytics outputs to ${GITHUB_REF_NAME}."
+            echo "Allow github-actions[bot] to push to this branch. Branch protection may be blocking it."
+            exit 1
+          fi
