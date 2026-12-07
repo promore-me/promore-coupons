@@ -3947,29 +3947,38 @@
       "url": "https://www.amazon.sa/dp/B075QJRFFR?tag=pmme06-21",
       "price": 341.05,
       "was_price": 658.0
+    },
+    {
+      "asin": "B0G3WW5KH6",
+      "ts": "2026-12-07T17:55:28+00:00",
+      "discount_percent": 22,
+      "name": "روبوت التنظيف الذكي سبوت اند سكراب من ديسون",
+      "url": "https://www.amazon.sa/dp/B0G3WW5KH6?tag=pmme06-21",
+      "price": 3887.0,
+      "was_price": 4999.0
     }
   ],
   "last_draft": {
-    "asin": "B075QJRFFR",
-    "template": 5,
+    "asin": "B0G3WW5KH6",
+    "template": 2,
     "cta": null,
-    "product_type": null,
-    "discount_percent": 48,
-    "name": "مكنسة كهربائية باور برو مدمجة من فيليبس",
-    "url": "https://www.amazon.sa/dp/B075QJRFFR?tag=pmme06-21",
+    "product_type": "ROBOTIC_VACUUM_CLEANER",
+    "discount_percent": 22,
+    "name": "روبوت التنظيف الذكي سبوت اند سكراب من ديسون",
+    "url": "https://www.amazon.sa/dp/B0G3WW5KH6?tag=pmme06-21",
     "fee_bucket": "home_grocery_outdoor_appliances_pets_toys",
     "fee_rate": 0.04,
-    "estimated_commission": 13.642,
-    "ts": "2026-12-07T17:30:06+00:00",
+    "estimated_commission": 155.48,
+    "ts": "2026-12-07T17:55:26+00:00",
     "promo_codes": [
-      "SUPER20",
-      "APPX30"
+      "APPX30",
+      "NEW20"
     ],
-    "promo_line": "🎟️ كود إضافي: <b>SUPER20</b> (برايم، 20% حتى 75 ريال) و<b>APPX30</b> (التطبيق، 10% حتى 30 ريال)",
-    "price": 341.05,
-    "was_price": 658.0
+    "promo_line": "🎟️ كود إضافي: <b>APPX30</b> (التطبيق، 10% حتى 30 ريال) و<b>NEW20</b> (للعملاء الجدد، 20% حتى 30 ريال)",
+    "price": 3887.0,
+    "was_price": 4999.0
   },
-  "last_template": 5,
-  "last_type": "TABLET_COMPUTER",
+  "last_template": 2,
+  "last_type": "ROBOTIC_VACUUM_CLEANER",
   "last_fee_bucket": "home_grocery_outdoor_appliances_pets_toys"
 }
