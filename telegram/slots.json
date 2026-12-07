@@ -4828,6 +4828,15 @@
       "message_id": 2332,
       "event_id": null,
       "ts": "2026-12-07T22:35:06+03:00"
+    },
+    "2026-12-07T22:40": {
+      "kind": "coupon",
+      "asin": null,
+      "store_key": "kanaa",
+      "code": null,
+      "message_id": 2333,
+      "event_id": null,
+      "ts": "2026-12-07T22:40:06+03:00"
     }
   }
 }
