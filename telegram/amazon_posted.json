@@ -3803,29 +3803,38 @@
       "url": "https://www.amazon.sa/dp/B0DKW75VC5?tag=pmme06-21",
       "price": 169.0,
       "was_price": 229.0
+    },
+    {
+      "asin": "B0G6ZSSFYY",
+      "ts": "2026-12-07T11:20:43+00:00",
+      "discount_percent": 33,
+      "name": "كرسي مكتب كبير وطويل من القماش للمكتب المنزلي من ايفوماو",
+      "url": "https://www.amazon.sa/dp/B0G6ZSSFYY?tag=pmme06-21",
+      "price": 999.0,
+      "was_price": 1499.0
     }
   ],
   "last_draft": {
-    "asin": "B0DKW75VC5",
-    "template": 2,
+    "asin": "B0G6ZSSFYY",
+    "template": 0,
     "cta": null,
-    "product_type": "HEADPHONES",
-    "discount_percent": 26,
-    "name": "ساوند كور سماعات Q30 من انكر",
-    "url": "https://www.amazon.sa/dp/B0DKW75VC5?tag=pmme06-21",
-    "fee_bucket": "electronics_pc_wireless_camera_video_games_giftcard",
-    "fee_rate": 0.02,
-    "estimated_commission": 3.38,
-    "ts": "2026-12-07T10:20:06+00:00",
+    "product_type": "CHAIR",
+    "discount_percent": 33,
+    "name": "كرسي مكتب كبير وطويل من القماش للمكتب المنزلي من ايفوماو",
+    "url": "https://www.amazon.sa/dp/B0G6ZSSFYY?tag=pmme06-21",
+    "fee_bucket": "furniture_music_office_tools",
+    "fee_rate": 0.05,
+    "estimated_commission": 49.95,
+    "ts": "2026-12-07T11:20:41+00:00",
     "promo_codes": [
-      "NEW20",
-      "SUPER20"
+      "SUPER20",
+      "APPX30"
     ],
-    "promo_line": "🎟️ كود إضافي: <b>NEW20</b> (للعملاء الجدد، 20% حتى 30 ريال) و<b>SUPER20</b> (برايم، 20% حتى 75 ريال)",
-    "price": 169.0,
-    "was_price": 229.0
+    "promo_line": "🎟️ كود إضافي: <b>SUPER20</b> (برايم، 20% حتى 75 ريال) و<b>APPX30</b> (التطبيق، 10% حتى 30 ريال)",
+    "price": 999.0,
+    "was_price": 1499.0
   },
-  "last_template": 2,
-  "last_type": "HEADPHONES",
-  "last_fee_bucket": "electronics_pc_wireless_camera_video_games_giftcard"
+  "last_template": 0,
+  "last_type": "CHAIR",
+  "last_fee_bucket": "furniture_music_office_tools"
 }
