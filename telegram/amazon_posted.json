@@ -3857,29 +3857,38 @@
       "url": "https://www.amazon.sa/dp/B0CC56W8P6?tag=pmme06-21",
       "price": 3369.0,
       "was_price": 4299.0
+    },
+    {
+      "asin": "B0CPDVV72T",
+      "ts": "2026-12-07T13:20:09+00:00",
+      "discount_percent": 20,
+      "name": "مكنسة وممسحة روبوتية X10 برو اومني من يوفي",
+      "url": "https://www.amazon.sa/dp/B0CPDVV72T?tag=pmme06-21",
+      "price": 1598.9,
+      "was_price": 1999.0
     }
   ],
   "last_draft": {
-    "asin": "B0CC56W8P6",
-    "template": 1,
+    "asin": "B0CPDVV72T",
+    "template": 5,
     "cta": null,
-    "product_type": "TOOLS",
-    "discount_percent": 22,
-    "name": "آلة نقش بالليزر مزدوجة F1 من اكس تول",
-    "url": "https://www.amazon.sa/dp/B0CC56W8P6?tag=pmme06-21",
-    "fee_bucket": "furniture_music_office_tools",
-    "fee_rate": 0.05,
-    "estimated_commission": 168.45,
-    "ts": "2026-12-07T13:00:44+00:00",
+    "product_type": "ROBOTIC_VACUUM_CLEANER",
+    "discount_percent": 20,
+    "name": "مكنسة وممسحة روبوتية X10 برو اومني من يوفي",
+    "url": "https://www.amazon.sa/dp/B0CPDVV72T?tag=pmme06-21",
+    "fee_bucket": "home_grocery_outdoor_appliances_pets_toys",
+    "fee_rate": 0.04,
+    "estimated_commission": 63.956,
+    "ts": "2026-12-07T13:20:07+00:00",
     "promo_codes": [
-      "SUPER20",
-      "APPX30"
+      "APPX30",
+      "NEW20"
     ],
-    "promo_line": "🎟️ كود إضافي: <b>SUPER20</b> (برايم، 20% حتى 75 ريال) و<b>APPX30</b> (التطبيق، 10% حتى 30 ريال)",
-    "price": 3369.0,
-    "was_price": 4299.0
+    "promo_line": "🎟️ كود إضافي: <b>APPX30</b> (التطبيق، 10% حتى 30 ريال) و<b>NEW20</b> (للعملاء الجدد، 20% حتى 30 ريال)",
+    "price": 1598.9,
+    "was_price": 1999.0
   },
-  "last_template": 1,
-  "last_type": "TOOLS",
-  "last_fee_bucket": "furniture_music_office_tools"
+  "last_template": 5,
+  "last_type": "ROBOTIC_VACUUM_CLEANER",
+  "last_fee_bucket": "home_grocery_outdoor_appliances_pets_toys"
 }
