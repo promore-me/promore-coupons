@@ -48,3 +48,4 @@
 2026-12-07 | telegram | أمازون | https://t.me/promoredotme/2301
 2026-12-07 | telegram | كوبون+metro-brazil | https://t.me/promoredotme/2302
 2026-12-07 | telegram | أمازون | https://t.me/promoredotme/2303
+2026-12-07 | telegram | كوبون+noon | https://t.me/promoredotme/2304

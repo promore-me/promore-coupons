@@ -4590,6 +4590,15 @@
       "message_id": 2303,
       "event_id": null,
       "ts": "2026-12-07T20:20:06+03:00"
+    },
+    "2026-12-07T20:25": {
+      "kind": "coupon",
+      "asin": null,
+      "store_key": "noon",
+      "code": null,
+      "message_id": 2304,
+      "event_id": null,
+      "ts": "2026-12-07T20:25:06+03:00"
     }
   }
 }
