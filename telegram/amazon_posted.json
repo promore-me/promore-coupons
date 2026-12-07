@@ -3749,29 +3749,38 @@
       "url": "https://www.amazon.sa/dp/B01M4HCCZQ?tag=pmme06-21",
       "price": 45.0,
       "was_price": 81.95
+    },
+    {
+      "asin": "B08C5VW8MF",
+      "ts": "2026-12-07T09:20:07+00:00",
+      "discount_percent": 28,
+      "name": "زيت نباتي من ساني",
+      "url": "https://www.amazon.sa/dp/B08C5VW8MF?tag=pmme06-21",
+      "price": 15.89,
+      "was_price": 21.94
     }
   ],
   "last_draft": {
-    "asin": "B01M4HCCZQ",
-    "template": 5,
+    "asin": "B08C5VW8MF",
+    "template": 1,
     "cta": null,
-    "product_type": "INCONTINENCE_PROTECTOR",
-    "discount_percent": 45,
-    "name": "هجيز العناية الفائقة حفائض حديثي الولادة",
-    "url": "https://www.amazon.sa/dp/B01M4HCCZQ?tag=pmme06-21",
-    "fee_bucket": "baby_beauty_health_sports_auto",
-    "fee_rate": 0.07,
-    "estimated_commission": 3.15,
-    "ts": "2026-12-07T09:10:06+00:00",
+    "product_type": null,
+    "discount_percent": 28,
+    "name": "زيت نباتي من ساني",
+    "url": "https://www.amazon.sa/dp/B08C5VW8MF?tag=pmme06-21",
+    "fee_bucket": "all_other",
+    "fee_rate": 0.08,
+    "estimated_commission": 1.2712,
+    "ts": "2026-12-07T09:20:06+00:00",
     "promo_codes": [
-      "NEW20",
-      "SUPER20"
+      "SUPER20",
+      "APPX30"
     ],
-    "promo_line": "🎟️ كود إضافي: <b>NEW20</b> (للعملاء الجدد، 20% حتى 30 ريال) و<b>SUPER20</b> (برايم، 20% حتى 75 ريال)",
-    "price": 45.0,
-    "was_price": 81.95
+    "promo_line": "🎟️ كود إضافي: <b>SUPER20</b> (برايم، 20% حتى 75 ريال) و<b>APPX30</b> (التطبيق، 10% حتى 30 ريال)",
+    "price": 15.89,
+    "was_price": 21.94
   },
-  "last_template": 5,
+  "last_template": 1,
   "last_type": "INCONTINENCE_PROTECTOR",
-  "last_fee_bucket": "baby_beauty_health_sports_auto"
+  "last_fee_bucket": "all_other"
 }
