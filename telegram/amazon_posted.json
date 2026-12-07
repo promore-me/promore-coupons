@@ -3650,29 +3650,38 @@
       "url": "https://www.amazon.sa/dp/B0DC696KZQ?tag=pmme06-21",
       "price": 1853.4,
       "was_price": 2610.0
+    },
+    {
+      "asin": "B0DGGFPG5J",
+      "ts": "2026-12-07T06:00:08+00:00",
+      "discount_percent": 36,
+      "name": "كرسي كلاسيكي من إن هاوس للمسرح المنزلي",
+      "url": "https://www.amazon.sa/dp/B0DGGFPG5J?tag=pmme06-21",
+      "price": 512.0,
+      "was_price": 799.0
     }
   ],
   "last_draft": {
-    "asin": "B0DC696KZQ",
-    "template": 6,
+    "asin": "B0DGGFPG5J",
+    "template": 3,
     "cta": null,
-    "product_type": "STROLLER",
-    "discount_percent": 29,
-    "name": "عربة أطفال جولد باليوس اس من سايبيكس",
-    "url": "https://www.amazon.sa/dp/B0DC696KZQ?tag=pmme06-21",
-    "fee_bucket": "baby_beauty_health_sports_auto",
-    "fee_rate": 0.07,
-    "estimated_commission": 129.738,
-    "ts": "2026-12-07T05:30:07+00:00",
+    "product_type": null,
+    "discount_percent": 36,
+    "name": "كرسي كلاسيكي من إن هاوس للمسرح المنزلي",
+    "url": "https://www.amazon.sa/dp/B0DGGFPG5J?tag=pmme06-21",
+    "fee_bucket": "electronics_pc_wireless_camera_video_games_giftcard",
+    "fee_rate": 0.02,
+    "estimated_commission": 10.24,
+    "ts": "2026-12-07T06:00:07+00:00",
     "promo_codes": [
-      "APPX30",
-      "NEW20"
+      "NEW20",
+      "SUPER20"
     ],
-    "promo_line": "🎟️ كود إضافي: <b>APPX30</b> (التطبيق، 10% حتى 30 ريال) و<b>NEW20</b> (للعملاء الجدد، 20% حتى 30 ريال)",
-    "price": 1853.4,
-    "was_price": 2610.0
+    "promo_line": "🎟️ كود إضافي: <b>NEW20</b> (للعملاء الجدد، 20% حتى 30 ريال) و<b>SUPER20</b> (برايم، 20% حتى 75 ريال)",
+    "price": 512.0,
+    "was_price": 799.0
   },
-  "last_template": 6,
+  "last_template": 3,
   "last_type": "STROLLER",
-  "last_fee_bucket": "baby_beauty_health_sports_auto"
+  "last_fee_bucket": "electronics_pc_wireless_camera_video_games_giftcard"
 }
