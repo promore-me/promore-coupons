@@ -37,3 +37,4 @@
 2026-12-07 | telegram | أمازون | https://t.me/promoredotme/2289
 2026-12-07 | telegram | كوبون+ezhire | https://t.me/promoredotme/2290
 2026-12-07 | telegram | كوبون+new-balance | https://t.me/promoredotme/2291
+2026-12-07 | telegram | كوبون+jeeny | https://t.me/promoredotme/2292
