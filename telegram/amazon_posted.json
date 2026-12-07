@@ -3776,29 +3776,38 @@
       "url": "https://www.amazon.sa/dp/B0FLKDB5JK?tag=pmme06-21",
       "price": 239.0,
       "was_price": 322.0
+    },
+    {
+      "asin": "B0HB38QT9R",
+      "ts": "2026-12-07T10:00:07+00:00",
+      "discount_percent": 16,
+      "name": "قفل باب ذكي بمغلاق 6068 من الألومنيوم من ماكايرون",
+      "url": "https://www.amazon.sa/dp/B0HB38QT9R?tag=pmme06-21",
+      "price": 418.77,
+      "was_price": 499.99
     }
   ],
   "last_draft": {
-    "asin": "B0FLKDB5JK",
-    "template": 6,
+    "asin": "B0HB38QT9R",
+    "template": 2,
     "cta": null,
-    "product_type": "AUTO_OIL",
-    "discount_percent": 26,
-    "name": "زيت محرك سينباور DX1 5W30 من ارامكو فالفولاين",
-    "url": "https://www.amazon.sa/dp/B0FLKDB5JK?tag=pmme06-21",
-    "fee_bucket": "baby_beauty_health_sports_auto",
-    "fee_rate": 0.07,
-    "estimated_commission": 16.73,
-    "ts": "2026-12-07T09:50:06+00:00",
+    "product_type": null,
+    "discount_percent": 16,
+    "name": "قفل باب ذكي بمغلاق 6068 من الألومنيوم من ماكايرون",
+    "url": "https://www.amazon.sa/dp/B0HB38QT9R?tag=pmme06-21",
+    "fee_bucket": "electronics_pc_wireless_camera_video_games_giftcard",
+    "fee_rate": 0.02,
+    "estimated_commission": 8.3754,
+    "ts": "2026-12-07T10:00:06+00:00",
     "promo_codes": [
-      "NEW20",
-      "SUPER20"
+      "SUPER20",
+      "APPX30"
     ],
-    "promo_line": "🎟️ كود إضافي: <b>NEW20</b> (للعملاء الجدد، 20% حتى 30 ريال) و<b>SUPER20</b> (برايم، 20% حتى 75 ريال)",
-    "price": 239.0,
-    "was_price": 322.0
+    "promo_line": "🎟️ كود إضافي: <b>SUPER20</b> (برايم، 20% حتى 75 ريال) و<b>APPX30</b> (التطبيق، 10% حتى 30 ريال)",
+    "price": 418.77,
+    "was_price": 499.99
   },
-  "last_template": 6,
+  "last_template": 2,
   "last_type": "AUTO_OIL",
-  "last_fee_bucket": "baby_beauty_health_sports_auto"
+  "last_fee_bucket": "electronics_pc_wireless_camera_video_games_giftcard"
 }
