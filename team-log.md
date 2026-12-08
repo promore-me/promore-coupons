@@ -118,3 +118,4 @@
 2026-12-08 | telegram | كوبون+victorias-secret | https://t.me/promoredotme/2375
 2026-12-08 | telegram | أمازون | https://t.me/promoredotme/2376
 2026-12-08 | telegram | كوبون+hm | https://t.me/promoredotme/2377
+2026-12-08 | telegram | أمازون | https://t.me/promoredotme/2378

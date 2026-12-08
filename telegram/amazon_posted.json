@@ -4365,30 +4365,49 @@
       "url": "https://www.amazon.sa/dp/B0DYCJSZLS?tag=pmme06-21",
       "price": 639.0,
       "was_price": 879.0
+    },
+    {
+      "asin": "B0FP4FMFZX",
+      "ts": "2026-12-08T17:05:07+00:00",
+      "discount_percent": 31,
+      "name": "شاشة العاب اي بي اس من جوفولك",
+      "title": "شاشة العاب اي بي اس 27 انش من جوفولك 2K 360Hz شاشة عرض سريعة 1 مللي ثانية | شاشة كمبيوتر كيو اتش دي (2560 × 1440 بكسل) 120% sRGB فري سينك مكبرات صوت مدمجة ارتفاع/إمالة / دوران قابل للتعديل للألعاب",
+      "product_key": [
+        "شاشه",
+        "العاب",
+        "اي",
+        "بي",
+        "اس",
+        "من",
+        "جوفولك"
+      ],
+      "url": "https://www.amazon.sa/dp/B0FP4FMFZX?tag=pmme06-21",
+      "price": 899.9,
+      "was_price": 1299.0
     }
   ],
   "last_draft": {
-    "asin": "B0DYCJSZLS",
-    "template": 4,
+    "asin": "B0FP4FMFZX",
+    "template": 0,
     "cta": null,
-    "product_type": "HEADPHONES",
-    "discount_percent": 27,
-    "name": "سماعات SHOKZ OpenFit 2+ المفتوحة للأذن",
-    "title": "سماعات SHOKZ OpenFit 2+ المفتوحة للأذن – تقنية Dolby Audio، راحة مطلقة بفضل خطافات الأذن الناعمة، عمر بطارية 48 ساعة، مقاومة للماء بمعيار IP55، شحن سريع ولاسلكي، مع حقيبة حمل – أسود",
-    "url": "https://www.amazon.sa/dp/B0DYCJSZLS?tag=pmme06-21",
+    "product_type": "MONITOR",
+    "discount_percent": 31,
+    "name": "شاشة العاب اي بي اس من جوفولك",
+    "title": "شاشة العاب اي بي اس 27 انش من جوفولك 2K 360Hz شاشة عرض سريعة 1 مللي ثانية | شاشة كمبيوتر كيو اتش دي (2560 × 1440 بكسل) 120% sRGB فري سينك مكبرات صوت مدمجة ارتفاع/إمالة / دوران قابل للتعديل للألعاب",
+    "url": "https://www.amazon.sa/dp/B0FP4FMFZX?tag=pmme06-21",
     "fee_bucket": "electronics_pc_wireless_camera_video_games_giftcard",
     "fee_rate": 0.02,
-    "estimated_commission": 12.78,
-    "ts": "2026-12-08T16:50:06+00:00",
+    "estimated_commission": 17.998,
+    "ts": "2026-12-08T17:05:06+00:00",
     "promo_codes": [
-      "NEW20",
-      "APPX30"
+      "APPX30",
+      "NEW20"
     ],
-    "promo_line": "🎟️ كود إضافي: <b>NEW20</b> (للعملاء الجدد، 20% حتى 30 ريال) و<b>APPX30</b> (التطبيق، 10% حتى 30 ريال)",
-    "price": 639.0,
-    "was_price": 879.0
+    "promo_line": "🎟️ كود إضافي: <b>APPX30</b> (التطبيق، 10% حتى 30 ريال) و<b>NEW20</b> (للعملاء الجدد، 20% حتى 30 ريال)",
+    "price": 899.9,
+    "was_price": 1299.0
   },
-  "last_template": 4,
-  "last_type": "HEADPHONES",
+  "last_template": 0,
+  "last_type": "MONITOR",
   "last_fee_bucket": "electronics_pc_wireless_camera_video_games_giftcard"
 }
