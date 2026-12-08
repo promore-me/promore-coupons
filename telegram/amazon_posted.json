@@ -4499,30 +4499,50 @@
       "url": "https://www.amazon.sa/dp/B0DDZC1KP7?tag=pmme06-21",
       "price": 4699.0,
       "was_price": 5899.0
+    },
+    {
+      "asin": "B0FRLZR3SQ",
+      "ts": "2026-12-08T21:20:08+00:00",
+      "discount_percent": 15,
+      "name": "شنطة كليو شكل صندوق من جيه دبليو بي",
+      "title": "شنطة كليو شكل صندوق بمقبض علوي للنساء من جيه دبليو بي",
+      "product_key": [
+        "شنطه",
+        "كليو",
+        "شكل",
+        "صندوق",
+        "من",
+        "جيه",
+        "دبليو",
+        "بي"
+      ],
+      "url": "https://www.amazon.sa/dp/B0FRLZR3SQ?tag=pmme06-21",
+      "price": 395.25,
+      "was_price": 465.0
     }
   ],
   "last_draft": {
-    "asin": "B0DDZC1KP7",
-    "template": 0,
+    "asin": "B0FRLZR3SQ",
+    "template": 6,
     "cta": null,
-    "product_type": "SPEAKERS",
-    "discount_percent": 20,
-    "name": "مكبر صوت ارك الترا مقوس من سونوس",
-    "title": "مكبر صوت ارك الترا مقوس بصوت عالي الوضوح من سونوس، أسود، HDMI",
-    "url": "https://www.amazon.sa/dp/B0DDZC1KP7?tag=pmme06-21",
-    "fee_bucket": "electronics_pc_wireless_camera_video_games_giftcard",
-    "fee_rate": 0.02,
-    "estimated_commission": 93.98,
-    "ts": "2026-12-08T21:10:07+00:00",
+    "product_type": "HANDBAG",
+    "discount_percent": 15,
+    "name": "شنطة كليو شكل صندوق من جيه دبليو بي",
+    "title": "شنطة كليو شكل صندوق بمقبض علوي للنساء من جيه دبليو بي",
+    "url": "https://www.amazon.sa/dp/B0FRLZR3SQ?tag=pmme06-21",
+    "fee_bucket": "luggage_apparel_shoes",
+    "fee_rate": 0.09,
+    "estimated_commission": 35.5725,
+    "ts": "2026-12-08T21:20:07+00:00",
     "promo_codes": [
-      "NEW20",
-      "APPX30"
+      "APPX30",
+      "NEW20"
     ],
-    "promo_line": "🎟️ كود إضافي: <b>NEW20</b> (للعملاء الجدد، 20% حتى 30 ريال) و<b>APPX30</b> (التطبيق، 10% حتى 30 ريال)",
-    "price": 4699.0,
-    "was_price": 5899.0
+    "promo_line": "🎟️ كود إضافي: <b>APPX30</b> (التطبيق، 10% حتى 30 ريال) و<b>NEW20</b> (للعملاء الجدد، 20% حتى 30 ريال)",
+    "price": 395.25,
+    "was_price": 465.0
   },
-  "last_template": 0,
-  "last_type": "SPEAKERS",
-  "last_fee_bucket": "electronics_pc_wireless_camera_video_games_giftcard"
+  "last_template": 6,
+  "last_type": "HANDBAG",
+  "last_fee_bucket": "luggage_apparel_shoes"
 }
