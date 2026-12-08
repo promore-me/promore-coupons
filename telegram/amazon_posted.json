@@ -4235,29 +4235,38 @@
       "url": "https://www.amazon.sa/dp/B0G2RTWHRC?tag=pmme06-21",
       "price": 98.97,
       "was_price": 129.0
+    },
+    {
+      "asin": "B096BH9VMK",
+      "ts": "2026-12-08T12:40:31+00:00",
+      "discount_percent": 22,
+      "name": "مكبر صوت محيطي من سوني",
+      "url": "https://www.amazon.sa/dp/B096BH9VMK?tag=pmme06-21",
+      "price": 899.0,
+      "was_price": 1149.0
     }
   ],
   "last_draft": {
-    "asin": "B0G2RTWHRC",
-    "template": 3,
+    "asin": "B096BH9VMK",
+    "template": 2,
     "cta": null,
-    "product_type": "HEADPHONES",
-    "discount_percent": 23,
-    "name": "سماعة UGREEN ClipBuds New",
-    "url": "https://www.amazon.sa/dp/B0G2RTWHRC?tag=pmme06-21",
+    "product_type": "SPEAKERS",
+    "discount_percent": 22,
+    "name": "مكبر صوت محيطي من سوني",
+    "url": "https://www.amazon.sa/dp/B096BH9VMK?tag=pmme06-21",
     "fee_bucket": "electronics_pc_wireless_camera_video_games_giftcard",
     "fee_rate": 0.02,
-    "estimated_commission": 1.9794,
-    "ts": "2026-12-08T12:20:08+00:00",
+    "estimated_commission": 17.98,
+    "ts": "2026-12-08T12:40:29+00:00",
     "promo_codes": [
-      "NEW20",
-      "APPX30"
+      "APPX30",
+      "NEW20"
     ],
-    "promo_line": "🎟️ كود إضافي: <b>NEW20</b> (للعملاء الجدد، 20% حتى 30 ريال) و<b>APPX30</b> (التطبيق، 10% حتى 30 ريال)",
-    "price": 98.97,
-    "was_price": 129.0
+    "promo_line": "🎟️ كود إضافي: <b>APPX30</b> (التطبيق، 10% حتى 30 ريال) و<b>NEW20</b> (للعملاء الجدد، 20% حتى 30 ريال)",
+    "price": 899.0,
+    "was_price": 1149.0
   },
-  "last_template": 3,
-  "last_type": "HEADPHONES",
+  "last_template": 2,
+  "last_type": "SPEAKERS",
   "last_fee_bucket": "electronics_pc_wireless_camera_video_games_giftcard"
 }
