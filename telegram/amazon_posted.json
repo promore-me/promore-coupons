@@ -4109,29 +4109,38 @@
       "url": "https://www.amazon.sa/dp/B0BTYCRJSS?tag=pmme06-21",
       "price": 49.0,
       "was_price": 69.0
+    },
+    {
+      "asin": "B0DPHX93V1",
+      "ts": "2026-12-08T07:40:29+00:00",
+      "discount_percent": 15,
+      "name": "شنطة ثيا بمقبض علوي للنساء من JW PEI",
+      "url": "https://www.amazon.sa/dp/B0DPHX93V1?tag=pmme06-21",
+      "price": 419.05,
+      "was_price": 493.0
     }
   ],
   "last_draft": {
-    "asin": "B0BTYCRJSS",
-    "template": 3,
+    "asin": "B0DPHX93V1",
+    "template": 1,
     "cta": null,
-    "product_type": "HEADPHONES",
-    "discount_percent": 29,
-    "name": "سماعات اذن بلوتوث ساوند كور P20i من انكر",
-    "url": "https://www.amazon.sa/dp/B0BTYCRJSS?tag=pmme06-21",
-    "fee_bucket": "baby_beauty_health_sports_auto",
-    "fee_rate": 0.07,
-    "estimated_commission": 3.43,
-    "ts": "2026-12-08T07:20:07+00:00",
+    "product_type": "HANDBAG",
+    "discount_percent": 15,
+    "name": "شنطة ثيا بمقبض علوي للنساء من JW PEI",
+    "url": "https://www.amazon.sa/dp/B0DPHX93V1?tag=pmme06-21",
+    "fee_bucket": "luggage_apparel_shoes",
+    "fee_rate": 0.09,
+    "estimated_commission": 37.7145,
+    "ts": "2026-12-08T07:40:28+00:00",
     "promo_codes": [
-      "APPX30",
-      "NEW20"
+      "NEW20",
+      "APPX30"
     ],
-    "promo_line": "🎟️ كود إضافي: <b>APPX30</b> (التطبيق، 10% حتى 30 ريال) و<b>NEW20</b> (للعملاء الجدد، 20% حتى 30 ريال)",
-    "price": 49.0,
-    "was_price": 69.0
+    "promo_line": "🎟️ كود إضافي: <b>NEW20</b> (للعملاء الجدد، 20% حتى 30 ريال) و<b>APPX30</b> (التطبيق، 10% حتى 30 ريال)",
+    "price": 419.05,
+    "was_price": 493.0
   },
-  "last_template": 3,
-  "last_type": "HEADPHONES",
-  "last_fee_bucket": "baby_beauty_health_sports_auto"
+  "last_template": 1,
+  "last_type": "HANDBAG",
+  "last_fee_bucket": "luggage_apparel_shoes"
 }
