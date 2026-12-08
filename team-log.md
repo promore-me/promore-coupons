@@ -137,3 +137,4 @@
 2026-12-08 | telegram | كوبون+muji | https://t.me/promoredotme/2394
 2026-12-08 | telegram | كوبون+ubuy | https://t.me/promoredotme/2395
 2026-12-08 | telegram | أمازون | https://t.me/promoredotme/2396
+2026-12-08 | telegram | كوبون+under-500 | https://t.me/promoredotme/2397
