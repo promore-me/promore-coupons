@@ -121,3 +121,4 @@
 2026-12-08 | telegram | أمازون | https://t.me/promoredotme/2378
 2026-12-08 | telegram | كوبون+namshi | https://t.me/promoredotme/2379
 2026-12-08 | telegram | كوبون+sun-and-sand-sports | https://t.me/promoredotme/2380
+2026-12-08 | telegram | كوبون+metro-brazil | https://t.me/promoredotme/2381
