@@ -103,3 +103,4 @@
 2026-12-08 | telegram | أمازون | https://t.me/promoredotme/2359
 2026-12-08 | telegram | أمازون | https://t.me/promoredotme/2360
 2026-12-08 | telegram | أمازون | https://t.me/promoredotme/2361
+2026-12-08 | telegram | أمازون | https://t.me/promoredotme/2362

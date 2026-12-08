@@ -4217,29 +4217,38 @@
       "url": "https://www.amazon.sa/dp/B0DPHXKBFM?tag=pmme06-21",
       "price": 372.3,
       "was_price": 438.0
+    },
+    {
+      "asin": "B0FKSY35WJ",
+      "ts": "2026-12-08T12:00:09+00:00",
+      "discount_percent": 25,
+      "name": "ساوند كور سماعات اذن مفتوحة C50i من انكر",
+      "url": "https://www.amazon.sa/dp/B0FKSY35WJ?tag=pmme06-21",
+      "price": 149.0,
+      "was_price": 199.0
     }
   ],
   "last_draft": {
-    "asin": "B0DPHXKBFM",
-    "template": 1,
+    "asin": "B0FKSY35WJ",
+    "template": 4,
     "cta": null,
-    "product_type": "HANDBAG",
-    "discount_percent": 15,
-    "name": "شنطة يد توت من جيه دبليو بي إي",
-    "url": "https://www.amazon.sa/dp/B0DPHXKBFM?tag=pmme06-21",
-    "fee_bucket": "luggage_apparel_shoes",
-    "fee_rate": 0.09,
-    "estimated_commission": 33.507,
-    "ts": "2026-12-08T11:40:08+00:00",
+    "product_type": "HEADPHONES",
+    "discount_percent": 25,
+    "name": "ساوند كور سماعات اذن مفتوحة C50i من انكر",
+    "url": "https://www.amazon.sa/dp/B0FKSY35WJ?tag=pmme06-21",
+    "fee_bucket": "baby_beauty_health_sports_auto",
+    "fee_rate": 0.07,
+    "estimated_commission": 10.43,
+    "ts": "2026-12-08T12:00:08+00:00",
     "promo_codes": [
-      "NEW20",
-      "APPX30"
+      "APPX30",
+      "NEW20"
     ],
-    "promo_line": "🎟️ كود إضافي: <b>NEW20</b> (للعملاء الجدد، 20% حتى 30 ريال) و<b>APPX30</b> (التطبيق، 10% حتى 30 ريال)",
-    "price": 372.3,
-    "was_price": 438.0
+    "promo_line": "🎟️ كود إضافي: <b>APPX30</b> (التطبيق، 10% حتى 30 ريال) و<b>NEW20</b> (للعملاء الجدد، 20% حتى 30 ريال)",
+    "price": 149.0,
+    "was_price": 199.0
   },
-  "last_template": 1,
-  "last_type": "HANDBAG",
-  "last_fee_bucket": "luggage_apparel_shoes"
+  "last_template": 4,
+  "last_type": "HEADPHONES",
+  "last_fee_bucket": "baby_beauty_health_sports_auto"
 }
