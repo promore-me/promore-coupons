@@ -4091,29 +4091,38 @@
       "url": "https://www.amazon.sa/dp/B0CRT6HQ82?tag=pmme06-21",
       "price": 249.0,
       "was_price": 339.0
+    },
+    {
+      "asin": "B0CH9XR3G4",
+      "ts": "2026-12-08T07:00:10+00:00",
+      "discount_percent": 19,
+      "name": "شاشة محمولة 16 بوصة 2.5K من ارزوبا",
+      "url": "https://www.amazon.sa/dp/B0CH9XR3G4?tag=pmme06-21",
+      "price": 569.97,
+      "was_price": 699.99
     }
   ],
   "last_draft": {
-    "asin": "B0CRT6HQ82",
-    "template": 6,
+    "asin": "B0CH9XR3G4",
+    "template": 5,
     "cta": null,
-    "product_type": "HEADPHONES",
-    "discount_percent": 27,
-    "name": "ساوندكور سبورت X20 من انكر",
-    "url": "https://www.amazon.sa/dp/B0CRT6HQ82?tag=pmme06-21",
-    "fee_bucket": "baby_beauty_health_sports_auto",
-    "fee_rate": 0.07,
-    "estimated_commission": 17.43,
-    "ts": "2026-12-08T06:40:07+00:00",
+    "product_type": "MONITOR",
+    "discount_percent": 19,
+    "name": "شاشة محمولة 16 بوصة 2.5K من ارزوبا",
+    "url": "https://www.amazon.sa/dp/B0CH9XR3G4?tag=pmme06-21",
+    "fee_bucket": "electronics_pc_wireless_camera_video_games_giftcard",
+    "fee_rate": 0.02,
+    "estimated_commission": 11.3994,
+    "ts": "2026-12-08T07:00:07+00:00",
     "promo_codes": [
-      "APPX30",
-      "NEW20"
+      "NEW20",
+      "APPX30"
     ],
-    "promo_line": "🎟️ كود إضافي: <b>APPX30</b> (التطبيق، 10% حتى 30 ريال) و<b>NEW20</b> (للعملاء الجدد، 20% حتى 30 ريال)",
-    "price": 249.0,
-    "was_price": 339.0
+    "promo_line": "🎟️ كود إضافي: <b>NEW20</b> (للعملاء الجدد، 20% حتى 30 ريال) و<b>APPX30</b> (التطبيق، 10% حتى 30 ريال)",
+    "price": 569.97,
+    "was_price": 699.99
   },
-  "last_template": 6,
-  "last_type": "HEADPHONES",
-  "last_fee_bucket": "baby_beauty_health_sports_auto"
+  "last_template": 5,
+  "last_type": "MONITOR",
+  "last_fee_bucket": "electronics_pc_wireless_camera_video_games_giftcard"
 }
