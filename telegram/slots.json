@@ -5228,6 +5228,15 @@
       "message_id": 2378,
       "event_id": null,
       "ts": "2026-12-08T20:05:06+03:00"
+    },
+    "2026-12-08T20:10": {
+      "kind": "coupon",
+      "asin": null,
+      "store_key": "namshi",
+      "code": null,
+      "message_id": 2379,
+      "event_id": null,
+      "ts": "2026-12-08T20:10:06+03:00"
     }
   }
 }
