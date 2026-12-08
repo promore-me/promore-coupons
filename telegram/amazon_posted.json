@@ -4347,30 +4347,48 @@
       "url": "https://www.amazon.sa/dp/B0GH2CF49Y?tag=pmme06-21",
       "price": 259.93,
       "was_price": 319.99
+    },
+    {
+      "asin": "B0DYCJSZLS",
+      "ts": "2026-12-08T16:50:07+00:00",
+      "discount_percent": 27,
+      "name": "سماعات SHOKZ OpenFit 2+ المفتوحة للأذن",
+      "title": "سماعات SHOKZ OpenFit 2+ المفتوحة للأذن – تقنية Dolby Audio، راحة مطلقة بفضل خطافات الأذن الناعمة، عمر بطارية 48 ساعة، مقاومة للماء بمعيار IP55، شحن سريع ولاسلكي، مع حقيبة حمل – أسود",
+      "product_key": [
+        "سماعات",
+        "shokz",
+        "openfit",
+        "2",
+        "المفتوحه",
+        "للاذن"
+      ],
+      "url": "https://www.amazon.sa/dp/B0DYCJSZLS?tag=pmme06-21",
+      "price": 639.0,
+      "was_price": 879.0
     }
   ],
   "last_draft": {
-    "asin": "B0GH2CF49Y",
-    "template": 6,
+    "asin": "B0DYCJSZLS",
+    "template": 4,
     "cta": null,
-    "product_type": "MONITOR",
-    "discount_percent": 19,
-    "name": "شاشة كمبيوتر مسطحة FHD 100Hz من كروا",
-    "title": "شاشة كمبيوتر مسطحة FHD 100Hz مقاس 22 انش من كروا (1920x1080) | شاشات كمبيوتر 1080P 100% sRGB 0.5 مللي ثانية MPRT تصميم رفيع للغاية مناسب للاستخدام المنزلي والمكتبي، لون أبيض",
-    "url": "https://www.amazon.sa/dp/B0GH2CF49Y?tag=pmme06-21",
+    "product_type": "HEADPHONES",
+    "discount_percent": 27,
+    "name": "سماعات SHOKZ OpenFit 2+ المفتوحة للأذن",
+    "title": "سماعات SHOKZ OpenFit 2+ المفتوحة للأذن – تقنية Dolby Audio، راحة مطلقة بفضل خطافات الأذن الناعمة، عمر بطارية 48 ساعة، مقاومة للماء بمعيار IP55، شحن سريع ولاسلكي، مع حقيبة حمل – أسود",
+    "url": "https://www.amazon.sa/dp/B0DYCJSZLS?tag=pmme06-21",
     "fee_bucket": "electronics_pc_wireless_camera_video_games_giftcard",
     "fee_rate": 0.02,
-    "estimated_commission": 5.1986,
-    "ts": "2026-12-08T16:30:06+00:00",
+    "estimated_commission": 12.78,
+    "ts": "2026-12-08T16:50:06+00:00",
     "promo_codes": [
-      "APPX30",
-      "NEW20"
+      "NEW20",
+      "APPX30"
     ],
-    "promo_line": "🎟️ كود إضافي: <b>APPX30</b> (التطبيق، 10% حتى 30 ريال) و<b>NEW20</b> (للعملاء الجدد، 20% حتى 30 ريال)",
-    "price": 259.93,
-    "was_price": 319.99
+    "promo_line": "🎟️ كود إضافي: <b>NEW20</b> (للعملاء الجدد، 20% حتى 30 ريال) و<b>APPX30</b> (التطبيق، 10% حتى 30 ريال)",
+    "price": 639.0,
+    "was_price": 879.0
   },
-  "last_template": 6,
-  "last_type": "MONITOR",
+  "last_template": 4,
+  "last_type": "HEADPHONES",
   "last_fee_bucket": "electronics_pc_wireless_camera_video_games_giftcard"
 }
