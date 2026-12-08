@@ -4073,29 +4073,38 @@
       "url": "https://www.amazon.sa/dp/B07WYX1D4H?tag=pmme06-21",
       "price": 359.98,
       "was_price": 489.0
+    },
+    {
+      "asin": "B0CWH1M12W",
+      "ts": "2026-12-08T06:20:09+00:00",
+      "discount_percent": 31,
+      "name": "ليغو أركتكتشر نوتردام باريس 21061",
+      "url": "https://www.amazon.sa/dp/B0CWH1M12W?tag=pmme06-21",
+      "price": 729.0,
+      "was_price": 1049.0
     }
   ],
   "last_draft": {
-    "asin": "B07WYX1D4H",
-    "template": 5,
+    "asin": "B0CWH1M12W",
+    "template": 2,
     "cta": null,
-    "product_type": "MASSAGER",
-    "discount_percent": 26,
-    "name": "نيكتيك جهاز تدليك القدم من شياتسو",
-    "url": "https://www.amazon.sa/dp/B07WYX1D4H?tag=pmme06-21",
-    "fee_bucket": "baby_beauty_health_sports_auto",
-    "fee_rate": 0.07,
-    "estimated_commission": 25.1986,
-    "ts": "2026-12-08T06:00:44+00:00",
+    "product_type": "TOY_BUILDING_BLOCK",
+    "discount_percent": 31,
+    "name": "ليغو أركتكتشر نوتردام باريس 21061",
+    "url": "https://www.amazon.sa/dp/B0CWH1M12W?tag=pmme06-21",
+    "fee_bucket": "furniture_music_office_tools",
+    "fee_rate": 0.05,
+    "estimated_commission": 36.45,
+    "ts": "2026-12-08T06:20:07+00:00",
     "promo_codes": [
-      "APPX30",
-      "NEW20"
+      "NEW20",
+      "APPX30"
     ],
-    "promo_line": "🎟️ كود إضافي: <b>APPX30</b> (التطبيق، 10% حتى 30 ريال) و<b>NEW20</b> (للعملاء الجدد، 20% حتى 30 ريال)",
-    "price": 359.98,
-    "was_price": 489.0
+    "promo_line": "🎟️ كود إضافي: <b>NEW20</b> (للعملاء الجدد، 20% حتى 30 ريال) و<b>APPX30</b> (التطبيق، 10% حتى 30 ريال)",
+    "price": 729.0,
+    "was_price": 1049.0
   },
-  "last_template": 5,
-  "last_type": "MASSAGER",
-  "last_fee_bucket": "baby_beauty_health_sports_auto"
+  "last_template": 2,
+  "last_type": "TOY_BUILDING_BLOCK",
+  "last_fee_bucket": "furniture_music_office_tools"
 }
