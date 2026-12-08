@@ -123,3 +123,4 @@
 2026-12-08 | telegram | كوبون+sun-and-sand-sports | https://t.me/promoredotme/2380
 2026-12-08 | telegram | كوبون+metro-brazil | https://t.me/promoredotme/2381
 2026-12-08 | telegram | كوبون+noon | https://t.me/promoredotme/2382
+2026-12-08 | telegram | كوبون+squatwolf | https://t.me/promoredotme/2383

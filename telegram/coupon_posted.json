@@ -2256,6 +2256,12 @@
       "posted_at": "2026-12-08T20:30:08+0300",
       "template_id": 4,
       "code": "NDC50"
+    },
+    {
+      "store_key": "squatwolf",
+      "posted_at": "2026-12-08T20:40:08+0300",
+      "template_id": 3,
+      "code": "kt38"
     }
   ]
 }
