@@ -5367,6 +5367,15 @@
       "message_id": 2394,
       "event_id": null,
       "ts": "2026-12-08T22:10:06+03:00"
+    },
+    "2026-12-08T22:15": {
+      "kind": "coupon",
+      "asin": null,
+      "store_key": "ubuy",
+      "code": null,
+      "message_id": 2395,
+      "event_id": null,
+      "ts": "2026-12-08T22:15:06+03:00"
     }
   }
 }
