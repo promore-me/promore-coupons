@@ -1187,6 +1187,160 @@ def telegram_saving_line(pct=None, price=None, was_price=None):
     return f"🔥 خصم <b>{n}%</b>" if n > 0 else ""
 
 
+TG_DETAIL_SPLIT=re.compile(r"[،,|؛;:]|\.\s|\s[-–—]\s|\s[-–—]$")
+def _tg_fold(w): return re.sub(r"^[^\w]+|[^\w]+$","",w.translate(_AR_FOLD).casefold())
+TG_DETAIL_WKEEP={"واي","وحدة","وزن","وقت","ورود","وجه"}
+TG_DETAIL_DANG={_tg_fold(x) for x in DANGLING}|{"و","ب"}
+TG_DETAIL_REGION=re.compile(r"المملكة|السعودية|سعودية|إصدار|اصدار|نسخة|ضمان")
+def _tg_split_top(t):
+    out=[];buf=[];depth=0
+    i=0
+    while i<len(t):
+        c=t[i]
+        if c in "([": depth+=1
+        elif c in ")]": depth=max(0,depth-1)
+        if depth==0:
+            mm=TG_DETAIL_SPLIT.match(t,i)
+            if mm and mm.end()>i:
+                out.append("".join(buf));buf=[];i=mm.end();continue
+        buf.append(c);i+=1
+    out.append("".join(buf))
+    return out
+
+def _tg_strip_d(words):
+    words=list(words)
+    while words and (_tg_fold(words[0]) in TG_DETAIL_DANG or words[0].startswith("و") and len(words[0])>2 and _tg_fold(words[0][1:]) in TG_DETAIL_DANG): words.pop(0)
+    while words and _tg_fold(words[-1]) in TG_DETAIL_DANG: words.pop()
+    return words
+def _tg_balanced(s):
+    return s.count("(")==s.count(")") and s.count("[")==s.count("]")
+def _tg_cut(words,n):
+    s=" ".join(words)
+    if len(s)<=n: return words
+    # prefer a _tg_cut at a conjunction "و..."
+    best=None
+    for i in range(1,len(words)):
+        if len(" ".join(words[:i]))<=n and (words[i].startswith("و") or _tg_balanced(" ".join(words[:i]))):
+            if words[i].startswith("و"): best=i
+            elif best is None: best=i
+    k=best
+    if k is None:
+        k=0
+        while k<len(words) and len(" ".join(words[:k+1]))<=n: k+=1
+    out=words[:k]
+    while out and not _tg_balanced(" ".join(out)): out=out[:-1]
+    return _tg_strip_d(out)
+def telegram_detail_lines(d,name,max_lines=2,max_chars=90):
+    if not name: return []
+    t=_norm_title(d.get("title"))
+    # drop unmatched brackets (some titles open "(" and never close)
+    for o,c in (("(",")"),("[","]")):
+        if t.count(o)!=t.count(c): t=t.replace(o," ").replace(c," ")
+    t=re.sub(r"\s+"," ",t)
+    raw=[s.strip(" -–—.\"'") for s in _tg_split_top(t)]
+    raw=[s for s in raw if s]
+    # split on " و " only inside long segments
+    segs=[]
+    for s in raw:
+        if len(s)>max_chars and " و " in s: segs+= [x.strip() for x in s.split(" و ") if x.strip()]
+        else: segs.append(s)
+    dang=TG_DETAIL_DANG
+    nw={_tg_fold(w) for w in name.split()}-dang
+    name_ar=bool(_has_ar(name))
+    out=[];seen=set();in_name_zone=True
+    for s in segs:
+        if name_ar and not _has_ar(s): continue
+        if TG_DETAIL_REGION.search(s): continue
+        w=s.split()
+        if w and all(_tg_fold(x) in COLOR_WORDS or _tg_fold(x) in dang or x.startswith("بلون") or x.startswith("باللون") for x in w): continue
+        if w and (w[0].startswith("بلون") or w[0].startswith("باللون")) and len(w)<=3: continue
+        content=[x for x in w if _tg_fold(x) not in dang]
+        share=(sum(1 for x in content if _tg_fold(x) in nw)/len(content)) if content else 0
+        kept=[];removed_any=False
+        ni=[_tg_fold(x) for x in name.split()]
+        pos=0;pending=[]
+        for i,x in enumerate(w):
+            f=_tg_fold(x)
+            if in_name_zone:
+                j=next((k for k in range(pos,len(ni)) if ni[k]==f),None) if f not in dang else None
+                if j is not None:
+                    pos=j+1; removed_any=True; pending=[]; continue
+                if f in dang:
+                    pending.append(x); continue
+                kept.extend(pending); pending=[]
+                in_name_zone=False
+            kept.append(x)
+        if share<0.34: in_name_zone=False
+        else:
+            # close the name zone after the last name word if non-name content follows it
+            idx=[i for i,x in enumerate(w) if _tg_fold(x) in nw]
+            if idx and any(_tg_fold(x) not in nw and _tg_fold(x) not in dang for x in w[idx[-1]+1:]):
+                in_name_zone=False
+        kept=_tg_strip_d(kept)
+        # drop dangling prepositions that lost their object
+        cleaned=[]
+        for i,x in enumerate(kept):
+            if _tg_fold(x) in dang and (i+1==len(kept) or _tg_fold(kept[i+1]) in dang): continue
+            cleaned.append(x)
+        kept=_tg_strip_d(cleaned)
+        while kept and kept[0]=="و": kept=_tg_strip_d(kept[1:])
+        if not kept: continue
+        if len(kept)==1 and _has_ar(kept[0]) and not re.search(r"\d",kept[0]): continue
+        if len(kept)==1 and re.fullmatch(r"[A-Za-z0-9\-/.]+",kept[0].strip("()")) and re.search("[A-Za-z]",kept[0]) and re.search(r"\d",kept[0]): continue
+        # "5.0 من قابل للارتداء": a 'من' whose object (brand) was removed from the name
+        kept=[x for i,x in enumerate(kept) if not (_tg_fold(x)=="من" and i>0 and re.fullmatch(r"[\d.]+",kept[i-1]))]
+        kept=_tg_cut(kept,max_chars)
+        if not kept: continue
+        if removed_any and kept and kept[0].startswith("و") and len(kept)>1 and len(kept[0])>=4 and _tg_fold(kept[0]) not in TG_DETAIL_WKEEP:
+            kept=[kept[0][1:]]+kept[1:]
+        if kept and kept[0].startswith("(") and not kept[-1].endswith(")") and kept[0].endswith(")"):
+            kept=[kept[0][1:-1]]+kept[1:]
+        # drop a trailing "من <brand>" (brand already in the bold name line)
+        while len(kept)>=2 and _tg_fold(kept[-2]) in ("من","by") and _tg_fold(kept[-1]) in nw:
+            kept=kept[:-2]
+        kept=_tg_strip_d(kept)
+        if len(kept)==1 and _has_ar(kept[0]) and not re.search(r"\d",kept[0]): continue
+        s2=" ".join(kept).strip(" -–—.")
+        if s2.startswith("(") and s2.endswith(")") and "(" not in s2[1:-1]: s2=s2[1:-1]
+        k=_tg_fold(s2)
+        if not s2 or k in seen: continue
+        # skip near-duplicates (e.g. 10 كجم / 10 كيلوجرامات)
+        nums=set(re.findall(r"\d+(?:\.\d+)?",s2))
+        if any(nums and nums==set(re.findall(r"\d+(?:\.\d+)?",o)) for o in out): continue
+        seen.add(k); out.append(s2)
+        if len(out)>=max_lines: break
+    return out
+
+
+TG_COUPON_CTA_URL = "https://www.promore.me/p/discount-codes.html"  # UTM added at send time by telegram/utm.py (utm_campaign=coupons)
+
+
+def telegram_coupon_cta():
+    """Bottom coupon-page CTA as bold linked text (keeps the existing Telegram UTM, utm_campaign=coupons)."""
+    return f'<b><a href="{html_escape(TG_COUPON_CTA_URL)}">🎟️ اضغط هنا لأكواد الخصم لمتاجر أكثر</a></b>'
+
+
+def telegram_rating_line(rating, reviews=None):
+    """«⭐ التقييم 4.5 من 5 (1,234 تقييم)» from real data only; '' when rating is missing."""
+    mm = re.search(r"\d+(?:[.,]\d+)?", str(rating or ""))
+    if not mm:
+        return ""
+    try:
+        val = float(mm.group(0).replace(",", "."))
+    except ValueError:
+        return ""
+    if not (0 < val <= 5):
+        return ""
+    line = f"⭐ التقييم {val:.1f} من 5"
+    try:
+        n = int(reviews) if reviews is not None else 0
+    except (TypeError, ValueError):
+        n = 0
+    if n > 0:
+        line += f" ({n:,} تقييم)"
+    return line
+
+
 def build_telegram_text(name, pct, url, follow=False, price=None, was_price=None, promo_line=None, deal=None, category_tag=None):
     """Tidy Telegram layout (HTML): bold product+brand, before/after prices, saving %,
     bold linked «👈 اضغط هنا لمشاهدة العرض», optional promo code, coupon-page CTA, hashtags.
@@ -1196,6 +1350,12 @@ def build_telegram_text(name, pct, url, follow=False, price=None, was_price=None
     if category_tag is None:
         category_tag = category_tag_for(deal)
     parts = [f"<b>{html_escape(name)}</b>"]
+    if deal:
+        rating = telegram_rating_line(deal.get("rating"), deal.get("reviews"))
+        if rating:
+            parts.append(rating)
+        for line in telegram_detail_lines(deal, name):
+            parts.append("✨ " + html_escape(line))
     prices = telegram_price_html(price, was_price, note=False)
     if prices:
         parts.append(prices)
@@ -1205,7 +1365,7 @@ def build_telegram_text(name, pct, url, follow=False, price=None, was_price=None
     parts.extend(["", telegram_offer_link(url)])
     if promo_line:
         parts.extend(["", promo_line])
-    parts.extend(["", "كوبونات خصم للمزيد من المتاجر 👇", COUPON_PAGE_LINK])
+    parts.extend(["", telegram_coupon_cta()])
     if follow:
         parts.extend(["", random.choice(X_FOLLOW_CTA_VARIANTS)])
     parts.extend(["", tg_hashtag_line(category_tag)])

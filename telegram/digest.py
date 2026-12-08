@@ -109,6 +109,9 @@ def enrich_from_pool(rows: list[dict], deals_by_asin: dict) -> list[dict]:
             "url": make_post.amazon_links.product_url(row["asin"]),
             "price": deal["price"] if deal.get("price") is not None else row.get("price"),
             "was_price": deal["was_price"] if deal.get("was_price") is not None else row.get("was_price"),
+            "title": deal.get("title"),
+            "rating": deal.get("rating"),
+            "reviews": deal.get("reviews"),
         })
     return [f for f in filled if f.get("name")]   # never list a product with an unclear name
 
@@ -149,6 +152,9 @@ def fill_from_pool(already: list[dict], deals: list[dict], needed: int) -> list[
             "url": make_post.amazon_links.product_url(d["asin"]),
             "price": d.get("price"),
             "was_price": d.get("was_price"),
+            "title": d.get("title"),
+            "rating": d.get("rating"),
+            "reviews": d.get("reviews"),
             "filler": True,
         })
     return added
@@ -160,6 +166,12 @@ def build_text(items: list[dict], today) -> str:
     for i, it in enumerate(items, 1):
         name = html_escape(it.get("name") or it["asin"])
         lines.append(f"{i}. <b>{name}</b>")
+        rating = make_post.telegram_rating_line(it.get("rating"), it.get("reviews"))
+        if rating:
+            lines.append(rating)
+        if it.get("name"):
+            for dl in make_post.telegram_detail_lines(it, it.get("name"))[:1]:
+                lines.append("✨ " + html_escape(dl))
         prices = make_post.telegram_price_html(it.get("price"), it.get("was_price"), compact=True, note=False)
         if prices:
             lines.append(prices)
@@ -168,8 +180,8 @@ def build_text(items: list[dict], today) -> str:
             lines.append(saving)
         lines.append(make_post.telegram_offer_link(it["url"]))
         lines.append("")
-    lines.append("عروض مستمرة على القناة، وكوبونات المتاجر من هنا 👇")
-    lines.append(utm.tag_url(PAGE_LINK))
+    lines.append("عروض مستمرة على القناة 👇")
+    lines.append(make_post.telegram_coupon_cta())
     lines.append("")
     lines.append("#أمازون #عروض_السعودية")
     return "\n".join(lines)
