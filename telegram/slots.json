@@ -5421,6 +5421,15 @@
       "message_id": 2400,
       "event_id": null,
       "ts": "2026-12-08T22:40:06+03:00"
+    },
+    "2026-12-08T22:45": {
+      "kind": "coupon",
+      "asin": null,
+      "store_key": "yola",
+      "code": null,
+      "message_id": 2401,
+      "event_id": null,
+      "ts": "2026-12-08T22:45:06+03:00"
     }
   }
 }

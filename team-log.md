@@ -141,3 +141,4 @@
 2026-12-08 | telegram | أمازون | https://t.me/promoredotme/2398
 2026-12-08 | telegram | كوبون+mothercare | https://t.me/promoredotme/2399
 2026-12-08 | telegram | كوبون+toyou | https://t.me/promoredotme/2400
+2026-12-08 | telegram | كوبون+yola | https://t.me/promoredotme/2401
