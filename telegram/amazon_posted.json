@@ -4253,29 +4253,50 @@
       "url": "https://www.amazon.sa/dp/B0DPHWP4PX?tag=pmme06-21",
       "price": 484.5,
       "was_price": 570.0
+    },
+    {
+      "asin": "B0HGX7QMVR",
+      "ts": "2026-12-08T14:20:29+00:00",
+      "discount_percent": 18,
+      "name": "كرسي مكتب تنفيذي بقماش لطوال من ان فيش",
+      "title": "كرسي مكتب تنفيذي بقماش لطوال القامة وكبار البنية، بظهر مرتفع قابل للإمالة ومسند قدمين قابل للسحب ومساند ذراعين قابلة للرفع، لاستخدام الكمبيوتر في المنزل من ان فيش، يتحمل 150 كجم",
+      "product_key": [
+        "كرسي",
+        "مكتب",
+        "تنفيذي",
+        "بقماش",
+        "لطوال",
+        "من",
+        "ان",
+        "فيش"
+      ],
+      "url": "https://www.amazon.sa/dp/B0HGX7QMVR?tag=pmme06-21",
+      "price": 819.0,
+      "was_price": 999.0
     }
   ],
   "last_draft": {
-    "asin": "B0DPHWP4PX",
-    "template": 4,
+    "asin": "B0HGX7QMVR",
+    "template": 1,
     "cta": null,
-    "product_type": "HANDBAG",
-    "discount_percent": 15,
-    "name": "شنطة توت هانا من جيه دبليو بي اي",
-    "url": "https://www.amazon.sa/dp/B0DPHWP4PX?tag=pmme06-21",
-    "fee_bucket": "luggage_apparel_shoes",
-    "fee_rate": 0.09,
-    "estimated_commission": 43.605,
-    "ts": "2026-12-08T13:00:08+00:00",
+    "product_type": "CHAIR",
+    "discount_percent": 18,
+    "name": "كرسي مكتب تنفيذي بقماش لطوال من ان فيش",
+    "title": "كرسي مكتب تنفيذي بقماش لطوال القامة وكبار البنية، بظهر مرتفع قابل للإمالة ومسند قدمين قابل للسحب ومساند ذراعين قابلة للرفع، لاستخدام الكمبيوتر في المنزل من ان فيش، يتحمل 150 كجم",
+    "url": "https://www.amazon.sa/dp/B0HGX7QMVR?tag=pmme06-21",
+    "fee_bucket": "furniture_music_office_tools",
+    "fee_rate": 0.05,
+    "estimated_commission": 40.95,
+    "ts": "2026-12-08T14:20:27+00:00",
     "promo_codes": [
-      "NEW20",
-      "APPX30"
+      "APPX30",
+      "NEW20"
     ],
-    "promo_line": "🎟️ كود إضافي: <b>NEW20</b> (للعملاء الجدد، 20% حتى 30 ريال) و<b>APPX30</b> (التطبيق، 10% حتى 30 ريال)",
-    "price": 484.5,
-    "was_price": 570.0
+    "promo_line": "🎟️ كود إضافي: <b>APPX30</b> (التطبيق، 10% حتى 30 ريال) و<b>NEW20</b> (للعملاء الجدد، 20% حتى 30 ريال)",
+    "price": 819.0,
+    "was_price": 999.0
   },
-  "last_template": 4,
-  "last_type": "HANDBAG",
-  "last_fee_bucket": "luggage_apparel_shoes"
+  "last_template": 1,
+  "last_type": "CHAIR",
+  "last_fee_bucket": "furniture_music_office_tools"
 }
