@@ -2328,6 +2328,12 @@
       "posted_at": "2026-12-08T22:35:08+0300",
       "template_id": 3,
       "code": "DWCPI"
+    },
+    {
+      "store_key": "toyou",
+      "posted_at": "2026-12-08T22:40:08+0300",
+      "template_id": 3,
+      "code": "G206"
     }
   ]
 }
