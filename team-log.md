@@ -148,3 +148,4 @@
 2026-12-08 | telegram | كوبون+noon-now | https://t.me/promoredotme/2405
 2026-12-08 | telegram | كوبون+the-entertainer | https://t.me/promoredotme/2406
 2026-12-08 | telegram | كوبون+cartlow | https://t.me/promoredotme/2407
+2026-12-08 | telegram | كوبون+kanaa | https://t.me/promoredotme/2408
