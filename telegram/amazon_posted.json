@@ -4273,30 +4273,46 @@
       "url": "https://www.amazon.sa/dp/B0HGX7QMVR?tag=pmme06-21",
       "price": 819.0,
       "was_price": 999.0
+    },
+    {
+      "asin": "B0G7F8Q2GN",
+      "ts": "2026-12-08T14:30:08+00:00",
+      "discount_percent": 23,
+      "name": "شاشة محمولة من يو",
+      "title": "شاشة محمولة من يو بيرفكت 17.3 بوصة 1920×1200 FHD ونسبة 16:10 IPS تغطية ألوان 125% sRGB و400 وحدة USB سي ومنفذ HDMI، للابتوب بحامل قابل للتعديل 180 درجة، شاشة ثانية لماك بوك وكمبيوتر وهاتف وألعاب",
+      "product_key": [
+        "شاشه",
+        "محموله",
+        "من",
+        "يو"
+      ],
+      "url": "https://www.amazon.sa/dp/B0G7F8Q2GN?tag=pmme06-21",
+      "price": 356.39,
+      "was_price": 459.99
     }
   ],
   "last_draft": {
-    "asin": "B0HGX7QMVR",
-    "template": 1,
+    "asin": "B0G7F8Q2GN",
+    "template": 4,
     "cta": null,
-    "product_type": "CHAIR",
-    "discount_percent": 18,
-    "name": "كرسي مكتب تنفيذي بقماش لطوال من ان فيش",
-    "title": "كرسي مكتب تنفيذي بقماش لطوال القامة وكبار البنية، بظهر مرتفع قابل للإمالة ومسند قدمين قابل للسحب ومساند ذراعين قابلة للرفع، لاستخدام الكمبيوتر في المنزل من ان فيش، يتحمل 150 كجم",
-    "url": "https://www.amazon.sa/dp/B0HGX7QMVR?tag=pmme06-21",
-    "fee_bucket": "furniture_music_office_tools",
-    "fee_rate": 0.05,
-    "estimated_commission": 40.95,
-    "ts": "2026-12-08T14:20:27+00:00",
+    "product_type": "MONITOR",
+    "discount_percent": 23,
+    "name": "شاشة محمولة من يو",
+    "title": "شاشة محمولة من يو بيرفكت 17.3 بوصة 1920×1200 FHD ونسبة 16:10 IPS تغطية ألوان 125% sRGB و400 وحدة USB سي ومنفذ HDMI، للابتوب بحامل قابل للتعديل 180 درجة، شاشة ثانية لماك بوك وكمبيوتر وهاتف وألعاب",
+    "url": "https://www.amazon.sa/dp/B0G7F8Q2GN?tag=pmme06-21",
+    "fee_bucket": "electronics_pc_wireless_camera_video_games_giftcard",
+    "fee_rate": 0.02,
+    "estimated_commission": 7.1278,
+    "ts": "2026-12-08T14:30:07+00:00",
     "promo_codes": [
-      "APPX30",
-      "NEW20"
+      "NEW20",
+      "APPX30"
     ],
-    "promo_line": "🎟️ كود إضافي: <b>APPX30</b> (التطبيق، 10% حتى 30 ريال) و<b>NEW20</b> (للعملاء الجدد، 20% حتى 30 ريال)",
-    "price": 819.0,
-    "was_price": 999.0
+    "promo_line": "🎟️ كود إضافي: <b>NEW20</b> (للعملاء الجدد، 20% حتى 30 ريال) و<b>APPX30</b> (التطبيق، 10% حتى 30 ريال)",
+    "price": 356.39,
+    "was_price": 459.99
   },
-  "last_template": 1,
-  "last_type": "CHAIR",
-  "last_fee_bucket": "furniture_music_office_tools"
+  "last_template": 4,
+  "last_type": "MONITOR",
+  "last_fee_bucket": "electronics_pc_wireless_camera_video_games_giftcard"
 }
