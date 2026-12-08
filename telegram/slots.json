@@ -5044,6 +5044,15 @@
       "message_id": 2357,
       "event_id": null,
       "ts": "2026-12-08T12:30:06+03:00"
+    },
+    "2026-12-08T12:40": {
+      "kind": "amazon",
+      "asin": "B0D2HHDKTD",
+      "store_key": null,
+      "code": null,
+      "message_id": 2358,
+      "event_id": null,
+      "ts": "2026-12-08T12:40:06+03:00"
     }
   }
 }
