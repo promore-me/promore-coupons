@@ -4918,6 +4918,15 @@
       "message_id": 2342,
       "event_id": null,
       "ts": "2026-12-08T08:00:06+03:00"
+    },
+    "2026-12-08T08:30": {
+      "kind": "amazon",
+      "asin": "B0CZ9JLN3N",
+      "store_key": null,
+      "code": null,
+      "message_id": 2344,
+      "event_id": null,
+      "ts": "2026-12-08T08:30:06+03:00"
     }
   }
 }

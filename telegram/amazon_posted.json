@@ -4055,29 +4055,38 @@
       "url": "https://www.amazon.sa/dp/B0FPXFJKPN?tag=pmme06-21",
       "price": 409.0,
       "was_price": 549.0
+    },
+    {
+      "asin": "B0CZ9JLN3N",
+      "ts": "2026-12-08T05:30:09+00:00",
+      "discount_percent": 30,
+      "name": "باور بانك من أنكر 20000 مللي أمبير 5",
+      "url": "https://www.amazon.sa/dp/B0CZ9JLN3N?tag=pmme06-21",
+      "price": 138.99,
+      "was_price": 199.0
     }
   ],
   "last_draft": {
-    "asin": "B0FPXFJKPN",
-    "template": 0,
+    "asin": "B0CZ9JLN3N",
+    "template": 2,
     "cta": null,
-    "product_type": "TOY_BUILDING_BLOCK",
-    "discount_percent": 26,
-    "name": "ليغو آرت مناظر أزهار الكرز اليابانية 31218",
-    "url": "https://www.amazon.sa/dp/B0FPXFJKPN?tag=pmme06-21",
-    "fee_bucket": "home_grocery_outdoor_appliances_pets_toys",
-    "fee_rate": 0.04,
-    "estimated_commission": 16.36,
-    "ts": "2026-12-08T05:00:07+00:00",
+    "product_type": "POWER_BANK",
+    "discount_percent": 30,
+    "name": "باور بانك من أنكر 20000 مللي أمبير 5",
+    "url": "https://www.amazon.sa/dp/B0CZ9JLN3N?tag=pmme06-21",
+    "fee_bucket": "electronics_pc_wireless_camera_video_games_giftcard",
+    "fee_rate": 0.02,
+    "estimated_commission": 2.7798,
+    "ts": "2026-12-08T05:30:07+00:00",
     "promo_codes": [
-      "APPX30",
-      "NEW20"
+      "NEW20",
+      "APPX30"
     ],
-    "promo_line": "🎟️ كود إضافي: <b>APPX30</b> (التطبيق، 10% حتى 30 ريال) و<b>NEW20</b> (للعملاء الجدد، 20% حتى 30 ريال)",
-    "price": 409.0,
-    "was_price": 549.0
+    "promo_line": "🎟️ كود إضافي: <b>NEW20</b> (للعملاء الجدد، 20% حتى 30 ريال) و<b>APPX30</b> (التطبيق، 10% حتى 30 ريال)",
+    "price": 138.99,
+    "was_price": 199.0
   },
-  "last_template": 0,
-  "last_type": "TOY_BUILDING_BLOCK",
-  "last_fee_bucket": "home_grocery_outdoor_appliances_pets_toys"
+  "last_template": 2,
+  "last_type": "POWER_BANK",
+  "last_fee_bucket": "electronics_pc_wireless_camera_video_games_giftcard"
 }

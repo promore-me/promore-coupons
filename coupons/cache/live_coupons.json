@@ -507,6 +507,21 @@
     "campaign_id": 1615
   },
   {
+    "store_name": "AVANTCHA TEA & BAR",
+    "store_key": "avantcha",
+    "code": "AVT47",
+    "desc": "Up to 10% Off Matcha and Japanese Tea ONLY",
+    "terms": "10% Off on Matcha and Japanese Tea ONLY The offer valid till August 15 2026 &bull; UAE &mdash; Spend a minimum of AED 500 and receive a stylish leather tea pouch worth AED 120. &bull; KSA &mdash; Spend a minimum of SAR 616 and receive the pouch, worth SAR 148. This is pouch: https://avantcha.com/products/travel-tea-pouch",
+    "countries": [
+      "Saudi Arabia",
+      "United Arab Emirates"
+    ],
+    "end_date": null,
+    "logo": "https://media.go2speed.org/brand/files/dcm/1975/thumbnails_100/avantcha-logo-xl.png",
+    "updated_at": "2026-12-08T05:12:34.342Z",
+    "campaign_id": 1620
+  },
+  {
     "store_name": "Florose",
     "store_key": "florose",
     "code": "FL21",
