@@ -4172,29 +4172,38 @@
       "url": "https://www.amazon.sa/dp/B0CQLSTM3S?tag=pmme06-21",
       "price": 2999.99,
       "was_price": 3999.99
+    },
+    {
+      "asin": "B0F94D64P3",
+      "ts": "2026-12-08T09:30:09+00:00",
+      "discount_percent": 23,
+      "name": "يوجرين سماعات اذن لاسلكية مفتوحة الاذن من كليب",
+      "url": "https://www.amazon.sa/dp/B0F94D64P3?tag=pmme06-21",
+      "price": 98.91,
+      "was_price": 129.0
     }
   ],
   "last_draft": {
-    "asin": "B0CQLSTM3S",
-    "template": 1,
+    "asin": "B0F94D64P3",
+    "template": 6,
     "cta": null,
-    "product_type": "CHAIR",
-    "discount_percent": 25,
-    "name": "كرسي جيمنج من سيهو للمكتب و الألعاب إرغونومي",
-    "url": "https://www.amazon.sa/dp/B0CQLSTM3S?tag=pmme06-21",
-    "fee_bucket": "furniture_music_office_tools",
-    "fee_rate": 0.05,
-    "estimated_commission": 149.9995,
-    "ts": "2026-12-08T09:20:29+00:00",
+    "product_type": "HEADPHONES",
+    "discount_percent": 23,
+    "name": "يوجرين سماعات اذن لاسلكية مفتوحة الاذن من كليب",
+    "url": "https://www.amazon.sa/dp/B0F94D64P3?tag=pmme06-21",
+    "fee_bucket": "electronics_pc_wireless_camera_video_games_giftcard",
+    "fee_rate": 0.02,
+    "estimated_commission": 1.9782,
+    "ts": "2026-12-08T09:30:08+00:00",
     "promo_codes": [
-      "APPX30",
-      "NEW20"
+      "NEW20",
+      "APPX30"
     ],
-    "promo_line": "🎟️ كود إضافي: <b>APPX30</b> (التطبيق، 10% حتى 30 ريال) و<b>NEW20</b> (للعملاء الجدد، 20% حتى 30 ريال)",
-    "price": 2999.99,
-    "was_price": 3999.99
+    "promo_line": "🎟️ كود إضافي: <b>NEW20</b> (للعملاء الجدد، 20% حتى 30 ريال) و<b>APPX30</b> (التطبيق، 10% حتى 30 ريال)",
+    "price": 98.91,
+    "was_price": 129.0
   },
-  "last_template": 1,
-  "last_type": "CHAIR",
-  "last_fee_bucket": "furniture_music_office_tools"
+  "last_template": 6,
+  "last_type": "HEADPHONES",
+  "last_fee_bucket": "electronics_pc_wireless_camera_video_games_giftcard"
 }
