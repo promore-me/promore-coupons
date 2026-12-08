@@ -4460,30 +4460,50 @@
       "url": "https://www.amazon.sa/dp/B0CCF2KFHR?tag=pmme06-21",
       "price": 363.98,
       "was_price": 743.6
+    },
+    {
+      "asin": "B0FJFZ8575",
+      "ts": "2026-12-08T21:00:28+00:00",
+      "discount_percent": 15,
+      "name": "شنطة يد لوشيا من جيه دبليو بي اي",
+      "title": "شنطة يد لوشيا كلاسيكية للنساء من جيه دبليو بي اي اي",
+      "product_key": [
+        "شنطه",
+        "يد",
+        "لوشيا",
+        "من",
+        "جيه",
+        "دبليو",
+        "بي",
+        "اي"
+      ],
+      "url": "https://www.amazon.sa/dp/B0FJFZ8575?tag=pmme06-21",
+      "price": 504.05,
+      "was_price": 593.0
     }
   ],
   "last_draft": {
-    "asin": "B0CCF2KFHR",
-    "template": 3,
+    "asin": "B0FJFZ8575",
+    "template": 2,
     "cta": null,
-    "product_type": "AIR_PURIFIER",
-    "discount_percent": 51,
-    "name": "فيليبس منقي هواء صغير سلسلة 600",
-    "title": "فيليبس منقي هواء صغير سلسلة 600 - للغرف حتى 44 م2، فلتر HEPA نانو بروتكت، 4 سرعات - أبيض AC0651/10",
-    "url": "https://www.amazon.sa/dp/B0CCF2KFHR?tag=pmme06-21",
-    "fee_bucket": "home_grocery_outdoor_appliances_pets_toys",
-    "fee_rate": 0.04,
-    "estimated_commission": 14.5592,
-    "ts": "2026-12-08T19:30:06+00:00",
+    "product_type": "HANDBAG",
+    "discount_percent": 15,
+    "name": "شنطة يد لوشيا من جيه دبليو بي اي",
+    "title": "شنطة يد لوشيا كلاسيكية للنساء من جيه دبليو بي اي اي",
+    "url": "https://www.amazon.sa/dp/B0FJFZ8575?tag=pmme06-21",
+    "fee_bucket": "luggage_apparel_shoes",
+    "fee_rate": 0.09,
+    "estimated_commission": 45.3645,
+    "ts": "2026-12-08T21:00:27+00:00",
     "promo_codes": [
-      "NEW20",
-      "APPX30"
+      "APPX30",
+      "NEW20"
     ],
-    "promo_line": "🎟️ كود إضافي: <b>NEW20</b> (للعملاء الجدد، 20% حتى 30 ريال) و<b>APPX30</b> (التطبيق، 10% حتى 30 ريال)",
-    "price": 363.98,
-    "was_price": 743.6
+    "promo_line": "🎟️ كود إضافي: <b>APPX30</b> (التطبيق، 10% حتى 30 ريال) و<b>NEW20</b> (للعملاء الجدد، 20% حتى 30 ريال)",
+    "price": 504.05,
+    "was_price": 593.0
   },
-  "last_template": 3,
-  "last_type": "AIR_PURIFIER",
-  "last_fee_bucket": "home_grocery_outdoor_appliances_pets_toys"
+  "last_template": 2,
+  "last_type": "HANDBAG",
+  "last_fee_bucket": "luggage_apparel_shoes"
 }

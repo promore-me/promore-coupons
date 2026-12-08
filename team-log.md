@@ -150,3 +150,4 @@
 2026-12-08 | telegram | كوبون+cartlow | https://t.me/promoredotme/2407
 2026-12-08 | telegram | كوبون+kanaa | https://t.me/promoredotme/2408
 2026-12-08 | telegram | كوبون+florose | https://t.me/promoredotme/2409
+2026-12-09 | telegram | أمازون | https://t.me/promoredotme/2410
