@@ -136,3 +136,4 @@
 2026-12-08 | telegram | كوبون+vogacloset | https://t.me/promoredotme/2393
 2026-12-08 | telegram | كوبون+muji | https://t.me/promoredotme/2394
 2026-12-08 | telegram | كوبون+ubuy | https://t.me/promoredotme/2395
+2026-12-08 | telegram | أمازون | https://t.me/promoredotme/2396

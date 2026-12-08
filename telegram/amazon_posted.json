@@ -4421,30 +4421,52 @@
       "url": "https://www.amazon.sa/dp/B0FPC68FKF?tag=pmme06-21",
       "price": 299.97,
       "was_price": 359.99
+    },
+    {
+      "asin": "B0FJLQ4GYW",
+      "ts": "2026-12-08T19:20:27+00:00",
+      "discount_percent": 27,
+      "name": "شاشة العاب 34 انش WFHD 120Hz فائقة الاتساع من جاوفولك",
+      "title": "شاشة العاب 34 انش WFHD 120Hz فائقة الاتساع 21:9 IPS من جاوفولك | شاشات كمبيوتر 2K (2560x1080P) 120% sRGB 350cd/m فري سينك HDR فيسا مناسبة للترفيه والمكتب والاستخدام المنزلي",
+      "product_key": [
+        "شاشه",
+        "العاب",
+        "34",
+        "انش",
+        "wfhd",
+        "120hz",
+        "فايقه",
+        "الاتساع",
+        "من",
+        "جاوفولك"
+      ],
+      "url": "https://www.amazon.sa/dp/B0FJLQ4GYW?tag=pmme06-21",
+      "price": 657.99,
+      "was_price": 899.99
     }
   ],
   "last_draft": {
-    "asin": "B0FPC68FKF",
-    "template": 3,
+    "asin": "B0FJLQ4GYW",
+    "template": 6,
     "cta": null,
     "product_type": "MONITOR",
-    "discount_percent": 17,
-    "name": "شاشة محمولة 15.6 بوصة IPS من اينوفيو",
-    "title": "شاشة محمولة 15.6 بوصة IPS من اينوفيو باللون الأسود FHD، فائقة النحافة مع حامل وحقيبة تخزين، USB-C للتوصيل والتشغيل، HDMI بمكبرات صوت مدمجة، متوافقة مع ماك والكمبيوتر والحوال للمكتب والألعاب والسفر | Ultra-slim Design, USB-C Plug & Play + HDMI, Built-in Speakers – Perfect for Console/Mac/PC/Phone Office Gaming & Travel",
-    "url": "https://www.amazon.sa/dp/B0FPC68FKF?tag=pmme06-21",
+    "discount_percent": 27,
+    "name": "شاشة العاب 34 انش WFHD 120Hz فائقة الاتساع من جاوفولك",
+    "title": "شاشة العاب 34 انش WFHD 120Hz فائقة الاتساع 21:9 IPS من جاوفولك | شاشات كمبيوتر 2K (2560x1080P) 120% sRGB 350cd/m فري سينك HDR فيسا مناسبة للترفيه والمكتب والاستخدام المنزلي",
+    "url": "https://www.amazon.sa/dp/B0FJLQ4GYW?tag=pmme06-21",
     "fee_bucket": "electronics_pc_wireless_camera_video_games_giftcard",
     "fee_rate": 0.02,
-    "estimated_commission": 5.9994,
-    "ts": "2026-12-08T17:50:26+00:00",
+    "estimated_commission": 13.1598,
+    "ts": "2026-12-08T19:20:26+00:00",
     "promo_codes": [
       "APPX30",
       "NEW20"
     ],
     "promo_line": "🎟️ كود إضافي: <b>APPX30</b> (التطبيق، 10% حتى 30 ريال) و<b>NEW20</b> (للعملاء الجدد، 20% حتى 30 ريال)",
-    "price": 299.97,
-    "was_price": 359.99
+    "price": 657.99,
+    "was_price": 899.99
   },
-  "last_template": 3,
+  "last_template": 6,
   "last_type": "MONITOR",
   "last_fee_bucket": "electronics_pc_wireless_camera_video_games_giftcard"
 }
