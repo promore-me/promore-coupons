@@ -5475,6 +5475,15 @@
       "message_id": 2406,
       "event_id": null,
       "ts": "2026-12-08T23:10:06+03:00"
+    },
+    "2026-12-08T23:15": {
+      "kind": "coupon",
+      "asin": null,
+      "store_key": "cartlow",
+      "code": null,
+      "message_id": 2407,
+      "event_id": null,
+      "ts": "2026-12-08T23:15:06+03:00"
     }
   }
 }
