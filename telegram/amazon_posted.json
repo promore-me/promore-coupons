@@ -4226,29 +4226,38 @@
       "url": "https://www.amazon.sa/dp/B0FKSY35WJ?tag=pmme06-21",
       "price": 149.0,
       "was_price": 199.0
+    },
+    {
+      "asin": "B0G2RTWHRC",
+      "ts": "2026-12-08T12:20:09+00:00",
+      "discount_percent": 23,
+      "name": "سماعة UGREEN ClipBuds New",
+      "url": "https://www.amazon.sa/dp/B0G2RTWHRC?tag=pmme06-21",
+      "price": 98.97,
+      "was_price": 129.0
     }
   ],
   "last_draft": {
-    "asin": "B0FKSY35WJ",
-    "template": 4,
+    "asin": "B0G2RTWHRC",
+    "template": 3,
     "cta": null,
     "product_type": "HEADPHONES",
-    "discount_percent": 25,
-    "name": "ساوند كور سماعات اذن مفتوحة C50i من انكر",
-    "url": "https://www.amazon.sa/dp/B0FKSY35WJ?tag=pmme06-21",
-    "fee_bucket": "baby_beauty_health_sports_auto",
-    "fee_rate": 0.07,
-    "estimated_commission": 10.43,
-    "ts": "2026-12-08T12:00:08+00:00",
+    "discount_percent": 23,
+    "name": "سماعة UGREEN ClipBuds New",
+    "url": "https://www.amazon.sa/dp/B0G2RTWHRC?tag=pmme06-21",
+    "fee_bucket": "electronics_pc_wireless_camera_video_games_giftcard",
+    "fee_rate": 0.02,
+    "estimated_commission": 1.9794,
+    "ts": "2026-12-08T12:20:08+00:00",
     "promo_codes": [
-      "APPX30",
-      "NEW20"
+      "NEW20",
+      "APPX30"
     ],
-    "promo_line": "🎟️ كود إضافي: <b>APPX30</b> (التطبيق، 10% حتى 30 ريال) و<b>NEW20</b> (للعملاء الجدد، 20% حتى 30 ريال)",
-    "price": 149.0,
-    "was_price": 199.0
+    "promo_line": "🎟️ كود إضافي: <b>NEW20</b> (للعملاء الجدد، 20% حتى 30 ريال) و<b>APPX30</b> (التطبيق، 10% حتى 30 ريال)",
+    "price": 98.97,
+    "was_price": 129.0
   },
-  "last_template": 4,
+  "last_template": 3,
   "last_type": "HEADPHONES",
-  "last_fee_bucket": "baby_beauty_health_sports_auto"
+  "last_fee_bucket": "electronics_pc_wireless_camera_video_games_giftcard"
 }
