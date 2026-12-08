@@ -4028,29 +4028,38 @@
       "url": "https://www.amazon.sa/dp/B0CZ9LH53B?tag=pmme06-21",
       "price": 138.99,
       "was_price": 249.0
+    },
+    {
+      "asin": "B0CRT1VB6F",
+      "ts": "2026-12-08T04:00:29+00:00",
+      "discount_percent": 17,
+      "name": "ساوند كور سماعات اذن رياضية X20 من انكر",
+      "url": "https://www.amazon.sa/dp/B0CRT1VB6F?tag=pmme06-21",
+      "price": 249.0,
+      "was_price": 299.0
     }
   ],
   "last_draft": {
-    "asin": "B0CZ9LH53B",
-    "template": 0,
+    "asin": "B0CRT1VB6F",
+    "template": 5,
     "cta": null,
-    "product_type": "POWER_BANK",
-    "discount_percent": 44,
-    "name": "انكر باور بانك من زولو",
-    "url": "https://www.amazon.sa/dp/B0CZ9LH53B?tag=pmme06-21",
-    "fee_bucket": "electronics_pc_wireless_camera_video_games_giftcard",
-    "fee_rate": 0.02,
-    "estimated_commission": 2.7798,
-    "ts": "2026-12-07T22:10:07+00:00",
+    "product_type": "HEADPHONES",
+    "discount_percent": 17,
+    "name": "ساوند كور سماعات اذن رياضية X20 من انكر",
+    "url": "https://www.amazon.sa/dp/B0CRT1VB6F?tag=pmme06-21",
+    "fee_bucket": "baby_beauty_health_sports_auto",
+    "fee_rate": 0.07,
+    "estimated_commission": 17.43,
+    "ts": "2026-12-08T04:00:28+00:00",
     "promo_codes": [
-      "NEW20",
-      "APPX30"
+      "APPX30",
+      "NEW20"
     ],
-    "promo_line": "🎟️ كود إضافي: <b>NEW20</b> (للعملاء الجدد، 20% حتى 30 ريال) و<b>APPX30</b> (التطبيق، 10% حتى 30 ريال)",
-    "price": 138.99,
-    "was_price": 249.0
+    "promo_line": "🎟️ كود إضافي: <b>APPX30</b> (التطبيق، 10% حتى 30 ريال) و<b>NEW20</b> (للعملاء الجدد، 20% حتى 30 ريال)",
+    "price": 249.0,
+    "was_price": 299.0
   },
-  "last_template": 0,
-  "last_type": "POWER_BANK",
-  "last_fee_bucket": "electronics_pc_wireless_camera_video_games_giftcard"
+  "last_template": 5,
+  "last_type": "HEADPHONES",
+  "last_fee_bucket": "baby_beauty_health_sports_auto"
 }
