@@ -4127,29 +4127,38 @@
       "url": "https://www.amazon.sa/dp/B0GWMHSDY4?tag=pmme06-21",
       "price": 948.89,
       "was_price": 1399.0
+    },
+    {
+      "asin": "B0H9LSMHWC",
+      "ts": "2026-12-08T08:20:09+00:00",
+      "discount_percent": 20,
+      "name": "لابتوب ACEMAGIC 15.6\" من جيجابايت",
+      "url": "https://www.amazon.sa/dp/B0H9LSMHWC?tag=pmme06-21",
+      "price": 1599.98,
+      "was_price": 1999.99
     }
   ],
   "last_draft": {
-    "asin": "B0GWMHSDY4",
-    "template": 6,
+    "asin": "B0H9LSMHWC",
+    "template": 2,
     "cta": null,
-    "product_type": "CHAIR",
-    "discount_percent": 32,
-    "name": "كرسي تنفيذي من إيفوماو للمكتب و الجيمنج",
-    "url": "https://www.amazon.sa/dp/B0GWMHSDY4?tag=pmme06-21",
-    "fee_bucket": "furniture_music_office_tools",
-    "fee_rate": 0.05,
-    "estimated_commission": 47.4445,
-    "ts": "2026-12-08T08:00:08+00:00",
+    "product_type": "NOTEBOOK_COMPUTER",
+    "discount_percent": 20,
+    "name": "لابتوب ACEMAGIC 15.6\" من جيجابايت",
+    "url": "https://www.amazon.sa/dp/B0H9LSMHWC?tag=pmme06-21",
+    "fee_bucket": "electronics_pc_wireless_camera_video_games_giftcard",
+    "fee_rate": 0.02,
+    "estimated_commission": 31.9996,
+    "ts": "2026-12-08T08:20:08+00:00",
     "promo_codes": [
       "APPX30",
       "NEW20"
     ],
     "promo_line": "🎟️ كود إضافي: <b>APPX30</b> (التطبيق، 10% حتى 30 ريال) و<b>NEW20</b> (للعملاء الجدد، 20% حتى 30 ريال)",
-    "price": 948.89,
-    "was_price": 1399.0
+    "price": 1599.98,
+    "was_price": 1999.99
   },
-  "last_template": 6,
-  "last_type": "CHAIR",
-  "last_fee_bucket": "furniture_music_office_tools"
+  "last_template": 2,
+  "last_type": "NOTEBOOK_COMPUTER",
+  "last_fee_bucket": "electronics_pc_wireless_camera_video_games_giftcard"
 }
