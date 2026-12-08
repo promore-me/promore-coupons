@@ -4289,30 +4289,49 @@
       "url": "https://www.amazon.sa/dp/B0G7F8Q2GN?tag=pmme06-21",
       "price": 356.39,
       "was_price": 459.99
+    },
+    {
+      "asin": "B0H5W24V76",
+      "ts": "2026-12-08T14:40:08+00:00",
+      "discount_percent": 26,
+      "name": "ماكينة حلاقة الجسم الآمنة للفخذ من مانسبوت",
+      "title": "ماكينة حلاقة الجسم الآمنة للفخذ والجسم للرجال من مانسبوت | شفرة لطيفة على البشرة من السيراميك، مقاومة للماء الرطب والجاف، 4 أمشاط قابلة للتعديل، شحن بمنفذ USB-C، طاقة لاسلكية لمدة 90",
+      "product_key": [
+        "ماكينه",
+        "حلاقه",
+        "الجسم",
+        "الامنه",
+        "للفخذ",
+        "من",
+        "مانسبوت"
+      ],
+      "url": "https://www.amazon.sa/dp/B0H5W24V76?tag=pmme06-21",
+      "price": 102.3,
+      "was_price": 139.0
     }
   ],
   "last_draft": {
-    "asin": "B0G7F8Q2GN",
-    "template": 4,
+    "asin": "B0H5W24V76",
+    "template": 0,
     "cta": null,
-    "product_type": "MONITOR",
-    "discount_percent": 23,
-    "name": "شاشة محمولة من يو",
-    "title": "شاشة محمولة من يو بيرفكت 17.3 بوصة 1920×1200 FHD ونسبة 16:10 IPS تغطية ألوان 125% sRGB و400 وحدة USB سي ومنفذ HDMI، للابتوب بحامل قابل للتعديل 180 درجة، شاشة ثانية لماك بوك وكمبيوتر وهاتف وألعاب",
-    "url": "https://www.amazon.sa/dp/B0G7F8Q2GN?tag=pmme06-21",
-    "fee_bucket": "electronics_pc_wireless_camera_video_games_giftcard",
-    "fee_rate": 0.02,
-    "estimated_commission": 7.1278,
-    "ts": "2026-12-08T14:30:07+00:00",
+    "product_type": "ELECTRIC_SHAVER",
+    "discount_percent": 26,
+    "name": "ماكينة حلاقة الجسم الآمنة للفخذ من مانسبوت",
+    "title": "ماكينة حلاقة الجسم الآمنة للفخذ والجسم للرجال من مانسبوت | شفرة لطيفة على البشرة من السيراميك، مقاومة للماء الرطب والجاف، 4 أمشاط قابلة للتعديل، شحن بمنفذ USB-C، طاقة لاسلكية لمدة 90",
+    "url": "https://www.amazon.sa/dp/B0H5W24V76?tag=pmme06-21",
+    "fee_bucket": "baby_beauty_health_sports_auto",
+    "fee_rate": 0.07,
+    "estimated_commission": 7.161,
+    "ts": "2026-12-08T14:40:07+00:00",
     "promo_codes": [
-      "NEW20",
-      "APPX30"
+      "APPX30",
+      "NEW20"
     ],
-    "promo_line": "🎟️ كود إضافي: <b>NEW20</b> (للعملاء الجدد، 20% حتى 30 ريال) و<b>APPX30</b> (التطبيق، 10% حتى 30 ريال)",
-    "price": 356.39,
-    "was_price": 459.99
+    "promo_line": "🎟️ كود إضافي: <b>APPX30</b> (التطبيق، 10% حتى 30 ريال) و<b>NEW20</b> (للعملاء الجدد، 20% حتى 30 ريال)",
+    "price": 102.3,
+    "was_price": 139.0
   },
-  "last_template": 4,
-  "last_type": "MONITOR",
-  "last_fee_bucket": "electronics_pc_wireless_camera_video_games_giftcard"
+  "last_template": 0,
+  "last_type": "ELECTRIC_SHAVER",
+  "last_fee_bucket": "baby_beauty_health_sports_auto"
 }
