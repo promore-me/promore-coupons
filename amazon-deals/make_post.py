@@ -717,6 +717,139 @@ def asins_from_state_file(path, *, days=None, hours=None):
     return recent_asins(load_state(path), days=days, hours=hours)
 
 
+# ---- Product-level dedup (owner, 2026-12-08): the same product in another color/size
+# has a different ASIN, so ASIN-only dedup let it repost. A "product key" is the
+# normalized product name with color/size words removed; no network, no AI.
+_PKEY_EXTRA_DROP = {
+    "لون", "اللون", "الوان", "ألوان", "color", "colour", "colors", "colours",
+    "ذهب", "فضه", "فضة", "صغير", "متوسط", "كبير", "الصغير", "الكبير",
+    "xs", "s", "m", "l", "xl", "xxl", "xxxl", "2xl", "3xl",
+    "navy", "orange", "purple", "yellow", "brown", "beige",
+}
+_PKEY_GENERIC = {"من", "في", "مع", "على", "و", "ل", "ب", "the", "for", "with", "and", "of"}
+_PKEY_TYPE_WORDS = {"مجفف", "تجفيف"}   # "غسالة" vs "غسالة ومجفف" are different products
+_PKEY_MIN_TOKENS = 4
+_PKEY_MAX_EXTRA_RATIO = 0.45
+
+
+def _pkey_drop_words():
+    return {m for m in (_norm_tag_text(w) for w in (COLOR_WORDS | _PKEY_EXTRA_DROP))}
+
+
+def product_key_tokens(text):
+    """Normalized, color/size-free token tuple for a product title or stored name."""
+    if not text:
+        return ()
+    drop = _pkey_drop_words()
+    t = unicodedata.normalize("NFKC", str(text))
+    t = _norm_tag_text(t)
+    out = []
+    for tok in re.split(r"[^\w]+", t):
+        tok = tok.strip("_")
+        if not tok or tok in drop:
+            continue
+        if tok.startswith("و") and len(tok) > 3 and tok[1:] not in drop and tok not in _PKEY_GENERIC:
+            tok = tok[1:]
+        out.append(tok)
+    return tuple(out)
+
+
+def _pkey_models(tokens):
+    return frozenset(t for t in tokens if re.search(r"\d", t))
+
+
+def _pkey_brands(tokens):
+    out = set()
+    for i, t in enumerate(tokens):
+        if t == "من":
+            for k in (1, 2):
+                b = _brand_match(" ".join(tokens[i + 1:i + 1 + k]), search=False)
+                if b:
+                    out.add(_norm_tag_text(b))
+    return out
+
+
+def product_keys_match(a, b):
+    """True if two product-key token tuples describe the same product."""
+    if not a or not b:
+        return False
+    sa, sb = set(a), set(b)
+    small, big = (sa, sb) if len(sa) <= len(sb) else (sb, sa)
+    small_c = small - _PKEY_GENERIC
+    big_c = big - _PKEY_GENERIC
+    if len(small_c) < _PKEY_MIN_TOKENS or not small <= big:
+        return False
+    extra = big_c - small
+    if extra & _PKEY_TYPE_WORDS:
+        return False
+    if big_c and len(extra) / len(big_c) > _PKEY_MAX_EXTRA_RATIO:
+        return False
+    if _pkey_models(a) != _pkey_models(b):
+        return False
+    ba, bb = _pkey_brands(a), _pkey_brands(b)
+    if ba and bb and ba != bb:
+        return False
+    # Same product type/model words must lead both names ("كرسي من ايفوماو…" vs
+    # "كرسي مكتب طويل…" are different chairs).
+    ca = [t for t in a if t not in _PKEY_GENERIC]
+    cb = [t for t in b if t not in _PKEY_GENERIC]
+    if ca[:2] != cb[:2]:
+        return False
+    return True
+
+
+def deal_product_key(d):
+    """Key for a live deal: its validated short name (variant tails already cut), else title."""
+    try:
+        name = product_name(d)
+    except Exception:
+        name = None
+    return product_key_tokens(name or d.get("title") or "")
+
+
+def posted_row_product_key(row):
+    """Key stored in a posted row, else rebuilt from its stored title/name (old rows)."""
+    k = row.get("product_key")
+    if isinstance(k, list) and k:
+        return tuple(k)
+    return product_key_tokens(row.get("title") or row.get("name") or "")
+
+
+def _window_cutoff(*, days=None, hours=None):
+    if hours is not None:
+        return now_utc() - datetime.timedelta(hours=hours)
+    return now_utc() - datetime.timedelta(days=REPOST_DAYS if days is None else days)
+
+
+def recent_product_keys(state, *, days=None, hours=None, exclude_asins=None):
+    cutoff = _window_cutoff(days=days, hours=hours)
+    exclude_asins = exclude_asins or set()
+    out = []
+    for p in state.get("posted") or []:
+        try:
+            when = datetime.datetime.fromisoformat(p["ts"])
+        except Exception:
+            continue
+        if when.tzinfo is None:
+            when = when.replace(tzinfo=datetime.timezone.utc)
+        if when < cutoff or p.get("asin") in exclude_asins:
+            continue
+        k = posted_row_product_key(p)
+        if k:
+            out.append(k)
+    return out
+
+
+def product_keys_from_state_file(path, *, days=None, hours=None):
+    if not path or not os.path.isfile(path):
+        return []
+    return recent_product_keys(load_state(path), days=days, hours=hours)
+
+
+def product_key_blocked(key, keys):
+    return bool(key) and any(product_keys_match(key, k) for k in keys)
+
+
 def last_posted_by_asin(state, *, hours=None):
     """Most recent posted row per ASIN, optionally limited to a trailing window."""
     cutoff = None
@@ -929,6 +1062,11 @@ def mark(state_path, asin):
             entry["discount_percent"] = d.get("discount_percent")
         if d.get("name"):
             entry["name"] = d.get("name")
+        if d.get("title"):
+            entry["title"] = d.get("title")
+        _pk = product_key_tokens(d.get("name") or d.get("title") or "")
+        if _pk:
+            entry["product_key"] = list(_pk)
         if d.get("url"):
             entry["url"] = d.get("url")
         if d.get("price") is not None:
@@ -1045,7 +1183,7 @@ def build_telegram_text(name, pct, url, follow=False, price=None, was_price=None
 def riyadh_hour():
     return datetime.datetime.now(datetime.timezone(datetime.timedelta(hours=3))).hour
 
-def _qualifying(deals, banned):
+def _qualifying(deals, banned, banned_keys=None, key_exempt=None):
 
     out = []
     for d in deals:
@@ -1059,6 +1197,10 @@ def _qualifying(deals, banned):
         if d.get("reviews") is not None and (d.get("reviews") or 0) < MIN_REVIEWS:
             continue
         if d["asin"] in banned:
+            continue
+        # Owner rule 2026-12-08: same product in another color/size (different ASIN) is a repeat.
+        if banned_keys and not (key_exempt and d["asin"] in key_exempt) \
+                and product_key_blocked(deal_product_key(d), banned_keys):
             continue
         if blocked(d):
             continue
@@ -1081,6 +1223,7 @@ def draft(state_path):
     state_abs = os.path.abspath(state_path)
     using_telegram = state_abs == os.path.abspath(TELEGRAM_STATE)
     x_marks = asins_from_state_file(DEFAULT_STATE, days=REPOST_DAYS)
+    x_keys = product_keys_from_state_file(DEFAULT_STATE, days=REPOST_DAYS)
     if using_telegram:
         # 72h hard skip, plus X's 7-day marks. A meaningful price drop is the
         # only way to reuse a Telegram ASIN inside the 72h window; never relax
@@ -1088,13 +1231,19 @@ def draft(state_path):
         skipped = recent_asins(s, hours=TELEGRAM_OWN_SKIP_HOURS)
         dropped = price_drop_asins(s, deals, hours=TELEGRAM_OWN_SKIP_HOURS)
         banned = (skipped - dropped) | x_marks
-        cands = _qualifying(deals, banned)
+        # Product keys: own 72h rows except price-dropped ASINs, plus X's 7-day rows.
+        bkeys = recent_product_keys(s, hours=TELEGRAM_OWN_SKIP_HOURS) + x_keys
+        # A price-dropped ASIN may repeat; another color of it may not.
+        cands = _qualifying(deals, banned, bkeys, key_exempt=dropped)
     else:
         skip = recent_asins(s, days=REPOST_DAYS)
         extra = asins_from_state_file(TELEGRAM_STATE, hours=TELEGRAM_CROSS_SKIP_HOURS)
-        cands = _qualifying(deals, skip | extra)
+        own_keys = recent_product_keys(s, days=REPOST_DAYS)
+        extra_keys = product_keys_from_state_file(TELEGRAM_STATE, hours=TELEGRAM_CROSS_SKIP_HOURS)
+        cands = _qualifying(deals, skip | extra, own_keys + extra_keys)
         if not cands and extra:
-            cands = _qualifying(deals, skip)
+            # Relax only the cross-platform ASIN skip; product-level repeats stay blocked.
+            cands = _qualifying(deals, skip, own_keys + extra_keys)
     if not cands:
         return {"error": f"no qualifying deal ({len(deals)} fetched)"}
 
@@ -1189,6 +1338,7 @@ def draft(state_path):
         "product_type": pick.get("product_type"),
         "discount_percent": pick["discount_percent"],
         "name": name,
+        "title": pick.get("title"),
         "url": url,
         "fee_bucket": fee_info["fee_bucket"],
         "fee_rate": fee_info["fee_rate"],
@@ -1226,10 +1376,14 @@ def rank_candidates(state_path, limit=12, telegram=False):
         skipped = recent_asins(s, hours=TELEGRAM_OWN_SKIP_HOURS)
         dropped = price_drop_asins(s, deals, hours=TELEGRAM_OWN_SKIP_HOURS)
         skip = (skipped - dropped) | asins_from_state_file(DEFAULT_STATE, days=REPOST_DAYS)
+        bkeys = recent_product_keys(s, hours=TELEGRAM_OWN_SKIP_HOURS) \
+            + product_keys_from_state_file(DEFAULT_STATE, days=REPOST_DAYS)
     else:
         skip = recent_asins(s, days=REPOST_DAYS)
         skip |= asins_from_state_file(TELEGRAM_STATE, hours=TELEGRAM_CROSS_SKIP_HOURS)
-    cands = _qualifying(deals, skip)
+        bkeys = recent_product_keys(s, days=REPOST_DAYS) \
+            + product_keys_from_state_file(TELEGRAM_STATE, hours=TELEGRAM_CROSS_SKIP_HOURS)
+    cands = _qualifying(deals, skip, bkeys, key_exempt=dropped if telegram else None)
     last_type = s.get("last_type")
     last_fee = s.get("last_fee_bucket")
 

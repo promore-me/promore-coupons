@@ -116,7 +116,10 @@ def enrich_from_pool(rows: list[dict], deals_by_asin: dict) -> list[dict]:
 def fill_from_pool(already: list[dict], deals: list[dict], needed: int) -> list[dict]:
     used = {r["asin"] for r in already}
     x_skip = make_post.asins_from_state_file(make_post.DEFAULT_STATE, days=make_post.REPOST_DAYS)
-    cands = make_post._qualifying(deals, used | x_skip)
+    # Owner rule 2026-12-08: also skip the same product in another color/size.
+    bkeys = make_post.product_keys_from_state_file(make_post.DEFAULT_STATE, days=make_post.REPOST_DAYS)
+    bkeys += [make_post.product_key_tokens(r.get("name") or "") for r in already]
+    cands = make_post._qualifying(deals, used | x_skip, [k for k in bkeys if k])
     cands.sort(
         key=lambda d: (
             make_post.commission.estimated_commission(d)["estimated_commission"],
@@ -131,9 +134,14 @@ def fill_from_pool(already: list[dict], deals: list[dict], needed: int) -> list[
         max_per_bucket=2,
     )
     added = []
+    added_keys = []
     for d in cands:
         if len(already) + len(added) >= needed:
             break
+        k = make_post.deal_product_key(d)
+        if make_post.product_key_blocked(k, added_keys):
+            continue   # another color/size of a product already in this digest
+        added_keys.append(k)
         added.append({
             "asin": d["asin"],
             "discount_percent": d["discount_percent"],
