@@ -194,7 +194,7 @@ def build_text(items: list[dict], today) -> str:
             tags.append(t)
     if not tags:
         tags = [make_post.amazon_fallback_tag()]
-    lines.append("التصنيف: " + " ".join(f"#{t}" for t in tags))
+    lines.append("التصنيف: " + " ".join(f"#{t}@promoredotme" for t in tags))
     lines.append("#أمازون #عروض_السعودية")
     return "\n".join(lines)
 

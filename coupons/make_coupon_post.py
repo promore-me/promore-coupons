@@ -81,10 +81,9 @@ TG_CTA_VARIANTS = [
     "عروض أمازون وكوبونات أكثر على تيليجرام 👇\n" + TG_CHANNEL_LINK,
 ]
 # Used only on Telegram-hourly coupon posts (never a Telegram CTA there).
+# Telegram-only (HTML): one bold linked X follow line.
 X_FOLLOW_CTA_VARIANTS = [
-    "وتابعونا على إكس للمزيد من العروض 👇\n" + X_PROFILE_LINK,
-    "عروض وكوبونات جديدة أيضًا على إكس 👇\n" + X_PROFILE_LINK,
-    "وللمزيد من العروض، حسابنا على إكس 👇\n" + X_PROFILE_LINK,
+    f'<b><a href="{X_PROFILE_LINK}">🐦 تابعنا على إكس لعروض أكثر</a></b>',
 ]
 USER_AGENT = "Mozilla/5.0 (compatible; promore-coupon-post/1.0)"
 RIYADH = timezone(timedelta(hours=3))
@@ -826,8 +825,8 @@ def build_telegram_coupon(coupon: dict, last_template_id) -> tuple[str, int]:
     # No UTM here: telegram/hourly.py adds the Telegram UTM (utm_campaign=coupons) at send time.
     parts.extend(["", f'<b><a href="{PAGE_LINK}">🎟️ اضغط هنا لأكواد الخصم لمتاجر أكثر</a></b>'])
     if random.random() < 0.33:
-        parts.extend(["", "وتابعونا على إكس للمزيد 👇\n" + X_PROFILE_LINK])
-    parts.extend(["", f"التصنيف: #{coupon_category_tag(coupon)}", "#كوبون_خصم #عروض_السعودية"])
+        parts.extend(["", X_FOLLOW_CTA_VARIANTS[0]])
+    parts.extend(["", f"التصنيف: #{coupon_category_tag(coupon)}@promoredotme", "#كوبون_خصم #عروض_السعودية"])
     return "\n".join(parts), 3
 
 

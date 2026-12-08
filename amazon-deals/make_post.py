@@ -59,10 +59,9 @@ TG_CTA_VARIANTS = [
     "عروض أمازون وكوبونات أكثر على تيليجرام 👇\n" + TG_CHANNEL_LINK,
 ]
 # Occasional follow CTA on Telegram-only posts (no t.me link there).
+# Telegram-only (HTML): one bold linked X follow line.
 X_FOLLOW_CTA_VARIANTS = [
-    "وتابعونا على إكس للمزيد من العروض 👇\n" + X_PROFILE_LINK,
-    "عروض وكوبونات جديدة أيضًا على إكس 👇\n" + X_PROFILE_LINK,
-    "وللمزيد من العروض، حسابنا على إكس 👇\n" + X_PROFILE_LINK,
+    f'<b><a href="{X_PROFILE_LINK}">🐦 تابعنا على إكس لعروض أكثر</a></b>',
 ]
 
 COUPON_PAGE_LINK = "https://www.promore.me/p/discount-codes.html"
@@ -1160,9 +1159,10 @@ def amazon_fallback_tag():
 def tg_hashtag_line(tag=None):
     """Closing Telegram hashtag block. Category tag, if any, is on its own labelled line."""
     lines = []
-    # Owner 2026-12-08: category line at the end of every Telegram message; plain #tag
-    # (no glued @promoredotme mention), then the general hashtags.
-    lines.append(f"التصنيف: #{tag or amazon_fallback_tag()}")
+    # Owner 2026-12-08: category line at the end of every Telegram message, channel-scoped
+    # hashtag #tag@promoredotme (intentional: filters within our channel).
+    channel = (load_category_tags().get("channel") or TG_CHANNEL_HASHTAG).lstrip("@")
+    lines.append(f"التصنيف: #{tag or amazon_fallback_tag()}@{channel}")
     lines.append("#أمازون #عروض_السعودية")
     return "\n".join(lines)
 
