@@ -4401,30 +4401,50 @@
       "url": "https://www.amazon.sa/dp/B0F4WL1YKB?tag=pmme06-21",
       "price": 1849.0,
       "was_price": 4799.0
+    },
+    {
+      "asin": "B0FPC68FKF",
+      "ts": "2026-12-08T17:50:28+00:00",
+      "discount_percent": 17,
+      "name": "شاشة محمولة 15.6 بوصة IPS من اينوفيو",
+      "title": "شاشة محمولة 15.6 بوصة IPS من اينوفيو باللون الأسود FHD، فائقة النحافة مع حامل وحقيبة تخزين، USB-C للتوصيل والتشغيل، HDMI بمكبرات صوت مدمجة، متوافقة مع ماك والكمبيوتر والحوال للمكتب والألعاب والسفر | Ultra-slim Design, USB-C Plug & Play + HDMI, Built-in Speakers – Perfect for Console/Mac/PC/Phone Office Gaming & Travel",
+      "product_key": [
+        "شاشه",
+        "محموله",
+        "15",
+        "6",
+        "بوصه",
+        "ips",
+        "من",
+        "اينوفيو"
+      ],
+      "url": "https://www.amazon.sa/dp/B0FPC68FKF?tag=pmme06-21",
+      "price": 299.97,
+      "was_price": 359.99
     }
   ],
   "last_draft": {
-    "asin": "B0F4WL1YKB",
-    "template": 1,
+    "asin": "B0FPC68FKF",
+    "template": 3,
     "cta": null,
-    "product_type": "ROBOTIC_VACUUM_CLEANER",
-    "discount_percent": 61,
-    "name": "مكنسة كهربائية روبوتية من إيكوفاكس",
-    "title": "مكنسة كهربائية روبوتية من إيكوفاكس بشفط 15000 باسكال و زيرو تانجل 2.0 و كاميرا فيديو مباشر للسجاد تعمل بالبطارية",
-    "url": "https://www.amazon.sa/dp/B0F4WL1YKB?tag=pmme06-21",
-    "fee_bucket": "home_grocery_outdoor_appliances_pets_toys",
-    "fee_rate": 0.04,
-    "estimated_commission": 73.96,
-    "ts": "2026-12-08T17:45:26+00:00",
+    "product_type": "MONITOR",
+    "discount_percent": 17,
+    "name": "شاشة محمولة 15.6 بوصة IPS من اينوفيو",
+    "title": "شاشة محمولة 15.6 بوصة IPS من اينوفيو باللون الأسود FHD، فائقة النحافة مع حامل وحقيبة تخزين، USB-C للتوصيل والتشغيل، HDMI بمكبرات صوت مدمجة، متوافقة مع ماك والكمبيوتر والحوال للمكتب والألعاب والسفر | Ultra-slim Design, USB-C Plug & Play + HDMI, Built-in Speakers – Perfect for Console/Mac/PC/Phone Office Gaming & Travel",
+    "url": "https://www.amazon.sa/dp/B0FPC68FKF?tag=pmme06-21",
+    "fee_bucket": "electronics_pc_wireless_camera_video_games_giftcard",
+    "fee_rate": 0.02,
+    "estimated_commission": 5.9994,
+    "ts": "2026-12-08T17:50:26+00:00",
     "promo_codes": [
-      "NEW20",
-      "APPX30"
+      "APPX30",
+      "NEW20"
     ],
-    "promo_line": "🎟️ كود إضافي: <b>NEW20</b> (للعملاء الجدد، 20% حتى 30 ريال) و<b>APPX30</b> (التطبيق، 10% حتى 30 ريال)",
-    "price": 1849.0,
-    "was_price": 4799.0
+    "promo_line": "🎟️ كود إضافي: <b>APPX30</b> (التطبيق، 10% حتى 30 ريال) و<b>NEW20</b> (للعملاء الجدد، 20% حتى 30 ريال)",
+    "price": 299.97,
+    "was_price": 359.99
   },
-  "last_template": 1,
-  "last_type": "ROBOTIC_VACUUM_CLEANER",
-  "last_fee_bucket": "home_grocery_outdoor_appliances_pets_toys"
+  "last_template": 3,
+  "last_type": "MONITOR",
+  "last_fee_bucket": "electronics_pc_wireless_camera_video_games_giftcard"
 }
