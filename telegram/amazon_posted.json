@@ -4190,29 +4190,38 @@
       "url": "https://www.amazon.sa/dp/B0D2HHDKTD?tag=pmme06-21",
       "price": 639.0,
       "was_price": 799.0
+    },
+    {
+      "asin": "B0CQLQ3ZPW",
+      "ts": "2026-12-08T11:00:32+00:00",
+      "discount_percent": 30,
+      "name": "كرسي جيمنج من سيهو للألعاب والمكتب بدعم قطني",
+      "url": "https://www.amazon.sa/dp/B0CQLQ3ZPW?tag=pmme06-21",
+      "price": 1899.99,
+      "was_price": 2699.99
     }
   ],
   "last_draft": {
-    "asin": "B0D2HHDKTD",
-    "template": 0,
+    "asin": "B0CQLQ3ZPW",
+    "template": 3,
     "cta": null,
-    "product_type": "HEADPHONES",
-    "discount_percent": 20,
-    "name": "سماعات SHOKZ OpenRun Pro 2 Mini الرياضية",
-    "url": "https://www.amazon.sa/dp/B0D2HHDKTD?tag=pmme06-21",
-    "fee_bucket": "electronics_pc_wireless_camera_video_games_giftcard",
-    "fee_rate": 0.02,
-    "estimated_commission": 12.78,
-    "ts": "2026-12-08T09:40:08+00:00",
+    "product_type": "CHAIR",
+    "discount_percent": 30,
+    "name": "كرسي جيمنج من سيهو للألعاب والمكتب بدعم قطني",
+    "url": "https://www.amazon.sa/dp/B0CQLQ3ZPW?tag=pmme06-21",
+    "fee_bucket": "furniture_music_office_tools",
+    "fee_rate": 0.05,
+    "estimated_commission": 94.9995,
+    "ts": "2026-12-08T11:00:30+00:00",
     "promo_codes": [
-      "APPX30",
-      "NEW20"
+      "NEW20",
+      "APPX30"
     ],
-    "promo_line": "🎟️ كود إضافي: <b>APPX30</b> (التطبيق، 10% حتى 30 ريال) و<b>NEW20</b> (للعملاء الجدد، 20% حتى 30 ريال)",
-    "price": 639.0,
-    "was_price": 799.0
+    "promo_line": "🎟️ كود إضافي: <b>NEW20</b> (للعملاء الجدد، 20% حتى 30 ريال) و<b>APPX30</b> (التطبيق، 10% حتى 30 ريال)",
+    "price": 1899.99,
+    "was_price": 2699.99
   },
-  "last_template": 0,
-  "last_type": "HEADPHONES",
-  "last_fee_bucket": "electronics_pc_wireless_camera_video_games_giftcard"
+  "last_template": 3,
+  "last_type": "CHAIR",
+  "last_fee_bucket": "furniture_music_office_tools"
 }
