@@ -4443,30 +4443,47 @@
       "url": "https://www.amazon.sa/dp/B0FJLQ4GYW?tag=pmme06-21",
       "price": 657.99,
       "was_price": 899.99
+    },
+    {
+      "asin": "B0CCF2KFHR",
+      "ts": "2026-12-08T19:30:07+00:00",
+      "discount_percent": 51,
+      "name": "فيليبس منقي هواء صغير سلسلة 600",
+      "title": "فيليبس منقي هواء صغير سلسلة 600 - للغرف حتى 44 م2، فلتر HEPA نانو بروتكت، 4 سرعات - أبيض AC0651/10",
+      "product_key": [
+        "فيليبس",
+        "منقي",
+        "هواء",
+        "سلسله",
+        "600"
+      ],
+      "url": "https://www.amazon.sa/dp/B0CCF2KFHR?tag=pmme06-21",
+      "price": 363.98,
+      "was_price": 743.6
     }
   ],
   "last_draft": {
-    "asin": "B0FJLQ4GYW",
-    "template": 6,
+    "asin": "B0CCF2KFHR",
+    "template": 3,
     "cta": null,
-    "product_type": "MONITOR",
-    "discount_percent": 27,
-    "name": "شاشة العاب 34 انش WFHD 120Hz فائقة الاتساع من جاوفولك",
-    "title": "شاشة العاب 34 انش WFHD 120Hz فائقة الاتساع 21:9 IPS من جاوفولك | شاشات كمبيوتر 2K (2560x1080P) 120% sRGB 350cd/m فري سينك HDR فيسا مناسبة للترفيه والمكتب والاستخدام المنزلي",
-    "url": "https://www.amazon.sa/dp/B0FJLQ4GYW?tag=pmme06-21",
-    "fee_bucket": "electronics_pc_wireless_camera_video_games_giftcard",
-    "fee_rate": 0.02,
-    "estimated_commission": 13.1598,
-    "ts": "2026-12-08T19:20:26+00:00",
+    "product_type": "AIR_PURIFIER",
+    "discount_percent": 51,
+    "name": "فيليبس منقي هواء صغير سلسلة 600",
+    "title": "فيليبس منقي هواء صغير سلسلة 600 - للغرف حتى 44 م2، فلتر HEPA نانو بروتكت، 4 سرعات - أبيض AC0651/10",
+    "url": "https://www.amazon.sa/dp/B0CCF2KFHR?tag=pmme06-21",
+    "fee_bucket": "home_grocery_outdoor_appliances_pets_toys",
+    "fee_rate": 0.04,
+    "estimated_commission": 14.5592,
+    "ts": "2026-12-08T19:30:06+00:00",
     "promo_codes": [
-      "APPX30",
-      "NEW20"
+      "NEW20",
+      "APPX30"
     ],
-    "promo_line": "🎟️ كود إضافي: <b>APPX30</b> (التطبيق، 10% حتى 30 ريال) و<b>NEW20</b> (للعملاء الجدد، 20% حتى 30 ريال)",
-    "price": 657.99,
-    "was_price": 899.99
+    "promo_line": "🎟️ كود إضافي: <b>NEW20</b> (للعملاء الجدد، 20% حتى 30 ريال) و<b>APPX30</b> (التطبيق، 10% حتى 30 ريال)",
+    "price": 363.98,
+    "was_price": 743.6
   },
-  "last_template": 6,
-  "last_type": "MONITOR",
-  "last_fee_bucket": "electronics_pc_wireless_camera_video_games_giftcard"
+  "last_template": 3,
+  "last_type": "AIR_PURIFIER",
+  "last_fee_bucket": "home_grocery_outdoor_appliances_pets_toys"
 }
