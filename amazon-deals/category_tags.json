@@ -414,5 +414,36 @@
         "ألعاب فيديو"
       ]
     }
-  ]
+  ],
+  "coupon_stores": {
+    "hm": "أزياء",
+    "namshi": "أزياء",
+    "vogacloset": "أزياء",
+    "maje": "أزياء",
+    "victorias-secret": "أزياء",
+    "fashion-sa": "أزياء",
+    "yola": "أزياء",
+    "metro-brazil": "أزياء",
+    "under-500": "أزياء",
+    "foot-locker": "رياضة",
+    "new-balance": "رياضة",
+    "under-armour": "رياضة",
+    "crocs": "رياضة",
+    "sun-and-sand-sports": "رياضة",
+    "squatwolf": "رياضة",
+    "columbia": "رياضة",
+    "watsons": "جمال_وعناية",
+    "charlotte-tilbury": "جمال_وعناية",
+    "osma": "عطور",
+    "right-bite-ksa": "بقالة",
+    "right-bite-uae": "بقالة",
+    "avantcha": "بقالة",
+    "raising-canes": "بقالة",
+    "mothercare": "أطفال",
+    "muji": "البيت",
+    "noon": "إلكترونيات",
+    "noon-now": "إلكترونيات",
+    "ubuy": "إلكترونيات"
+  },
+  "amazon_fallback": "إلكترونيات"
 }

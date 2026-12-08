@@ -112,6 +112,8 @@ def enrich_from_pool(rows: list[dict], deals_by_asin: dict) -> list[dict]:
             "title": deal.get("title"),
             "rating": deal.get("rating"),
             "reviews": deal.get("reviews"),
+            "category": deal.get("category"),
+            "product_type": deal.get("product_type"),
         })
     return [f for f in filled if f.get("name")]   # never list a product with an unclear name
 
@@ -155,6 +157,8 @@ def fill_from_pool(already: list[dict], deals: list[dict], needed: int) -> list[
             "title": d.get("title"),
             "rating": d.get("rating"),
             "reviews": d.get("reviews"),
+            "category": d.get("category"),
+            "product_type": d.get("product_type"),
             "filler": True,
         })
     return added
@@ -183,6 +187,14 @@ def build_text(items: list[dict], today) -> str:
     lines.append("عروض مستمرة على القناة 👇")
     lines.append(make_post.telegram_coupon_cta())
     lines.append("")
+    tags = []
+    for it in items:
+        t = make_post.category_tag_for(it)
+        if t and t not in tags:
+            tags.append(t)
+    if not tags:
+        tags = [make_post.amazon_fallback_tag()]
+    lines.append("التصنيف: " + " ".join(f"#{t}" for t in tags))
     lines.append("#أمازون #عروض_السعودية")
     return "\n".join(lines)
 

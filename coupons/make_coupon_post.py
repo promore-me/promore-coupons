@@ -770,29 +770,65 @@ def html_escape(s: str) -> str:
     return (s or "").replace("&", "&amp;").replace("<", "&lt;").replace(">", "&gt;")
 
 
+COUPON_STORE_CATEGORIES = {
+    "hm": "أزياء", "namshi": "أزياء", "vogacloset": "أزياء", "maje": "أزياء", "victorias-secret": "أزياء",
+    "fashion-sa": "أزياء", "yola": "أزياء", "metro-brazil": "أزياء", "under-500": "أزياء",
+    "foot-locker": "رياضة", "new-balance": "رياضة", "under-armour": "رياضة", "crocs": "رياضة",
+    "sun-and-sand-sports": "رياضة", "squatwolf": "رياضة", "columbia": "رياضة",
+    "watsons": "جمال_وعناية", "charlotte-tilbury": "جمال_وعناية",
+    "osma": "عطور",
+    "right-bite-ksa": "بقالة", "right-bite-uae": "بقالة", "avantcha": "بقالة", "raising-canes": "بقالة",
+    "mothercare": "أطفال",
+    "muji": "البيت",
+    "noon": "إلكترونيات", "noon-now": "إلكترونيات", "ubuy": "إلكترونيات",
+}
+COUPON_CATEGORY_FALLBACK = "أزياء"  # most DCM coupon stores are fashion
+
+
+def coupon_category_tag(coupon: dict) -> str:
+    """Arabic category for a coupon store: category_tags.json coupon_stores, else built-in map, else fallback."""
+    key = coupon.get("store_key") or store_key(coupon.get("store_name") or "")
+    mapping = {}
+    for base in (os.environ.get("AMAZON_CODE_DIR"), str(Path(__file__).resolve().parent.parent / "amazon-deals"), "/workspace/amazon-deals"):
+        if base and (Path(base) / "category_tags.json").is_file():
+            try:
+                mapping = load_json(Path(base) / "category_tags.json", {}).get("coupon_stores") or {}
+            except Exception:
+                mapping = {}
+            break
+    return mapping.get(key) or COUPON_STORE_CATEGORIES.get(key) or COUPON_CATEGORY_FALLBACK
+
+
+def coupon_store_link(coupon: dict) -> str | None:
+    """Real store/affiliate (DCM tracking) URL from the coupon data only; None if absent. Never invented."""
+    for k in ("affiliate_url", "tracking_url", "dcm_url", "page_store_link"):
+        u = (coupon.get(k) or "").strip() if isinstance(coupon.get(k), str) else ""
+        if u.startswith("https://") or u.startswith("http://"):
+            return u
+    return None
+
+
 def build_telegram_coupon(coupon: dict, last_template_id) -> tuple[str, int]:
-    """HTML caption/body for Telegram-only coupon posts. No Telegram CTA."""
+    """Tidy HTML layout for Telegram coupon posts (owner 2026-12-08): bold store, discount, tap-to-copy code,
+    optional bold linked store link, bold linked coupon-page CTA (UTM added at send time), category line last."""
     key = coupon["store_key"]
     store = html_escape(store_ar(key, coupon["store_name"]))
     discount = html_escape(discount_ar(coupon))
     code = html_escape(coupon["code"])
-    templates = [
-        f"🎟 كوبون <b>{store}</b>\n<b>{discount}</b>\nالكود: <code>{code}</code>",
-        f"💳 عرض من <b>{store}</b>\n{discount}\nاستخدم الكود: <code>{code}</code>",
-        f"✨ كود خصم جديد لـ <b>{store}</b>\n<b>{discount}</b>\nالكود: <code>{code}</code>",
-        f"🛍️ <b>{store}</b>\n{discount}\nالكود: <code>{code}</code>",
-        f"للتذكير: كوبون <b>{store}</b>\n<b>{discount}</b>\nالكود: <code>{code}</code>",
+    parts = [
+        f"🛍️ <b>{store}</b>",
+        discount,
+        f"الكود: <b><code>{code}</code></b> (اضغط على الكود لنسخه)",
     ]
-    ids = list(range(len(templates)))
-    if last_template_id in ids and len(ids) > 1:
-        ids.remove(last_template_id)
-    tid = random.choice(ids)
-    text = templates[tid].strip()
-    text += "\n\nللمزيد من الكوبونات 👇\n" + PAGE_LINK
+    store_url = coupon_store_link(coupon)
+    if store_url:
+        parts.extend(["", f'<b><a href="{html_escape(store_url)}">👈 اضغط هنا للتسوق من المتجر</a></b>'])
+    # No UTM here: telegram/hourly.py adds the Telegram UTM (utm_campaign=coupons) at send time.
+    parts.extend(["", f'<b><a href="{PAGE_LINK}">🎟️ اضغط هنا لأكواد الخصم لمتاجر أكثر</a></b>'])
     if random.random() < 0.33:
-        text += "\n\nوتابعونا على إكس للمزيد 👇\n" + X_PROFILE_LINK
-    text += "\n\n#كوبون_خصم #عروض_السعودية"
-    return text, tid
+        parts.extend(["", "وتابعونا على إكس للمزيد 👇\n" + X_PROFILE_LINK])
+    parts.extend(["", f"التصنيف: #{coupon_category_tag(coupon)}", "#كوبون_خصم #عروض_السعودية"])
+    return "\n".join(parts), 3
 
 
 def build_tweet(coupon: dict, last_template_id, destination: str = "x") -> tuple[str, int]:

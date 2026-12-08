@@ -1153,12 +1153,16 @@ def category_tag_for(deal):
     return None
 
 
+def amazon_fallback_tag():
+    return load_category_tags().get("amazon_fallback") or "إلكترونيات"
+
+
 def tg_hashtag_line(tag=None):
     """Closing Telegram hashtag block. Category tag, if any, is on its own labelled line."""
     lines = []
-    if tag:
-        channel = (load_category_tags().get("channel") or TG_CHANNEL_HASHTAG).lstrip("@")
-        lines.append(f"التصنيف: #{tag}@{channel}")
+    # Owner 2026-12-08: category line at the end of every Telegram message; plain #tag
+    # (no glued @promoredotme mention), then the general hashtags.
+    lines.append(f"التصنيف: #{tag or amazon_fallback_tag()}")
     lines.append("#أمازون #عروض_السعودية")
     return "\n".join(lines)
 
