@@ -5210,6 +5210,15 @@
       "message_id": 2376,
       "event_id": null,
       "ts": "2026-12-08T19:50:06+03:00"
+    },
+    "2026-12-08T20:00": {
+      "kind": "coupon",
+      "asin": null,
+      "store_key": "hm",
+      "code": null,
+      "message_id": 2377,
+      "event_id": null,
+      "ts": "2026-12-08T20:00:07+03:00"
     }
   }
 }
