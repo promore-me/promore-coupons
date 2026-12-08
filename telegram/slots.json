@@ -5403,6 +5403,15 @@
       "message_id": 2398,
       "event_id": null,
       "ts": "2026-12-08T22:30:06+03:00"
+    },
+    "2026-12-08T22:35": {
+      "kind": "coupon",
+      "asin": null,
+      "store_key": "mothercare",
+      "code": null,
+      "message_id": 2399,
+      "event_id": null,
+      "ts": "2026-12-08T22:35:06+03:00"
     }
   }
 }
