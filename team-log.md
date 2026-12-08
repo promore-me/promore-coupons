@@ -111,3 +111,4 @@
 2026-12-08 | telegram | أمازون | https://t.me/promoredotme/2367
 2026-12-08 | telegram | أمازون | https://t.me/promoredotme/2368
 2026-12-08 | telegram | كوبون+ezhire | https://t.me/promoredotme/2369
+2026-12-08 | telegram | كوبون+new-balance | https://t.me/promoredotme/2370
