@@ -4199,29 +4199,38 @@
       "url": "https://www.amazon.sa/dp/B0CQLQ3ZPW?tag=pmme06-21",
       "price": 1899.99,
       "was_price": 2699.99
+    },
+    {
+      "asin": "B0HFNNPV3N",
+      "ts": "2026-12-08T11:20:09+00:00",
+      "discount_percent": 25,
+      "name": "تلفزيون سامسونج OLED",
+      "url": "https://www.amazon.sa/dp/B0HFNNPV3N?tag=pmme06-21",
+      "price": 7499.0,
+      "was_price": 9999.0
     }
   ],
   "last_draft": {
-    "asin": "B0CQLQ3ZPW",
-    "template": 3,
+    "asin": "B0HFNNPV3N",
+    "template": 2,
     "cta": null,
-    "product_type": "CHAIR",
-    "discount_percent": 30,
-    "name": "كرسي جيمنج من سيهو للألعاب والمكتب بدعم قطني",
-    "url": "https://www.amazon.sa/dp/B0CQLQ3ZPW?tag=pmme06-21",
-    "fee_bucket": "furniture_music_office_tools",
-    "fee_rate": 0.05,
-    "estimated_commission": 94.9995,
-    "ts": "2026-12-08T11:00:30+00:00",
+    "product_type": "TELEVISION",
+    "discount_percent": 25,
+    "name": "تلفزيون سامسونج OLED",
+    "url": "https://www.amazon.sa/dp/B0HFNNPV3N?tag=pmme06-21",
+    "fee_bucket": "electronics_pc_wireless_camera_video_games_giftcard",
+    "fee_rate": 0.02,
+    "estimated_commission": 149.98,
+    "ts": "2026-12-08T11:20:08+00:00",
     "promo_codes": [
-      "NEW20",
-      "APPX30"
+      "APPX30",
+      "NEW20"
     ],
-    "promo_line": "🎟️ كود إضافي: <b>NEW20</b> (للعملاء الجدد، 20% حتى 30 ريال) و<b>APPX30</b> (التطبيق، 10% حتى 30 ريال)",
-    "price": 1899.99,
-    "was_price": 2699.99
+    "promo_line": "🎟️ كود إضافي: <b>APPX30</b> (التطبيق، 10% حتى 30 ريال) و<b>NEW20</b> (للعملاء الجدد، 20% حتى 30 ريال)",
+    "price": 7499.0,
+    "was_price": 9999.0
   },
-  "last_template": 3,
-  "last_type": "CHAIR",
-  "last_fee_bucket": "furniture_music_office_tools"
+  "last_template": 2,
+  "last_type": "TELEVISION",
+  "last_fee_bucket": "electronics_pc_wireless_camera_video_games_giftcard"
 }
