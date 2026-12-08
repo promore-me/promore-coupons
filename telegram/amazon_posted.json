@@ -4244,29 +4244,38 @@
       "url": "https://www.amazon.sa/dp/B096BH9VMK?tag=pmme06-21",
       "price": 899.0,
       "was_price": 1149.0
+    },
+    {
+      "asin": "B0DPHWP4PX",
+      "ts": "2026-12-08T13:00:09+00:00",
+      "discount_percent": 15,
+      "name": "شنطة توت هانا من جيه دبليو بي اي",
+      "url": "https://www.amazon.sa/dp/B0DPHWP4PX?tag=pmme06-21",
+      "price": 484.5,
+      "was_price": 570.0
     }
   ],
   "last_draft": {
-    "asin": "B096BH9VMK",
-    "template": 2,
+    "asin": "B0DPHWP4PX",
+    "template": 4,
     "cta": null,
-    "product_type": "SPEAKERS",
-    "discount_percent": 22,
-    "name": "مكبر صوت محيطي من سوني",
-    "url": "https://www.amazon.sa/dp/B096BH9VMK?tag=pmme06-21",
-    "fee_bucket": "electronics_pc_wireless_camera_video_games_giftcard",
-    "fee_rate": 0.02,
-    "estimated_commission": 17.98,
-    "ts": "2026-12-08T12:40:29+00:00",
+    "product_type": "HANDBAG",
+    "discount_percent": 15,
+    "name": "شنطة توت هانا من جيه دبليو بي اي",
+    "url": "https://www.amazon.sa/dp/B0DPHWP4PX?tag=pmme06-21",
+    "fee_bucket": "luggage_apparel_shoes",
+    "fee_rate": 0.09,
+    "estimated_commission": 43.605,
+    "ts": "2026-12-08T13:00:08+00:00",
     "promo_codes": [
-      "APPX30",
-      "NEW20"
+      "NEW20",
+      "APPX30"
     ],
-    "promo_line": "🎟️ كود إضافي: <b>APPX30</b> (التطبيق، 10% حتى 30 ريال) و<b>NEW20</b> (للعملاء الجدد، 20% حتى 30 ريال)",
-    "price": 899.0,
-    "was_price": 1149.0
+    "promo_line": "🎟️ كود إضافي: <b>NEW20</b> (للعملاء الجدد، 20% حتى 30 ريال) و<b>APPX30</b> (التطبيق، 10% حتى 30 ريال)",
+    "price": 484.5,
+    "was_price": 570.0
   },
-  "last_template": 2,
-  "last_type": "SPEAKERS",
-  "last_fee_bucket": "electronics_pc_wireless_camera_video_games_giftcard"
+  "last_template": 4,
+  "last_type": "HANDBAG",
+  "last_fee_bucket": "luggage_apparel_shoes"
 }
