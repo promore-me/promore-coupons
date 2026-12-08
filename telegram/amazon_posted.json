@@ -4037,29 +4037,38 @@
       "url": "https://www.amazon.sa/dp/B0CRT1VB6F?tag=pmme06-21",
       "price": 249.0,
       "was_price": 299.0
+    },
+    {
+      "asin": "B0CHYVN2D7",
+      "ts": "2026-12-08T04:30:09+00:00",
+      "discount_percent": 34,
+      "name": "خيط مائي للاسنان من فيمك",
+      "url": "https://www.amazon.sa/dp/B0CHYVN2D7?tag=pmme06-21",
+      "price": 85.99,
+      "was_price": 129.99
     }
   ],
   "last_draft": {
-    "asin": "B0CRT1VB6F",
-    "template": 5,
+    "asin": "B0CHYVN2D7",
+    "template": 2,
     "cta": null,
-    "product_type": "HEADPHONES",
-    "discount_percent": 17,
-    "name": "ساوند كور سماعات اذن رياضية X20 من انكر",
-    "url": "https://www.amazon.sa/dp/B0CRT1VB6F?tag=pmme06-21",
+    "product_type": "ORAL_IRRIGATOR",
+    "discount_percent": 34,
+    "name": "خيط مائي للاسنان من فيمك",
+    "url": "https://www.amazon.sa/dp/B0CHYVN2D7?tag=pmme06-21",
     "fee_bucket": "baby_beauty_health_sports_auto",
     "fee_rate": 0.07,
-    "estimated_commission": 17.43,
-    "ts": "2026-12-08T04:00:28+00:00",
+    "estimated_commission": 6.0193,
+    "ts": "2026-12-08T04:30:07+00:00",
     "promo_codes": [
-      "APPX30",
-      "NEW20"
+      "NEW20",
+      "APPX30"
     ],
-    "promo_line": "🎟️ كود إضافي: <b>APPX30</b> (التطبيق، 10% حتى 30 ريال) و<b>NEW20</b> (للعملاء الجدد، 20% حتى 30 ريال)",
-    "price": 249.0,
-    "was_price": 299.0
+    "promo_line": "🎟️ كود إضافي: <b>NEW20</b> (للعملاء الجدد، 20% حتى 30 ريال) و<b>APPX30</b> (التطبيق، 10% حتى 30 ريال)",
+    "price": 85.99,
+    "was_price": 129.99
   },
-  "last_template": 5,
-  "last_type": "HEADPHONES",
+  "last_template": 2,
+  "last_type": "ORAL_IRRIGATOR",
   "last_fee_bucket": "baby_beauty_health_sports_auto"
 }
