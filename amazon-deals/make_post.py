@@ -90,7 +90,7 @@ def format_sar(amount):
     # LTR-isolate so Telegram RTL captions keep the natural "432 ⃁" order.
     return f"\u2066{num} {SAR_SIGN}\u2069"
 
-def telegram_price_html(price, was_price=None, compact=False):
+def telegram_price_html(price, was_price=None, compact=False, note=True):
     """HTML price lines for Telegram. Never invents a was-price."""
     # Guard: a thousands-separator parse bug once turned 4,199 into 4. Prices
     # under 10 SAR are almost surely broken data; show no price rather than a wrong one.
@@ -109,14 +109,18 @@ def telegram_price_html(price, was_price=None, compact=False):
             show_was = float(was_price) > float(price)
         except (TypeError, ValueError):
             show_was = False
-    note = "<i>السعر وقت النشر وقد يتغير</i>"
+    note = "<i>السعر وقت النشر وقد يتغير</i>" if note else ""
     if show_was:
         if compact:
-            return f"السعر قبل: <s>{was}</s> — بعد الخصم: <b>{current}</b> ({note})"
-        return f"السعر قبل: <s>{was}</s>\nبعد الخصم: <b>{current}</b>\n{note}"
+            out = f"السعر قبل: <s>{was}</s> — بعد الخصم: <b>{current}</b>"
+            return f"{out} ({note})" if note else out
+        out = f"السعر قبل: <s>{was}</s>\nبعد الخصم: <b>{current}</b>"
+        return f"{out}\n{note}" if note else out
     if compact:
-        return f"السعر: <b>{current}</b> ({note})"
-    return f"السعر: <b>{current}</b>\n{note}"
+        out = f"السعر: <b>{current}</b>"
+        return f"{out} ({note})" if note else out
+    out = f"السعر: <b>{current}</b>"
+    return f"{out}\n{note}" if note else out
 
 TG_BODY_TEMPLATES = [
     "🔥 <b>خصم {pct}%</b> على <b>{name}</b> من أمازون\nلفترة محدودة 👇",
@@ -1159,26 +1163,54 @@ def tg_hashtag_line(tag=None):
     return "\n".join(lines)
 
 
+TG_OFFER_LINK_LABEL = "👈 اضغط هنا لمشاهدة العرض"
+
+
+def telegram_offer_link(url):
+    """Bold linked call-to-action instead of showing the raw product URL (HTML parse mode)."""
+    return f'<b><a href="{html_escape(url)}">{TG_OFFER_LINK_LABEL}</a></b>'
+
+
+def telegram_saving_line(pct=None, price=None, was_price=None):
+    """«🔥 خصم N%» from the deal's discount, else computed from real before/after prices; '' if unknown."""
+    try:
+        n = int(round(float(pct))) if pct is not None else 0
+    except (TypeError, ValueError):
+        n = 0
+    if n <= 0 and price is not None and was_price is not None:
+        try:
+            p, w = float(price), float(was_price)
+            if p >= 10 and w > p:
+                n = int(round((w - p) / w * 100))
+        except (TypeError, ValueError):
+            n = 0
+    return f"🔥 خصم <b>{n}%</b>" if n > 0 else ""
+
+
 def build_telegram_text(name, pct, url, follow=False, price=None, was_price=None, promo_line=None, deal=None, category_tag=None):
-    """HTML body for Telegram: offer, before/after prices, optional promo code, product link, then coupon-page CTA.
+    """Tidy Telegram layout (HTML): bold product+brand, before/after prices, saving %,
+    bold linked «👈 اضغط هنا لمشاهدة العرض», optional promo code, coupon-page CTA, hashtags.
 
     Category hashtags are Telegram-only and use the channel-specific form #وسم@promoredotme.
     """
     if category_tag is None:
         category_tag = category_tag_for(deal)
-    safe = html_escape(name)
-    body = random.choice(TG_BODY_TEMPLATES).format(name=safe, pct=int(pct))
-    parts = [body]
-    prices = telegram_price_html(price, was_price)
+    parts = [f"<b>{html_escape(name)}</b>"]
+    prices = telegram_price_html(price, was_price, note=False)
     if prices:
         parts.append(prices)
+    saving = telegram_saving_line(pct, price, was_price)
+    if saving:
+        parts.append(saving)
+    parts.extend(["", telegram_offer_link(url)])
     if promo_line:
-        parts.append(promo_line)
-    parts.extend([url, "", "كوبونات خصم للمزيد من المتاجر 👇", COUPON_PAGE_LINK])
+        parts.extend(["", promo_line])
+    parts.extend(["", "كوبونات خصم للمزيد من المتاجر 👇", COUPON_PAGE_LINK])
     if follow:
         parts.extend(["", random.choice(X_FOLLOW_CTA_VARIANTS)])
     parts.extend(["", tg_hashtag_line(category_tag)])
     return "\n".join(parts)
+
 
 def riyadh_hour():
     return datetime.datetime.now(datetime.timezone(datetime.timedelta(hours=3))).hour

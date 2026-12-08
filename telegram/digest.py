@@ -159,12 +159,14 @@ def build_text(items: list[dict], today) -> str:
     lines = [f"🌙 <b>أفضل عروض اليوم على أمازون</b>", f"<i>{date_ar}</i>", ""]
     for i, it in enumerate(items, 1):
         name = html_escape(it.get("name") or it["asin"])
-        pct = int(it.get("discount_percent") or 0)
-        lines.append(f"{i}. 🔥 <b>خصم {pct}%</b> — {name}")
-        prices = make_post.telegram_price_html(it.get("price"), it.get("was_price"), compact=True)
+        lines.append(f"{i}. <b>{name}</b>")
+        prices = make_post.telegram_price_html(it.get("price"), it.get("was_price"), compact=True, note=False)
         if prices:
             lines.append(prices)
-        lines.append(it["url"])
+        saving = make_post.telegram_saving_line(it.get("discount_percent"), it.get("price"), it.get("was_price"))
+        if saving:
+            lines.append(saving)
+        lines.append(make_post.telegram_offer_link(it["url"]))
         lines.append("")
     lines.append("عروض مستمرة على القناة، وكوبونات المتاجر من هنا 👇")
     lines.append(utm.tag_url(PAGE_LINK))
