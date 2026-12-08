@@ -5358,6 +5358,15 @@
       "message_id": 2393,
       "event_id": null,
       "ts": "2026-12-08T22:05:06+03:00"
+    },
+    "2026-12-08T22:10": {
+      "kind": "coupon",
+      "asin": null,
+      "store_key": "muji",
+      "code": null,
+      "message_id": 2394,
+      "event_id": null,
+      "ts": "2026-12-08T22:10:06+03:00"
     }
   }
 }
