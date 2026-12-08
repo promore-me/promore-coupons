@@ -4082,29 +4082,38 @@
       "url": "https://www.amazon.sa/dp/B0CWH1M12W?tag=pmme06-21",
       "price": 729.0,
       "was_price": 1049.0
+    },
+    {
+      "asin": "B0CRT6HQ82",
+      "ts": "2026-12-08T06:40:08+00:00",
+      "discount_percent": 27,
+      "name": "ساوندكور سبورت X20 من انكر",
+      "url": "https://www.amazon.sa/dp/B0CRT6HQ82?tag=pmme06-21",
+      "price": 249.0,
+      "was_price": 339.0
     }
   ],
   "last_draft": {
-    "asin": "B0CWH1M12W",
-    "template": 2,
+    "asin": "B0CRT6HQ82",
+    "template": 6,
     "cta": null,
-    "product_type": "TOY_BUILDING_BLOCK",
-    "discount_percent": 31,
-    "name": "ليغو أركتكتشر نوتردام باريس 21061",
-    "url": "https://www.amazon.sa/dp/B0CWH1M12W?tag=pmme06-21",
-    "fee_bucket": "furniture_music_office_tools",
-    "fee_rate": 0.05,
-    "estimated_commission": 36.45,
-    "ts": "2026-12-08T06:20:07+00:00",
+    "product_type": "HEADPHONES",
+    "discount_percent": 27,
+    "name": "ساوندكور سبورت X20 من انكر",
+    "url": "https://www.amazon.sa/dp/B0CRT6HQ82?tag=pmme06-21",
+    "fee_bucket": "baby_beauty_health_sports_auto",
+    "fee_rate": 0.07,
+    "estimated_commission": 17.43,
+    "ts": "2026-12-08T06:40:07+00:00",
     "promo_codes": [
-      "NEW20",
-      "APPX30"
+      "APPX30",
+      "NEW20"
     ],
-    "promo_line": "🎟️ كود إضافي: <b>NEW20</b> (للعملاء الجدد، 20% حتى 30 ريال) و<b>APPX30</b> (التطبيق، 10% حتى 30 ريال)",
-    "price": 729.0,
-    "was_price": 1049.0
+    "promo_line": "🎟️ كود إضافي: <b>APPX30</b> (التطبيق، 10% حتى 30 ريال) و<b>NEW20</b> (للعملاء الجدد، 20% حتى 30 ريال)",
+    "price": 249.0,
+    "was_price": 339.0
   },
-  "last_template": 2,
-  "last_type": "TOY_BUILDING_BLOCK",
-  "last_fee_bucket": "furniture_music_office_tools"
+  "last_template": 6,
+  "last_type": "HEADPHONES",
+  "last_fee_bucket": "baby_beauty_health_sports_auto"
 }
