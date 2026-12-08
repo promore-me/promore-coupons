@@ -4145,29 +4145,38 @@
       "url": "https://www.amazon.sa/dp/B0FD8NP2DC?tag=pmme06-21",
       "price": 1099.0,
       "was_price": 2199.0
+    },
+    {
+      "asin": "B0FKSV2GW2",
+      "ts": "2026-12-08T09:00:09+00:00",
+      "discount_percent": 50,
+      "name": "ساوند كور سماعات اذن مفتوحة C50i من انكر",
+      "url": "https://www.amazon.sa/dp/B0FKSV2GW2?tag=pmme06-21",
+      "price": 149.0,
+      "was_price": 299.0
     }
   ],
   "last_draft": {
-    "asin": "B0FD8NP2DC",
-    "template": 5,
+    "asin": "B0FKSV2GW2",
+    "template": 6,
     "cta": null,
-    "product_type": "CONSUMER_ELECTRONICS",
+    "product_type": "HEADPHONES",
     "discount_percent": 50,
-    "name": "نظارة لوما برو اكس ار/ ايه من فيتشر",
-    "url": "https://www.amazon.sa/dp/B0FD8NP2DC?tag=pmme06-21",
+    "name": "ساوند كور سماعات اذن مفتوحة C50i من انكر",
+    "url": "https://www.amazon.sa/dp/B0FKSV2GW2?tag=pmme06-21",
     "fee_bucket": "electronics_pc_wireless_camera_video_games_giftcard",
     "fee_rate": 0.02,
-    "estimated_commission": 21.98,
-    "ts": "2026-12-08T08:40:08+00:00",
+    "estimated_commission": 2.98,
+    "ts": "2026-12-08T09:00:08+00:00",
     "promo_codes": [
-      "NEW20",
-      "APPX30"
+      "APPX30",
+      "NEW20"
     ],
-    "promo_line": "🎟️ كود إضافي: <b>NEW20</b> (للعملاء الجدد، 20% حتى 30 ريال) و<b>APPX30</b> (التطبيق، 10% حتى 30 ريال)",
-    "price": 1099.0,
-    "was_price": 2199.0
+    "promo_line": "🎟️ كود إضافي: <b>APPX30</b> (التطبيق، 10% حتى 30 ريال) و<b>NEW20</b> (للعملاء الجدد، 20% حتى 30 ريال)",
+    "price": 149.0,
+    "was_price": 299.0
   },
-  "last_template": 5,
-  "last_type": "CONSUMER_ELECTRONICS",
+  "last_template": 6,
+  "last_type": "HEADPHONES",
   "last_fee_bucket": "electronics_pc_wireless_camera_video_games_giftcard"
 }
