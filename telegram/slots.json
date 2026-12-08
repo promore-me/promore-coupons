@@ -5291,6 +5291,15 @@
       "message_id": 2385,
       "event_id": null,
       "ts": "2026-12-08T20:50:06+03:00"
+    },
+    "2026-12-08T21:30": {
+      "kind": "coupon",
+      "asin": null,
+      "store_key": "crocs",
+      "code": null,
+      "message_id": 2386,
+      "event_id": null,
+      "ts": "2026-12-08T21:30:06+03:00"
     }
   }
 }
