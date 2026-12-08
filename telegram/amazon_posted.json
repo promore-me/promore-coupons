@@ -4100,29 +4100,38 @@
       "url": "https://www.amazon.sa/dp/B0CH9XR3G4?tag=pmme06-21",
       "price": 569.97,
       "was_price": 699.99
+    },
+    {
+      "asin": "B0BTYCRJSS",
+      "ts": "2026-12-08T07:20:09+00:00",
+      "discount_percent": 29,
+      "name": "سماعات اذن بلوتوث ساوند كور P20i من انكر",
+      "url": "https://www.amazon.sa/dp/B0BTYCRJSS?tag=pmme06-21",
+      "price": 49.0,
+      "was_price": 69.0
     }
   ],
   "last_draft": {
-    "asin": "B0CH9XR3G4",
-    "template": 5,
+    "asin": "B0BTYCRJSS",
+    "template": 3,
     "cta": null,
-    "product_type": "MONITOR",
-    "discount_percent": 19,
-    "name": "شاشة محمولة 16 بوصة 2.5K من ارزوبا",
-    "url": "https://www.amazon.sa/dp/B0CH9XR3G4?tag=pmme06-21",
-    "fee_bucket": "electronics_pc_wireless_camera_video_games_giftcard",
-    "fee_rate": 0.02,
-    "estimated_commission": 11.3994,
-    "ts": "2026-12-08T07:00:07+00:00",
+    "product_type": "HEADPHONES",
+    "discount_percent": 29,
+    "name": "سماعات اذن بلوتوث ساوند كور P20i من انكر",
+    "url": "https://www.amazon.sa/dp/B0BTYCRJSS?tag=pmme06-21",
+    "fee_bucket": "baby_beauty_health_sports_auto",
+    "fee_rate": 0.07,
+    "estimated_commission": 3.43,
+    "ts": "2026-12-08T07:20:07+00:00",
     "promo_codes": [
-      "NEW20",
-      "APPX30"
+      "APPX30",
+      "NEW20"
     ],
-    "promo_line": "🎟️ كود إضافي: <b>NEW20</b> (للعملاء الجدد، 20% حتى 30 ريال) و<b>APPX30</b> (التطبيق، 10% حتى 30 ريال)",
-    "price": 569.97,
-    "was_price": 699.99
+    "promo_line": "🎟️ كود إضافي: <b>APPX30</b> (التطبيق، 10% حتى 30 ريال) و<b>NEW20</b> (للعملاء الجدد، 20% حتى 30 ريال)",
+    "price": 49.0,
+    "was_price": 69.0
   },
-  "last_template": 5,
-  "last_type": "MONITOR",
-  "last_fee_bucket": "electronics_pc_wireless_camera_video_games_giftcard"
+  "last_template": 3,
+  "last_type": "HEADPHONES",
+  "last_fee_bucket": "baby_beauty_health_sports_auto"
 }
