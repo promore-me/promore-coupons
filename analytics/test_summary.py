@@ -650,11 +650,25 @@ def test_csv_and_missing_secret():
 
 
 def test_repo_files():
-    placeholder = (ROOT / "data/analytics/summary.md").read_text(encoding="utf-8")
-    check("not pulled yet" in placeholder and "no data" in placeholder, placeholder)
-    check("users " not in placeholder, placeholder)
-    csv_text = (ROOT / "data/analytics/daily.csv").read_text(encoding="utf-8")
-    check(csv_text.splitlines() == [",".join(COLUMNS)], csv_text)
+    # Committed outputs are placeholders until the first pull, then real rows.
+    # Either shape is valid; neither may depend on today's date or metric values.
+    summary = (ROOT / "data/analytics/summary.md").read_text(encoding="utf-8")
+    lines = summary.splitlines()
+    check(summary.endswith("\n") and lines and lines[0] == "# ProMore analytics", lines[:1])
+    check(len(lines) <= 40, "summary lines %s" % len(lines))
+    if "not pulled yet" in summary:
+        check("no data" in summary, summary)
+        check("users " not in summary, summary)
+    else:
+        head = lines[1] if len(lines) > 1 else ""
+        check("as_of:" in head and "Asia/Riyadh" in head and "pulled:" in head, head)
+        check("ga4_property:" in summary and "gsc_site:" in summary, "summary ids")
+        check("## Anomalies" in summary, "anomalies")
+    with (ROOT / "data/analytics/daily.csv").open(newline="", encoding="utf-8") as fh:
+        parsed = list(csv.reader(fh))
+    check(bool(parsed) and parsed[0] == COLUMNS, parsed[:1])
+    for item in parsed[1:]:
+        check(len(item) == len(COLUMNS), "csv width %s" % len(item))
     check(len(COLUMNS) == len(set(COLUMNS)), "duplicate columns")
     workflow = (ROOT / ".github/workflows/analytics.yml").read_text(encoding="utf-8")
     for needle in (
