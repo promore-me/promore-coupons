@@ -5457,6 +5457,15 @@
       "message_id": 2404,
       "event_id": null,
       "ts": "2026-12-08T23:00:06+03:00"
+    },
+    "2026-12-08T23:05": {
+      "kind": "coupon",
+      "asin": null,
+      "store_key": "noon-now",
+      "code": null,
+      "message_id": 2405,
+      "event_id": null,
+      "ts": "2026-12-08T23:05:06+03:00"
     }
   }
 }
