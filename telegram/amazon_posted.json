@@ -4163,29 +4163,38 @@
       "url": "https://www.amazon.sa/dp/B0CBRM3YSV?tag=pmme06-21",
       "price": 799.98,
       "was_price": 1299.0
+    },
+    {
+      "asin": "B0CQLSTM3S",
+      "ts": "2026-12-08T09:20:30+00:00",
+      "discount_percent": 25,
+      "name": "كرسي جيمنج من سيهو للمكتب و الألعاب إرغونومي",
+      "url": "https://www.amazon.sa/dp/B0CQLSTM3S?tag=pmme06-21",
+      "price": 2999.99,
+      "was_price": 3999.99
     }
   ],
   "last_draft": {
-    "asin": "B0CBRM3YSV",
-    "template": 5,
+    "asin": "B0CQLSTM3S",
+    "template": 1,
     "cta": null,
     "product_type": "CHAIR",
-    "discount_percent": 38,
-    "name": "كرسي تنفيذي من إكسيبيت للمكتب والدراسة بدعم قطني",
-    "url": "https://www.amazon.sa/dp/B0CBRM3YSV?tag=pmme06-21",
+    "discount_percent": 25,
+    "name": "كرسي جيمنج من سيهو للمكتب و الألعاب إرغونومي",
+    "url": "https://www.amazon.sa/dp/B0CQLSTM3S?tag=pmme06-21",
     "fee_bucket": "furniture_music_office_tools",
     "fee_rate": 0.05,
-    "estimated_commission": 39.999,
-    "ts": "2026-12-08T09:10:08+00:00",
+    "estimated_commission": 149.9995,
+    "ts": "2026-12-08T09:20:29+00:00",
     "promo_codes": [
-      "NEW20",
-      "APPX30"
+      "APPX30",
+      "NEW20"
     ],
-    "promo_line": "🎟️ كود إضافي: <b>NEW20</b> (للعملاء الجدد، 20% حتى 30 ريال) و<b>APPX30</b> (التطبيق، 10% حتى 30 ريال)",
-    "price": 799.98,
-    "was_price": 1299.0
+    "promo_line": "🎟️ كود إضافي: <b>APPX30</b> (التطبيق، 10% حتى 30 ريال) و<b>NEW20</b> (للعملاء الجدد، 20% حتى 30 ريال)",
+    "price": 2999.99,
+    "was_price": 3999.99
   },
-  "last_template": 5,
+  "last_template": 1,
   "last_type": "CHAIR",
   "last_fee_bucket": "furniture_music_office_tools"
 }
