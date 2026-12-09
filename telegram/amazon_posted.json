@@ -4877,30 +4877,49 @@
       "url": "https://www.amazon.sa/dp/B0F2SSSRXN?tag=pmme06-21",
       "price": 1199.99,
       "was_price": 1599.99
+    },
+    {
+      "asin": "B0CD9YQMKS",
+      "ts": "2026-12-09T14:20:29+00:00",
+      "discount_percent": 29,
+      "name": "كاميرا مراقبة داخلية S350 مزدوجة من يوفي",
+      "title": "كاميرا مراقبة داخلية S350 مزدوجة بدقة 4K UHD مع تكبير 8 مرات وPTZ 360 درجة من يوفي، مثالية لمراقبة الأطفال/كاميرا الحيوانات الأليفة/كاميرا الكلاب/أمن المنزل، واي فاي ثنائي النطاق 6، لاسلكي، ابيض | Camera for Home, 360° Pan & Tilt, Pet Camera/Baby Monitor, AI Auto Tracking, Human/Pet/Cry Detection, No Subscription",
+      "product_key": [
+        "كاميرا",
+        "مراقبه",
+        "داخليه",
+        "s350",
+        "مزدوجه",
+        "من",
+        "يوفي"
+      ],
+      "url": "https://www.amazon.sa/dp/B0CD9YQMKS?tag=pmme06-21",
+      "price": 399.0,
+      "was_price": 559.0
     }
   ],
   "last_draft": {
-    "asin": "B0F2SSSRXN",
-    "template": 5,
+    "asin": "B0CD9YQMKS",
+    "template": 3,
     "cta": null,
-    "product_type": "PRESSURE_WASHER",
-    "discount_percent": 25,
-    "name": "غسالة بالضغط الكهربائية مثبتة من جيراف تولز",
-    "title": "غسالة بالضغط الكهربائية مثبتة على الحائط بلس+ تعمل بالضغط العالي 169 كجم/سم² مع خرطوم قابل للسحب بطول 30 م، مدفع رغوة منظف ضغط لغسيل السيارات للمنزل والمركبات من جيراف تولز",
-    "url": "https://www.amazon.sa/dp/B0F2SSSRXN?tag=pmme06-21",
-    "fee_bucket": "home_grocery_outdoor_appliances_pets_toys",
-    "fee_rate": 0.04,
-    "estimated_commission": 47.9996,
-    "ts": "2026-12-09T12:40:28+00:00",
+    "product_type": "SECURITY_CAMERA",
+    "discount_percent": 29,
+    "name": "كاميرا مراقبة داخلية S350 مزدوجة من يوفي",
+    "title": "كاميرا مراقبة داخلية S350 مزدوجة بدقة 4K UHD مع تكبير 8 مرات وPTZ 360 درجة من يوفي، مثالية لمراقبة الأطفال/كاميرا الحيوانات الأليفة/كاميرا الكلاب/أمن المنزل، واي فاي ثنائي النطاق 6، لاسلكي، ابيض | Camera for Home, 360° Pan & Tilt, Pet Camera/Baby Monitor, AI Auto Tracking, Human/Pet/Cry Detection, No Subscription",
+    "url": "https://www.amazon.sa/dp/B0CD9YQMKS?tag=pmme06-21",
+    "fee_bucket": "electronics_pc_wireless_camera_video_games_giftcard",
+    "fee_rate": 0.02,
+    "estimated_commission": 7.98,
+    "ts": "2026-12-09T14:20:28+00:00",
     "promo_codes": [
-      "NEW20",
-      "APPX30"
+      "APPX30",
+      "NEW20"
     ],
-    "promo_line": "🎟️ كود إضافي: <b>NEW20</b> (للعملاء الجدد، 20% حتى 30 ريال) و<b>APPX30</b> (التطبيق، 10% حتى 30 ريال)",
-    "price": 1199.99,
-    "was_price": 1599.99
+    "promo_line": "🎟️ كود إضافي: <b>APPX30</b> (التطبيق، 10% حتى 30 ريال) و<b>NEW20</b> (للعملاء الجدد، 20% حتى 30 ريال)",
+    "price": 399.0,
+    "was_price": 559.0
   },
-  "last_template": 5,
-  "last_type": "PRESSURE_WASHER",
-  "last_fee_bucket": "home_grocery_outdoor_appliances_pets_toys"
+  "last_template": 3,
+  "last_type": "SECURITY_CAMERA",
+  "last_fee_bucket": "electronics_pc_wireless_camera_video_games_giftcard"
 }
