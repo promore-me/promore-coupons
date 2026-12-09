@@ -5960,6 +5960,15 @@
       "message_id": 2463,
       "event_id": null,
       "ts": "2026-12-09T22:55:07+03:00"
+    },
+    "2026-12-09T23:00": {
+      "kind": "coupon",
+      "asin": null,
+      "store_key": "fashion-sa",
+      "code": null,
+      "message_id": 2464,
+      "event_id": null,
+      "ts": "2026-12-09T23:00:06+03:00"
     }
   }
 }

@@ -201,3 +201,4 @@
 2026-12-09 | telegram | كوبون+yola | https://t.me/promoredotme/2461
 2026-12-09 | telegram | كوبون+watsons | https://t.me/promoredotme/2462
 2026-12-09 | telegram | كوبون+raising-canes | https://t.me/promoredotme/2463
+2026-12-09 | telegram | كوبون+fashion-sa | https://t.me/promoredotme/2464
