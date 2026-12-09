@@ -179,3 +179,4 @@
 2026-12-09 | telegram | كوبون+victorias-secret | https://t.me/promoredotme/2438
 2026-12-09 | telegram | كوبون+hm | https://t.me/promoredotme/2439
 2026-12-09 | telegram | كوبون+namshi | https://t.me/promoredotme/2440
+2026-12-09 | telegram | كوبون+sun-and-sand-sports | https://t.me/promoredotme/2441

@@ -5767,6 +5767,15 @@
       "message_id": 2440,
       "event_id": null,
       "ts": "2026-12-09T20:10:06+03:00"
+    },
+    "2026-12-09T20:15": {
+      "kind": "coupon",
+      "asin": null,
+      "store_key": "sun-and-sand-sports",
+      "code": null,
+      "message_id": 2441,
+      "event_id": null,
+      "ts": "2026-12-09T20:15:06+03:00"
     }
   }
 }
