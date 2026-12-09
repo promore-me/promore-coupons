@@ -6014,6 +6014,15 @@
       "message_id": 2469,
       "event_id": null,
       "ts": "2026-12-10T00:00:07+03:00"
+    },
+    "2026-12-10T00:10": {
+      "kind": "amazon",
+      "asin": "B0CX89K7LK",
+      "store_key": null,
+      "code": null,
+      "message_id": 2470,
+      "event_id": null,
+      "ts": "2026-12-10T00:10:06+03:00"
     }
   }
 }

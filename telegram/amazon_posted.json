@@ -4953,30 +4953,50 @@
       "url": "https://www.amazon.sa/dp/B0H8XJY2XB?tag=pmme06-21",
       "price": 799.99,
       "was_price": 1199.0
+    },
+    {
+      "asin": "B0CX89K7LK",
+      "ts": "2026-12-09T21:10:09+00:00",
+      "discount_percent": 22,
+      "name": "هيكل مكتب كهربائي قابل لتعديل من ايرجو ميكر",
+      "title": "هيكل مكتب كهربائي قابل لتعديل الارتفاع وللتحويل بين وضع الجلوس والوقوف مزود بمحركين بمرحلتين لضبط الارتفاع مع وحدة تحكم بذاكرة مناسب للمكتب المنزلي من ايرجو ميكر، أسود",
+      "product_key": [
+        "هيكل",
+        "مكتب",
+        "كهربايي",
+        "قابل",
+        "لتعديل",
+        "من",
+        "ايرجو",
+        "ميكر"
+      ],
+      "url": "https://www.amazon.sa/dp/B0CX89K7LK?tag=pmme06-21",
+      "price": 823.49,
+      "was_price": 1059.99
     }
   ],
   "last_draft": {
-    "asin": "B0H8XJY2XB",
-    "template": 1,
+    "asin": "B0CX89K7LK",
+    "template": 0,
     "cta": null,
-    "product_type": "CHAIR",
-    "discount_percent": 33,
-    "name": "كرسي حديث من إكسيبت للمكتب",
-    "title": "كرسي حديث من إكسيبت للمكتب والألعاب والدراسة قابل للاستلقاء مع مسند قدم ومساند ذراع قابلة للتعديل من القماش بيج",
-    "url": "https://www.amazon.sa/dp/B0H8XJY2XB?tag=pmme06-21",
+    "product_type": "DESK",
+    "discount_percent": 22,
+    "name": "هيكل مكتب كهربائي قابل لتعديل من ايرجو ميكر",
+    "title": "هيكل مكتب كهربائي قابل لتعديل الارتفاع وللتحويل بين وضع الجلوس والوقوف مزود بمحركين بمرحلتين لضبط الارتفاع مع وحدة تحكم بذاكرة مناسب للمكتب المنزلي من ايرجو ميكر، أسود",
+    "url": "https://www.amazon.sa/dp/B0CX89K7LK?tag=pmme06-21",
     "fee_bucket": "furniture_music_office_tools",
     "fee_rate": 0.05,
-    "estimated_commission": 39.9995,
-    "ts": "2026-12-09T21:00:27+00:00",
+    "estimated_commission": 41.1745,
+    "ts": "2026-12-09T21:10:08+00:00",
     "promo_codes": [
-      "APPX30",
-      "NEW20"
+      "NEW20",
+      "APPX30"
     ],
-    "promo_line": "🎟️ كود إضافي: <b>APPX30</b> (التطبيق، 10% حتى 30 ريال) و<b>NEW20</b> (للعملاء الجدد، 20% حتى 30 ريال)",
-    "price": 799.99,
-    "was_price": 1199.0
+    "promo_line": "🎟️ كود إضافي: <b>NEW20</b> (للعملاء الجدد، 20% حتى 30 ريال) و<b>APPX30</b> (التطبيق، 10% حتى 30 ريال)",
+    "price": 823.49,
+    "was_price": 1059.99
   },
-  "last_template": 1,
-  "last_type": "CHAIR",
+  "last_template": 0,
+  "last_type": "DESK",
   "last_fee_bucket": "furniture_music_office_tools"
 }
