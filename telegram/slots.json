@@ -5879,6 +5879,15 @@
       "message_id": 2454,
       "event_id": null,
       "ts": "2026-12-09T22:05:06+03:00"
+    },
+    "2026-12-09T22:10": {
+      "kind": "coupon",
+      "asin": null,
+      "store_key": "vogacloset",
+      "code": null,
+      "message_id": 2455,
+      "event_id": null,
+      "ts": "2026-12-09T22:10:06+03:00"
     }
   }
 }
