@@ -38,7 +38,8 @@
   },
   "2026-12-09": {
    "joined": {
-    "username/search": 1
+    "username/search": 1,
+    "x-posts": 1
    },
    "left": 0
   }
@@ -59,5 +60,5 @@
   "count": 61,
   "date": "2026-12-09"
  },
- "offset": 30449371
+ "offset": 30449372
 }
