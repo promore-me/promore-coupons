@@ -188,3 +188,4 @@
 2026-12-09 | telegram | أمازون | https://t.me/promoredotme/2447
 2026-12-09 | telegram | كوبون+right-bite-ksa | https://t.me/promoredotme/2448
 2026-12-09 | telegram | كوبون+crocs | https://t.me/promoredotme/2449
+2026-12-09 | telegram | كوبون+under-armour | https://t.me/promoredotme/2450

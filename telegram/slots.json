@@ -5843,6 +5843,15 @@
       "message_id": 2449,
       "event_id": null,
       "ts": "2026-12-09T21:45:06+03:00"
+    },
+    "2026-12-09T21:50": {
+      "kind": "coupon",
+      "asin": null,
+      "store_key": "under-armour",
+      "code": null,
+      "message_id": 2450,
+      "event_id": null,
+      "ts": "2026-12-09T21:50:06+03:00"
     }
   }
 }
