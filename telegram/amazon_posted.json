@@ -4818,30 +4818,50 @@
       "url": "https://www.amazon.sa/dp/B0GZDJKPRJ?tag=pmme06-21",
       "price": 3749.25,
       "was_price": 4849.0
+    },
+    {
+      "asin": "B0B87W6L9X",
+      "ts": "2026-12-09T11:20:08+00:00",
+      "discount_percent": 32,
+      "name": "كاميرا مراقبة لاسلكية خارجية يوفي كام 3 بـ4",
+      "title": "كاميرا مراقبة لاسلكية خارجية يوفي كام 3 بـ4 كاميرات من يوفي سيكوريتي، كاميرا 4K مع لوح شمسي مدمج، طاقة دائمة، التعرف على الوجه بالذكاء الاصطناعي، تخزين داخلي قابلة للتمديد، سبوتلايت، بدون رسوم شهرية | Wireless Security Camera for Home, Integrated Solar Panel, Face Recognition AI, Spotlight, No Monthly Fee",
+      "product_key": [
+        "كاميرا",
+        "مراقبه",
+        "لاسلكيه",
+        "خارجيه",
+        "يوفي",
+        "كام",
+        "3",
+        "ب4"
+      ],
+      "url": "https://www.amazon.sa/dp/B0B87W6L9X?tag=pmme06-21",
+      "price": 1299.0,
+      "was_price": 1899.0
     }
   ],
   "last_draft": {
-    "asin": "B0GZDJKPRJ",
-    "template": 1,
+    "asin": "B0B87W6L9X",
+    "template": 4,
     "cta": null,
-    "product_type": "REFRIGERATOR",
-    "discount_percent": 23,
-    "name": "LG فريزر علوي 21.6 قدم مكعب",
-    "title": "LG فريزر علوي 21.6 قدم مكعب | ثين كيو™ فضي",
-    "url": "https://www.amazon.sa/dp/B0GZDJKPRJ?tag=pmme06-21",
-    "fee_bucket": "home_grocery_outdoor_appliances_pets_toys",
-    "fee_rate": 0.04,
-    "estimated_commission": 149.97,
-    "ts": "2026-12-09T11:00:27+00:00",
+    "product_type": "SECURITY_CAMERA",
+    "discount_percent": 32,
+    "name": "كاميرا مراقبة لاسلكية خارجية يوفي كام 3 بـ4",
+    "title": "كاميرا مراقبة لاسلكية خارجية يوفي كام 3 بـ4 كاميرات من يوفي سيكوريتي، كاميرا 4K مع لوح شمسي مدمج، طاقة دائمة، التعرف على الوجه بالذكاء الاصطناعي، تخزين داخلي قابلة للتمديد، سبوتلايت، بدون رسوم شهرية | Wireless Security Camera for Home, Integrated Solar Panel, Face Recognition AI, Spotlight, No Monthly Fee",
+    "url": "https://www.amazon.sa/dp/B0B87W6L9X?tag=pmme06-21",
+    "fee_bucket": "electronics_pc_wireless_camera_video_games_giftcard",
+    "fee_rate": 0.02,
+    "estimated_commission": 25.98,
+    "ts": "2026-12-09T11:20:07+00:00",
     "promo_codes": [
-      "APPX30",
-      "NEW20"
+      "NEW20",
+      "APPX30"
     ],
-    "promo_line": "🎟️ كود إضافي: <b>APPX30</b> (التطبيق، 10% حتى 30 ريال) و<b>NEW20</b> (للعملاء الجدد، 20% حتى 30 ريال)",
-    "price": 3749.25,
-    "was_price": 4849.0
+    "promo_line": "🎟️ كود إضافي: <b>NEW20</b> (للعملاء الجدد، 20% حتى 30 ريال) و<b>APPX30</b> (التطبيق، 10% حتى 30 ريال)",
+    "price": 1299.0,
+    "was_price": 1899.0
   },
-  "last_template": 1,
-  "last_type": "REFRIGERATOR",
-  "last_fee_bucket": "home_grocery_outdoor_appliances_pets_toys"
+  "last_template": 4,
+  "last_type": "SECURITY_CAMERA",
+  "last_fee_bucket": "electronics_pc_wireless_camera_video_games_giftcard"
 }
