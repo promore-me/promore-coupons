@@ -4667,30 +4667,48 @@
       "url": "https://www.amazon.sa/dp/B0DSTX34PL?tag=pmme06-21",
       "price": 28.95,
       "was_price": 35.95
+    },
+    {
+      "asin": "B0C3HMGCBN",
+      "ts": "2026-12-09T07:20:08+00:00",
+      "discount_percent": 23,
+      "name": "كاميرا M550 برو 5G من ازدوم",
+      "title": "كاميرا M550 برو 5G مع واي فاي بثلاث قنوات ونظام GPS مدمج، كاميرا أمامية وخلفية 4K+1080P تدعم 512GB بشاشة 3.2 بوصة IPS مع رؤية ليلية بالأشعة تحت الحمراء ووضع مراقبة وقوف السيارات 24 ساعة من ازدوم",
+      "product_key": [
+        "كاميرا",
+        "m550",
+        "برو",
+        "5g",
+        "من",
+        "ازدوم"
+      ],
+      "url": "https://www.amazon.sa/dp/B0C3HMGCBN?tag=pmme06-21",
+      "price": 344.0,
+      "was_price": 449.0
     }
   ],
   "last_draft": {
-    "asin": "B0DSTX34PL",
-    "template": 6,
+    "asin": "B0C3HMGCBN",
+    "template": 4,
     "cta": null,
-    "product_type": "CEREAL",
-    "discount_percent": 19,
-    "name": "أرز كالروز مصري من اورلاندا",
-    "title": "أرز كالروز مصري من اورلاندا، 5 كيلوجرام | أرز مصري",
-    "url": "https://www.amazon.sa/dp/B0DSTX34PL?tag=pmme06-21",
-    "fee_bucket": "home_grocery_outdoor_appliances_pets_toys",
-    "fee_rate": 0.04,
-    "estimated_commission": 1.158,
-    "ts": "2026-12-09T07:00:07+00:00",
+    "product_type": "ONBOARD_CAMERA",
+    "discount_percent": 23,
+    "name": "كاميرا M550 برو 5G من ازدوم",
+    "title": "كاميرا M550 برو 5G مع واي فاي بثلاث قنوات ونظام GPS مدمج، كاميرا أمامية وخلفية 4K+1080P تدعم 512GB بشاشة 3.2 بوصة IPS مع رؤية ليلية بالأشعة تحت الحمراء ووضع مراقبة وقوف السيارات 24 ساعة من ازدوم",
+    "url": "https://www.amazon.sa/dp/B0C3HMGCBN?tag=pmme06-21",
+    "fee_bucket": "electronics_pc_wireless_camera_video_games_giftcard",
+    "fee_rate": 0.02,
+    "estimated_commission": 6.88,
+    "ts": "2026-12-09T07:20:07+00:00",
     "promo_codes": [
-      "NEW20",
-      "APPX30"
+      "APPX30",
+      "NEW20"
     ],
-    "promo_line": "🎟️ كود إضافي: <b>NEW20</b> (للعملاء الجدد، 20% حتى 30 ريال) و<b>APPX30</b> (التطبيق، 10% حتى 30 ريال)",
-    "price": 28.95,
-    "was_price": 35.95
+    "promo_line": "🎟️ كود إضافي: <b>APPX30</b> (التطبيق، 10% حتى 30 ريال) و<b>NEW20</b> (للعملاء الجدد، 20% حتى 30 ريال)",
+    "price": 344.0,
+    "was_price": 449.0
   },
-  "last_template": 6,
-  "last_type": "CEREAL",
-  "last_fee_bucket": "home_grocery_outdoor_appliances_pets_toys"
+  "last_template": 4,
+  "last_type": "ONBOARD_CAMERA",
+  "last_fee_bucket": "electronics_pc_wireless_camera_video_games_giftcard"
 }
