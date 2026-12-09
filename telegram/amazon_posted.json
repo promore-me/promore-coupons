@@ -4519,30 +4519,49 @@
       "url": "https://www.amazon.sa/dp/B0FRLZR3SQ?tag=pmme06-21",
       "price": 395.25,
       "was_price": 465.0
+    },
+    {
+      "asin": "B0CVVRSGZL",
+      "ts": "2026-12-09T04:00:45+00:00",
+      "discount_percent": 17,
+      "name": "مكتب كهربائي قابل لتعديل الارتفاع من فاساجيل",
+      "title": "مكتب كهربائي قابل لتعديل الارتفاع، 60 سم × 1.20 م × (72 سم-1.20 م)، 4 مستويات ارتفاع محفوظة، جيب تخزين، للمكتب المنزلي والدراسة، بني (Rustic Brown) وأسود (Ink Black)، LSD132K02 من فاساجيل",
+      "product_key": [
+        "مكتب",
+        "كهربايي",
+        "قابل",
+        "لتعديل",
+        "الارتفاع",
+        "من",
+        "فاساجيل"
+      ],
+      "url": "https://www.amazon.sa/dp/B0CVVRSGZL?tag=pmme06-21",
+      "price": 462.95,
+      "was_price": 558.99
     }
   ],
   "last_draft": {
-    "asin": "B0FRLZR3SQ",
-    "template": 6,
+    "asin": "B0CVVRSGZL",
+    "template": 1,
     "cta": null,
-    "product_type": "HANDBAG",
-    "discount_percent": 15,
-    "name": "شنطة كليو شكل صندوق من جيه دبليو بي",
-    "title": "شنطة كليو شكل صندوق بمقبض علوي للنساء من جيه دبليو بي",
-    "url": "https://www.amazon.sa/dp/B0FRLZR3SQ?tag=pmme06-21",
-    "fee_bucket": "luggage_apparel_shoes",
-    "fee_rate": 0.09,
-    "estimated_commission": 35.5725,
-    "ts": "2026-12-08T21:20:07+00:00",
+    "product_type": "DESK",
+    "discount_percent": 17,
+    "name": "مكتب كهربائي قابل لتعديل الارتفاع من فاساجيل",
+    "title": "مكتب كهربائي قابل لتعديل الارتفاع، 60 سم × 1.20 م × (72 سم-1.20 م)، 4 مستويات ارتفاع محفوظة، جيب تخزين، للمكتب المنزلي والدراسة، بني (Rustic Brown) وأسود (Ink Black)، LSD132K02 من فاساجيل",
+    "url": "https://www.amazon.sa/dp/B0CVVRSGZL?tag=pmme06-21",
+    "fee_bucket": "furniture_music_office_tools",
+    "fee_rate": 0.05,
+    "estimated_commission": 23.1475,
+    "ts": "2026-12-09T04:00:43+00:00",
     "promo_codes": [
       "APPX30",
       "NEW20"
     ],
     "promo_line": "🎟️ كود إضافي: <b>APPX30</b> (التطبيق، 10% حتى 30 ريال) و<b>NEW20</b> (للعملاء الجدد، 20% حتى 30 ريال)",
-    "price": 395.25,
-    "was_price": 465.0
+    "price": 462.95,
+    "was_price": 558.99
   },
-  "last_template": 6,
-  "last_type": "HANDBAG",
-  "last_fee_bucket": "luggage_apparel_shoes"
+  "last_template": 1,
+  "last_type": "DESK",
+  "last_fee_bucket": "furniture_music_office_tools"
 }
