@@ -5969,6 +5969,15 @@
       "message_id": 2464,
       "event_id": null,
       "ts": "2026-12-09T23:00:06+03:00"
+    },
+    "2026-12-09T23:10": {
+      "kind": "coupon",
+      "asin": null,
+      "store_key": "the-entertainer",
+      "code": null,
+      "message_id": 2465,
+      "event_id": null,
+      "ts": "2026-12-09T23:10:06+03:00"
     }
   }
 }
