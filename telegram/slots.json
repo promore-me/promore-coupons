@@ -5933,6 +5933,15 @@
       "message_id": 2460,
       "event_id": null,
       "ts": "2026-12-09T22:40:06+03:00"
+    },
+    "2026-12-09T22:45": {
+      "kind": "coupon",
+      "asin": null,
+      "store_key": "yola",
+      "code": null,
+      "message_id": 2461,
+      "event_id": null,
+      "ts": "2026-12-09T22:45:06+03:00"
     }
   }
 }
