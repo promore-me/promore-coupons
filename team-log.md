@@ -199,3 +199,4 @@
 2026-12-09 | telegram | كوبون+mothercare | https://t.me/promoredotme/2459
 2026-12-09 | telegram | كوبون+toyou | https://t.me/promoredotme/2460
 2026-12-09 | telegram | كوبون+yola | https://t.me/promoredotme/2461
+2026-12-09 | telegram | كوبون+watsons | https://t.me/promoredotme/2462
