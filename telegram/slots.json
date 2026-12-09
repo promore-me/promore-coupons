@@ -5861,6 +5861,15 @@
       "message_id": 2452,
       "event_id": null,
       "ts": "2026-12-09T21:55:06+03:00"
+    },
+    "2026-12-09T22:00": {
+      "kind": "coupon",
+      "asin": null,
+      "store_key": "foot-locker",
+      "code": null,
+      "message_id": 2453,
+      "event_id": null,
+      "ts": "2026-12-09T22:00:07+03:00"
     }
   }
 }
