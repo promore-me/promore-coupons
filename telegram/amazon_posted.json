@@ -4614,30 +4614,49 @@
       "url": "https://www.amazon.sa/dp/B07PN2PW1S?tag=pmme06-21",
       "price": 67.25,
       "was_price": 117.99
+    },
+    {
+      "asin": "B0F9L9MVJN",
+      "ts": "2026-12-09T06:20:08+00:00",
+      "discount_percent": 20,
+      "name": "سماعات SHOKZ OpenSwim Pro الرياضية بالتوصيل العظمي",
+      "title": "سماعات SHOKZ OpenSwim Pro الرياضية بالتوصيل العظمي، تصميم مفتوح بمعيار IP68 مقاوم للماء، بلوتوث 5.4، ذاكرة MP3 سعة 32GB، ميكروفونات لإلغاء الضوضاء، شحن لاسلكي, تشغيل لمدة 9 ساعة للجري والسباحة، رمادي",
+      "product_key": [
+        "سماعات",
+        "shokz",
+        "openswim",
+        "pro",
+        "الرياضيه",
+        "بالتوصيل",
+        "العظمي"
+      ],
+      "url": "https://www.amazon.sa/dp/B0F9L9MVJN?tag=pmme06-21",
+      "price": 679.0,
+      "was_price": 849.0
     }
   ],
   "last_draft": {
-    "asin": "B07PN2PW1S",
-    "template": 1,
+    "asin": "B0F9L9MVJN",
+    "template": 5,
     "cta": null,
-    "product_type": "FACIAL_TISSUE",
-    "discount_percent": 43,
-    "name": "هلا عبوة مناديل وجه",
-    "title": "هلا عبوة مناديل وجه من 50 قطعة من طبقتين × 160 منديل، مناديل هلا ذات ملمس ناعم، جيدة لجميع أنواع البشرة ومعقمة للحماية من الجراثيم",
-    "url": "https://www.amazon.sa/dp/B07PN2PW1S?tag=pmme06-21",
-    "fee_bucket": "baby_beauty_health_sports_auto",
-    "fee_rate": 0.07,
-    "estimated_commission": 4.7075,
-    "ts": "2026-12-09T06:00:29+00:00",
+    "product_type": "HEADPHONES",
+    "discount_percent": 20,
+    "name": "سماعات SHOKZ OpenSwim Pro الرياضية بالتوصيل العظمي",
+    "title": "سماعات SHOKZ OpenSwim Pro الرياضية بالتوصيل العظمي، تصميم مفتوح بمعيار IP68 مقاوم للماء، بلوتوث 5.4، ذاكرة MP3 سعة 32GB، ميكروفونات لإلغاء الضوضاء، شحن لاسلكي, تشغيل لمدة 9 ساعة للجري والسباحة، رمادي",
+    "url": "https://www.amazon.sa/dp/B0F9L9MVJN?tag=pmme06-21",
+    "fee_bucket": "electronics_pc_wireless_camera_video_games_giftcard",
+    "fee_rate": 0.02,
+    "estimated_commission": 13.58,
+    "ts": "2026-12-09T06:20:07+00:00",
     "promo_codes": [
-      "APPX30",
-      "NEW20"
+      "NEW20",
+      "APPX30"
     ],
-    "promo_line": "🎟️ كود إضافي: <b>APPX30</b> (التطبيق، 10% حتى 30 ريال) و<b>NEW20</b> (للعملاء الجدد، 20% حتى 30 ريال)",
-    "price": 67.25,
-    "was_price": 117.99
+    "promo_line": "🎟️ كود إضافي: <b>NEW20</b> (للعملاء الجدد، 20% حتى 30 ريال) و<b>APPX30</b> (التطبيق، 10% حتى 30 ريال)",
+    "price": 679.0,
+    "was_price": 849.0
   },
-  "last_template": 1,
-  "last_type": "FACIAL_TISSUE",
-  "last_fee_bucket": "baby_beauty_health_sports_auto"
+  "last_template": 5,
+  "last_type": "HEADPHONES",
+  "last_fee_bucket": "electronics_pc_wireless_camera_video_games_giftcard"
 }
