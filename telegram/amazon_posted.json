@@ -4538,30 +4538,50 @@
       "url": "https://www.amazon.sa/dp/B0CVVRSGZL?tag=pmme06-21",
       "price": 462.95,
       "was_price": 558.99
+    },
+    {
+      "asin": "B0D4726F7Y",
+      "ts": "2026-12-09T04:30:09+00:00",
+      "discount_percent": 15,
+      "name": "شنطة كتف اديسين من جيه دبليو بي اي",
+      "title": "شنطة كتف اديسين للنساء من جيه دبليو بي اي اي",
+      "product_key": [
+        "شنطه",
+        "كتف",
+        "اديسين",
+        "من",
+        "جيه",
+        "دبليو",
+        "بي",
+        "اي"
+      ],
+      "url": "https://www.amazon.sa/dp/B0D4726F7Y?tag=pmme06-21",
+      "price": 323.0,
+      "was_price": 380.0
     }
   ],
   "last_draft": {
-    "asin": "B0CVVRSGZL",
-    "template": 1,
+    "asin": "B0D4726F7Y",
+    "template": 3,
     "cta": null,
-    "product_type": "DESK",
-    "discount_percent": 17,
-    "name": "مكتب كهربائي قابل لتعديل الارتفاع من فاساجيل",
-    "title": "مكتب كهربائي قابل لتعديل الارتفاع، 60 سم × 1.20 م × (72 سم-1.20 م)، 4 مستويات ارتفاع محفوظة، جيب تخزين، للمكتب المنزلي والدراسة، بني (Rustic Brown) وأسود (Ink Black)، LSD132K02 من فاساجيل",
-    "url": "https://www.amazon.sa/dp/B0CVVRSGZL?tag=pmme06-21",
-    "fee_bucket": "furniture_music_office_tools",
-    "fee_rate": 0.05,
-    "estimated_commission": 23.1475,
-    "ts": "2026-12-09T04:00:43+00:00",
+    "product_type": "HANDBAG",
+    "discount_percent": 15,
+    "name": "شنطة كتف اديسين من جيه دبليو بي اي",
+    "title": "شنطة كتف اديسين للنساء من جيه دبليو بي اي اي",
+    "url": "https://www.amazon.sa/dp/B0D4726F7Y?tag=pmme06-21",
+    "fee_bucket": "luggage_apparel_shoes",
+    "fee_rate": 0.09,
+    "estimated_commission": 29.07,
+    "ts": "2026-12-09T04:30:08+00:00",
     "promo_codes": [
-      "APPX30",
-      "NEW20"
+      "NEW20",
+      "APPX30"
     ],
-    "promo_line": "🎟️ كود إضافي: <b>APPX30</b> (التطبيق، 10% حتى 30 ريال) و<b>NEW20</b> (للعملاء الجدد، 20% حتى 30 ريال)",
-    "price": 462.95,
-    "was_price": 558.99
+    "promo_line": "🎟️ كود إضافي: <b>NEW20</b> (للعملاء الجدد، 20% حتى 30 ريال) و<b>APPX30</b> (التطبيق، 10% حتى 30 ريال)",
+    "price": 323.0,
+    "was_price": 380.0
   },
-  "last_template": 1,
-  "last_type": "DESK",
-  "last_fee_bucket": "furniture_music_office_tools"
+  "last_template": 3,
+  "last_type": "HANDBAG",
+  "last_fee_bucket": "luggage_apparel_shoes"
 }
