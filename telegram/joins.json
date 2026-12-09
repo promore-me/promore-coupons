@@ -41,7 +41,7 @@
     "username/search": 1,
     "x-posts": 1
    },
-   "left": 0
+   "left": 1
   }
  },
  "member_count": {
@@ -60,5 +60,5 @@
   "count": 61,
   "date": "2026-12-09"
  },
- "offset": 30449372
+ "offset": 30449373
 }

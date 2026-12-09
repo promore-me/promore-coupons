@@ -4724,30 +4724,49 @@
       "url": "https://www.amazon.sa/dp/B0FPXDRZYV?tag=pmme06-21",
       "price": 736.0,
       "was_price": 1049.0
+    },
+    {
+      "asin": "B0CT3SGHXL",
+      "ts": "2026-12-09T08:20:08+00:00",
+      "discount_percent": 25,
+      "name": "جارمين ساعة ذكية للجري من فوررنر 165",
+      "title": "جارمين ساعة ذكية للجري من فوررنر 165، 43 ملم، شاشة لمس اموليد ملونة، نظام تحديد المواقع، مقاييس التدريب ورؤى الاسترداد، عمر بطارية يصل الى 11 يوم، اسود/رمادي داكن",
+      "product_key": [
+        "جارمين",
+        "ساعه",
+        "ذكيه",
+        "للجري",
+        "من",
+        "فوررنر",
+        "165"
+      ],
+      "url": "https://www.amazon.sa/dp/B0CT3SGHXL?tag=pmme06-21",
+      "price": 970.83,
+      "was_price": 1299.01
     }
   ],
   "last_draft": {
-    "asin": "B0FPXDRZYV",
-    "template": 6,
+    "asin": "B0CT3SGHXL",
+    "template": 5,
     "cta": null,
-    "product_type": "TOY_BUILDING_BLOCK",
-    "discount_percent": 30,
-    "name": "ليغو تكنيك سيارة McLaren MCL39 F1 42228",
-    "title": "ليغو تكنيك سيارة McLaren MCL39 F1 42228 | نموذج سيارة فورمولا ١، نظام تعليق وتوجيه ومحرك V6، مجموعة بناء للبالغين، هدية سيارات للبالغين، ١٦٧٥ قطعة",
-    "url": "https://www.amazon.sa/dp/B0FPXDRZYV?tag=pmme06-21",
-    "fee_bucket": "home_grocery_outdoor_appliances_pets_toys",
-    "fee_rate": 0.04,
-    "estimated_commission": 29.44,
-    "ts": "2026-12-09T08:00:07+00:00",
+    "product_type": "WEARABLE_COMPUTER",
+    "discount_percent": 25,
+    "name": "جارمين ساعة ذكية للجري من فوررنر 165",
+    "title": "جارمين ساعة ذكية للجري من فوررنر 165، 43 ملم، شاشة لمس اموليد ملونة، نظام تحديد المواقع، مقاييس التدريب ورؤى الاسترداد، عمر بطارية يصل الى 11 يوم، اسود/رمادي داكن",
+    "url": "https://www.amazon.sa/dp/B0CT3SGHXL?tag=pmme06-21",
+    "fee_bucket": "baby_beauty_health_sports_auto",
+    "fee_rate": 0.07,
+    "estimated_commission": 67.9581,
+    "ts": "2026-12-09T08:20:07+00:00",
     "promo_codes": [
-      "APPX30",
-      "NEW20"
+      "NEW20",
+      "APPX30"
     ],
-    "promo_line": "🎟️ كود إضافي: <b>APPX30</b> (التطبيق، 10% حتى 30 ريال) و<b>NEW20</b> (للعملاء الجدد، 20% حتى 30 ريال)",
-    "price": 736.0,
-    "was_price": 1049.0
+    "promo_line": "🎟️ كود إضافي: <b>NEW20</b> (للعملاء الجدد، 20% حتى 30 ريال) و<b>APPX30</b> (التطبيق، 10% حتى 30 ريال)",
+    "price": 970.83,
+    "was_price": 1299.01
   },
-  "last_template": 6,
-  "last_type": "TOY_BUILDING_BLOCK",
-  "last_fee_bucket": "home_grocery_outdoor_appliances_pets_toys"
+  "last_template": 5,
+  "last_type": "WEARABLE_COMPUTER",
+  "last_fee_bucket": "baby_beauty_health_sports_auto"
 }
