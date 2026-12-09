@@ -4598,30 +4598,46 @@
       "url": "https://www.amazon.sa/dp/B0HM9233ZR?tag=pmme06-21",
       "price": 319.0,
       "was_price": 799.0
+    },
+    {
+      "asin": "B07PN2PW1S",
+      "ts": "2026-12-09T06:00:30+00:00",
+      "discount_percent": 43,
+      "name": "هلا عبوة مناديل وجه",
+      "title": "هلا عبوة مناديل وجه من 50 قطعة من طبقتين × 160 منديل، مناديل هلا ذات ملمس ناعم، جيدة لجميع أنواع البشرة ومعقمة للحماية من الجراثيم",
+      "product_key": [
+        "هلا",
+        "عبوه",
+        "مناديل",
+        "وجه"
+      ],
+      "url": "https://www.amazon.sa/dp/B07PN2PW1S?tag=pmme06-21",
+      "price": 67.25,
+      "was_price": 117.99
     }
   ],
   "last_draft": {
-    "asin": "B0HM9233ZR",
-    "template": 4,
+    "asin": "B07PN2PW1S",
+    "template": 1,
     "cta": null,
-    "product_type": "CARPET_UPHOLSTERY_CLEANING_MACHINE",
-    "discount_percent": 60,
-    "name": "جهاز سبوتلس ميني محمول لتنظيف البقع من السجاد من هوفر",
-    "title": "جهاز سبوتلس ميني محمول لتنظيف البقع من السجاد والمفروشات (CDSW-MCME) مناسب لتنظيف السلالم والأثاث وبقع الحيوانات الأليفة والسيارات بتصميم مدمج وخزان سهل التعبئة وخرطوم ذاتي التنظيف ووزن خفيف من هوفر",
-    "url": "https://www.amazon.sa/dp/B0HM9233ZR?tag=pmme06-21",
-    "fee_bucket": "home_grocery_outdoor_appliances_pets_toys",
-    "fee_rate": 0.04,
-    "estimated_commission": 12.76,
-    "ts": "2026-12-09T05:30:08+00:00",
+    "product_type": "FACIAL_TISSUE",
+    "discount_percent": 43,
+    "name": "هلا عبوة مناديل وجه",
+    "title": "هلا عبوة مناديل وجه من 50 قطعة من طبقتين × 160 منديل، مناديل هلا ذات ملمس ناعم، جيدة لجميع أنواع البشرة ومعقمة للحماية من الجراثيم",
+    "url": "https://www.amazon.sa/dp/B07PN2PW1S?tag=pmme06-21",
+    "fee_bucket": "baby_beauty_health_sports_auto",
+    "fee_rate": 0.07,
+    "estimated_commission": 4.7075,
+    "ts": "2026-12-09T06:00:29+00:00",
     "promo_codes": [
-      "NEW20",
-      "APPX30"
+      "APPX30",
+      "NEW20"
     ],
-    "promo_line": "🎟️ كود إضافي: <b>NEW20</b> (للعملاء الجدد، 20% حتى 30 ريال) و<b>APPX30</b> (التطبيق، 10% حتى 30 ريال)",
-    "price": 319.0,
-    "was_price": 799.0
+    "promo_line": "🎟️ كود إضافي: <b>APPX30</b> (التطبيق، 10% حتى 30 ريال) و<b>NEW20</b> (للعملاء الجدد، 20% حتى 30 ريال)",
+    "price": 67.25,
+    "was_price": 117.99
   },
-  "last_template": 4,
-  "last_type": "CARPET_UPHOLSTERY_CLEANING_MACHINE",
-  "last_fee_bucket": "home_grocery_outdoor_appliances_pets_toys"
+  "last_template": 1,
+  "last_type": "FACIAL_TISSUE",
+  "last_fee_bucket": "baby_beauty_health_sports_auto"
 }
