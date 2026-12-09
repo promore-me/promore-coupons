@@ -1,0 +1,159 @@
+{
+ "history": [
+  {
+   "kind": "coupon",
+   "key": "new-balance",
+   "variant": "igc2",
+   "ts": "2026-11-30T21:15:03+03:00",
+   "codes": "D1NV"
+  },
+  {
+   "kind": "coupon",
+   "key": "under-armour",
+   "variant": "igc4",
+   "ts": "2026-12-01T13:15:03+03:00",
+   "tags": "#أندر_آرمور #الرياض #السعودية #تخفيضات #تخفيضات_السعودية #تسوق #عروض #كوبونات",
+   "codes": "BH54"
+  },
+  {
+   "kind": "event",
+   "key": "meem-2026-meem20",
+   "variant": "event",
+   "ts": "2026-12-01T14:46:13+03:00",
+   "tags": "#أمازون #الدمام #تخفيضات #تسوق_اونلاين #تسوق_من_البيت #عروض_أمازون #كوبون_خصم #كوبونات #مكة",
+   "scheduled_for": "2026-12-01T16:16:00+03:00"
+  },
+  {
+   "kind": "article",
+   "key": "3818470075703172549",
+   "variant": "aw2",
+   "ts": "2026-12-01T21:09:27+03:00",
+   "scheduled_for": "2026-12-02T00:15:00+03:00"
+  },
+  {
+   "kind": "event",
+   "key": "whitefriday-2026-whitefriday",
+   "variant": "event",
+   "ts": "2026-12-02T08:28:10+03:00",
+   "tags": "#أمازون #السعودية #تسوق_اونلاين #توفير #جدة #خصومات #عروض #عروض_أمازون #كوبونات",
+   "scheduled_for": "2026-12-02T08:28:10+03:00"
+  },
+  {
+   "kind": "coupon",
+   "key": "noon",
+   "variant": "igc1",
+   "ts": "2026-12-02T13:45:18+03:00",
+   "tags": "#المدينة_المنورة #تسوق_اونلاين #تسوق_من_البيت #خصومات #عروض_اليوم #كوبونات #مكة #نون",
+   "codes": "NDX13"
+  },
+  {
+   "kind": "reel",
+   "key": "namshi,vogacloset,hm,new-balance",
+   "variant": "igv0",
+   "ts": "2026-12-02T21:17:31+03:00",
+   "codes": "NM553,FRB,DWMX,D1NV",
+   "tags": "#الرياض #السعودية #تخفيضات #تسوق_من_البيت #خصومات #ريلز_انستقرام #عروض #عروض_السعودية #نمشي",
+   "audio": "waterfall",
+   "sig": "namshi|vogacloset|hm|new-balance|t6|waterfall"
+  },
+  {
+   "kind": "telegram",
+   "key": "w48",
+   "variant": "igp0",
+   "ts": "2026-12-03T17:24:46+03:00"
+  },
+  {
+   "kind": "roundup",
+   "key": "noon,namshi,hm,sun-and-sand-sports,jeeny,foot-locker",
+   "variant": "igr1",
+   "ts": "2026-12-03T23:14:56+03:00",
+   "tags": "#الدمام #السعودية #تسوق_اونلاين #توفير #جيني #عروض #عروض_اليوم #كوبونات #نمشي",
+   "codes": "NDX13,NM553,DWMX,GFD40,AAKW,DZP6"
+  },
+  {
+   "kind": "coupon",
+   "key": "namshi",
+   "variant": "igc3",
+   "ts": "2026-12-04T15:57:03+03:00",
+   "tags": "#اكواد_خصم #المدينة_المنورة #تخفيضات_السعودية #تسوق #خصومات #كود_خصم #مكة #نمشي",
+   "codes": "NM553"
+  },
+  {
+   "kind": "reel",
+   "key": "under-armour,metro-brazil,squatwolf,toyou",
+   "variant": "igv3",
+   "ts": "2026-12-04T19:34:29+03:00",
+   "codes": "BH54,DCM43,kt38,G206",
+   "tags": "#أندر_آرمور #اكواد_خصم #الرياض #السعودية #تخفيضات_السعودية #ريلز_انستقرام #عروض_السعودية #كوبون_خصم #كوبونات",
+   "audio": "rain",
+   "sig": "under-armour|metro-brazil|squatwolf|toyou|t3|rain"
+  },
+  {
+   "kind": "roundup",
+   "key": "vogacloset,under-armour,new-balance,metro-brazil,muji,under-500",
+   "variant": "igr2",
+   "ts": "2026-12-04T23:12:47+03:00",
+   "tags": "#تسوق #جدة #عروض #عروض_السعودية #عروض_اليوم #فوغا_كلوسيت #كوبون_خصم #مكة #موجي",
+   "codes": "FRB,BH54,D1NV,DCM43,D2096,MEALS6"
+  },
+  {
+   "kind": "amazon",
+   "key": "B0FWY4Z964",
+   "variant": "iga0",
+   "ts": "2026-12-05T17:20:58+03:00"
+  },
+  {
+   "kind": "coupon",
+   "key": "jeeny",
+   "variant": "igc0",
+   "ts": "2026-12-06T13:47:42+03:00",
+   "tags": "#الدمام #المدينة_المنورة #تسوق_من_البيت #توفير #جيني #عروض #عروض_اليوم #كوبونات",
+   "codes": "AAKW"
+  },
+  {
+   "kind": "roundup",
+   "key": "noon,namshi,victorias-secret,right-bite-ksa,mothercare,watsons",
+   "variant": "igr5",
+   "ts": "2026-12-06T21:15:05+03:00",
+   "tags": "#السعودية #تسوق_اونلاين #توفير #جدة #عروض #كوبون_خصم #كوبونات #نون #واتسونز",
+   "codes": "NDX13,NM553,DTCJ,RSA94,DWCPI,WA93"
+  },
+  {
+   "kind": "amazon",
+   "key": "B0DKW75VC5",
+   "variant": "iga1",
+   "ts": "2026-12-07T13:25:47+03:00"
+  },
+  {
+   "kind": "coupon",
+   "key": "vogacloset",
+   "variant": "igc1",
+   "ts": "2026-12-07T21:15:03+03:00",
+   "tags": "#اكواد_خصم #الرياض #تسوق_من_البيت #عروض #عروض_السعودية #فوغا_كلوسيت #كوبون_خصم #مكة",
+   "codes": "FRB"
+  },
+  {
+   "kind": "article",
+   "key": "6139327810941862426",
+   "variant": "aw1",
+   "ts": "2026-12-07T21:53:35+03:00",
+   "scheduled_for": "2026-12-08T00:16:00+03:00"
+  },
+  {
+   "kind": "coupon",
+   "key": "squatwolf",
+   "variant": "igc4",
+   "ts": "2026-12-08T13:32:03+03:00",
+   "tags": "#الدمام #تخفيضات_السعودية #تسوق #جدة #عروض_اليوم #كوبون_خصم #كوبونات",
+   "codes": "kt38"
+  },
+  {
+   "kind": "coupon",
+   "key": "hm",
+   "variant": "igc3",
+   "ts": "2026-12-08T21:33:36+03:00",
+   "tags": "#اكواد_خصم #الدمام #تسوق #جدة #عروض_السعودية #عروض_اليوم #كوبون_خصم",
+   "codes": "DWMX"
+  }
+ ]
+}

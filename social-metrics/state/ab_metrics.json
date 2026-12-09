@@ -1,0 +1,152 @@
+{
+ "6b0ed9ed982df3dcd07892e4": {
+  "arm": "A",
+  "ts": "2026-12-01T17:30:11+03:00",
+  "key": "metro-brazil",
+  "url": "https://x.com/1428228994219094018/status/2127772232520704327",
+  "metrics": {
+   "reactions": 0,
+   "comments": 0,
+   "engagementRate": 2,
+   "reposts": 0,
+   "impressions": 50,
+   "clicks": 1
+  },
+  "metrics_updated_at": "2026-12-07T10:46:01.218Z"
+ },
+ "6b0f1d737b49d470618945d1": {
+  "arm": "B",
+  "ts": "2026-12-01T22:18:17+03:00",
+  "key": "jeeny",
+  "url": "https://x.com/1428228994219094018/status/2127844732273349071",
+  "metrics": {
+   "reactions": 0,
+   "comments": 1,
+   "engagementRate": 3.73,
+   "reposts": 0,
+   "impressions": 134,
+   "clicks": 0
+  },
+  "metrics_updated_at": "2026-12-07T10:46:01.218Z"
+ },
+ "6b104048e614dbf9f2800ef8": {
+  "arm": "B",
+  "ts": "2026-12-02T18:59:10+03:00",
+  "key": "hm",
+  "url": "https://x.com/1428228994219094018/status/2128157012370378984",
+  "metrics": {
+   "reactions": 0,
+   "comments": 1,
+   "engagementRate": 4.76,
+   "reposts": 0,
+   "impressions": 42,
+   "clicks": 0
+  },
+  "metrics_updated_at": "2026-12-07T10:46:01.218Z"
+ },
+ "6b10648bd500e15f1367ef4b": {
+  "arm": "A",
+  "ts": "2026-12-02T21:33:51+03:00",
+  "key": "new-balance",
+  "url": "https://x.com/1428228994219094018/status/2128195944176882062",
+  "metrics": {
+   "reactions": 0,
+   "comments": 0,
+   "engagementRate": 0,
+   "reposts": 0,
+   "impressions": 60,
+   "clicks": 0
+  },
+  "metrics_updated_at": "2026-12-07T10:46:01.218Z"
+ },
+ "6b1190f80b6844dfee22ebb8": {
+  "arm": "A",
+  "ts": "2026-12-03T18:55:40+03:00",
+  "key": "noon",
+  "url": "https://x.com/1428228994219094018/status/2128518524809158723",
+  "metrics": {
+   "reactions": 0,
+   "comments": 0,
+   "engagementRate": 0,
+   "reposts": 0,
+   "impressions": 84,
+   "clicks": 0
+  },
+  "metrics_updated_at": "2026-12-07T10:46:01.218Z"
+ },
+ "6b11ba7f4689bb56a2ce05c7": {
+  "arm": "B",
+  "ts": "2026-12-03T21:52:52+03:00",
+  "key": "toyou",
+  "url": "https://x.com/1428228994219094018/status/2128563113976795200",
+  "metrics": {
+   "reactions": 0,
+   "comments": 1,
+   "engagementRate": 2.56,
+   "reposts": 0,
+   "impressions": 78,
+   "clicks": 0
+  },
+  "metrics_updated_at": "2026-12-07T10:46:01.217Z"
+ },
+ "6b12ce8827b613328e9722a3": {
+  "arm": "B",
+  "ts": "2026-12-04T17:30:39+03:00",
+  "key": "victorias-secret",
+  "url": "https://x.com/1428228994219094018/status/2128859510001238394",
+  "metrics": {
+   "reactions": 0,
+   "comments": 1,
+   "engagementRate": 3.57,
+   "reposts": 0,
+   "impressions": 56,
+   "clicks": 0
+  },
+  "metrics_updated_at": "2026-12-07T10:46:01.217Z"
+ },
+ "6b130c93e6d8f4e4b99c89bc": {
+  "arm": "A",
+  "ts": "2026-12-04T21:55:21+03:00",
+  "key": "metro-brazil",
+  "url": "https://x.com/1428228994219094018/status/2128926124931486113",
+  "metrics": {
+   "reactions": 0,
+   "comments": 0,
+   "engagementRate": 0,
+   "reposts": 0,
+   "impressions": 46,
+   "clicks": 0
+  },
+  "metrics_updated_at": "2026-12-07T10:46:01.217Z"
+ },
+ "6b142778d6128a66acb4f292": {
+  "arm": "A",
+  "ts": "2026-12-05T18:02:20+03:00",
+  "key": "vogacloset",
+  "url": "https://x.com/1428228994219094018/status/2129229879161806974",
+  "metrics": {
+   "reactions": 0,
+   "comments": 0,
+   "engagementRate": 0,
+   "reposts": 0,
+   "impressions": 68,
+   "clicks": 0
+  },
+  "metrics_updated_at": "2026-12-07T10:46:01.217Z"
+ },
+ "6b15a9b00b3f568c37cc3ee3": {
+  "arm": "A",
+  "ts": "2026-12-06T21:30:15+03:00",
+  "key": "estaie",
+  "url": "https://x.com/1428228994219094018/status/2129644583696859335",
+  "metrics": {
+   "reactions": 0,
+   "comments": 0,
+   "engagementRate": 2.86,
+   "reposts": 0,
+   "impressions": 105,
+   "clicks": 1
+  },
+  "metrics_updated_at": "2026-12-07T10:46:01.217Z"
+ }
+}

@@ -1,0 +1,344 @@
+{
+ "items": [
+  {
+   "ts": "2026-12-01T13:08:24+03:00",
+   "kind": "amazon",
+   "key": "B0GRJTN7M9",
+   "q": "جربتوه قبل؟ شاركونا رأيكم 💬",
+   "image": false,
+   "buffer_id": "6b0e9c91839abde2f0b41b39"
+  },
+  {
+   "ts": "2026-12-01T17:30:11+03:00",
+   "kind": "coupon",
+   "key": "metro-brazil",
+   "q": "وش أكثر متجر تطلبون منه؟ اكتبوه بالردود 👇",
+   "image": true,
+   "buffer_id": "6b0ed9ed982df3dcd07892e4",
+   "arm": "A",
+   "tg_link": "x-coupon-a",
+   "test": "coupon-link-2026-12"
+  },
+  {
+   "ts": "2026-12-01T20:01:17+03:00",
+   "kind": "amazon",
+   "key": "B0DSLVCPQB",
+   "q": "سعر ممتاز ولا عادي؟ قولوا رأيكم 👇",
+   "image": false,
+   "buffer_id": "6b0efd4f1a963de047ff3d13"
+  },
+  {
+   "ts": "2026-12-01T22:18:17+03:00",
+   "kind": "coupon",
+   "key": "jeeny",
+   "q": "مين يحتاج هالكود اليوم؟ 🙋",
+   "image": true,
+   "buffer_id": "6b0f1d737b49d470618945d1",
+   "arm": "B",
+   "tg_link": "x-coupon-b",
+   "test": "coupon-link-2026-12"
+  },
+  {
+   "ts": "2026-12-01T22:34:08+03:00",
+   "kind": "amazon",
+   "key": "B0CV7FZ7ND",
+   "q": null,
+   "image": true,
+   "buffer_id": "6b0f212a7b49d470618b1b44"
+  },
+  {
+   "ts": "2026-12-02T13:03:12+03:00",
+   "kind": "amazon",
+   "key": "B0GZW64F4L",
+   "q": "جربتوه قبل؟ شاركونا رأيكم 💬",
+   "image": true,
+   "buffer_id": "6b0fecdb29a622a20f4da603"
+  },
+  {
+   "ts": "2026-12-02T18:59:10+03:00",
+   "kind": "coupon",
+   "key": "hm",
+   "q": "وش المتجر اللي تبون كوبونه الجاي؟ 💬",
+   "image": true,
+   "buffer_id": "6b104048e614dbf9f2800ef8",
+   "arm": "B",
+   "tg_link": "x-coupon-b",
+   "test": "coupon-link-2026-12"
+  },
+  {
+   "ts": "2026-12-02T20:25:56+03:00",
+   "kind": "amazon",
+   "key": "B079GV6RX7",
+   "q": null,
+   "image": true,
+   "buffer_id": "6b1054424974c2e1ff66c3be"
+  },
+  {
+   "ts": "2026-12-02T21:33:51+03:00",
+   "kind": "coupon",
+   "key": "new-balance",
+   "q": "مين يحتاج هالكود اليوم؟ 🙋",
+   "image": true,
+   "buffer_id": "6b10648bd500e15f1367ef4b",
+   "arm": "A",
+   "tg_link": "x-coupon-a",
+   "test": "coupon-link-2026-12"
+  },
+  {
+   "ts": "2026-12-02T23:13:56+03:00",
+   "kind": "amazon",
+   "key": "B0F4QXKWZ9",
+   "q": null,
+   "image": true,
+   "buffer_id": "6b107bff6562679aa6bc0dce"
+  },
+  {
+   "ts": "2026-12-03T09:55:21+03:00",
+   "kind": "amazon",
+   "key": "B0DPP6C5YP",
+   "q": null,
+   "image": true,
+   "buffer_id": "6b111255f0f85dd52c639038"
+  },
+  {
+   "ts": "2026-12-03T13:01:13+03:00",
+   "kind": "amazon",
+   "key": "B0CKHL1VMM",
+   "q": null,
+   "image": true,
+   "buffer_id": "6b113de5fb03a4c74691861a"
+  },
+  {
+   "ts": "2026-12-03T18:55:40+03:00",
+   "kind": "coupon",
+   "key": "noon",
+   "q": "جربتوا الكود؟ علمونا اشتغل معكم ✅",
+   "image": true,
+   "buffer_id": "6b1190f80b6844dfee22ebb8",
+   "arm": "A",
+   "tg_link": "x-coupon-a",
+   "test": "coupon-link-2026-12"
+  },
+  {
+   "ts": "2026-12-03T20:26:33+03:00",
+   "kind": "amazon",
+   "key": "B0CC56W8P6",
+   "q": null,
+   "image": true,
+   "buffer_id": "6b11a643a85095147ed7b08d"
+  },
+  {
+   "ts": "2026-12-03T21:52:52+03:00",
+   "kind": "coupon",
+   "key": "toyou",
+   "q": "تطلبون من هالمتجر عادة؟ 🛍️",
+   "image": true,
+   "buffer_id": "6b11ba7f4689bb56a2ce05c7",
+   "arm": "B",
+   "tg_link": "x-coupon-b",
+   "test": "coupon-link-2026-12"
+  },
+  {
+   "ts": "2026-12-03T23:22:28+03:00",
+   "kind": "amazon",
+   "key": "B0GTQZW3VG",
+   "q": null,
+   "image": true,
+   "buffer_id": "6b11cf7f11e26b238c400144"
+  },
+  {
+   "ts": "2026-12-04T10:01:41+03:00",
+   "kind": "amazon",
+   "key": "B0DBV18LG4",
+   "q": null,
+   "image": true,
+   "buffer_id": "6b1265518bc82fb2c6109ed9"
+  },
+  {
+   "ts": "2026-12-04T13:01:17+03:00",
+   "kind": "amazon",
+   "key": "B0HCYTHVY7",
+   "q": "تشترونه بهالسعر؟ 🤔",
+   "image": false,
+   "buffer_id": "6b128f6894f2610a0aebd210"
+  },
+  {
+   "ts": "2026-12-04T17:30:39+03:00",
+   "kind": "coupon",
+   "key": "victorias-secret",
+   "q": "وش أكثر متجر تطلبون منه؟ اكتبوه بالردود 👇",
+   "image": true,
+   "buffer_id": "6b12ce8827b613328e9722a3",
+   "arm": "B",
+   "tg_link": "x-coupon-b",
+   "test": "coupon-link-2026-12"
+  },
+  {
+   "ts": "2026-12-04T21:16:16+03:00",
+   "kind": "amazon",
+   "key": "B07ZJGPMBV",
+   "q": null,
+   "image": true,
+   "buffer_id": "6b13036a806128bcd4478a7e"
+  },
+  {
+   "ts": "2026-12-04T21:55:21+03:00",
+   "kind": "coupon",
+   "key": "metro-brazil",
+   "q": "وش المتجر اللي تبون كوبونه الجاي؟ 💬",
+   "image": true,
+   "buffer_id": "6b130c93e6d8f4e4b99c89bc",
+   "arm": "A",
+   "tg_link": "x-coupon-a",
+   "test": "coupon-link-2026-12"
+  },
+  {
+   "ts": "2026-12-04T23:31:30+03:00",
+   "kind": "amazon",
+   "key": "B0H1WP5DXR",
+   "q": null,
+   "image": false,
+   "buffer_id": "6b131f7ad295acd3383844fd"
+  },
+  {
+   "ts": "2026-12-05T09:57:34+03:00",
+   "kind": "amazon",
+   "key": "B0GQVBJ3KT",
+   "q": "مين كان يدور عليه؟ 🙋",
+   "image": true,
+   "buffer_id": "6b13b5d9553e4aa09cf75b2e"
+  },
+  {
+   "ts": "2026-12-05T14:52:52+03:00",
+   "kind": "amazon",
+   "key": "B0GRJZZ885",
+   "q": null,
+   "image": false,
+   "buffer_id": "6b13fb0f1761efaf0029da1b"
+  },
+  {
+   "ts": "2026-12-05T18:02:20+03:00",
+   "kind": "coupon",
+   "key": "vogacloset",
+   "q": "وش أكثر متجر تطلبون منه؟ اكتبوه بالردود 👇",
+   "image": true,
+   "buffer_id": "6b142778d6128a66acb4f292",
+   "arm": "A",
+   "tg_link": "x-coupon-a",
+   "test": "coupon-link-2026-12"
+  },
+  {
+   "ts": "2026-12-05T20:10:26+03:00",
+   "kind": "amazon",
+   "key": "B0GT8W8GJ1",
+   "q": "سعر ممتاز ولا عادي؟ قولوا رأيكم 👇",
+   "image": false,
+   "buffer_id": "6b14457313cbf224990beaff"
+  },
+  {
+   "ts": "2026-12-06T20:49:48+03:00",
+   "kind": "amazon",
+   "key": "B0G6ZSSFYY",
+   "q": null,
+   "image": true,
+   "buffer_id": "6b15a037b623788d98c3a551"
+  },
+  {
+   "ts": "2026-12-06T21:30:15+03:00",
+   "kind": "coupon",
+   "key": "estaie",
+   "q": "وش المتجر اللي تبون كوبونه الجاي؟ 💬",
+   "image": true,
+   "buffer_id": "6b15a9b00b3f568c37cc3ee3",
+   "arm": "A",
+   "tg_link": "x-coupon-a",
+   "test": "coupon-link-2026-12"
+  },
+  {
+   "ts": "2026-12-07T10:18:43+03:00",
+   "kind": "amazon",
+   "key": "B0DC696KZQ",
+   "q": null,
+   "image": true,
+   "buffer_id": "6b165dcf171fd13e2f766b5b"
+  },
+  {
+   "ts": "2026-12-07T20:00:28+03:00",
+   "kind": "amazon",
+   "key": "B0G6ZRMMZT",
+   "q": null,
+   "image": true,
+   "buffer_id": "6b16e624b0836c702c0712b4"
+  },
+  {
+   "ts": "2026-12-07T22:30:21+03:00",
+   "kind": "amazon",
+   "key": "B0H4GH2THT",
+   "q": "تشترونه بهالسعر؟ 🤔",
+   "image": true,
+   "buffer_id": "6b170946bfc51c0582ed62a5"
+  },
+  {
+   "ts": "2026-12-08T10:26:36+03:00",
+   "kind": "amazon",
+   "key": "B0FD8NP2DC",
+   "q": "جربتوه قبل؟ شاركونا رأيكم 💬",
+   "image": true,
+   "buffer_id": "6b17b127e9a01f6c1caec0c7"
+  },
+  {
+   "ts": "2026-12-08T13:00:20+03:00",
+   "kind": "amazon",
+   "key": "B0FWY4Z964",
+   "q": null,
+   "image": true,
+   "buffer_id": "6b17d52ada1cd13e109a85b3"
+  },
+  {
+   "ts": "2026-12-08T19:39:00+03:00",
+   "kind": "coupon",
+   "key": "hm",
+   "q": "مين يحتاج هالكود اليوم؟ 🙋",
+   "image": true,
+   "buffer_id": "6b181651088aeec15a59b183",
+   "arm": "B",
+   "tg_link": "x-coupon-b",
+   "test": "coupon-link-2026-12"
+  },
+  {
+   "ts": "2026-12-08T20:00:25+03:00",
+   "kind": "amazon",
+   "key": "B0H9LSMHWC",
+   "q": "سعر ممتاز ولا عادي؟ قولوا رأيكم 👇",
+   "image": true,
+   "buffer_id": "6b18379f6bbfb290aee5fb5c"
+  },
+  {
+   "ts": "2026-12-08T21:33:56+03:00",
+   "kind": "coupon",
+   "key": "metro-brazil",
+   "q": "وش المتجر اللي تبون كوبونه الجاي؟ 💬",
+   "image": true,
+   "buffer_id": "6b184d8f8d18d3afeeea8f47",
+   "arm": "A",
+   "tg_link": "x-coupon-a",
+   "test": "coupon-link-2026-12"
+  },
+  {
+   "ts": "2026-12-08T22:33:04+03:00",
+   "kind": "amazon",
+   "key": "B0H3399P28",
+   "q": null,
+   "image": true,
+   "buffer_id": "6b185b6bc731c7cb6cd22bec"
+  },
+  {
+   "ts": "2026-12-09T10:19:02+03:00",
+   "kind": "amazon",
+   "key": "B08BBYG117",
+   "q": "يستاهل ولا ننتظر خصم أكبر؟ 👀",
+   "image": true,
+   "buffer_id": "6b1900e222af886300eda204"
+  }
+ ]
+}

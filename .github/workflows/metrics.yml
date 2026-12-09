@@ -1,0 +1,51 @@
+name: Social metrics snapshot
+
+# No AI. Nightly social snapshot (Telegram, Buffer, X followers) -> social-metrics/metrics/.
+# The box pulls these files into /workspace/social/metrics for the daily report.
+
+on:
+  schedule:
+    # 23:50 Asia/Riyadh (UTC+3)
+    - cron: "50 20 * * *"
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  snapshot:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    concurrency:
+      group: social-metrics
+      cancel-in-progress: false
+    permissions:
+      contents: write
+    steps:
+      - name: Checkout
+        uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262 # v4.4.0
+        with:
+          ref: ${{ github.ref_name }}
+          persist-credentials: true
+
+      - name: Collect metrics
+        env:
+          TG_BOT_TOKEN: ${{ secrets.TG_BOT_TOKEN }}
+          BUFFER_API_KEY: ${{ secrets.BUFFER_API_KEY }}
+          GH_TOKEN: ${{ github.token }}
+          SOCIAL_DIR: ${{ github.workspace }}/social-metrics
+          TG_DIR: ${{ github.workspace }}/social-metrics/telegram
+          X_GROWTH_STATS: ${{ github.workspace }}/social-metrics/x-growth/weekly_stats.json
+        run: |
+          set -euo pipefail
+          python3 social-metrics/collect_metrics.py
+
+      - name: Commit snapshot when changed
+        run: |
+          set -euo pipefail
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add -- social-metrics/metrics social-metrics/state/ab_metrics.json
+          if git diff --cached --quiet; then echo "No changes"; exit 0; fi
+          git commit -m "chore(metrics): social snapshot $(TZ=Asia/Riyadh date +%Y-%m-%d)"
+          git push origin "HEAD:${GITHUB_REF_NAME}"

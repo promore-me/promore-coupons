@@ -1,0 +1,6817 @@
+{
+ "date": "2026-12-04",
+ "collected_at": "2026-12-04T23:50:01+03:00",
+ "timezone": "Asia/Riyadh",
+ "telegram": {
+  "username": "promoredotme",
+  "chat_id": -1001123125395,
+  "members": 59,
+  "members_source": "getChatMemberCount",
+  "post_views": {
+   "available": true,
+   "source": "t.me/s/promoredotme",
+   "reason": "Bot API has no views; public channel preview does."
+  },
+  "invite_link_counts_via_api": "unavailable: ChatInviteLink has no join-count field; getChatInviteLink is not a Bot API method. Per-link joins come from chat_member updates already recorded by telegram/joins.py on GitHub Actions.",
+  "errors": [],
+  "invite_links": {
+   "x-bio": {
+    "url": "https://t.me/+6bEY49Mp9RswNTJk",
+    "role": "x_bio"
+   },
+   "x-posts": {
+    "url": "https://t.me/+TM1JdLhG35kzN2Y8",
+    "role": "x_replies_and_posts"
+   },
+   "x-pinned": {
+    "url": "https://t.me/+Bhu8vzAhMWs2NGJk",
+    "role": "x_pinned"
+   },
+   "website": {
+    "url": "https://t.me/+kp-J7p0kkXJkMjRk",
+    "role": "website"
+   },
+   "share-post": {
+    "url": "https://t.me/+iBhdtij0IZs5NjM8",
+    "role": "tg_share_post"
+   },
+   "digest": {
+    "url": "https://t.me/+kgCzllJECzlmYTA8",
+    "role": "threads_posts"
+   },
+   "partners": {
+    "url": "https://t.me/+h1LFQ1ehyxc0Zjg0",
+    "role": "partners"
+   },
+   "directories": {
+    "url": "https://t.me/+ynB1KJxTb9wyM2E0",
+    "role": "ig_bio"
+   },
+   "x-coupon-a": {
+    "url": "https://t.me/+hEAwoV2XMmY4YjI0",
+    "role": "x_coupon_ab_arm_a"
+   },
+   "x-coupon-b": {
+    "url": "https://t.me/+P-cSFJ94Vcs4NjU0",
+    "role": "x_coupon_ab_arm_b"
+   }
+  },
+  "member_count_history": {
+   "2026-11-30": 51,
+   "2026-12-01": 57,
+   "2026-12-02": 56,
+   "2026-12-03": 57,
+   "2026-12-04": 59
+  },
+  "joins_file_members": {
+   "count": 59,
+   "date": "2026-12-04"
+  },
+  "joins_lag": "joins.json is written by GitHub Actions and may lag a slot (~15–30 min). Live member count is from getChatMemberCount on this run.",
+  "joins_by_day_since_2026_12_01": {
+   "2026-12-01": {
+    "joined": {},
+    "left": 1
+   },
+   "2026-12-02": {
+    "joined": {
+     "x-posts": 1
+    },
+    "left": 0
+   },
+   "2026-12-03": {
+    "joined": {
+     "x-pinned": 1,
+     "x-posts": 1
+    },
+    "left": 0
+   }
+  },
+  "joins_today": {
+   "since": "2026-12-04",
+   "by_source": {},
+   "total": 0,
+   "left": 0,
+   "net": 0
+  },
+  "joins_7d": {
+   "since": "2026-11-28",
+   "by_source": {
+    "x-pinned": 4,
+    "username/search": 3,
+    "x-posts": 2
+   },
+   "total": 9,
+   "left": 1,
+   "net": 8
+  },
+  "posts_7d": [
+   {
+    "id": "2140",
+    "platform": "telegram",
+    "kind": "amazon",
+    "sent_at": "2026-12-04T23:15:07+03:00",
+    "hour_riyadh": "23:00",
+    "url": "https://t.me/promoredotme/2140",
+    "metrics": {
+     "views": 1
+    },
+    "text80": "🛒 عرض جديد: انكر باور بانك من سامسونج خصم 58% لفترة محدودة على أمازون 👇 السعر قب"
+   },
+   {
+    "id": "2139",
+    "platform": "telegram",
+    "kind": "amazon",
+    "sent_at": "2026-12-04T23:10:08+03:00",
+    "hour_riyadh": "23:00",
+    "url": "https://t.me/promoredotme/2139",
+    "metrics": {
+     "views": 1
+    },
+    "text80": "🛒 عرض جديد: كرسي تنفيذي من إيفوماو للمكتب و الألعاب خصم 29% لفترة محدودة على أما"
+   },
+   {
+    "id": "2138",
+    "platform": "telegram",
+    "kind": "amazon",
+    "sent_at": "2026-12-04T23:05:42+03:00",
+    "hour_riyadh": "23:00",
+    "url": "https://t.me/promoredotme/2138",
+    "metrics": {
+     "views": 1
+    },
+    "text80": "🛒 عرض جديد: عطر سوفاج اليكسير من ديور خصم 19% لفترة محدودة على أمازون 👇 السعر قب"
+   },
+   {
+    "id": "2137",
+    "platform": "telegram",
+    "kind": "coupon",
+    "sent_at": "2026-12-04T23:00:08+03:00",
+    "hour_riyadh": "23:00",
+    "url": "https://t.me/promoredotme/2137",
+    "metrics": {
+     "views": 1
+    },
+    "text80": "🎟 كوبون Kanaa خصم 5% على أول طلب الكود: AFFN18 للمزيد من الكوبونات 👇 https://www"
+   },
+   {
+    "id": "2136",
+    "platform": "telegram",
+    "kind": "coupon",
+    "sent_at": "2026-12-04T22:50:08+03:00",
+    "hour_riyadh": "22:00",
+    "url": "https://t.me/promoredotme/2136",
+    "metrics": {
+     "views": 2
+    },
+    "text80": "✨ كود خصم جديد لـ Florose خصم 15% على الموقع الكود: FL21 للمزيد من الكوبونات 👇 h"
+   },
+   {
+    "id": "2135",
+    "platform": "telegram",
+    "kind": "coupon",
+    "sent_at": "2026-12-04T22:40:08+03:00",
+    "hour_riyadh": "22:00",
+    "url": "https://t.me/promoredotme/2135",
+    "metrics": {
+     "views": 2
+    },
+    "text80": "🛍️ يولا خصم 15% على الموقع الكود: DENQ للمزيد من الكوبونات 👇 https://www.promore"
+   },
+   {
+    "id": "2134",
+    "platform": "telegram",
+    "kind": "coupon",
+    "sent_at": "2026-12-04T22:35:08+03:00",
+    "hour_riyadh": "22:00",
+    "url": "https://t.me/promoredotme/2134",
+    "metrics": {
+     "views": 2
+    },
+    "text80": "للتذكير: كوبون Cartlow خصم 15% على الموقع الكود: ZZ92 للمزيد من الكوبونات 👇 http"
+   },
+   {
+    "id": "2133",
+    "platform": "telegram",
+    "kind": "coupon",
+    "sent_at": "2026-12-04T22:30:07+03:00",
+    "hour_riyadh": "22:00",
+    "url": "https://t.me/promoredotme/2133",
+    "metrics": {
+     "views": 1
+    },
+    "text80": "للتذكير: كوبون أندر 500 خصم 5% الكود: MEALS6 للمزيد من الكوبونات 👇 https://www.p"
+   },
+   {
+    "id": "2132",
+    "platform": "telegram",
+    "kind": "coupon",
+    "sent_at": "2026-12-04T22:25:08+03:00",
+    "hour_riyadh": "22:00",
+    "url": "https://t.me/promoredotme/2132",
+    "metrics": {
+     "views": 1
+    },
+    "text80": "للتذكير: كوبون ريزنج كينز خصم 40% على أول طلب الكود: D59JHYXW للمزيد من الكوبونا"
+   },
+   {
+    "id": "2131",
+    "platform": "telegram",
+    "kind": "coupon",
+    "sent_at": "2026-12-04T22:20:08+03:00",
+    "hour_riyadh": "22:00",
+    "url": "https://t.me/promoredotme/2131",
+    "metrics": {
+     "views": 1
+    },
+    "text80": "🎟 كوبون جيني خصم يصل حتى 40% على الموقع الكود: AAKW للمزيد من الكوبونات 👇 https:"
+   },
+   {
+    "id": "2130",
+    "platform": "telegram",
+    "kind": "coupon",
+    "sent_at": "2026-12-04T22:10:08+03:00",
+    "hour_riyadh": "22:00",
+    "url": "https://t.me/promoredotme/2130",
+    "metrics": {
+     "views": 1
+    },
+    "text80": "✨ كود خصم جديد لـ إيزاي هير خصم يصل حتى 10% الكود: ARABIC للمزيد من الكوبونات 👇 "
+   },
+   {
+    "id": "2129",
+    "platform": "telegram",
+    "kind": "coupon",
+    "sent_at": "2026-12-04T22:05:08+03:00",
+    "hour_riyadh": "22:00",
+    "url": "https://t.me/promoredotme/2129",
+    "metrics": {
+     "views": 2
+    },
+    "text80": "🎟 كوبون نون ناو خصم 10% مع توصيل مجاني الكود: TAKE15 للمزيد من الكوبونات 👇 https"
+   },
+   {
+    "id": "2128",
+    "platform": "telegram",
+    "kind": "coupon",
+    "sent_at": "2026-12-04T22:00:08+03:00",
+    "hour_riyadh": "22:00",
+    "url": "https://t.me/promoredotme/2128",
+    "metrics": {
+     "views": 2
+    },
+    "text80": "✨ كود خصم جديد لـ واتسونز خصم 10% على الموقع الكود: WA93 للمزيد من الكوبونات 👇 h"
+   },
+   {
+    "id": "2127",
+    "platform": "telegram",
+    "kind": "amazon",
+    "sent_at": "2026-12-04T21:55:07+03:00",
+    "hour_riyadh": "21:00",
+    "url": "https://t.me/promoredotme/2127",
+    "metrics": {
+     "views": 2
+    },
+    "text80": "🛒 عرض جديد: نظارة لوما برو اكس ار/ ايه من فيتشر خصم 50% لفترة محدودة على أمازون "
+   },
+   {
+    "id": "2126",
+    "platform": "telegram",
+    "kind": "amazon",
+    "sent_at": "2026-12-04T21:50:07+03:00",
+    "hour_riyadh": "21:00",
+    "url": "https://t.me/promoredotme/2126",
+    "metrics": {
+     "views": 2
+    },
+    "text80": "عرض من أمازون: لابتوب ACEMAGIC 15.6\" من جيجابايت بخصم 20% لفترة محدودة 👇 السعر ق"
+   },
+   {
+    "id": "2125",
+    "platform": "telegram",
+    "kind": "amazon",
+    "sent_at": "2026-12-04T21:45:08+03:00",
+    "hour_riyadh": "21:00",
+    "url": "https://t.me/promoredotme/2125",
+    "metrics": {
+     "views": 2
+    },
+    "text80": "عرض من أمازون: فيت بيت Edge من جوجل بخصم 22% لفترة محدودة 👇 السعر قبل: ⁦999 ⃁⁩ ب"
+   },
+   {
+    "id": "2124",
+    "platform": "telegram",
+    "kind": "amazon",
+    "sent_at": "2026-12-04T21:40:07+03:00",
+    "hour_riyadh": "21:00",
+    "url": "https://t.me/promoredotme/2124",
+    "metrics": {
+     "views": 2
+    },
+    "text80": "💥 فضة مصقولة من Oura بخصم 20% لدى أمازون العرض لفترة محدودة فقط! السعر قبل: ⁦219"
+   },
+   {
+    "id": "2123",
+    "platform": "telegram",
+    "kind": "amazon",
+    "sent_at": "2026-12-04T21:35:06+03:00",
+    "hour_riyadh": "21:00",
+    "url": "https://t.me/promoredotme/2123",
+    "metrics": {
+     "views": 2
+    },
+    "text80": "🌙 أفضل عروض اليوم على أمازون 2026-12-04 1. 🔥 خصم 15% — ثلاجة من إل جي السعر قبل:"
+   },
+   {
+    "id": "2122",
+    "platform": "telegram",
+    "kind": "amazon",
+    "sent_at": "2026-12-04T21:30:28+03:00",
+    "hour_riyadh": "21:00",
+    "url": "https://t.me/promoredotme/2122",
+    "metrics": {
+     "views": 3
+    },
+    "text80": "خصم رائع 15% على طقم كنبة لغرفة المعيشة من هومي عبر أمازون لفترة محدودة 👇 السعر "
+   },
+   {
+    "id": "2121",
+    "platform": "telegram",
+    "kind": "coupon",
+    "sent_at": "2026-12-04T21:25:07+03:00",
+    "hour_riyadh": "21:00",
+    "url": "https://t.me/promoredotme/2121",
+    "metrics": {
+     "views": 4
+    },
+    "text80": "🎟 كوبون فاشن.سا خصم 15% على الموقع الكود: DEXU للمزيد من الكوبونات 👇 https://www"
+   },
+   {
+    "id": "2120",
+    "platform": "telegram",
+    "kind": "amazon",
+    "sent_at": "2026-12-04T21:00:08+03:00",
+    "hour_riyadh": "21:00",
+    "url": "https://t.me/promoredotme/2120",
+    "metrics": {
+     "views": 5
+    },
+    "text80": "عرض من أمازون: سماعة راس بلوتوث ساوند كور لايف Q30 من انكر بخصم 19% لفترة محدودة"
+   },
+   {
+    "id": "2119",
+    "platform": "telegram",
+    "kind": "amazon",
+    "sent_at": "2026-12-04T20:25:07+03:00",
+    "hour_riyadh": "20:00",
+    "url": "https://t.me/promoredotme/2119",
+    "metrics": {
+     "views": 4
+    },
+    "text80": "🔥 خصم 45% على ثلاجة من هاير من أمازون لفترة محدودة 👇 السعر قبل: ⁦2549 ⃁⁩ بعد الخ"
+   },
+   {
+    "id": "2118",
+    "platform": "telegram",
+    "kind": "amazon",
+    "sent_at": "2026-12-04T20:20:07+03:00",
+    "hour_riyadh": "20:00",
+    "url": "https://t.me/promoredotme/2118",
+    "metrics": {
+     "views": 4
+    },
+    "text80": "عرض من أمازون: مكنسة روبوت يوفي اومني C30 من انكر بخصم 15% لفترة محدودة 👇 السعر "
+   },
+   {
+    "id": "2117",
+    "platform": "telegram",
+    "kind": "amazon",
+    "sent_at": "2026-12-04T20:15:08+03:00",
+    "hour_riyadh": "20:00",
+    "url": "https://t.me/promoredotme/2117",
+    "metrics": {
+     "views": 4
+    },
+    "text80": "خصم رائع 25% على كرسي مكتب دورو C300 برو V2 من سيهو عبر أمازون لفترة محدودة 👇 ال"
+   },
+   {
+    "id": "2116",
+    "platform": "telegram",
+    "kind": "amazon",
+    "sent_at": "2026-12-04T20:10:08+03:00",
+    "hour_riyadh": "20:00",
+    "url": "https://t.me/promoredotme/2116",
+    "metrics": {
+     "views": 4
+    },
+    "text80": "🛒 عرض جديد: جارمين ساعة ذكية للجري من فوررنر 265 خصم 35% لفترة محدودة على أمازون"
+   },
+   {
+    "id": "2115",
+    "platform": "telegram",
+    "kind": "amazon",
+    "sent_at": "2026-12-04T20:05:08+03:00",
+    "hour_riyadh": "20:00",
+    "url": "https://t.me/promoredotme/2115",
+    "metrics": {
+     "views": 3
+    },
+    "text80": "خصم رائع 39% على خلاط قائم فاخر ارتيزان من كيتشن ايد عبر أمازون لفترة محدودة 👇 ا"
+   },
+   {
+    "id": "2114",
+    "platform": "telegram",
+    "kind": "amazon",
+    "sent_at": "2026-12-04T20:00:11+03:00",
+    "hour_riyadh": "20:00",
+    "url": "https://t.me/promoredotme/2114",
+    "metrics": {
+     "views": 3
+    },
+    "text80": "🛒 عرض جديد: كانون RF 70-200 ملم f/2.8 L IS USM خصم 26% لفترة محدودة على أمازون 👇"
+   },
+   {
+    "id": "2113",
+    "platform": "telegram",
+    "kind": "amazon",
+    "sent_at": "2026-12-04T19:50:58+03:00",
+    "hour_riyadh": "19:00",
+    "url": "https://t.me/promoredotme/2113",
+    "metrics": {
+     "views": 3
+    },
+    "text80": "خصم رائع 15% على ثلاجة من إل جي عبر أمازون لفترة محدودة 👇 السعر قبل: ⁦6499 ⃁⁩ بع"
+   },
+   {
+    "id": "2112",
+    "platform": "telegram",
+    "kind": "telegram_card",
+    "sent_at": "2026-12-04T19:00:06+03:00",
+    "hour_riyadh": "19:00",
+    "url": "https://t.me/promoredotme/2112",
+    "metrics": {
+     "views": 4
+    },
+    "text80": "الكوبونات تنفع أكثر لما تنتشر 🎁 أرسل القناة لصديق يتسوّق أونلاين. رابط القناة 👇 "
+   },
+   {
+    "id": "2111",
+    "platform": "telegram",
+    "kind": "amazon",
+    "sent_at": "2026-12-04T17:50:07+03:00",
+    "hour_riyadh": "17:00",
+    "url": "https://t.me/promoredotme/2111",
+    "metrics": {
+     "views": 5
+    },
+    "text80": "🔥 خصم 32% على كاميرا مراقبة لاسلكية خارجية يوفي كام 3 بـ4 من أمازون لفترة محدودة"
+   },
+   {
+    "id": "2110",
+    "platform": "telegram",
+    "kind": "amazon",
+    "sent_at": "2026-12-04T17:40:28+03:00",
+    "hour_riyadh": "17:00",
+    "url": "https://t.me/promoredotme/2110",
+    "metrics": {
+     "views": 6
+    },
+    "text80": "🛒 عرض جديد: مكنسة F25 الترا رطب وجاف من روبوروك خصم 15% لفترة محدودة على أمازون "
+   },
+   {
+    "id": "2109",
+    "platform": "telegram",
+    "kind": "amazon",
+    "sent_at": "2026-12-04T16:15:08+03:00",
+    "hour_riyadh": "16:00",
+    "url": "https://t.me/promoredotme/2109",
+    "metrics": {
+     "views": 5
+    },
+    "text80": "🔥 خصم 34% على هيكل كاميرا اي او اس R6 من كانون من أمازون لفترة محدودة 👇 السعر قب"
+   },
+   {
+    "id": "2108",
+    "platform": "telegram",
+    "kind": "amazon",
+    "sent_at": "2026-12-04T16:00:28+03:00",
+    "hour_riyadh": "16:00",
+    "url": "https://t.me/promoredotme/2108",
+    "metrics": {
+     "views": 4
+    },
+    "text80": "💥 سير مشي كهربائي منزلي AM-C4 من ماي لايف بخصم 24% لدى أمازون العرض لفترة محدودة"
+   },
+   {
+    "id": "2107",
+    "platform": "telegram",
+    "kind": "amazon",
+    "sent_at": "2026-12-04T15:15:08+03:00",
+    "hour_riyadh": "15:00",
+    "url": "https://t.me/promoredotme/2107",
+    "metrics": {
+     "views": 4
+    },
+    "text80": "خصم رائع 57% على كلينكس مناديل وجه نايلون فائق القوة طبقتان عبر أمازون لفترة محد"
+   },
+   {
+    "id": "2106",
+    "platform": "telegram",
+    "kind": "amazon",
+    "sent_at": "2026-12-04T15:00:08+03:00",
+    "hour_riyadh": "15:00",
+    "url": "https://t.me/promoredotme/2106",
+    "metrics": {
+     "views": 4
+    },
+    "text80": "عرض من أمازون: كلينكس مناديل حمام رول فائقة الجفاف 3 طبقات بخصم 50% لفترة محدودة"
+   },
+   {
+    "id": "2105",
+    "platform": "telegram",
+    "kind": "amazon",
+    "sent_at": "2026-12-04T14:45:08+03:00",
+    "hour_riyadh": "14:00",
+    "url": "https://t.me/promoredotme/2105",
+    "metrics": {
+     "views": 4
+    },
+    "text80": "🔥 خصم 48% على مستحضر اعادة انبات الشعر للرجال من روجين من أمازون لفترة محدودة 👇 "
+   },
+   {
+    "id": "2104",
+    "platform": "telegram",
+    "kind": "amazon",
+    "sent_at": "2026-12-04T14:30:07+03:00",
+    "hour_riyadh": "14:00",
+    "url": "https://t.me/promoredotme/2104",
+    "metrics": {
+     "views": 5
+    },
+    "text80": "خصم رائع 34% على فيليبس مقلاة هوائية بسلة مزدوجة XXL عبر أمازون لفترة محدودة 👇 ا"
+   },
+   {
+    "id": "2103",
+    "platform": "telegram",
+    "kind": "amazon",
+    "sent_at": "2026-12-04T14:15:29+03:00",
+    "hour_riyadh": "14:00",
+    "url": "https://t.me/promoredotme/2103",
+    "metrics": {
+     "views": 5
+    },
+    "text80": "🛒 عرض جديد: D30 Ultra CE مكنسة وممسحة روبوتية من دريمي خصم 39% لفترة محدودة على "
+   },
+   {
+    "id": "2102",
+    "platform": "telegram",
+    "kind": "amazon",
+    "sent_at": "2026-12-04T13:45:45+03:00",
+    "hour_riyadh": "13:00",
+    "url": "https://t.me/promoredotme/2102",
+    "metrics": {
+     "views": 5
+    },
+    "text80": "🔥 خصم 21% على جوال ذكي 600 لايت 5G من اونر من أمازون لفترة محدودة 👇 السعر: ⁦1099"
+   },
+   {
+    "id": "2101",
+    "platform": "telegram",
+    "kind": "amazon",
+    "sent_at": "2026-12-04T13:30:09+03:00",
+    "hour_riyadh": "13:00",
+    "url": "https://t.me/promoredotme/2101",
+    "metrics": {
+     "views": 5
+    },
+    "text80": "خصم رائع 19% على سجادة فينتاج لغرفة المعيشة قابلة للغسل من بيور كوزي عبر أمازون "
+   },
+   {
+    "id": "2100",
+    "platform": "telegram",
+    "kind": "amazon",
+    "sent_at": "2026-12-04T13:00:08+03:00",
+    "hour_riyadh": "13:00",
+    "url": "https://t.me/promoredotme/2100",
+    "metrics": {
+     "views": 5
+    },
+    "text80": "🔥 خصم 20% على ماكينة تشذيب شعر للرجال والنساء ذا من مانسكيبد من أمازون لفترة محد"
+   },
+   {
+    "id": "2099",
+    "platform": "telegram",
+    "kind": "amazon",
+    "sent_at": "2026-12-04T12:30:08+03:00",
+    "hour_riyadh": "12:00",
+    "url": "https://t.me/promoredotme/2099",
+    "metrics": {
+     "views": 4
+    },
+    "text80": "خصم رائع 19% على جارمين ساعة ذكية فينو 4 عبر أمازون لفترة محدودة 👇 السعر قبل: ⁦2"
+   },
+   {
+    "id": "2098",
+    "platform": "telegram",
+    "kind": "amazon",
+    "sent_at": "2026-12-04T12:00:30+03:00",
+    "hour_riyadh": "12:00",
+    "url": "https://t.me/promoredotme/2098",
+    "metrics": {
+     "views": 5
+    },
+    "text80": "عرض من أمازون: مكبر صوت آرك الترا مقوس من سونوس بخصم 20% لفترة محدودة 👇 السعر قب"
+   },
+   {
+    "id": "2097",
+    "platform": "telegram",
+    "kind": "amazon",
+    "sent_at": "2026-12-04T11:30:08+03:00",
+    "hour_riyadh": "11:00",
+    "url": "https://t.me/promoredotme/2097",
+    "metrics": {
+     "views": 4
+    },
+    "text80": "🔥 خصم 25% على راوتر من عصر الجوال أورا أبيض للهاتف الذكي من أمازون لفترة محدودة "
+   },
+   {
+    "id": "2096",
+    "platform": "telegram",
+    "kind": "amazon",
+    "sent_at": "2026-12-04T11:20:08+03:00",
+    "hour_riyadh": "11:00",
+    "url": "https://t.me/promoredotme/2096",
+    "metrics": {
+     "views": 5
+    },
+    "text80": "عرض من أمازون: قفل ذكي EZVIZ Y2000 بخصم 33% لفترة محدودة 👇 السعر قبل: ⁦599.99 ⃁⁩"
+   },
+   {
+    "id": "2095",
+    "platform": "telegram",
+    "kind": "amazon",
+    "sent_at": "2026-12-04T11:00:07+03:00",
+    "hour_riyadh": "11:00",
+    "url": "https://t.me/promoredotme/2095",
+    "metrics": {
+     "views": 4
+    },
+    "text80": "عرض من أمازون: مروحة كهربائية أرضية من ليفويت بخصم 19% لفترة محدودة 👇 السعر قبل:"
+   },
+   {
+    "id": "2094",
+    "platform": "telegram",
+    "kind": "amazon",
+    "sent_at": "2026-12-04T10:40:09+03:00",
+    "hour_riyadh": "10:00",
+    "url": "https://t.me/promoredotme/2094",
+    "metrics": {
+     "views": 4
+    },
+    "text80": "عرض من أمازون: جارمين ساعة ذكية فينو 4 بخصم 15% لفترة محدودة 👇 السعر قبل: ⁦2528."
+   },
+   {
+    "id": "2093",
+    "platform": "telegram",
+    "kind": "amazon",
+    "sent_at": "2026-12-04T10:20:43+03:00",
+    "hour_riyadh": "10:00",
+    "url": "https://t.me/promoredotme/2093",
+    "metrics": {
+     "views": 4
+    },
+    "text80": "🛒 عرض جديد: كرسي جيمنج من سيهو للألعاب و المكتب خصم 15% لفترة محدودة على أمازون "
+   },
+   {
+    "id": "2092",
+    "platform": "telegram",
+    "kind": "amazon",
+    "sent_at": "2026-12-04T02:00:08+03:00",
+    "hour_riyadh": "02:00",
+    "url": "https://t.me/promoredotme/2092",
+    "metrics": {
+     "views": 4
+    },
+    "text80": "عرض من أمازون: فيفو بوك 14 بوصة WUXGA من اسوس بخصم 24% لفترة محدودة 👇 السعر قبل:"
+   },
+   {
+    "id": "2091",
+    "platform": "telegram",
+    "kind": "amazon",
+    "sent_at": "2026-12-04T01:50:27+03:00",
+    "hour_riyadh": "01:00",
+    "url": "https://t.me/promoredotme/2091",
+    "metrics": {
+     "views": 4
+    },
+    "text80": "💥 غسالة من ايسنس بخصم 15% لدى أمازون العرض لفترة محدودة فقط! السعر قبل: ⁦4799 ⃁⁩"
+   },
+   {
+    "id": "2090",
+    "platform": "telegram",
+    "kind": "amazon",
+    "sent_at": "2026-12-04T00:20:07+03:00",
+    "hour_riyadh": "00:00",
+    "url": "https://t.me/promoredotme/2090",
+    "metrics": {
+     "views": 5
+    },
+    "text80": "عرض من أمازون: سماعة أذن لاسلكية تشويس كليب 2 برو من هونر بخصم 26% لفترة محدودة "
+   },
+   {
+    "id": "2089",
+    "platform": "telegram",
+    "kind": "amazon",
+    "sent_at": "2026-12-04T00:15:08+03:00",
+    "hour_riyadh": "00:00",
+    "url": "https://t.me/promoredotme/2089",
+    "metrics": {
+     "views": 5
+    },
+    "text80": "💥 هجيز العناية الفائقة حفائض بشريط لاصق بخصم 48% لدى أمازون العرض لفترة محدودة ف"
+   },
+   {
+    "id": "2088",
+    "platform": "telegram",
+    "kind": "amazon",
+    "sent_at": "2026-12-04T00:10:28+03:00",
+    "hour_riyadh": "00:00",
+    "url": "https://t.me/promoredotme/2088",
+    "metrics": {
+     "views": 6
+    },
+    "text80": "🔥 خصم 16% على مكنسة كهربائية فلور ون ستريتش اس من تينيكو من أمازون لفترة محدودة "
+   },
+   {
+    "id": "2087",
+    "platform": "telegram",
+    "kind": "amazon",
+    "sent_at": "2026-12-03T22:40:11+03:00",
+    "hour_riyadh": "22:00",
+    "url": "https://t.me/promoredotme/2087",
+    "metrics": {
+     "views": 5
+    },
+    "text80": "💥 هجيز العناية الفائقة حفائض بشريط لاصق بخصم 37% لدى أمازون العرض لفترة محدودة ف"
+   },
+   {
+    "id": "2086",
+    "platform": "telegram",
+    "kind": "amazon",
+    "sent_at": "2026-12-03T22:35:29+03:00",
+    "hour_riyadh": "22:00",
+    "url": "https://t.me/promoredotme/2086",
+    "metrics": {
+     "views": 6
+    },
+    "text80": "عرض من أمازون: روبوت كنس ومسح إيكوفاكس ديبوت T30C أومني بخصم 58% لفترة محدودة 👇 "
+   },
+   {
+    "id": "2085",
+    "platform": "telegram",
+    "kind": "coupon",
+    "sent_at": "2026-12-03T21:55:11+03:00",
+    "hour_riyadh": "21:00",
+    "url": "https://t.me/promoredotme/2085",
+    "metrics": {
+     "views": 6
+    },
+    "text80": "✨ كود خصم جديد لـ فوغا كلوسيت خصم يصل حتى 80% على الموقع الكود: FRB للمزيد من ال"
+   },
+   {
+    "id": "2084",
+    "platform": "telegram",
+    "kind": "amazon",
+    "sent_at": "2026-12-03T21:47:25+03:00",
+    "hour_riyadh": "21:00",
+    "url": "https://t.me/promoredotme/2084",
+    "metrics": {
+     "views": 5
+    },
+    "text80": "🌙 أفضل عروض اليوم على أمازون 2026-12-03 1. 🔥 خصم 33% — كرسي جيمنج من سيهو للمكتب"
+   },
+   {
+    "id": "2083",
+    "platform": "telegram",
+    "kind": "amazon",
+    "sent_at": "2026-12-03T21:05:08+03:00",
+    "hour_riyadh": "21:00",
+    "url": "https://t.me/promoredotme/2083",
+    "metrics": {
+     "views": 5
+    },
+    "text80": "عرض من أمازون: منقي الهواء كور ميني من ليفويت لغرفة النوم بخصم 40% لفترة محدودة "
+   },
+   {
+    "id": "2082",
+    "platform": "telegram",
+    "kind": "amazon",
+    "sent_at": "2026-12-03T21:00:27+03:00",
+    "hour_riyadh": "21:00",
+    "url": "https://t.me/promoredotme/2082",
+    "metrics": {
+     "views": 4
+    },
+    "text80": "🛒 عرض جديد: كرسي جيمنج من سيهو للمكتب و الألعاب خصم 33% لفترة محدودة على أمازون "
+   },
+   {
+    "id": "2081",
+    "platform": "telegram",
+    "kind": "amazon",
+    "sent_at": "2026-12-03T19:30:07+03:00",
+    "hour_riyadh": "19:00",
+    "url": "https://t.me/promoredotme/2081",
+    "metrics": {
+     "views": 5
+    },
+    "text80": "🔥 خصم 38% على كرسي تنفيذي من إيفوماو للمكتب و الألعاب من أمازون لفترة محدودة 👇 ا"
+   },
+   {
+    "id": "2080",
+    "platform": "telegram",
+    "kind": "amazon",
+    "sent_at": "2026-12-03T19:20:27+03:00",
+    "hour_riyadh": "19:00",
+    "url": "https://t.me/promoredotme/2080",
+    "metrics": {
+     "views": 5
+    },
+    "text80": "🔥 خصم 15% على ايباد اير واي فاي من آبل من أمازون لفترة محدودة 👇 السعر قبل: ⁦3949"
+   },
+   {
+    "id": "2079",
+    "platform": "telegram",
+    "kind": "telegram_card",
+    "sent_at": "2026-12-03T19:00:06+03:00",
+    "hour_riyadh": "19:00",
+    "url": "https://t.me/promoredotme/2079",
+    "metrics": {
+     "views": 3
+    },
+    "text80": "قروب العائلة أو الدوام يحب الخصومات؟ 😄 شاركهم القناة بضغطة زر. رابط القناة 👇 htt"
+   },
+   {
+    "id": "2078",
+    "platform": "telegram",
+    "kind": "amazon",
+    "sent_at": "2026-12-03T18:00:07+03:00",
+    "hour_riyadh": "18:00",
+    "url": "https://t.me/promoredotme/2078",
+    "metrics": {
+     "views": 3
+    },
+    "text80": "خصم رائع 24% على مكتب كهربائي قائم بإطار أبيض من إيرجوميكر عبر أمازون لفترة محدو"
+   },
+   {
+    "id": "2077",
+    "platform": "telegram",
+    "kind": "amazon",
+    "sent_at": "2026-12-03T17:50:07+03:00",
+    "hour_riyadh": "17:00",
+    "url": "https://t.me/promoredotme/2077",
+    "metrics": {
+     "views": 3
+    },
+    "text80": "عرض من أمازون: كرسي تنفيذي من إيفوماو للمكتب و الألعاب بخصم 36% لفترة محدودة 👇 ا"
+   },
+   {
+    "id": "2076",
+    "platform": "telegram",
+    "kind": "amazon",
+    "sent_at": "2026-12-03T17:40:27+03:00",
+    "hour_riyadh": "17:00",
+    "url": "https://t.me/promoredotme/2076",
+    "metrics": {
+     "views": 3
+    },
+    "text80": "🔥 خصم 22% على آلة نقش بالليزر مزدوجة F1 من اكس تول من أمازون لفترة محدودة 👇 السع"
+   },
+   {
+    "id": "2075",
+    "platform": "telegram",
+    "kind": "amazon",
+    "sent_at": "2026-12-03T17:00:07+03:00",
+    "hour_riyadh": "17:00",
+    "url": "https://t.me/promoredotme/2075",
+    "metrics": {
+     "views": 4
+    },
+    "text80": "🔥 خصم 29% على خزانة ملابس من سونجميكس من أمازون لفترة محدودة 👇 السعر قبل: ⁦95 ⃁⁩"
+   },
+   {
+    "id": "2074",
+    "platform": "telegram",
+    "kind": "amazon",
+    "sent_at": "2026-12-03T16:40:08+03:00",
+    "hour_riyadh": "16:00",
+    "url": "https://t.me/promoredotme/2074",
+    "metrics": {
+     "views": 4
+    },
+    "text80": "عرض من أمازون: مصباح طاولة من الرخام الطبيعي من مارمور بخصم 15% لفترة محدودة 👇 ا"
+   },
+   {
+    "id": "2073",
+    "platform": "telegram",
+    "kind": "amazon",
+    "sent_at": "2026-12-03T16:20:09+03:00",
+    "hour_riyadh": "16:00",
+    "url": "https://t.me/promoredotme/2073",
+    "metrics": {
+     "views": 4
+    },
+    "text80": "خصم رائع 32% على كرسي تنفيذي من إيفوماو للمكتب عبر أمازون لفترة محدودة 👇 السعر ق"
+   },
+   {
+    "id": "2072",
+    "platform": "telegram",
+    "kind": "amazon",
+    "sent_at": "2026-12-03T16:00:29+03:00",
+    "hour_riyadh": "16:00",
+    "url": "https://t.me/promoredotme/2072",
+    "metrics": {
+     "views": 4
+    },
+    "text80": "🛒 عرض جديد: خاتم ذكي Oura Ring 5 خصم 25% لفترة محدودة على أمازون 👇 السعر قبل: ⁦1"
+   },
+   {
+    "id": "2071",
+    "platform": "telegram",
+    "kind": "amazon",
+    "sent_at": "2026-12-03T15:40:08+03:00",
+    "hour_riyadh": "15:00",
+    "url": "https://t.me/promoredotme/2071",
+    "metrics": {
+     "views": 4
+    },
+    "text80": "🛒 عرض جديد: هجيز العناية الفائقة حفائض بشريط لاصق خصم 47% لفترة محدودة على أمازو"
+   },
+   {
+    "id": "2070",
+    "platform": "telegram",
+    "kind": "amazon",
+    "sent_at": "2026-12-03T15:20:08+03:00",
+    "hour_riyadh": "15:00",
+    "url": "https://t.me/promoredotme/2070",
+    "metrics": {
+     "views": 5
+    },
+    "text80": "💥 كرسي حديث من إن هاوس للسينما المنزلية بخصم 25% لدى أمازون العرض لفترة محدودة ف"
+   },
+   {
+    "id": "2069",
+    "platform": "telegram",
+    "kind": "amazon",
+    "sent_at": "2026-12-03T15:00:08+03:00",
+    "hour_riyadh": "15:00",
+    "url": "https://t.me/promoredotme/2069",
+    "metrics": {
+     "views": 5
+    },
+    "text80": "عرض من أمازون: ماكينة تحضير القهوة الأوتوماتيكية بالكامل من فيليبس بخصم 65% لفتر"
+   },
+   {
+    "id": "2068",
+    "platform": "telegram",
+    "kind": "amazon",
+    "sent_at": "2026-12-03T14:40:08+03:00",
+    "hour_riyadh": "14:00",
+    "url": "https://t.me/promoredotme/2068",
+    "metrics": {
+     "views": 4
+    },
+    "text80": "عرض من أمازون: Oura Ring 5 التخفي بخصم 20% لفترة محدودة 👇 السعر قبل: ⁦2199 ⃁⁩ بع"
+   },
+   {
+    "id": "2067",
+    "platform": "telegram",
+    "kind": "amazon",
+    "sent_at": "2026-12-03T14:20:29+03:00",
+    "hour_riyadh": "14:00",
+    "url": "https://t.me/promoredotme/2067",
+    "metrics": {
+     "views": 4
+    },
+    "text80": "💥 جارمين ساعة ذكية للجري من فوررنر 965 بخصم 30% لدى أمازون العرض لفترة محدودة فق"
+   },
+   {
+    "id": "2066",
+    "platform": "telegram",
+    "kind": "amazon",
+    "sent_at": "2026-12-03T13:20:08+03:00",
+    "hour_riyadh": "13:00",
+    "url": "https://t.me/promoredotme/2066",
+    "metrics": {
+     "views": 5
+    },
+    "text80": "🔥 خصم 25% على خاتم ذكي Oura Ring 5 من أمازون لفترة محدودة 👇 السعر قبل: ⁦1699 ⃁⁩ "
+   },
+   {
+    "id": "2065",
+    "platform": "telegram",
+    "kind": "amazon",
+    "sent_at": "2026-12-03T13:10:08+03:00",
+    "hour_riyadh": "13:00",
+    "url": "https://t.me/promoredotme/2065",
+    "metrics": {
+     "views": 5
+    },
+    "text80": "عرض من أمازون: نيبولا جهاز عرض صغير مارس 3 من انكر بخصم 40% لفترة محدودة 👇 السعر"
+   },
+   {
+    "id": "2064",
+    "platform": "telegram",
+    "kind": "amazon",
+    "sent_at": "2026-12-03T13:00:08+03:00",
+    "hour_riyadh": "13:00",
+    "url": "https://t.me/promoredotme/2064",
+    "metrics": {
+     "views": 4
+    },
+    "text80": "خصم رائع 40% على جارمين ساعة ذكية للجري من فوررنر 965 عبر أمازون لفترة محدودة 👇 "
+   },
+   {
+    "id": "2063",
+    "platform": "telegram",
+    "kind": "amazon",
+    "sent_at": "2026-12-03T12:50:08+03:00",
+    "hour_riyadh": "12:00",
+    "url": "https://t.me/promoredotme/2063",
+    "metrics": {
+     "views": 4
+    },
+    "text80": "عرض من أمازون: مكنسة كهربائية روبوتية من يوفي بنظام هيدروجيت بخصم 25% لفترة محدو"
+   },
+   {
+    "id": "2062",
+    "platform": "telegram",
+    "kind": "amazon",
+    "sent_at": "2026-12-03T12:40:45+03:00",
+    "hour_riyadh": "12:00",
+    "url": "https://t.me/promoredotme/2062",
+    "metrics": {
+     "views": 4
+    },
+    "text80": "عرض من أمازون: مكنسة كهربائية لاسلكية ديتكت سليم ابسولوت من دايسون بخصم 31% لفتر"
+   },
+   {
+    "id": "2061",
+    "platform": "telegram",
+    "kind": "amazon",
+    "sent_at": "2026-12-03T12:20:09+03:00",
+    "hour_riyadh": "12:00",
+    "url": "https://t.me/promoredotme/2061",
+    "metrics": {
+     "views": 4
+    },
+    "text80": "عرض من أمازون: كابل HDMI من سنيوكو بطول 3 متر بخصم 22% لفترة محدودة 👇 السعر قبل:"
+   },
+   {
+    "id": "2060",
+    "platform": "telegram",
+    "kind": "amazon",
+    "sent_at": "2026-12-03T12:10:08+03:00",
+    "hour_riyadh": "12:00",
+    "url": "https://t.me/promoredotme/2060",
+    "metrics": {
+     "views": 4
+    },
+    "text80": "💥 مكنسة كهربائية روبوتية من روبوروك بملاحة LiDAR بخصم 38% لدى أمازون العرض لفترة"
+   },
+   {
+    "id": "2059",
+    "platform": "telegram",
+    "kind": "amazon",
+    "sent_at": "2026-12-03T12:00:08+03:00",
+    "hour_riyadh": "12:00",
+    "url": "https://t.me/promoredotme/2059",
+    "metrics": {
+     "views": 4
+    },
+    "text80": "عرض من أمازون: سماعات SHOKZ OpenRun Pro 2 Mini الرياضية بخصم 20% لفترة محدودة 👇 "
+   },
+   {
+    "id": "2058",
+    "platform": "telegram",
+    "kind": "amazon",
+    "sent_at": "2026-12-03T11:40:08+03:00",
+    "hour_riyadh": "11:00",
+    "url": "https://t.me/promoredotme/2058",
+    "metrics": {
+     "views": 3
+    },
+    "text80": "🔥 خصم 20% على كرسي مكتب E3 اير مزود من هبادا من أمازون لفترة محدودة 👇 السعر قبل:"
+   },
+   {
+    "id": "2057",
+    "platform": "telegram",
+    "kind": "amazon",
+    "sent_at": "2026-12-03T11:20:08+03:00",
+    "hour_riyadh": "11:00",
+    "url": "https://t.me/promoredotme/2057",
+    "metrics": {
+     "views": 4
+    },
+    "text80": "🛒 عرض جديد: كنبة سرير 2 في 1 من ان هاوس خصم 39% لفترة محدودة على أمازون 👇 السعر "
+   },
+   {
+    "id": "2056",
+    "platform": "telegram",
+    "kind": "amazon",
+    "sent_at": "2026-12-03T11:00:29+03:00",
+    "hour_riyadh": "11:00",
+    "url": "https://t.me/promoredotme/2056",
+    "metrics": {
+     "views": 4
+    },
+    "text80": "💥 جارمين فينكس 8 بخصم 20% لدى أمازون العرض لفترة محدودة فقط! السعر قبل: ⁦4849 ⃁⁩"
+   },
+   {
+    "id": "2055",
+    "platform": "telegram",
+    "kind": "amazon",
+    "sent_at": "2026-12-03T10:40:44+03:00",
+    "hour_riyadh": "10:00",
+    "url": "https://t.me/promoredotme/2055",
+    "metrics": {
+     "views": 3
+    },
+    "text80": "عرض من أمازون: كرسي تنفيذي من إيفوماو للمكتب و الألعاب بخصم 34% لفترة محدودة 👇 ا"
+   },
+   {
+    "id": "2054",
+    "platform": "telegram",
+    "kind": "amazon",
+    "sent_at": "2026-12-03T10:20:08+03:00",
+    "hour_riyadh": "10:00",
+    "url": "https://t.me/promoredotme/2054",
+    "metrics": {
+     "views": 5
+    },
+    "text80": "🛒 عرض جديد: منقّي ومُرطّب هواء ذكي AC3420/10 من فيليبس خصم 40% لفترة محدودة على "
+   },
+   {
+    "id": "2053",
+    "platform": "telegram",
+    "kind": "amazon",
+    "sent_at": "2026-12-03T10:00:08+03:00",
+    "hour_riyadh": "10:00",
+    "url": "https://t.me/promoredotme/2053",
+    "metrics": {
+     "views": 4
+    },
+    "text80": "خصم رائع 17% على تابلت جالكسي تاب S10 لايت من سامسونج عبر أمازون لفترة محدودة 👇 "
+   },
+   {
+    "id": "2052",
+    "platform": "telegram",
+    "kind": "amazon",
+    "sent_at": "2026-12-03T09:40:07+03:00",
+    "hour_riyadh": "09:00",
+    "url": "https://t.me/promoredotme/2052",
+    "metrics": {
+     "views": 4
+    },
+    "text80": "عرض من أمازون: مكنسة PowerPro الكهربائية من فيليبس بخصم 24% لفترة محدودة 👇 السعر"
+   },
+   {
+    "id": "2051",
+    "platform": "telegram",
+    "kind": "coupon",
+    "sent_at": "2026-12-03T09:20:08+03:00",
+    "hour_riyadh": "09:00",
+    "url": "https://t.me/promoredotme/2051",
+    "metrics": {
+     "views": 4
+    },
+    "text80": "🛍️ نمشي كاش باك 5% الكود: NM553 للمزيد من الكوبونات 👇 https://www.promore.me/p/d"
+   },
+   {
+    "id": "2050",
+    "platform": "telegram",
+    "kind": "amazon",
+    "sent_at": "2026-12-03T09:00:29+03:00",
+    "hour_riyadh": "09:00",
+    "url": "https://t.me/promoredotme/2050",
+    "metrics": {
+     "views": 5
+    },
+    "text80": "🛒 عرض جديد: كرسي من إيفوماو للمكتب المنزلي والألعاب والدراسة والعمل خصم 39% لفتر"
+   },
+   {
+    "id": "2049",
+    "platform": "telegram",
+    "kind": "amazon",
+    "sent_at": "2026-12-03T08:30:08+03:00",
+    "hour_riyadh": "08:00",
+    "url": "https://t.me/promoredotme/2049",
+    "metrics": {
+     "views": 5
+    },
+    "text80": "خصم رائع 40% على جهاز عرض ذكي صغير P28B من سالانج عبر أمازون لفترة محدودة 👇 السع"
+   },
+   {
+    "id": "2048",
+    "platform": "telegram",
+    "kind": "amazon",
+    "sent_at": "2026-12-03T08:00:08+03:00",
+    "hour_riyadh": "08:00",
+    "url": "https://t.me/promoredotme/2048",
+    "metrics": {
+     "views": 5
+    },
+    "text80": "💥 مكنسة كهربائية فلور ون S9 ارتيست من تينيكو بخصم 33% لدى أمازون العرض لفترة محد"
+   },
+   {
+    "id": "2047",
+    "platform": "telegram",
+    "kind": "amazon",
+    "sent_at": "2026-12-03T07:30:08+03:00",
+    "hour_riyadh": "07:00",
+    "url": "https://t.me/promoredotme/2047",
+    "metrics": {
+     "views": 5
+    },
+    "text80": "🔥 خصم 26% على مكنسة كهربائية روبوتية من يوفي بممسحة ذاتية التنظيف من أمازون لفتر"
+   },
+   {
+    "id": "2046",
+    "platform": "telegram",
+    "kind": "amazon",
+    "sent_at": "2026-12-03T07:00:30+03:00",
+    "hour_riyadh": "07:00",
+    "url": "https://t.me/promoredotme/2046",
+    "metrics": {
+     "views": 4
+    },
+    "text80": "🛒 عرض جديد: مكنسة وممسحة روبوتية X10 برو اومني من يوفي خصم 20% لفترة محدودة على "
+   },
+   {
+    "id": "2045",
+    "platform": "telegram",
+    "kind": "amazon",
+    "sent_at": "2026-12-03T01:10:28+03:00",
+    "hour_riyadh": "01:00",
+    "url": "https://t.me/promoredotme/2045",
+    "metrics": {
+     "views": 7
+    },
+    "text80": "عرض من أمازون: تلفزيون سامسونج OLED بخصم 30% لفترة محدودة 👇 السعر قبل: ⁦6699 ⃁⁩ "
+   },
+   {
+    "id": "2044",
+    "platform": "telegram",
+    "kind": "amazon",
+    "sent_at": "2026-12-02T23:40:08+03:00",
+    "hour_riyadh": "23:00",
+    "url": "https://t.me/promoredotme/2044",
+    "metrics": {
+     "views": 7
+    },
+    "text80": "🛒 عرض جديد: جيجابايت شاشة العاب MO27Q2A 27 انش QD-OLED خصم 24% لفترة محدودة على "
+   },
+   {
+    "id": "2043",
+    "platform": "telegram",
+    "kind": "amazon",
+    "sent_at": "2026-12-02T23:30:11+03:00",
+    "hour_riyadh": "23:00",
+    "url": "https://t.me/promoredotme/2043",
+    "metrics": {
+     "views": 6
+    },
+    "text80": "💥 جهاز ايباد اير واي فاي من آبل بخصم 17% لدى أمازون العرض لفترة محدودة فقط! السع"
+   },
+   {
+    "id": "2042",
+    "platform": "telegram",
+    "kind": "coupon",
+    "sent_at": "2026-12-02T23:25:09+03:00",
+    "hour_riyadh": "23:00",
+    "url": "https://t.me/promoredotme/2042",
+    "metrics": {
+     "views": 5
+    },
+    "text80": "💳 عرض من شارلوت تيلبوري خصم 15% على السعر الكامل استخدم الكود: TT8L للمزيد من ال"
+   },
+   {
+    "id": "2041",
+    "platform": "telegram",
+    "kind": "amazon",
+    "sent_at": "2026-12-02T23:20:29+03:00",
+    "hour_riyadh": "23:00",
+    "url": "https://t.me/promoredotme/2041",
+    "metrics": {
+     "views": 6
+    },
+    "text80": "🛒 عرض جديد: كرسي مكتب كبير وطويل من ايفوماو خصم 34% لفترة محدودة على أمازون 👇 ال"
+   },
+   {
+    "id": "2040",
+    "platform": "telegram",
+    "kind": "coupon",
+    "sent_at": "2026-12-02T23:15:09+03:00",
+    "hour_riyadh": "23:00",
+    "url": "https://t.me/promoredotme/2040",
+    "metrics": {
+     "views": 6
+    },
+    "text80": "🛍️ تويو خصم 10 ريال الكود: G206 للمزيد من الكوبونات 👇 https://www.promore.me/p/d"
+   },
+   {
+    "id": "2039",
+    "platform": "telegram",
+    "kind": "amazon",
+    "sent_at": "2026-12-02T23:10:08+03:00",
+    "hour_riyadh": "23:00",
+    "url": "https://t.me/promoredotme/2039",
+    "metrics": {
+     "views": 6
+    },
+    "text80": "🔥 خصم 28% على ليفويت منقي هواء للمنزل والغبار والدخان وشعر الحيوانات من أمازون ل"
+   },
+   {
+    "id": "2038",
+    "platform": "telegram",
+    "kind": "coupon",
+    "sent_at": "2026-12-02T23:05:08+03:00",
+    "hour_riyadh": "23:00",
+    "url": "https://t.me/promoredotme/2038",
+    "metrics": {
+     "views": 4
+    },
+    "text80": "للتذكير: كوبون كروكس خصم 5% على الموقع الكود: RN للمزيد من الكوبونات 👇 https://w"
+   },
+   {
+    "id": "2037",
+    "platform": "telegram",
+    "kind": "amazon",
+    "sent_at": "2026-12-02T23:00:08+03:00",
+    "hour_riyadh": "23:00",
+    "url": "https://t.me/promoredotme/2037",
+    "metrics": {
+     "views": 4
+    },
+    "text80": "🔥 خصم 17% على هاتف HONOR X9d 5G من أمازون لفترة محدودة 👇 السعر قبل: ⁦1599 ⃁⁩ بعد"
+   },
+   {
+    "id": "2036",
+    "platform": "telegram",
+    "kind": "coupon",
+    "sent_at": "2026-12-02T22:55:08+03:00",
+    "hour_riyadh": "22:00",
+    "url": "https://t.me/promoredotme/2036",
+    "metrics": {
+     "views": 4
+    },
+    "text80": "🛍️ موجي خصم 10% على السعر الكامل الكود: D2096 للمزيد من الكوبونات 👇 https://www."
+   },
+   {
+    "id": "2035",
+    "platform": "telegram",
+    "kind": "amazon",
+    "sent_at": "2026-12-02T22:50:08+03:00",
+    "hour_riyadh": "22:00",
+    "url": "https://t.me/promoredotme/2035",
+    "metrics": {
+     "views": 5
+    },
+    "text80": "عرض من أمازون: كرسي مكتب كبير وطويل من ايفوماو بخصم 33% لفترة محدودة 👇 السعر قبل"
+   },
+   {
+    "id": "2034",
+    "platform": "telegram",
+    "kind": "coupon",
+    "sent_at": "2026-12-02T22:45:08+03:00",
+    "hour_riyadh": "22:00",
+    "url": "https://t.me/promoredotme/2034",
+    "metrics": {
+     "views": 4
+    },
+    "text80": "للتذكير: كوبون إستاي خصم 20% على الموقع الكود: EST36 للمزيد من الكوبونات 👇 https"
+   },
+   {
+    "id": "2033",
+    "platform": "telegram",
+    "kind": "amazon",
+    "sent_at": "2026-12-02T22:40:07+03:00",
+    "hour_riyadh": "22:00",
+    "url": "https://t.me/promoredotme/2033",
+    "metrics": {
+     "views": 4
+    },
+    "text80": "خصم رائع 22% على ماكينة تحضير اسبرسو نصف اوتوماتيكية SES880BSS من سايج عبر أمازو"
+   },
+   {
+    "id": "2032",
+    "platform": "telegram",
+    "kind": "coupon",
+    "sent_at": "2026-12-02T22:35:09+03:00",
+    "hour_riyadh": "22:00",
+    "url": "https://t.me/promoredotme/2032",
+    "metrics": {
+     "views": 4
+    },
+    "text80": "✨ كود خصم جديد لـ أندر آرمور خصم 20% على الموقع الكود: BH54 للمزيد من الكوبونات "
+   },
+   {
+    "id": "2031",
+    "platform": "telegram",
+    "kind": "amazon",
+    "sent_at": "2026-12-02T22:30:08+03:00",
+    "hour_riyadh": "22:00",
+    "url": "https://t.me/promoredotme/2031",
+    "metrics": {
+     "views": 4
+    },
+    "text80": "🔥 خصم 39% على كرسي ألعاب من إيفوماو للمكتب و الألعاب من أمازون لفترة محدودة 👇 ال"
+   },
+   {
+    "id": "2030",
+    "platform": "telegram",
+    "kind": "coupon",
+    "sent_at": "2026-12-02T22:25:08+03:00",
+    "hour_riyadh": "22:00",
+    "url": "https://t.me/promoredotme/2030",
+    "metrics": {
+     "views": 3
+    },
+    "text80": "🎟 كوبون فوت لوكر خصم 10% على الموقع الكود: DZP6 للمزيد من الكوبونات 👇 https://ww"
+   },
+   {
+    "id": "2029",
+    "platform": "telegram",
+    "kind": "amazon",
+    "sent_at": "2026-12-02T22:20:08+03:00",
+    "hour_riyadh": "22:00",
+    "url": "https://t.me/promoredotme/2029",
+    "metrics": {
+     "views": 3
+    },
+    "text80": "🔥 خصم 43% على غسالة من سامسونج من أمازون لفترة محدودة 👇 السعر قبل: ⁦6499 ⃁⁩ بعد "
+   },
+   {
+    "id": "2028",
+    "platform": "telegram",
+    "kind": "coupon",
+    "sent_at": "2026-12-02T22:15:08+03:00",
+    "hour_riyadh": "22:00",
+    "url": "https://t.me/promoredotme/2028",
+    "metrics": {
+     "views": 3
+    },
+    "text80": "للتذكير: كوبون نون كاش باك يصل حتى 10% الكود: NDX13 للمزيد من الكوبونات 👇 https:"
+   },
+   {
+    "id": "2027",
+    "platform": "telegram",
+    "kind": "amazon",
+    "sent_at": "2026-12-02T22:10:07+03:00",
+    "hour_riyadh": "22:00",
+    "url": "https://t.me/promoredotme/2027",
+    "metrics": {
+     "views": 3
+    },
+    "text80": "🛒 عرض جديد: تلفزيون ذكي 98UT90006LA من ال جي خصم 20% لفترة محدودة على أمازون 👇 ا"
+   },
+   {
+    "id": "2026",
+    "platform": "telegram",
+    "kind": "coupon",
+    "sent_at": "2026-12-02T22:05:08+03:00",
+    "hour_riyadh": "22:00",
+    "url": "https://t.me/promoredotme/2026",
+    "metrics": {
+     "views": 5
+    },
+    "text80": "🛍️ صن آند ساند سبورتس خصم يصل حتى 20% الكود: GFD40 للمزيد من الكوبونات 👇 https:/"
+   },
+   {
+    "id": "2025",
+    "platform": "telegram",
+    "kind": "amazon",
+    "sent_at": "2026-12-02T22:00:07+03:00",
+    "hour_riyadh": "22:00",
+    "url": "https://t.me/promoredotme/2025",
+    "metrics": {
+     "views": 3
+    },
+    "text80": "خصم رائع 50% على ماكينة تحضير القهوة الأوتوماتيكية بالكامل من فيليبس عبر أمازون "
+   },
+   {
+    "id": "2024",
+    "platform": "telegram",
+    "kind": "coupon",
+    "sent_at": "2026-12-02T21:55:08+03:00",
+    "hour_riyadh": "21:00",
+    "url": "https://t.me/promoredotme/2024",
+    "metrics": {
+     "views": 3
+    },
+    "text80": "💳 عرض من نيو بالانس خصم 10% على الموقع استخدم الكود: D1NV للمزيد من الكوبونات 👇 "
+   },
+   {
+    "id": "2023",
+    "platform": "telegram",
+    "kind": "amazon",
+    "sent_at": "2026-12-02T21:50:08+03:00",
+    "hour_riyadh": "21:00",
+    "url": "https://t.me/promoredotme/2023",
+    "metrics": {
+     "views": 3
+    },
+    "text80": "🛒 عرض جديد: كرسي من ميكاسا لغرفة المعيشة و الاسترخاء خصم 25% لفترة محدودة على أم"
+   },
+   {
+    "id": "2022",
+    "platform": "telegram",
+    "kind": "coupon",
+    "sent_at": "2026-12-02T21:45:08+03:00",
+    "hour_riyadh": "21:00",
+    "url": "https://t.me/promoredotme/2022",
+    "metrics": {
+     "views": 2
+    },
+    "text80": "🛍️ رايت بايت خصم 15% الكود: RSA94 للمزيد من الكوبونات 👇 https://www.promore.me/p"
+   },
+   {
+    "id": "2021",
+    "platform": "telegram",
+    "kind": "amazon",
+    "sent_at": "2026-12-02T21:40:44+03:00",
+    "hour_riyadh": "21:00",
+    "url": "https://t.me/promoredotme/2021",
+    "metrics": {
+     "views": 2
+    },
+    "text80": "خصم رائع 20% على مكنسة وممسحة روبوت كيو فيو 2 من روبوروك عبر أمازون لفترة محدودة"
+   },
+   {
+    "id": "2020",
+    "platform": "telegram",
+    "kind": "amazon",
+    "sent_at": "2026-12-02T21:35:07+03:00",
+    "hour_riyadh": "21:00",
+    "url": "https://t.me/promoredotme/2020",
+    "metrics": {
+     "views": 2
+    },
+    "text80": "🌙 أفضل عروض اليوم على أمازون 2026-12-02 1. 🔥 خصم 35% — دريمي X60 Ultra Complete "
+   },
+   {
+    "id": "2019",
+    "platform": "telegram",
+    "kind": "amazon",
+    "sent_at": "2026-12-02T21:30:07+03:00",
+    "hour_riyadh": "21:00",
+    "url": "https://t.me/promoredotme/2019",
+    "metrics": {
+     "views": 2
+    },
+    "text80": "عرض من أمازون: جوال سامسونج جالكسي S25 الترا بخصم 44% لفترة محدودة 👇 السعر: ⁦294"
+   },
+   {
+    "id": "2018",
+    "platform": "telegram",
+    "kind": "coupon",
+    "sent_at": "2026-12-02T21:25:08+03:00",
+    "hour_riyadh": "21:00",
+    "url": "https://t.me/promoredotme/2018",
+    "metrics": {
+     "views": 2
+    },
+    "text80": "💳 عرض من إتش آند إم خصم 10% على السعر الكامل استخدم الكود: DWMX للمزيد من الكوبو"
+   },
+   {
+    "id": "2017",
+    "platform": "telegram",
+    "kind": "amazon",
+    "sent_at": "2026-12-02T21:20:08+03:00",
+    "hour_riyadh": "21:00",
+    "url": "https://t.me/promoredotme/2017",
+    "metrics": {
+     "views": 2
+    },
+    "text80": "عرض من أمازون: دريمي X60 Ultra Complete بخصم 35% لفترة محدودة 👇 السعر قبل: ⁦7999"
+   },
+   {
+    "id": "2016",
+    "platform": "telegram",
+    "kind": "coupon",
+    "sent_at": "2026-12-02T21:15:08+03:00",
+    "hour_riyadh": "21:00",
+    "url": "https://t.me/promoredotme/2016",
+    "metrics": {
+     "views": 2
+    },
+    "text80": "للتذكير: كوبون سكوات وولف خصم 15% على الموقع الكود: kt38 للمزيد من الكوبونات 👇 h"
+   },
+   {
+    "id": "2015",
+    "platform": "telegram",
+    "kind": "amazon",
+    "sent_at": "2026-12-02T21:10:08+03:00",
+    "hour_riyadh": "21:00",
+    "url": "https://t.me/promoredotme/2015",
+    "metrics": {
+     "views": 3
+    },
+    "text80": "🛒 عرض جديد: غسالة ملابس من هاير خصم 44% لفترة محدودة على أمازون 👇 السعر قبل: ⁦19"
+   },
+   {
+    "id": "2014",
+    "platform": "telegram",
+    "kind": "amazon",
+    "sent_at": "2026-12-02T21:05:11+03:00",
+    "hour_riyadh": "21:00",
+    "url": "https://t.me/promoredotme/2014",
+    "metrics": {
+     "views": 3
+    },
+    "text80": "عرض من أمازون: ماكينة تحضير القهوة الأوتوماتيكية بالكامل من فيليبس بخصم 50% لفتر"
+   },
+   {
+    "id": "2013",
+    "platform": "telegram",
+    "kind": "amazon",
+    "sent_at": "2026-12-02T21:05:07+03:00",
+    "hour_riyadh": "21:00",
+    "url": "https://t.me/promoredotme/2013",
+    "metrics": {
+     "views": 4
+    },
+    "text80": "💥 غسالة ملابس من هاير بخصم 44% لدى أمازون العرض لفترة محدودة فقط! السعر قبل: ⁦19"
+   },
+   {
+    "id": "2012",
+    "platform": "telegram",
+    "kind": "amazon",
+    "sent_at": "2026-12-02T21:00:11+03:00",
+    "hour_riyadh": "21:00",
+    "url": "https://t.me/promoredotme/2012",
+    "metrics": {
+     "views": 4
+    },
+    "text80": "🔥 خصم 35% على دريمي X60 Ultra Complete من أمازون لفترة محدودة 👇 السعر قبل: ⁦7999"
+   },
+   {
+    "id": "2011",
+    "platform": "telegram",
+    "kind": "coupon",
+    "sent_at": "2026-12-02T21:00:08+03:00",
+    "hour_riyadh": "21:00",
+    "url": "https://t.me/promoredotme/2011",
+    "metrics": {
+     "views": 4
+    },
+    "text80": "✨ كود خصم جديد لـ فيكتوريا سيكريت خصم 10% على السعر الكامل الكود: DTCJ للمزيد من"
+   },
+   {
+    "id": "2010",
+    "platform": "telegram",
+    "kind": "amazon",
+    "sent_at": "2026-12-02T20:55:10+03:00",
+    "hour_riyadh": "20:00",
+    "url": "https://t.me/promoredotme/2010",
+    "metrics": {
+     "views": 4
+    },
+    "text80": "💥 مكنسة وممسحة روبوت كيو فيو 2 من روبوروك بخصم 20% لدى أمازون العرض لفترة محدودة"
+   },
+   {
+    "id": "2009",
+    "platform": "telegram",
+    "kind": "amazon",
+    "sent_at": "2026-12-02T20:55:08+03:00",
+    "hour_riyadh": "20:00",
+    "url": "https://t.me/promoredotme/2009",
+    "metrics": {
+     "views": 4
+    },
+    "text80": "🔥 خصم 40% على لابتوب فيفوبوك بشاشة FHD عالية الدقة من اسوس من أمازون لفترة محدود"
+   },
+   {
+    "id": "2008",
+    "platform": "telegram",
+    "kind": "coupon",
+    "sent_at": "2026-12-02T20:50:11+03:00",
+    "hour_riyadh": "20:00",
+    "url": "https://t.me/promoredotme/2008",
+    "metrics": {
+     "views": 4
+    },
+    "text80": "🛍️ موجي خصم 10% على السعر الكامل الكود: D2096 للمزيد من الكوبونات 👇 https://www."
+   },
+   {
+    "id": "2007",
+    "platform": "telegram",
+    "kind": "coupon",
+    "sent_at": "2026-12-02T20:50:08+03:00",
+    "hour_riyadh": "20:00",
+    "url": "https://t.me/promoredotme/2007",
+    "metrics": {
+     "views": 4
+    },
+    "text80": "✨ كود خصم جديد لـ موجي خصم 10% على السعر الكامل الكود: D2096 للمزيد من الكوبونات"
+   },
+   {
+    "id": "2006",
+    "platform": "telegram",
+    "kind": "amazon",
+    "sent_at": "2026-12-02T20:45:07+03:00",
+    "hour_riyadh": "20:00",
+    "url": "https://t.me/promoredotme/2006",
+    "metrics": {
+     "views": 4
+    },
+    "text80": "💥 ماكينة تحضير اسبرسو نصف اوتوماتيكية SES880BSS من سايج بخصم 22% لدى أمازون العر"
+   },
+   {
+    "id": "2005",
+    "platform": "telegram",
+    "kind": "coupon",
+    "sent_at": "2026-12-02T20:40:09+03:00",
+    "hour_riyadh": "20:00",
+    "url": "https://t.me/promoredotme/2005",
+    "metrics": {
+     "views": 3
+    },
+    "text80": "🎟 كوبون تويو خصم 10 ريال الكود: G206 للمزيد من الكوبونات 👇 https://www.promore.m"
+   },
+   {
+    "id": "2004",
+    "platform": "telegram",
+    "kind": "amazon",
+    "sent_at": "2026-12-02T20:35:07+03:00",
+    "hour_riyadh": "20:00",
+    "url": "https://t.me/promoredotme/2004",
+    "metrics": {
+     "views": 3
+    },
+    "text80": "💥 خاتم ذكي Oura Ring 5 بخصم 20% لدى أمازون العرض لفترة محدودة فقط! السعر قبل: ⁦2"
+   },
+   {
+    "id": "2003",
+    "platform": "telegram",
+    "kind": "coupon",
+    "sent_at": "2026-12-02T20:30:11+03:00",
+    "hour_riyadh": "20:00",
+    "url": "https://t.me/promoredotme/2003",
+    "metrics": {
+     "views": 3
+    },
+    "text80": "✨ كود خصم جديد لـ ماج خصم 15% على السعر الكامل الكود: MA9 للمزيد من الكوبونات 👇 "
+   },
+   {
+    "id": "2002",
+    "platform": "telegram",
+    "kind": "amazon",
+    "sent_at": "2026-12-02T20:25:10+03:00",
+    "hour_riyadh": "20:00",
+    "url": "https://t.me/promoredotme/2002",
+    "metrics": {
+     "views": 3
+    },
+    "text80": "💥 دريمي X60 Ultra Complete بخصم 35% لدى أمازون العرض لفترة محدودة فقط! السعر قبل"
+   },
+   {
+    "id": "2001",
+    "platform": "telegram",
+    "kind": "coupon",
+    "sent_at": "2026-12-02T20:20:08+03:00",
+    "hour_riyadh": "20:00",
+    "url": "https://t.me/promoredotme/2001",
+    "metrics": {
+     "views": 3
+    },
+    "text80": "للتذكير: كوبون رايت بايت خصم 15% الكود: RSA94 للمزيد من الكوبونات 👇 https://www."
+   },
+   {
+    "id": "2000",
+    "platform": "telegram",
+    "kind": "amazon",
+    "sent_at": "2026-12-02T20:05:28+03:00",
+    "hour_riyadh": "20:00",
+    "url": "https://t.me/promoredotme/2000",
+    "metrics": {
+     "views": 3
+    },
+    "text80": "🔥 خصم 44% على جوال سامسونج جالكسي S25 الترا من أمازون لفترة محدودة 👇 السعر: ⁦294"
+   },
+   {
+    "id": "1999",
+    "platform": "telegram",
+    "kind": "coupon",
+    "sent_at": "2026-12-02T20:00:08+03:00",
+    "hour_riyadh": "20:00",
+    "url": "https://t.me/promoredotme/1999",
+    "metrics": {
+     "views": 3
+    },
+    "text80": "🛍️ فيكتوريا سيكريت خصم 10% على السعر الكامل الكود: DTCJ للمزيد من الكوبونات 👇 ht"
+   },
+   {
+    "id": "1998",
+    "platform": "telegram",
+    "kind": "amazon",
+    "sent_at": "2026-12-02T19:50:08+03:00",
+    "hour_riyadh": "19:00",
+    "url": "https://t.me/promoredotme/1998",
+    "metrics": {
+     "views": 3
+    },
+    "text80": "💥 ايباد اير من آبل بخصم 17% لدى أمازون العرض لفترة محدودة فقط! السعر قبل: ⁦3499 "
+   },
+   {
+    "id": "1997",
+    "platform": "telegram",
+    "kind": "coupon",
+    "sent_at": "2026-12-02T19:40:08+03:00",
+    "hour_riyadh": "19:00",
+    "url": "https://t.me/promoredotme/1997",
+    "metrics": {
+     "views": 3
+    },
+    "text80": "✨ كود خصم جديد لـ كروكس خصم 5% على الموقع الكود: RN للمزيد من الكوبونات 👇 https:"
+   },
+   {
+    "id": "1996",
+    "platform": "telegram",
+    "kind": "amazon",
+    "sent_at": "2026-12-02T19:30:07+03:00",
+    "hour_riyadh": "19:00",
+    "url": "https://t.me/promoredotme/1996",
+    "metrics": {
+     "views": 4
+    },
+    "text80": "🔥 خصم 30% على جالكسي S25 ايدج من سامسونج من أمازون لفترة محدودة 👇 السعر قبل: ⁦32"
+   },
+   {
+    "id": "1995",
+    "platform": "telegram",
+    "kind": "coupon",
+    "sent_at": "2026-12-02T19:20:08+03:00",
+    "hour_riyadh": "19:00",
+    "url": "https://t.me/promoredotme/1995",
+    "metrics": {
+     "views": 4
+    },
+    "text80": "🎟 كوبون فوت لوكر خصم 10% على الموقع الكود: DZP6 للمزيد من الكوبونات 👇 https://ww"
+   },
+   {
+    "id": "1994",
+    "platform": "telegram",
+    "kind": "amazon",
+    "sent_at": "2026-12-02T19:10:07+03:00",
+    "hour_riyadh": "19:00",
+    "url": "https://t.me/promoredotme/1994",
+    "metrics": {
+     "views": 4
+    },
+    "text80": "🔥 خصم 36% على مكنسة كهربائية روبوتية من روبوروك بتفريغ ذاتي من أمازون لفترة محدو"
+   },
+   {
+    "id": "1993",
+    "platform": "telegram",
+    "kind": "telegram_card",
+    "sent_at": "2026-12-02T19:00:07+03:00",
+    "hour_riyadh": "19:00",
+    "url": "https://t.me/promoredotme/1993",
+    "metrics": {
+     "views": 4
+    },
+    "text80": "استفدت من عرض اليوم؟ 🤝 شارك القناة مع شخص يستاهل يوفّر. رابط القناة 👇 https://t."
+   },
+   {
+    "id": "1992",
+    "platform": "telegram",
+    "kind": "amazon",
+    "sent_at": "2026-12-02T18:50:08+03:00",
+    "hour_riyadh": "18:00",
+    "url": "https://t.me/promoredotme/1992",
+    "metrics": {
+     "views": 4
+    },
+    "text80": "خصم رائع 25% على سامسونج جوال جالكسي زد فولد 7 بالذكاء الاصطناعي عبر أمازون لفتر"
+   },
+   {
+    "id": "1991",
+    "platform": "telegram",
+    "kind": "coupon",
+    "sent_at": "2026-12-02T18:40:08+03:00",
+    "hour_riyadh": "18:00",
+    "url": "https://t.me/promoredotme/1991",
+    "metrics": {
+     "views": 4
+    },
+    "text80": "💳 عرض من يوبي خصم يصل حتى 5% على الموقع استخدم الكود: UBUD425 للمزيد من الكوبونا"
+   },
+   {
+    "id": "1990",
+    "platform": "telegram",
+    "kind": "amazon",
+    "sent_at": "2026-12-02T18:30:28+03:00",
+    "hour_riyadh": "18:00",
+    "url": "https://t.me/promoredotme/1990",
+    "metrics": {
+     "views": 4
+    },
+    "text80": "🔥 خصم 39% على كرسي ألعاب من إيفوماو للمكتب و الألعاب من أمازون لفترة محدودة 👇 ال"
+   },
+   {
+    "id": "1989",
+    "platform": "telegram",
+    "kind": "coupon",
+    "sent_at": "2026-12-02T18:20:08+03:00",
+    "hour_riyadh": "18:00",
+    "url": "https://t.me/promoredotme/1989",
+    "metrics": {
+     "views": 4
+    },
+    "text80": "✨ كود خصم جديد لـ إتش آند إم خصم 10% على السعر الكامل الكود: DIP7 للمزيد من الكو"
+   },
+   {
+    "id": "1988",
+    "platform": "telegram",
+    "kind": "amazon",
+    "sent_at": "2026-12-02T18:10:08+03:00",
+    "hour_riyadh": "18:00",
+    "url": "https://t.me/promoredotme/1988",
+    "metrics": {
+     "views": 4
+    },
+    "text80": "🔥 خصم 37% على مكنسة كهربائية روبوتية من يوفي 2 في 1 من أمازون لفترة محدودة 👇 الس"
+   },
+   {
+    "id": "1987",
+    "platform": "telegram",
+    "kind": "coupon",
+    "sent_at": "2026-12-02T18:00:08+03:00",
+    "hour_riyadh": "18:00",
+    "url": "https://t.me/promoredotme/1987",
+    "metrics": {
+     "views": 4
+    },
+    "text80": "🛍️ أوسما خصم 5% على الموقع الكود: GRR2 للمزيد من الكوبونات 👇 https://www.promore"
+   },
+   {
+    "id": "1986",
+    "platform": "telegram",
+    "kind": "amazon",
+    "sent_at": "2026-12-02T17:50:07+03:00",
+    "hour_riyadh": "17:00",
+    "url": "https://t.me/promoredotme/1986",
+    "metrics": {
+     "views": 4
+    },
+    "text80": "💥 منقي هواء LEVOIT Smart Air Purifier بخصم 22% لدى أمازون العرض لفترة محدودة فقط"
+   },
+   {
+    "id": "1985",
+    "platform": "telegram",
+    "kind": "coupon",
+    "sent_at": "2026-12-02T17:40:08+03:00",
+    "hour_riyadh": "17:00",
+    "url": "https://t.me/promoredotme/1985",
+    "metrics": {
+     "views": 4
+    },
+    "text80": "🎟 كوبون سكوات وولف خصم 15% على الموقع الكود: kt38 للمزيد من الكوبونات 👇 https://"
+   },
+   {
+    "id": "1984",
+    "platform": "telegram",
+    "kind": "amazon",
+    "sent_at": "2026-12-02T17:30:07+03:00",
+    "hour_riyadh": "17:00",
+    "url": "https://t.me/promoredotme/1984",
+    "metrics": {
+     "views": 4
+    },
+    "text80": "🛒 عرض جديد: وردة عميقة من Oura خصم 20% لفترة محدودة على أمازون 👇 السعر قبل: ⁦219"
+   },
+   {
+    "id": "1983",
+    "platform": "telegram",
+    "kind": "coupon",
+    "sent_at": "2026-12-02T17:20:08+03:00",
+    "hour_riyadh": "17:00",
+    "url": "https://t.me/promoredotme/1983",
+    "metrics": {
+     "views": 4
+    },
+    "text80": "للتذكير: كوبون مدركير خصم 5% على أول طلب الكود: DWCPI للمزيد من الكوبونات 👇 http"
+   },
+   {
+    "id": "1982",
+    "platform": "telegram",
+    "kind": "amazon",
+    "sent_at": "2026-12-02T17:10:08+03:00",
+    "hour_riyadh": "17:00",
+    "url": "https://t.me/promoredotme/1982",
+    "metrics": {
+     "views": 4
+    },
+    "text80": "🔥 خصم 44% على غسالة ملابس من هاير من أمازون لفترة محدودة 👇 السعر قبل: ⁦1999 ⃁⁩ ب"
+   },
+   {
+    "id": "1981",
+    "platform": "telegram",
+    "kind": "coupon",
+    "sent_at": "2026-12-02T17:00:08+03:00",
+    "hour_riyadh": "17:00",
+    "url": "https://t.me/promoredotme/1981",
+    "metrics": {
+     "views": 4
+    },
+    "text80": "✨ كود خصم جديد لـ نيو بالانس خصم 10% على الموقع الكود: D1NV للمزيد من الكوبونات "
+   },
+   {
+    "id": "1980",
+    "platform": "telegram",
+    "kind": "amazon",
+    "sent_at": "2026-12-02T16:40:44+03:00",
+    "hour_riyadh": "16:00",
+    "url": "https://t.me/promoredotme/1980",
+    "metrics": {
+     "views": 4
+    },
+    "text80": "عرض من أمازون: لابتوب من مايكروسوفت بخصم 17% لفترة محدودة 👇 السعر قبل: ⁦7799 ⃁⁩ "
+   },
+   {
+    "id": "1979",
+    "platform": "telegram",
+    "kind": "coupon",
+    "sent_at": "2026-12-02T16:20:08+03:00",
+    "hour_riyadh": "16:00",
+    "url": "https://t.me/promoredotme/1979",
+    "metrics": {
+     "views": 4
+    },
+    "text80": "للتذكير: كوبون كولومبيا خصم 10% على الموقع الكود: CLM31 للمزيد من الكوبونات 👇 ht"
+   },
+   {
+    "id": "1978",
+    "platform": "telegram",
+    "kind": "amazon",
+    "sent_at": "2026-12-02T16:00:07+03:00",
+    "hour_riyadh": "16:00",
+    "url": "https://t.me/promoredotme/1978",
+    "metrics": {
+     "views": 4
+    },
+    "text80": "عرض من أمازون: غسالة من إديسون إلكتريك بخصم 45% لفترة محدودة 👇 السعر قبل: ⁦2449 "
+   },
+   {
+    "id": "1977",
+    "platform": "telegram",
+    "kind": "coupon",
+    "sent_at": "2026-12-02T15:40:07+03:00",
+    "hour_riyadh": "15:00",
+    "url": "https://t.me/promoredotme/1977",
+    "metrics": {
+     "views": 4
+    },
+    "text80": "🎟 كوبون صن آند ساند سبورتس خصم يصل حتى 20% الكود: GFD40 للمزيد من الكوبونات 👇 ht"
+   },
+   {
+    "id": "1976",
+    "platform": "telegram",
+    "kind": "amazon",
+    "sent_at": "2026-12-02T15:20:08+03:00",
+    "hour_riyadh": "15:00",
+    "url": "https://t.me/promoredotme/1976",
+    "metrics": {
+     "views": 3
+    },
+    "text80": "خصم رائع 34% على كرسي مكتب كبير وطويل من ايفوماو عبر أمازون لفترة محدودة 👇 السعر"
+   },
+   {
+    "id": "1975",
+    "platform": "telegram",
+    "kind": "coupon",
+    "sent_at": "2026-12-02T15:00:08+03:00",
+    "hour_riyadh": "15:00",
+    "url": "https://t.me/promoredotme/1975",
+    "metrics": {
+     "views": 4
+    },
+    "text80": "💳 عرض من نون كاش باك يصل حتى 10% استخدم الكود: NDX13 للمزيد من الكوبونات 👇 https"
+   },
+   {
+    "id": "1974",
+    "platform": "telegram",
+    "kind": "amazon",
+    "sent_at": "2026-12-02T14:40:43+03:00",
+    "hour_riyadh": "14:00",
+    "url": "https://t.me/promoredotme/1974",
+    "metrics": {
+     "views": 5
+    },
+    "text80": "عرض من أمازون: مكنسة كهربائية روبوتية من روبوروك بشفط 25000 باسكال بخصم 20% لفتر"
+   },
+   {
+    "id": "1973",
+    "platform": "telegram",
+    "kind": "coupon",
+    "sent_at": "2026-12-02T14:20:08+03:00",
+    "hour_riyadh": "14:00",
+    "url": "https://t.me/promoredotme/1973",
+    "metrics": {
+     "views": 5
+    },
+    "text80": "🛍️ موجي خصم 10% على السعر الكامل الكود: D2096 للمزيد من الكوبونات 👇 https://www."
+   },
+   {
+    "id": "1972",
+    "platform": "telegram",
+    "kind": "amazon",
+    "sent_at": "2026-12-02T14:00:07+03:00",
+    "hour_riyadh": "14:00",
+    "url": "https://t.me/promoredotme/1972",
+    "metrics": {
+     "views": 7
+    },
+    "text80": "🛒 عرض جديد: LG غسالة صحون بـ14 مكان خصم 56% لفترة محدودة على أمازون 👇 السعر قبل:"
+   },
+   {
+    "id": "1971",
+    "platform": "telegram",
+    "kind": "coupon",
+    "sent_at": "2026-12-02T13:50:08+03:00",
+    "hour_riyadh": "13:00",
+    "url": "https://t.me/promoredotme/1971",
+    "metrics": {
+     "views": 7
+    },
+    "text80": "🎟 كوبون فيكتوريا سيكريت خصم 10% على السعر الكامل الكود: DTCJ للمزيد من الكوبونات"
+   },
+   {
+    "id": "1970",
+    "platform": "telegram",
+    "kind": "amazon",
+    "sent_at": "2026-12-02T13:40:07+03:00",
+    "hour_riyadh": "13:00",
+    "url": "https://t.me/promoredotme/1970",
+    "metrics": {
+     "views": 7
+    },
+    "text80": "🛒 عرض جديد: مكنسة كهربائية روبوتية من إيكوفاكس خصم 63% لفترة محدودة على أمازون 👇"
+   },
+   {
+    "id": "1969",
+    "platform": "telegram",
+    "kind": "coupon",
+    "sent_at": "2026-12-02T13:30:08+03:00",
+    "hour_riyadh": "13:00",
+    "url": "https://t.me/promoredotme/1969",
+    "metrics": {
+     "views": 6
+    },
+    "text80": "✨ كود خصم جديد لـ رايت بايت خصم 15% الكود: RSA94 للمزيد من الكوبونات 👇 https://w"
+   },
+   {
+    "id": "1968",
+    "platform": "telegram",
+    "kind": "amazon",
+    "sent_at": "2026-12-02T13:20:07+03:00",
+    "hour_riyadh": "13:00",
+    "url": "https://t.me/promoredotme/1968",
+    "metrics": {
+     "views": 6
+    },
+    "text80": "🔥 خصم 19% على رغوة للشعر 5% مينوكسيدل للرجال من ريجين من أمازون لفترة محدودة 👇 ا"
+   },
+   {
+    "id": "1967",
+    "platform": "telegram",
+    "kind": "coupon",
+    "sent_at": "2026-12-02T13:10:09+03:00",
+    "hour_riyadh": "13:00",
+    "url": "https://t.me/promoredotme/1967",
+    "metrics": {
+     "views": 5
+    },
+    "text80": "💳 عرض من فوت لوكر خصم 10% على الموقع استخدم الكود: DG7J للمزيد من الكوبونات 👇 ht"
+   },
+   {
+    "id": "1966",
+    "platform": "telegram",
+    "kind": "amazon",
+    "sent_at": "2026-12-02T13:00:07+03:00",
+    "hour_riyadh": "13:00",
+    "url": "https://t.me/promoredotme/1966",
+    "metrics": {
+     "views": 5
+    },
+    "text80": "💥 خاتم ذكي Oura Ring 5 بخصم 20% لدى أمازون العرض لفترة محدودة فقط! السعر قبل: ⁦2"
+   },
+   {
+    "id": "1965",
+    "platform": "telegram",
+    "kind": "coupon",
+    "sent_at": "2026-12-02T12:50:08+03:00",
+    "hour_riyadh": "12:00",
+    "url": "https://t.me/promoredotme/1965",
+    "metrics": {
+     "views": 5
+    },
+    "text80": "🎟 كوبون إستاي خصم 20% على الموقع الكود: EST36 للمزيد من الكوبونات 👇 https://www."
+   },
+   {
+    "id": "1964",
+    "platform": "telegram",
+    "kind": "amazon",
+    "sent_at": "2026-12-02T12:40:28+03:00",
+    "hour_riyadh": "12:00",
+    "url": "https://t.me/promoredotme/1964",
+    "metrics": {
+     "views": 4
+    },
+    "text80": "🔥 خصم 15% على جارمين كاميرا تابلوه X310 من أمازون لفترة محدودة 👇 السعر قبل: ⁦174"
+   },
+   {
+    "id": "1963",
+    "platform": "telegram",
+    "kind": "coupon",
+    "sent_at": "2026-12-02T12:30:08+03:00",
+    "hour_riyadh": "12:00",
+    "url": "https://t.me/promoredotme/1963",
+    "metrics": {
+     "views": 4
+    },
+    "text80": "للتذكير: كوبون كروكس خصم 5% على الموقع الكود: RN للمزيد من الكوبونات 👇 https://w"
+   },
+   {
+    "id": "1962",
+    "platform": "telegram",
+    "kind": "amazon",
+    "sent_at": "2026-12-02T12:10:07+03:00",
+    "hour_riyadh": "12:00",
+    "url": "https://t.me/promoredotme/1962",
+    "metrics": {
+     "views": 4
+    },
+    "text80": "🔥 خصم 17% على معالج كمبيوتر من آي إم دي رايزن 7 من أمازون لفترة محدودة 👇 السعر ق"
+   },
+   {
+    "id": "1961",
+    "platform": "telegram",
+    "kind": "coupon",
+    "sent_at": "2026-12-02T12:00:08+03:00",
+    "hour_riyadh": "12:00",
+    "url": "https://t.me/promoredotme/1961",
+    "metrics": {
+     "views": 4
+    },
+    "text80": "🎟 كوبون إتش آند إم خصم 10% على السعر الكامل الكود: DWMX للمزيد من الكوبونات 👇 ht"
+   },
+   {
+    "id": "1960",
+    "platform": "telegram",
+    "kind": "amazon",
+    "sent_at": "2026-12-02T11:40:07+03:00",
+    "hour_riyadh": "11:00",
+    "url": "https://t.me/promoredotme/1960",
+    "metrics": {
+     "views": 3
+    },
+    "text80": "خصم رائع 16% على شاشة CRUA 32 inch Curved Gaming Monitor 200Hz FHD عبر أمازون لف"
+   },
+   {
+    "id": "1959",
+    "platform": "telegram",
+    "kind": "coupon",
+    "sent_at": "2026-12-02T11:20:08+03:00",
+    "hour_riyadh": "11:00",
+    "url": "https://t.me/promoredotme/1959",
+    "metrics": {
+     "views": 3
+    },
+    "text80": "للتذكير: كوبون سكوات وولف خصم 15% على الموقع الكود: kt38 للمزيد من الكوبونات 👇 h"
+   },
+   {
+    "id": "1958",
+    "platform": "telegram",
+    "kind": "amazon",
+    "sent_at": "2026-12-02T11:00:43+03:00",
+    "hour_riyadh": "11:00",
+    "url": "https://t.me/promoredotme/1958",
+    "metrics": {
+     "views": 3
+    },
+    "text80": "عرض من أمازون: جارمين ديسنت جي 2 بخصم 20% لفترة محدودة 👇 السعر قبل: ⁦3219 ⃁⁩ بعد"
+   },
+   {
+    "id": "1957",
+    "platform": "telegram",
+    "kind": "coupon",
+    "sent_at": "2026-12-02T10:40:08+03:00",
+    "hour_riyadh": "10:00",
+    "url": "https://t.me/promoredotme/1957",
+    "metrics": {
+     "views": 3
+    },
+    "text80": "💳 عرض من نيو بالانس خصم 10% على الموقع استخدم الكود: D1NV للمزيد من الكوبونات 👇 "
+   },
+   {
+    "id": "1956",
+    "platform": "telegram",
+    "kind": "amazon",
+    "sent_at": "2026-12-02T10:20:07+03:00",
+    "hour_riyadh": "10:00",
+    "url": "https://t.me/promoredotme/1956",
+    "metrics": {
+     "views": 3
+    },
+    "text80": "عرض من أمازون: جهاز مشي كهربائي 8275 للياقة البدنية من التيس بخصم 35% لفترة محدو"
+   },
+   {
+    "id": "1955",
+    "platform": "telegram",
+    "kind": "coupon",
+    "sent_at": "2026-12-02T10:00:08+03:00",
+    "hour_riyadh": "10:00",
+    "url": "https://t.me/promoredotme/1955",
+    "metrics": {
+     "views": 3
+    },
+    "text80": "🎟 كوبون أوسما خصم 5% على الموقع الكود: GRR2 للمزيد من الكوبونات 👇 https://www.pr"
+   },
+   {
+    "id": "1954",
+    "platform": "telegram",
+    "kind": "amazon",
+    "sent_at": "2026-12-02T09:40:07+03:00",
+    "hour_riyadh": "09:00",
+    "url": "https://t.me/promoredotme/1954",
+    "metrics": {
+     "views": 2
+    },
+    "text80": "عرض من أمازون: كرسي من إيفوماو للمكتب المنزلي بخصم 36% لفترة محدودة 👇 السعر قبل:"
+   },
+   {
+    "id": "1953",
+    "platform": "telegram",
+    "kind": "coupon",
+    "sent_at": "2026-12-02T09:20:08+03:00",
+    "hour_riyadh": "09:00",
+    "url": "https://t.me/promoredotme/1953",
+    "metrics": {
+     "views": 4
+    },
+    "text80": "💳 عرض من صن آند ساند سبورتس خصم يصل حتى 20% استخدم الكود: GFD40 للمزيد من الكوبو"
+   },
+   {
+    "id": "1952",
+    "platform": "telegram",
+    "kind": "amazon",
+    "sent_at": "2026-12-02T09:00:27+03:00",
+    "hour_riyadh": "09:00",
+    "url": "https://t.me/promoredotme/1952",
+    "metrics": {
+     "views": 4
+    },
+    "text80": "عرض من أمازون: لابتوب فيفوبوك 16\" WUXGA من اسوس بخصم 18% لفترة محدودة 👇 السعر قب"
+   },
+   {
+    "id": "1950",
+    "platform": "telegram",
+    "kind": "amazon",
+    "sent_at": "2026-12-02T08:00:43+03:00",
+    "hour_riyadh": "08:00",
+    "url": "https://t.me/promoredotme/1950",
+    "metrics": {
+     "views": 2
+    },
+    "text80": "🔥 خصم 33% على كرسي مكتب كبير وطويل من ايفوماو من أمازون لفترة محدودة 👇 السعر قبل"
+   },
+   {
+    "id": "1949",
+    "platform": "telegram",
+    "kind": "coupon",
+    "sent_at": "2026-12-02T07:30:08+03:00",
+    "hour_riyadh": "07:00",
+    "url": "https://t.me/promoredotme/1949",
+    "metrics": {
+     "views": 4
+    },
+    "text80": "🎟 كوبون مترو برازيل خصم 10% على الموقع الكود: DCM43 للمزيد من الكوبونات 👇 https:"
+   },
+   {
+    "id": "1948",
+    "platform": "telegram",
+    "kind": "amazon",
+    "sent_at": "2026-12-02T07:00:42+03:00",
+    "hour_riyadh": "07:00",
+    "url": "https://t.me/promoredotme/1948",
+    "metrics": {
+     "views": 5
+    },
+    "text80": "عرض من أمازون: مايكروسوفت سيرفس برو بخصم 24% لفترة محدودة 👇 السعر قبل: ⁦7599 ⃁⁩ "
+   },
+   {
+    "id": "1947",
+    "platform": "telegram",
+    "kind": "coupon",
+    "sent_at": "2026-12-02T01:10:09+03:00",
+    "hour_riyadh": "01:00",
+    "url": "https://t.me/promoredotme/1947",
+    "metrics": {
+     "views": 4
+    },
+    "text80": "✨ كود خصم جديد لـ إتش آند إم خصم 10% على السعر الكامل الكود: DIP7 للمزيد من الكو"
+   },
+   {
+    "id": "1946",
+    "platform": "telegram",
+    "kind": "amazon",
+    "sent_at": "2026-12-02T00:50:07+03:00",
+    "hour_riyadh": "00:00",
+    "url": "https://t.me/promoredotme/1946",
+    "metrics": {
+     "views": 3
+    },
+    "text80": "عرض من أمازون: حامل أجهزة إلكترونية متنقلة من يو جرين لهواتف بخصم 25% لفترة محدو"
+   },
+   {
+    "id": "1945",
+    "platform": "telegram",
+    "kind": "coupon",
+    "sent_at": "2026-12-02T00:30:08+03:00",
+    "hour_riyadh": "00:00",
+    "url": "https://t.me/promoredotme/1945",
+    "metrics": {
+     "views": 2
+    },
+    "text80": "للتذكير: كوبون أوسما خصم 5% على الموقع الكود: GRR2 للمزيد من الكوبونات 👇 https:/"
+   },
+   {
+    "id": "1944",
+    "platform": "telegram",
+    "kind": "amazon",
+    "sent_at": "2026-12-02T00:20:28+03:00",
+    "hour_riyadh": "00:00",
+    "url": "https://t.me/promoredotme/1944",
+    "metrics": {
+     "views": 2
+    },
+    "text80": "🛒 عرض جديد: خاتم ذكي Oura Ring 5 خصم 20% لفترة محدودة على أمازون 👇 السعر قبل: ⁦2"
+   },
+   {
+    "id": "1943",
+    "platform": "telegram",
+    "kind": "coupon",
+    "sent_at": "2026-12-02T00:10:08+03:00",
+    "hour_riyadh": "00:00",
+    "url": "https://t.me/promoredotme/1943",
+    "metrics": {
+     "views": 2
+    },
+    "text80": "💳 عرض من نيو بالانس خصم 10% على الموقع استخدم الكود: D1NV للمزيد من الكوبونات 👇 "
+   },
+   {
+    "id": "1942",
+    "platform": "telegram",
+    "kind": "coupon",
+    "sent_at": "2026-12-01T23:40:11+03:00",
+    "hour_riyadh": "23:00",
+    "url": "https://t.me/promoredotme/1942",
+    "metrics": {
+     "views": 3
+    },
+    "text80": "🎟 كوبون فوت لوكر خصم 10% على الموقع الكود: DZP6 للمزيد من الكوبونات 👇 https://ww"
+   },
+   {
+    "id": "1941",
+    "platform": "telegram",
+    "kind": "amazon",
+    "sent_at": "2026-12-01T23:30:07+03:00",
+    "hour_riyadh": "23:00",
+    "url": "https://t.me/promoredotme/1941",
+    "metrics": {
+     "views": 4
+    },
+    "text80": "🔥 خصم 17% على جهاز تتبع الصحة واللياقة البدنية ووب بيك من أمازون لفترة محدودة 👇 "
+   },
+   {
+    "id": "1940",
+    "platform": "telegram",
+    "kind": "coupon",
+    "sent_at": "2026-12-01T23:25:08+03:00",
+    "hour_riyadh": "23:00",
+    "url": "https://t.me/promoredotme/1940",
+    "metrics": {
+     "views": 4
+    },
+    "text80": "🛍️ رايت بايت خصم 15% الكود: RSA94 للمزيد من الكوبونات 👇 https://www.promore.me/p"
+   },
+   {
+    "id": "1939",
+    "platform": "telegram",
+    "kind": "amazon",
+    "sent_at": "2026-12-01T23:20:07+03:00",
+    "hour_riyadh": "23:00",
+    "url": "https://t.me/promoredotme/1939",
+    "metrics": {
+     "views": 3
+    },
+    "text80": "عرض من أمازون: فريزر من إل جي بخصم 49% لفترة محدودة 👇 السعر قبل: ⁦6 ⃁⁩ بعد الخصم"
+   },
+   {
+    "id": "1938",
+    "platform": "telegram",
+    "kind": "amazon",
+    "sent_at": "2026-12-01T23:15:08+03:00",
+    "hour_riyadh": "23:00",
+    "url": "https://t.me/promoredotme/1938",
+    "metrics": {
+     "views": 3
+    },
+    "text80": "💥 كرسي مكتب كبير وطويل من ايفوماو بخصم 34% لدى أمازون العرض لفترة محدودة فقط! ال"
+   },
+   {
+    "id": "1937",
+    "platform": "telegram",
+    "kind": "amazon",
+    "sent_at": "2026-12-01T23:10:07+03:00",
+    "hour_riyadh": "23:00",
+    "url": "https://t.me/promoredotme/1937",
+    "metrics": {
+     "views": 3
+    },
+    "text80": "💥 ليفويت منقي هواء ذكي لغرفة النوم المنزلية بخصم 40% لدى أمازون العرض لفترة محدو"
+   },
+   {
+    "id": "1936",
+    "platform": "telegram",
+    "kind": "coupon",
+    "sent_at": "2026-12-01T23:05:08+03:00",
+    "hour_riyadh": "23:00",
+    "url": "https://t.me/promoredotme/1936",
+    "metrics": {
+     "views": 3
+    },
+    "text80": "💳 عرض من سكوات وولف خصم 15% على الموقع استخدم الكود: kt38 للمزيد من الكوبونات 👇 "
+   },
+   {
+    "id": "1935",
+    "platform": "telegram",
+    "kind": "amazon",
+    "sent_at": "2026-12-01T23:00:07+03:00",
+    "hour_riyadh": "23:00",
+    "url": "https://t.me/promoredotme/1935",
+    "metrics": {
+     "views": 3
+    },
+    "text80": "🛒 عرض جديد: مكنسة وممسحة كيو ريفو 2 برو من روبوروك خصم 20% لفترة محدودة على أماز"
+   },
+   {
+    "id": "1934",
+    "platform": "telegram",
+    "kind": "coupon",
+    "sent_at": "2026-12-01T22:55:09+03:00",
+    "hour_riyadh": "22:00",
+    "url": "https://t.me/promoredotme/1934",
+    "metrics": {
+     "views": 3
+    },
+    "text80": "✨ كود خصم جديد لـ Kanaa خصم 15% على الموقع الكود: AFF04 للمزيد من الكوبونات 👇 ht"
+   },
+   {
+    "id": "1933",
+    "platform": "telegram",
+    "kind": "amazon",
+    "sent_at": "2026-12-01T22:50:07+03:00",
+    "hour_riyadh": "22:00",
+    "url": "https://t.me/promoredotme/1933",
+    "metrics": {
+     "views": 3
+    },
+    "text80": "🛒 عرض جديد: شاشة ألعاب OLED من ماجيستي 27 بوصة 2K خصم 15% لفترة محدودة على أمازو"
+   },
+   {
+    "id": "1932",
+    "platform": "telegram",
+    "kind": "coupon",
+    "sent_at": "2026-12-01T22:45:08+03:00",
+    "hour_riyadh": "22:00",
+    "url": "https://t.me/promoredotme/1932",
+    "metrics": {
+     "views": 3
+    },
+    "text80": "💳 عرض من Florose خصم 15% على الموقع استخدم الكود: FL21 للمزيد من الكوبونات 👇 htt"
+   },
+   {
+    "id": "1931",
+    "platform": "telegram",
+    "kind": "amazon",
+    "sent_at": "2026-12-01T22:40:27+03:00",
+    "hour_riyadh": "22:00",
+    "url": "https://t.me/promoredotme/1931",
+    "metrics": {
+     "views": 2
+    },
+    "text80": "🔥 خصم 20% على Oura Ring 5 ذهب من أمازون لفترة محدودة 👇 السعر قبل: ⁦2199 ⃁⁩ بعد ا"
+   },
+   {
+    "id": "1930",
+    "platform": "telegram",
+    "kind": "coupon",
+    "sent_at": "2026-12-01T22:35:08+03:00",
+    "hour_riyadh": "22:00",
+    "url": "https://t.me/promoredotme/1930",
+    "metrics": {
+     "views": 2
+    },
+    "text80": "✨ كود خصم جديد لـ يولا خصم 15% على الموقع الكود: DENQ للمزيد من الكوبونات 👇 http"
+   },
+   {
+    "id": "1929",
+    "platform": "telegram",
+    "kind": "coupon",
+    "sent_at": "2026-12-01T22:30:09+03:00",
+    "hour_riyadh": "22:00",
+    "url": "https://t.me/promoredotme/1929",
+    "metrics": {
+     "views": 2
+    },
+    "text80": "للتذكير: كوبون Cartlow خصم 15% على الموقع الكود: ZZ92 للمزيد من الكوبونات 👇 http"
+   },
+   {
+    "id": "1928",
+    "platform": "telegram",
+    "kind": "coupon",
+    "sent_at": "2026-12-01T22:25:08+03:00",
+    "hour_riyadh": "22:00",
+    "url": "https://t.me/promoredotme/1928",
+    "metrics": {
+     "views": 2
+    },
+    "text80": "🎟 كوبون أندر 500 خصم 5% الكود: MEALS6 للمزيد من الكوبونات 👇 https://www.promore."
+   },
+   {
+    "id": "1927",
+    "platform": "telegram",
+    "kind": "coupon",
+    "sent_at": "2026-12-01T22:20:08+03:00",
+    "hour_riyadh": "22:00",
+    "url": "https://t.me/promoredotme/1927",
+    "metrics": {
+     "views": 3
+    },
+    "text80": "للتذكير: كوبون ريزنج كينز خصم 40% على أول طلب الكود: D59JHYXW للمزيد من الكوبونا"
+   },
+   {
+    "id": "1926",
+    "platform": "telegram",
+    "kind": "coupon",
+    "sent_at": "2026-12-01T22:15:13+03:00",
+    "hour_riyadh": "22:00",
+    "url": "https://t.me/promoredotme/1926",
+    "metrics": {
+     "views": 3
+    },
+    "text80": "🛍️ مدركير خصم 5% على أول طلب الكود: DWCPI للمزيد من الكوبونات 👇 https://www.prom"
+   },
+   {
+    "id": "1925",
+    "platform": "telegram",
+    "kind": "coupon",
+    "sent_at": "2026-12-01T22:10:09+03:00",
+    "hour_riyadh": "22:00",
+    "url": "https://t.me/promoredotme/1925",
+    "metrics": {
+     "views": 3
+    },
+    "text80": "✨ كود خصم جديد لـ تويو خصم 10 ريال الكود: G206 للمزيد من الكوبونات 👇 https://www"
+   },
+   {
+    "id": "1924",
+    "platform": "telegram",
+    "kind": "coupon",
+    "sent_at": "2026-12-01T22:05:09+03:00",
+    "hour_riyadh": "22:00",
+    "url": "https://t.me/promoredotme/1924",
+    "metrics": {
+     "views": 3
+    },
+    "text80": "🛍️ إيزاي هير خصم يصل حتى 10% الكود: ARABIC للمزيد من الكوبونات 👇 https://www.pro"
+   },
+   {
+    "id": "1923",
+    "platform": "telegram",
+    "kind": "coupon",
+    "sent_at": "2026-12-01T22:00:04+03:00",
+    "hour_riyadh": "22:00",
+    "url": "https://t.me/promoredotme/1923",
+    "metrics": {
+     "views": 3
+    },
+    "text80": "للتذكير: كوبون واتسونز خصم 10% على الموقع الكود: WA93 للمزيد من الكوبونات 👇 http"
+   },
+   {
+    "id": "1922",
+    "platform": "telegram",
+    "kind": "coupon",
+    "sent_at": "2026-12-01T21:55:08+03:00",
+    "hour_riyadh": "21:00",
+    "url": "https://t.me/promoredotme/1922",
+    "metrics": {
+     "views": 3
+    },
+    "text80": "🎟 كوبون نون ناو خصم 10% مع توصيل مجاني الكود: OWW6 للمزيد من الكوبونات 👇 https:/"
+   },
+   {
+    "id": "1921",
+    "platform": "telegram",
+    "kind": "amazon",
+    "sent_at": "2026-12-01T21:50:07+03:00",
+    "hour_riyadh": "21:00",
+    "url": "https://t.me/promoredotme/1921",
+    "metrics": {
+     "views": 2
+    },
+    "text80": "🛒 عرض جديد: كرسي مكتب كبير وطويل من ايفوماو خصم 34% لفترة محدودة على أمازون 👇 ال"
+   },
+   {
+    "id": "1920",
+    "platform": "telegram",
+    "kind": "coupon",
+    "sent_at": "2026-12-01T21:45:08+03:00",
+    "hour_riyadh": "21:00",
+    "url": "https://t.me/promoredotme/1920",
+    "metrics": {
+     "views": 3
+    },
+    "text80": "💳 عرض من مترو برازيل خصم 10% على الموقع استخدم الكود: DCM43 للمزيد من الكوبونات "
+   },
+   {
+    "id": "1919",
+    "platform": "telegram",
+    "kind": "amazon",
+    "sent_at": "2026-12-01T21:40:07+03:00",
+    "hour_riyadh": "21:00",
+    "url": "https://t.me/promoredotme/1919",
+    "metrics": {
+     "views": 3
+    },
+    "text80": "عرض من أمازون: ثلاجة من إديسون بخصم 47% لفترة محدودة 👇 السعر قبل: ⁦3 ⃁⁩ بعد الخص"
+   },
+   {
+    "id": "1918",
+    "platform": "telegram",
+    "kind": "amazon",
+    "sent_at": "2026-12-01T21:35:07+03:00",
+    "hour_riyadh": "21:00",
+    "url": "https://t.me/promoredotme/1918",
+    "metrics": {
+     "views": 3
+    },
+    "text80": "🌙 أفضل عروض اليوم على أمازون 2026-12-01 1. 🔥 خصم 20% — Oura Ring 5 فضة مصقولة ال"
+   },
+   {
+    "id": "1917",
+    "platform": "telegram",
+    "kind": "coupon",
+    "sent_at": "2026-12-01T21:30:09+03:00",
+    "hour_riyadh": "21:00",
+    "url": "https://t.me/promoredotme/1917",
+    "metrics": {
+     "views": 3
+    },
+    "text80": "✨ كود خصم جديد لـ شارلوت تيلبوري خصم 15% على السعر الكامل الكود: TT8L للمزيد من "
+   },
+   {
+    "id": "1916",
+    "platform": "telegram",
+    "kind": "amazon",
+    "sent_at": "2026-12-01T21:25:07+03:00",
+    "hour_riyadh": "21:00",
+    "url": "https://t.me/promoredotme/1916",
+    "metrics": {
+     "views": 3
+    },
+    "text80": "💥 زيت زيتون الجوف عضوي بكر ممتاز بخصم 29% لدى أمازون العرض لفترة محدودة فقط! الس"
+   },
+   {
+    "id": "1915",
+    "platform": "telegram",
+    "kind": "coupon",
+    "sent_at": "2026-12-01T21:20:08+03:00",
+    "hour_riyadh": "21:00",
+    "url": "https://t.me/promoredotme/1915",
+    "metrics": {
+     "views": 2
+    },
+    "text80": "🎟 كوبون فاشن.سا خصم 15% على الموقع الكود: DEXU للمزيد من الكوبونات 👇 https://www"
+   },
+   {
+    "id": "1914",
+    "platform": "telegram",
+    "kind": "amazon",
+    "sent_at": "2026-12-01T21:15:07+03:00",
+    "hour_riyadh": "21:00",
+    "url": "https://t.me/promoredotme/1914",
+    "metrics": {
+     "views": 3
+    },
+    "text80": "🛒 عرض جديد: تلفزيون ذكي 98UT90006LA من ال جي خصم 20% لفترة محدودة على أمازون 👇 ا"
+   },
+   {
+    "id": "1913",
+    "platform": "telegram",
+    "kind": "coupon",
+    "sent_at": "2026-12-01T21:10:09+03:00",
+    "hour_riyadh": "21:00",
+    "url": "https://t.me/promoredotme/1913",
+    "metrics": {
+     "views": 3
+    },
+    "text80": "✨ كود خصم جديد لـ صن آند ساند سبورتس خصم يصل حتى 20% الكود: GFD40 للمزيد من الكو"
+   },
+   {
+    "id": "1912",
+    "platform": "telegram",
+    "kind": "amazon",
+    "sent_at": "2026-12-01T21:09:28+03:00",
+    "hour_riyadh": "21:00",
+    "url": "https://t.me/promoredotme/1912",
+    "metrics": {
+     "views": 4
+    },
+    "text80": "📖 أبرز عروض أمازون السعودية هذا الأسبوع (26 نوفمبر – 1 ديسمبر 2026) https://www."
+   },
+   {
+    "id": "1911",
+    "platform": "telegram",
+    "kind": "amazon",
+    "sent_at": "2026-12-01T21:05:27+03:00",
+    "hour_riyadh": "21:00",
+    "url": "https://t.me/promoredotme/1911",
+    "metrics": {
+     "views": 3
+    },
+    "text80": "💥 Oura Ring 5 فضة مصقولة بخصم 20% لدى أمازون العرض لفترة محدودة فقط! السعر قبل: "
+   },
+   {
+    "id": "1910",
+    "platform": "telegram",
+    "kind": "coupon",
+    "sent_at": "2026-12-01T21:00:10+03:00",
+    "hour_riyadh": "21:00",
+    "url": "https://t.me/promoredotme/1910",
+    "metrics": {
+     "views": 4
+    },
+    "text80": "للتذكير: كوبون يوبي خصم يصل حتى 5% على الموقع الكود: UBUD425 للمزيد من الكوبونات"
+   },
+   {
+    "id": "1909",
+    "platform": "telegram",
+    "kind": "amazon",
+    "sent_at": "2026-12-01T20:55:07+03:00",
+    "hour_riyadh": "20:00",
+    "url": "https://t.me/promoredotme/1909",
+    "metrics": {
+     "views": 4
+    },
+    "text80": "خصم رائع 19% على سماعة راس بلوتوث ساوند كور لايف من انكر عبر أمازون لفترة محدودة"
+   },
+   {
+    "id": "1908",
+    "platform": "telegram",
+    "kind": "coupon",
+    "sent_at": "2026-12-01T20:50:09+03:00",
+    "hour_riyadh": "20:00",
+    "url": "https://t.me/promoredotme/1908",
+    "metrics": {
+     "views": 4
+    },
+    "text80": "🛍️ ماج خصم 15% على السعر الكامل الكود: MA9 للمزيد من الكوبونات 👇 https://www.pro"
+   },
+   {
+    "id": "1907",
+    "platform": "telegram",
+    "kind": "amazon",
+    "sent_at": "2026-12-01T20:45:07+03:00",
+    "hour_riyadh": "20:00",
+    "url": "https://t.me/promoredotme/1907",
+    "metrics": {
+     "views": 3
+    },
+    "text80": "🛒 عرض جديد: باور بانك من سامسونج خصم 26% لفترة محدودة على أمازون 👇 السعر: ⁦249.1"
+   },
+   {
+    "id": "1906",
+    "platform": "telegram",
+    "kind": "coupon",
+    "sent_at": "2026-12-01T20:40:08+03:00",
+    "hour_riyadh": "20:00",
+    "url": "https://t.me/promoredotme/1906",
+    "metrics": {
+     "views": 3
+    },
+    "text80": "💳 عرض من موجي خصم 10% على السعر الكامل استخدم الكود: D2096 للمزيد من الكوبونات 👇"
+   },
+   {
+    "id": "1905",
+    "platform": "telegram",
+    "kind": "amazon",
+    "sent_at": "2026-12-01T20:35:07+03:00",
+    "hour_riyadh": "20:00",
+    "url": "https://t.me/promoredotme/1905",
+    "metrics": {
+     "views": 3
+    },
+    "text80": "خصم رائع 17% على شاشة ألعاب MO27Q28G OLED 27 بوصة من جيجابايت عبر أمازون لفترة م"
+   },
+   {
+    "id": "1904",
+    "platform": "telegram",
+    "kind": "coupon",
+    "sent_at": "2026-12-01T20:30:08+03:00",
+    "hour_riyadh": "20:00",
+    "url": "https://t.me/promoredotme/1904",
+    "metrics": {
+     "views": 3
+    },
+    "text80": "✨ كود خصم جديد لـ كروكس خصم 5% على الموقع الكود: RN للمزيد من الكوبونات 👇 https:"
+   },
+   {
+    "id": "1903",
+    "platform": "telegram",
+    "kind": "amazon",
+    "sent_at": "2026-12-01T20:25:07+03:00",
+    "hour_riyadh": "20:00",
+    "url": "https://t.me/promoredotme/1903",
+    "metrics": {
+     "views": 3
+    },
+    "text80": "🛒 عرض جديد: كلينكس مناديل وجه نايلون فائق القوة طبقتان خصم 52% لفترة محدودة على "
+   },
+   {
+    "id": "1902",
+    "platform": "telegram",
+    "kind": "coupon",
+    "sent_at": "2026-12-01T20:20:08+03:00",
+    "hour_riyadh": "20:00",
+    "url": "https://t.me/promoredotme/1902",
+    "metrics": {
+     "views": 3
+    },
+    "text80": "🛍️ فيكتوريا سيكريت خصم 10% على السعر الكامل الكود: DTCJ للمزيد من الكوبونات 👇 ht"
+   },
+   {
+    "id": "1901",
+    "platform": "telegram",
+    "kind": "amazon",
+    "sent_at": "2026-12-01T20:15:07+03:00",
+    "hour_riyadh": "20:00",
+    "url": "https://t.me/promoredotme/1901",
+    "metrics": {
+     "views": 3
+    },
+    "text80": "🛒 عرض جديد: مكنسة وممسحة روبوت كيو فيو 2 من روبوروك خصم 20% لفترة محدودة على أما"
+   },
+   {
+    "id": "1900",
+    "platform": "telegram",
+    "kind": "coupon",
+    "sent_at": "2026-12-01T20:10:08+03:00",
+    "hour_riyadh": "20:00",
+    "url": "https://t.me/promoredotme/1900",
+    "metrics": {
+     "views": 3
+    },
+    "text80": "💳 عرض من كولومبيا خصم 10% على الموقع استخدم الكود: CLM31 للمزيد من الكوبونات 👇 h"
+   },
+   {
+    "id": "1899",
+    "platform": "telegram",
+    "kind": "amazon",
+    "sent_at": "2026-12-01T20:05:06+03:00",
+    "hour_riyadh": "20:00",
+    "url": "https://t.me/promoredotme/1899",
+    "metrics": {
+     "views": 3
+    },
+    "text80": "💥 هاتف HONOR X9d 5G بخصم 18% لدى أمازون العرض لفترة محدودة فقط! السعر قبل: ⁦1599"
+   },
+   {
+    "id": "1898",
+    "platform": "telegram",
+    "kind": "coupon",
+    "sent_at": "2026-12-01T20:00:08+03:00",
+    "hour_riyadh": "20:00",
+    "url": "https://t.me/promoredotme/1898",
+    "metrics": {
+     "views": 3
+    },
+    "text80": "🎟 كوبون نون كاش باك يصل حتى 10% الكود: NDC50 للمزيد من الكوبونات 👇 https://www.p"
+   },
+   {
+    "id": "1897",
+    "platform": "telegram",
+    "kind": "amazon",
+    "sent_at": "2026-12-01T19:50:07+03:00",
+    "hour_riyadh": "19:00",
+    "url": "https://t.me/promoredotme/1897",
+    "metrics": {
+     "views": 3
+    },
+    "text80": "عرض من أمازون: مكنسة وممسحة روبوتية ديبوت T30S برو من ايكوفاكس بخصم 70% لفترة مح"
+   },
+   {
+    "id": "1896",
+    "platform": "telegram",
+    "kind": "coupon",
+    "sent_at": "2026-12-01T19:40:08+03:00",
+    "hour_riyadh": "19:00",
+    "url": "https://t.me/promoredotme/1896",
+    "metrics": {
+     "views": 3
+    },
+    "text80": "🛍️ إستاي خصم 20% على الموقع الكود: EST36 للمزيد من الكوبونات 👇 https://www.promo"
+   },
+   {
+    "id": "1895",
+    "platform": "telegram",
+    "kind": "amazon",
+    "sent_at": "2026-12-01T19:30:28+03:00",
+    "hour_riyadh": "19:00",
+    "url": "https://t.me/promoredotme/1895",
+    "metrics": {
+     "views": 4
+    },
+    "text80": "🛒 عرض جديد: LG ثلاجة LT23CBBMIV بحامل علوي خصم 15% لفترة محدودة على أمازون 👇 الس"
+   },
+   {
+    "id": "1894",
+    "platform": "telegram",
+    "kind": "coupon",
+    "sent_at": "2026-12-01T19:20:08+03:00",
+    "hour_riyadh": "19:00",
+    "url": "https://t.me/promoredotme/1894",
+    "metrics": {
+     "views": 3
+    },
+    "text80": "💳 عرض من جيني خصم يصل حتى 40% على الموقع استخدم الكود: AAKW للمزيد من الكوبونات "
+   },
+   {
+    "id": "1893",
+    "platform": "telegram",
+    "kind": "amazon",
+    "sent_at": "2026-12-01T19:10:41+03:00",
+    "hour_riyadh": "19:00",
+    "url": "https://t.me/promoredotme/1893",
+    "metrics": {
+     "views": 5
+    },
+    "text80": "💥 شاشة كمبيوتر مسطحة FHD 100Hz من كروا بخصم 19% لدى أمازون العرض لفترة محدودة فق"
+   },
+   {
+    "id": "1892",
+    "platform": "telegram",
+    "kind": "telegram_card",
+    "sent_at": "2026-12-01T19:00:07+03:00",
+    "hour_riyadh": "19:00",
+    "url": "https://t.me/promoredotme/1892",
+    "metrics": {
+     "views": 5
+    },
+    "text80": "وفّر على أهلك وربعك 💸 أرسل لهم القناة عشان يوصلهم كل كود خصم جديد. رابط القناة 👇"
+   },
+   {
+    "id": "1891",
+    "platform": "telegram",
+    "kind": "amazon",
+    "sent_at": "2026-12-01T18:50:41+03:00",
+    "hour_riyadh": "18:00",
+    "url": "https://t.me/promoredotme/1891",
+    "metrics": {
+     "views": 5
+    },
+    "text80": "🔥 خصم 48% على هجيز العناية الفائقة حفائض بشريط لاصق من أمازون لفترة محدودة 👇 الس"
+   },
+   {
+    "id": "1890",
+    "platform": "telegram",
+    "kind": "coupon",
+    "sent_at": "2026-12-01T18:40:08+03:00",
+    "hour_riyadh": "18:00",
+    "url": "https://t.me/promoredotme/1890",
+    "metrics": {
+     "views": 4
+    },
+    "text80": "للتذكير: كوبون إتش آند إم خصم 10% على السعر الكامل الكود: DWMX للمزيد من الكوبون"
+   },
+   {
+    "id": "1889",
+    "platform": "telegram",
+    "kind": "amazon",
+    "sent_at": "2026-12-01T18:30:41+03:00",
+    "hour_riyadh": "18:00",
+    "url": "https://t.me/promoredotme/1889",
+    "metrics": {
+     "views": 4
+    },
+    "text80": "🛒 عرض جديد: جوال سامسونج جالكسي S25 الترا خصم 44% لفترة محدودة على أمازون 👇 السع"
+   },
+   {
+    "id": "1888",
+    "platform": "telegram",
+    "kind": "coupon",
+    "sent_at": "2026-12-01T18:20:07+03:00",
+    "hour_riyadh": "18:00",
+    "url": "https://t.me/promoredotme/1888",
+    "metrics": {
+     "views": 4
+    },
+    "text80": "💳 عرض من أوسما خصم 5% على الموقع استخدم الكود: GRR2 للمزيد من الكوبونات 👇 https:"
+   },
+   {
+    "id": "1887",
+    "platform": "telegram",
+    "kind": "amazon",
+    "sent_at": "2026-12-01T18:10:06+03:00",
+    "hour_riyadh": "18:00",
+    "url": "https://t.me/promoredotme/1887",
+    "metrics": {
+     "views": 3
+    },
+    "text80": "🔥 خصم 17% على ايباد اير من آبل من أمازون لفترة محدودة 👇 السعر قبل: ⁦3499 ⃁⁩ بعد "
+   },
+   {
+    "id": "1886",
+    "platform": "telegram",
+    "kind": "coupon",
+    "sent_at": "2026-12-01T18:00:08+03:00",
+    "hour_riyadh": "18:00",
+    "url": "https://t.me/promoredotme/1886",
+    "metrics": {
+     "views": 4
+    },
+    "text80": "🎟 كوبون نيو بالانس خصم 10% على الموقع الكود: D1NV للمزيد من الكوبونات 👇 https://"
+   },
+   {
+    "id": "1885",
+    "platform": "telegram",
+    "kind": "amazon",
+    "sent_at": "2026-12-01T17:50:08+03:00",
+    "hour_riyadh": "17:00",
+    "url": "https://t.me/promoredotme/1885",
+    "metrics": {
+     "views": 4
+    },
+    "text80": "عرض من أمازون: مجفف ومصفف شعر دايسون اير راب متعدد الاستخدامات بخصم 26% لفترة مح"
+   },
+   {
+    "id": "1884",
+    "platform": "telegram",
+    "kind": "coupon",
+    "sent_at": "2026-12-01T17:40:07+03:00",
+    "hour_riyadh": "17:00",
+    "url": "https://t.me/promoredotme/1884",
+    "metrics": {
+     "views": 4
+    },
+    "text80": "🛍️ فوت لوكر خصم 10% على الموقع الكود: DG7J للمزيد من الكوبونات 👇 https://www.pro"
+   },
+   {
+    "id": "1883",
+    "platform": "telegram",
+    "kind": "amazon",
+    "sent_at": "2026-12-01T17:30:07+03:00",
+    "hour_riyadh": "17:00",
+    "url": "https://t.me/promoredotme/1883",
+    "metrics": {
+     "views": 4
+    },
+    "text80": "خصم رائع 34% على جوال سامسونج جالكسي S26 الترا عبر أمازون لفترة محدودة 👇 السعر ق"
+   },
+   {
+    "id": "1882",
+    "platform": "telegram",
+    "kind": "coupon",
+    "sent_at": "2026-12-01T17:20:08+03:00",
+    "hour_riyadh": "17:00",
+    "url": "https://t.me/promoredotme/1882",
+    "metrics": {
+     "views": 4
+    },
+    "text80": "✨ كود خصم جديد لـ رايت بايت خصم 15% الكود: RSA94 للمزيد من الكوبونات 👇 https://w"
+   },
+   {
+    "id": "1881",
+    "platform": "telegram",
+    "kind": "amazon",
+    "sent_at": "2026-12-01T17:10:08+03:00",
+    "hour_riyadh": "17:00",
+    "url": "https://t.me/promoredotme/1881",
+    "metrics": {
+     "views": 4
+    },
+    "text80": "خصم رائع 35% على جهاز مشي كهربائي 8275 للياقة البدنية من التيس عبر أمازون لفترة "
+   },
+   {
+    "id": "1880",
+    "platform": "telegram",
+    "kind": "coupon",
+    "sent_at": "2026-12-01T17:00:07+03:00",
+    "hour_riyadh": "17:00",
+    "url": "https://t.me/promoredotme/1880",
+    "metrics": {
+     "views": 3
+    },
+    "text80": "💳 عرض من سكوات وولف خصم 15% على الموقع استخدم الكود: kt38 للمزيد من الكوبونات 👇 "
+   },
+   {
+    "id": "1879",
+    "platform": "telegram",
+    "kind": "amazon",
+    "sent_at": "2026-12-01T16:40:41+03:00",
+    "hour_riyadh": "16:00",
+    "url": "https://t.me/promoredotme/1879",
+    "metrics": {
+     "views": 4
+    },
+    "text80": "💥 شاشة ألعاب من اسوس بخصم 15% لدى أمازون العرض لفترة محدودة فقط! السعر قبل: ⁦469"
+   },
+   {
+    "id": "1878",
+    "platform": "telegram",
+    "kind": "amazon",
+    "sent_at": "2026-12-01T16:20:09+03:00",
+    "hour_riyadh": "16:00",
+    "url": "https://t.me/promoredotme/1878",
+    "metrics": {
+     "views": 4
+    },
+    "text80": "🔥 بدأت عروض بطاقات ميم على أمازون خصم 20٪ حتى 150 ⃁ — الكود Meem20 — حتى 14 ديسم"
+   },
+   {
+    "id": "1877",
+    "platform": "telegram",
+    "kind": "amazon",
+    "sent_at": "2026-12-01T16:00:09+03:00",
+    "hour_riyadh": "16:00",
+    "url": "https://t.me/promoredotme/1877",
+    "metrics": {
+     "views": 4
+    },
+    "text80": "عرض من أمازون: كرسي ألعاب من إيفوماو للمكتب و الألعاب بخصم 39% لفترة محدودة 👇 ال"
+   },
+   {
+    "id": "1876",
+    "platform": "telegram",
+    "kind": "coupon",
+    "sent_at": "2026-12-01T15:40:08+03:00",
+    "hour_riyadh": "15:00",
+    "url": "https://t.me/promoredotme/1876",
+    "metrics": {
+     "views": 4
+    },
+    "text80": "✨ كود خصم جديد لـ مترو برازيل خصم 10% على الموقع الكود: DCM43 للمزيد من الكوبونا"
+   },
+   {
+    "id": "1875",
+    "platform": "telegram",
+    "kind": "amazon",
+    "sent_at": "2026-12-01T15:20:07+03:00",
+    "hour_riyadh": "15:00",
+    "url": "https://t.me/promoredotme/1875",
+    "metrics": {
+     "views": 4
+    },
+    "text80": "💥 جهاز تتبع متتبع ام جي قابل للارتداء للصحة واللياقة البدنية بخصم 17% لدى أمازون"
+   },
+   {
+    "id": "1874",
+    "platform": "telegram",
+    "kind": "coupon",
+    "sent_at": "2026-12-01T15:00:08+03:00",
+    "hour_riyadh": "15:00",
+    "url": "https://t.me/promoredotme/1874",
+    "metrics": {
+     "views": 4
+    },
+    "text80": "🛍️ صن آند ساند سبورتس خصم يصل حتى 20% الكود: GFD40 للمزيد من الكوبونات 👇 https:/"
+   },
+   {
+    "id": "1873",
+    "platform": "telegram",
+    "kind": "amazon",
+    "sent_at": "2026-12-01T14:40:06+03:00",
+    "hour_riyadh": "14:00",
+    "url": "https://t.me/promoredotme/1873",
+    "metrics": {
+     "views": 6
+    },
+    "text80": "عرض من أمازون: ماكينة تحضير اسبرسو نصف اوتوماتيكية SES880BSS مع لمسة بخصم 22% لف"
+   },
+   {
+    "id": "1872",
+    "platform": "telegram",
+    "kind": "coupon",
+    "sent_at": "2026-12-01T14:20:08+03:00",
+    "hour_riyadh": "14:00",
+    "url": "https://t.me/promoredotme/1872",
+    "metrics": {
+     "views": 5
+    },
+    "text80": "💳 عرض من كروكس خصم 5% على الموقع استخدم الكود: RN للمزيد من الكوبونات 👇 https://"
+   },
+   {
+    "id": "1871",
+    "platform": "telegram",
+    "kind": "amazon",
+    "sent_at": "2026-12-01T14:00:28+03:00",
+    "hour_riyadh": "14:00",
+    "url": "https://t.me/promoredotme/1871",
+    "metrics": {
+     "views": 8
+    },
+    "text80": "عرض من أمازون: طابعة كرياليتي اندر 3 في 3 اس اي بخصم 19% لفترة محدودة 👇 السعر قب"
+   },
+   {
+    "id": "1870",
+    "platform": "telegram",
+    "kind": "coupon",
+    "sent_at": "2026-12-01T13:50:08+03:00",
+    "hour_riyadh": "13:00",
+    "url": "https://t.me/promoredotme/1870",
+    "metrics": {
+     "views": 5
+    },
+    "text80": "🎟 كوبون فيكتوريا سيكريت خصم 10% على السعر الكامل الكود: DTCJ للمزيد من الكوبونات"
+   },
+   {
+    "id": "1869",
+    "platform": "telegram",
+    "kind": "amazon",
+    "sent_at": "2026-12-01T13:40:42+03:00",
+    "hour_riyadh": "13:00",
+    "url": "https://t.me/promoredotme/1869",
+    "metrics": {
+     "views": 5
+    },
+    "text80": "🛒 عرض جديد: حزمة أداة الكي المتكاملة من فيليبس خصم 54% لفترة محدودة على أمازون 👇"
+   },
+   {
+    "id": "1868",
+    "platform": "telegram",
+    "kind": "coupon",
+    "sent_at": "2026-12-01T13:30:08+03:00",
+    "hour_riyadh": "13:00",
+    "url": "https://t.me/promoredotme/1868",
+    "metrics": {
+     "views": 4
+    },
+    "text80": "💳 عرض من نون كاش باك يصل حتى 10% استخدم الكود: NDX13 للمزيد من الكوبونات 👇 https"
+   },
+   {
+    "id": "1867",
+    "platform": "telegram",
+    "kind": "amazon",
+    "sent_at": "2026-12-01T13:20:41+03:00",
+    "hour_riyadh": "13:00",
+    "url": "https://t.me/promoredotme/1867",
+    "metrics": {
+     "views": 4
+    },
+    "text80": "💥 جوال سامسونج جالكسي S25 الترا بالذكاء الاصطناعي سعة بخصم 36% لدى أمازون العرض "
+   },
+   {
+    "id": "1866",
+    "platform": "telegram",
+    "kind": "coupon",
+    "sent_at": "2026-12-01T13:10:08+03:00",
+    "hour_riyadh": "13:00",
+    "url": "https://t.me/promoredotme/1866",
+    "metrics": {
+     "views": 5
+    },
+    "text80": "✨ كود خصم جديد لـ جيني خصم يصل حتى 40% على الموقع الكود: AAKW للمزيد من الكوبونا"
+   },
+   {
+    "id": "1865",
+    "platform": "telegram",
+    "kind": "amazon",
+    "sent_at": "2026-12-01T13:00:07+03:00",
+    "hour_riyadh": "13:00",
+    "url": "https://t.me/promoredotme/1865",
+    "metrics": {
+     "views": 5
+    },
+    "text80": "🛒 عرض جديد: وسادة للنوم ناعمة الملمس قابلة للتعديل من إسفنج خصم 43% لفترة محدودة"
+   },
+   {
+    "id": "1864",
+    "platform": "telegram",
+    "kind": "coupon",
+    "sent_at": "2026-12-01T12:50:08+03:00",
+    "hour_riyadh": "12:00",
+    "url": "https://t.me/promoredotme/1864",
+    "metrics": {
+     "views": 4
+    },
+    "text80": "🎟 كوبون إستاي خصم 20% على الموقع الكود: EST36 للمزيد من الكوبونات 👇 https://www."
+   },
+   {
+    "id": "1863",
+    "platform": "telegram",
+    "kind": "amazon",
+    "sent_at": "2026-12-01T12:40:07+03:00",
+    "hour_riyadh": "12:00",
+    "url": "https://t.me/promoredotme/1863",
+    "metrics": {
+     "views": 4
+    },
+    "text80": "عرض من أمازون: مكنسة كهربائية ستراتوس عمودية لاسلكية من شارك بخصم 32% لفترة محدو"
+   },
+   {
+    "id": "1862",
+    "platform": "telegram",
+    "kind": "coupon",
+    "sent_at": "2026-12-01T12:30:08+03:00",
+    "hour_riyadh": "12:00",
+    "url": "https://t.me/promoredotme/1862",
+    "metrics": {
+     "views": 4
+    },
+    "text80": "💳 عرض من إتش آند إم خصم 10% على السعر الكامل استخدم الكود: DIP7 للمزيد من الكوبو"
+   },
+   {
+    "id": "1861",
+    "platform": "telegram",
+    "kind": "amazon",
+    "sent_at": "2026-12-01T12:20:42+03:00",
+    "hour_riyadh": "12:00",
+    "url": "https://t.me/promoredotme/1861",
+    "metrics": {
+     "views": 4
+    },
+    "text80": "خصم رائع 33% على قلاية هوائية مقلاة هوائية فودي ثنائية المنطقة بدرجين و6 وظائف ع"
+   },
+   {
+    "id": "1860",
+    "platform": "telegram",
+    "kind": "coupon",
+    "sent_at": "2026-12-01T12:10:08+03:00",
+    "hour_riyadh": "12:00",
+    "url": "https://t.me/promoredotme/1860",
+    "metrics": {
+     "views": 4
+    },
+    "text80": "🎟 كوبون موجي خصم 10% على السعر الكامل الكود: D2096 للمزيد من الكوبونات 👇 https:/"
+   },
+   {
+    "id": "1859",
+    "platform": "telegram",
+    "kind": "amazon",
+    "sent_at": "2026-12-01T12:00:42+03:00",
+    "hour_riyadh": "12:00",
+    "url": "https://t.me/promoredotme/1859",
+    "metrics": {
+     "views": 4
+    },
+    "text80": "خصم رائع 50% على عطر ليبر انتنس من ايف سان لوران للنساء عبر أمازون لفترة محدودة "
+   },
+   {
+    "id": "1858",
+    "platform": "telegram",
+    "kind": "coupon",
+    "sent_at": "2026-12-01T11:40:08+03:00",
+    "hour_riyadh": "11:00",
+    "url": "https://t.me/promoredotme/1858",
+    "metrics": {
+     "views": 5
+    },
+    "text80": "💳 عرض من نيو بالانس خصم 10% على الموقع استخدم الكود: D1NV للمزيد من الكوبونات 👇 "
+   },
+   {
+    "id": "1857",
+    "platform": "telegram",
+    "kind": "amazon",
+    "sent_at": "2026-12-01T11:20:42+03:00",
+    "hour_riyadh": "11:00",
+    "url": "https://t.me/promoredotme/1857",
+    "metrics": {
+     "views": 4
+    },
+    "text80": "🔥 خصم 17% على جهاز تتبع الصحة واللياقة البدنية ووب بيك 5.0 من أمازون لفترة محدود"
+   },
+   {
+    "id": "1856",
+    "platform": "telegram",
+    "kind": "coupon",
+    "sent_at": "2026-12-01T11:00:09+03:00",
+    "hour_riyadh": "11:00",
+    "url": "https://t.me/promoredotme/1856",
+    "metrics": {
+     "views": 4
+    },
+    "text80": "🛍️ فوت لوكر خصم 10% على الموقع الكود: DZP6 للمزيد من الكوبونات 👇 https://www.pro"
+   },
+   {
+    "id": "1855",
+    "platform": "telegram",
+    "kind": "amazon",
+    "sent_at": "2026-12-01T10:40:06+03:00",
+    "hour_riyadh": "10:00",
+    "url": "https://t.me/promoredotme/1855",
+    "metrics": {
+     "views": 4
+    },
+    "text80": "خصم رائع 19% على واجهة صوت الجاتو ويف XLR MK.2 عبر أمازون لفترة محدودة 👇 السعر ق"
+   },
+   {
+    "id": "1854",
+    "platform": "telegram",
+    "kind": "coupon",
+    "sent_at": "2026-12-01T10:20:07+03:00",
+    "hour_riyadh": "10:00",
+    "url": "https://t.me/promoredotme/1854",
+    "metrics": {
+     "views": 5
+    },
+    "text80": "💳 عرض من سكوات وولف خصم 15% على الموقع استخدم الكود: kt38 للمزيد من الكوبونات 👇 "
+   },
+   {
+    "id": "1853",
+    "platform": "telegram",
+    "kind": "amazon",
+    "sent_at": "2026-12-01T10:00:06+03:00",
+    "hour_riyadh": "10:00",
+    "url": "https://t.me/promoredotme/1853",
+    "metrics": {
+     "views": 5
+    },
+    "text80": "💥 اختر مقاسك قبل الشراء بخصم 38% لدى أمازون العرض لفترة محدودة فقط! السعر قبل: ⁦"
+   },
+   {
+    "id": "1852",
+    "platform": "telegram",
+    "kind": "coupon",
+    "sent_at": "2026-12-01T09:40:07+03:00",
+    "hour_riyadh": "09:00",
+    "url": "https://t.me/promoredotme/1852",
+    "metrics": {
+     "views": 5
+    },
+    "text80": "للتذكير: كوبون مترو برازيل خصم 10% على الموقع الكود: DCM43 للمزيد من الكوبونات 👇"
+   },
+   {
+    "id": "1851",
+    "platform": "telegram",
+    "kind": "amazon",
+    "sent_at": "2026-12-01T09:20:41+03:00",
+    "hour_riyadh": "09:00",
+    "url": "https://t.me/promoredotme/1851",
+    "metrics": {
+     "views": 4
+    },
+    "text80": "💥 كرسي مكتب كبير وطويل من القماش للمكتب المنزلي بخصم 34% لدى أمازون العرض لفترة "
+   },
+   {
+    "id": "1850",
+    "platform": "telegram",
+    "kind": "coupon",
+    "sent_at": "2026-12-01T09:00:07+03:00",
+    "hour_riyadh": "09:00",
+    "url": "https://t.me/promoredotme/1850",
+    "metrics": {
+     "views": 3
+    },
+    "text80": "💳 عرض من أوسما خصم 5% على الموقع استخدم الكود: GRR2 للمزيد من الكوبونات 👇 https:"
+   },
+   {
+    "id": "1849",
+    "platform": "telegram",
+    "kind": "amazon",
+    "sent_at": "2026-12-01T08:30:41+03:00",
+    "hour_riyadh": "08:00",
+    "url": "https://t.me/promoredotme/1849",
+    "metrics": {
+     "views": 3
+    },
+    "text80": "💥 مهد سليبي هيد بود للأطفال حديثي الولادة للسفر بخصم 38% لدى أمازون العرض لفترة "
+   },
+   {
+    "id": "1848",
+    "platform": "telegram",
+    "kind": "coupon",
+    "sent_at": "2026-12-01T08:00:09+03:00",
+    "hour_riyadh": "08:00",
+    "url": "https://t.me/promoredotme/1848",
+    "metrics": {
+     "views": 4
+    },
+    "text80": "للتذكير: كوبون صن آند ساند سبورتس خصم يصل حتى 20% الكود: GFD40 للمزيد من الكوبون"
+   },
+   {
+    "id": "1847",
+    "platform": "telegram",
+    "kind": "amazon",
+    "sent_at": "2026-12-01T07:30:40+03:00",
+    "hour_riyadh": "07:00",
+    "url": "https://t.me/promoredotme/1847",
+    "metrics": {
+     "views": 4
+    },
+    "text80": "💥 براون بالد رازور للرجال سلسلة 9 برو بلس بخصم 34% لدى أمازون العرض لفترة محدودة"
+   },
+   {
+    "id": "1846",
+    "platform": "telegram",
+    "kind": "coupon",
+    "sent_at": "2026-12-01T07:00:07+03:00",
+    "hour_riyadh": "07:00",
+    "url": "https://t.me/promoredotme/1846",
+    "metrics": {
+     "views": 3
+    },
+    "text80": "🎟 كوبون جيني خصم يصل حتى 40% على الموقع الكود: AAKW للمزيد من الكوبونات 👇 https:"
+   },
+   {
+    "id": "1845",
+    "platform": "telegram",
+    "kind": "amazon",
+    "sent_at": "2026-12-01T01:10:27+03:00",
+    "hour_riyadh": "01:00",
+    "url": "https://t.me/promoredotme/1845",
+    "metrics": {
+     "views": 6
+    },
+    "text80": "🔥 خصم 35% على مكنسة روبوت دريمي X60 Ultra Complete من أمازون لفترة محدودة 👇 السع"
+   },
+   {
+    "id": "1844",
+    "platform": "telegram",
+    "kind": "coupon",
+    "sent_at": "2026-12-01T00:50:08+03:00",
+    "hour_riyadh": "00:00",
+    "url": "https://t.me/promoredotme/1844",
+    "metrics": {
+     "views": 6
+    },
+    "text80": "✨ كود خصم جديد لـ نيو بالانس خصم 10% على الموقع الكود: D1NV للمزيد من الكوبونات "
+   },
+   {
+    "id": "1843",
+    "platform": "telegram",
+    "kind": "amazon",
+    "sent_at": "2026-12-01T00:30:06+03:00",
+    "hour_riyadh": "00:00",
+    "url": "https://t.me/promoredotme/1843",
+    "metrics": {
+     "views": 6
+    },
+    "text80": "🛒 عرض جديد: جوال ابل يفون 17 برو ماكس 512 جيجابايت خصم 19% لفترة محدودة على أماز"
+   },
+   {
+    "id": "1842",
+    "platform": "telegram",
+    "kind": "coupon",
+    "sent_at": "2026-12-01T00:20:08+03:00",
+    "hour_riyadh": "00:00",
+    "url": "https://t.me/promoredotme/1842",
+    "metrics": {
+     "views": 5
+    },
+    "text80": "🛍️ فيكتوريا سيكريت خصم 10% على السعر الكامل الكود: DTCJ للمزيد من الكوبونات 👇 ht"
+   },
+   {
+    "id": "1841",
+    "platform": "telegram",
+    "kind": "amazon",
+    "sent_at": "2026-12-01T00:10:07+03:00",
+    "hour_riyadh": "00:00",
+    "url": "https://t.me/promoredotme/1841",
+    "metrics": {
+     "views": 5
+    },
+    "text80": "💥 حذاء ركض كلاود 6 للنساء من اون بخصم 20% لدى أمازون العرض لفترة محدودة فقط! الس"
+   },
+   {
+    "id": "1840",
+    "platform": "telegram",
+    "kind": "coupon",
+    "sent_at": "2026-12-01T00:00:09+03:00",
+    "hour_riyadh": "00:00",
+    "url": "https://t.me/promoredotme/1840",
+    "metrics": {
+     "views": 4
+    },
+    "text80": "للتذكير: كوبون ماج خصم 15% على السعر الكامل الكود: MA9 للمزيد من الكوبونات 👇 htt"
+   },
+   {
+    "id": "1839",
+    "platform": "telegram",
+    "kind": "amazon",
+    "sent_at": "2026-11-30T23:50:07+03:00",
+    "hour_riyadh": "23:00",
+    "url": "https://t.me/promoredotme/1839",
+    "metrics": {
+     "views": 3
+    },
+    "text80": "خصم رائع 31% على منظف ملابس مناسب للبشرة الحساسة وملابس الأطفال عبر أمازون لفترة"
+   },
+   {
+    "id": "1838",
+    "platform": "telegram",
+    "kind": "coupon",
+    "sent_at": "2026-11-30T23:40:08+03:00",
+    "hour_riyadh": "23:00",
+    "url": "https://t.me/promoredotme/1838",
+    "metrics": {
+     "views": 2
+    },
+    "text80": "💳 عرض من جيني خصم يصل حتى 40% على الموقع استخدم الكود: AAKW للمزيد من الكوبونات "
+   },
+   {
+    "id": "1837",
+    "platform": "telegram",
+    "kind": "amazon",
+    "sent_at": "2026-11-30T23:30:07+03:00",
+    "hour_riyadh": "23:00",
+    "url": "https://t.me/promoredotme/1837",
+    "metrics": {
+     "views": 2
+    },
+    "text80": "🔥 خصم 34% على سماعة سماعات رأس لاسلكية WH-1000XM6 بخاصية إلغاء الضوضاء من أمازون"
+   },
+   {
+    "id": "1836",
+    "platform": "telegram",
+    "kind": "coupon",
+    "sent_at": "2026-11-30T23:25:10+03:00",
+    "hour_riyadh": "23:00",
+    "url": "https://t.me/promoredotme/1836",
+    "metrics": {
+     "views": 3
+    },
+    "text80": "✨ كود خصم جديد لـ ريزنج كينز خصم 40% على أول طلب الكود: D59JHYXW للمزيد من الكوب"
+   },
+   {
+    "id": "1835",
+    "platform": "telegram",
+    "kind": "amazon",
+    "sent_at": "2026-11-30T23:20:46+03:00",
+    "hour_riyadh": "23:00",
+    "url": "https://t.me/promoredotme/1835",
+    "metrics": {
+     "views": 3
+    },
+    "text80": "🔥 خصم 58% على منعم الاقمشة برائحة الندى الربيع من أمازون لفترة محدودة 👇 السعر قب"
+   },
+   {
+    "id": "1834",
+    "platform": "telegram",
+    "kind": "coupon",
+    "sent_at": "2026-11-30T23:15:08+03:00",
+    "hour_riyadh": "23:00",
+    "url": "https://t.me/promoredotme/1834",
+    "metrics": {
+     "views": 3
+    },
+    "text80": "للتذكير: كوبون إتش آند إم خصم 10% على السعر الكامل الكود: DWMX للمزيد من الكوبون"
+   },
+   {
+    "id": "1833",
+    "platform": "telegram",
+    "kind": "amazon",
+    "sent_at": "2026-11-30T23:10:07+03:00",
+    "hour_riyadh": "23:00",
+    "url": "https://t.me/promoredotme/1833",
+    "metrics": {
+     "views": 3
+    },
+    "text80": "خصم رائع 43% على ماكينة تحضير قهوة الاسبريسو ديديكا ارتي EC885M عبر أمازون لفترة"
+   },
+   {
+    "id": "1832",
+    "platform": "telegram",
+    "kind": "coupon",
+    "sent_at": "2026-11-30T23:05:09+03:00",
+    "hour_riyadh": "23:00",
+    "url": "https://t.me/promoredotme/1832",
+    "metrics": {
+     "views": 3
+    },
+    "text80": "✨ كود خصم جديد لـ فاشن.سا خصم 15% على الموقع الكود: DEXU للمزيد من الكوبونات 👇 h"
+   },
+   {
+    "id": "1831",
+    "platform": "telegram",
+    "kind": "amazon",
+    "sent_at": "2026-11-30T23:00:07+03:00",
+    "hour_riyadh": "23:00",
+    "url": "https://t.me/promoredotme/1831",
+    "metrics": {
+     "views": 3
+    },
+    "text80": "خصم رائع 56% على شاي أسود قوي للغاية من ربيع 100 كيس عبر أمازون لفترة محدودة 👇 ا"
+   },
+   {
+    "id": "1830",
+    "platform": "telegram",
+    "kind": "coupon",
+    "sent_at": "2026-11-30T22:55:08+03:00",
+    "hour_riyadh": "22:00",
+    "url": "https://t.me/promoredotme/1830",
+    "metrics": {
+     "views": 4
+    },
+    "text80": "💳 عرض من صن آند ساند سبورتس خصم يصل حتى 20% استخدم الكود: GFD40 للمزيد من الكوبو"
+   },
+   {
+    "id": "1829",
+    "platform": "telegram",
+    "kind": "amazon",
+    "sent_at": "2026-11-30T22:50:07+03:00",
+    "hour_riyadh": "22:00",
+    "url": "https://t.me/promoredotme/1829",
+    "metrics": {
+     "views": 3
+    },
+    "text80": "عرض من أمازون: مرطب لوشن يوريا ريبير بزيادة حجم 10% من يوسيرن بخصم 67% لفترة محد"
+   },
+   {
+    "id": "1828",
+    "platform": "telegram",
+    "kind": "coupon",
+    "sent_at": "2026-11-30T22:45:09+03:00",
+    "hour_riyadh": "22:00",
+    "url": "https://t.me/promoredotme/1828",
+    "metrics": {
+     "views": 2
+    },
+    "text80": "🛍️ يوبي خصم يصل حتى 5% على الموقع الكود: UBUD425 للمزيد من الكوبونات 👇 https://w"
+   },
+   {
+    "id": "1827",
+    "platform": "telegram",
+    "kind": "amazon",
+    "sent_at": "2026-11-30T22:40:07+03:00",
+    "hour_riyadh": "22:00",
+    "url": "https://t.me/promoredotme/1827",
+    "metrics": {
+     "views": 2
+    },
+    "text80": "🔥 خصم 58% على بيوديرما من أمازون لفترة محدودة 👇 السعر قبل: ⁦136.85 ⃁⁩ بعد الخصم:"
+   },
+   {
+    "id": "1826",
+    "platform": "telegram",
+    "kind": "amazon",
+    "sent_at": "2026-11-30T22:37:31+03:00",
+    "hour_riyadh": "22:00",
+    "url": "https://t.me/promoredotme/1826",
+    "metrics": {
+     "views": 4
+    },
+    "text80": "🌙 أفضل عروض اليوم على أمازون 2026-11-30 1. 🔥 خصم 22% — ماكينة تحضير اسبرسو نصف ا"
+   },
+   {
+    "id": "1825",
+    "platform": "telegram",
+    "kind": "coupon",
+    "sent_at": "2026-11-30T22:35:09+03:00",
+    "hour_riyadh": "22:00",
+    "url": "https://t.me/promoredotme/1825",
+    "metrics": {
+     "views": 3
+    },
+    "text80": "للتذكير: كوبون شارلوت تيلبوري خصم 15% على السعر الكامل الكود: TT8L للمزيد من الك"
+   },
+   {
+    "id": "1824",
+    "platform": "telegram",
+    "kind": "amazon",
+    "sent_at": "2026-11-30T22:30:07+03:00",
+    "hour_riyadh": "22:00",
+    "url": "https://t.me/promoredotme/1824",
+    "metrics": {
+     "views": 3
+    },
+    "text80": "💥 فيليبس ماكينة تشذيب وحلاقة للجسم BG7470/15 بخصم 41% لدى أمازون العرض لفترة محد"
+   },
+   {
+    "id": "1823",
+    "platform": "telegram",
+    "kind": "coupon",
+    "sent_at": "2026-11-30T22:25:10+03:00",
+    "hour_riyadh": "22:00",
+    "url": "https://t.me/promoredotme/1823",
+    "metrics": {
+     "views": 2
+    },
+    "text80": "💳 عرض من نون ناو خصم 10% مع توصيل مجاني استخدم الكود: TAKE15 للمزيد من الكوبونات"
+   },
+   {
+    "id": "1822",
+    "platform": "telegram",
+    "kind": "amazon",
+    "sent_at": "2026-11-30T22:20:07+03:00",
+    "hour_riyadh": "22:00",
+    "url": "https://t.me/promoredotme/1822",
+    "metrics": {
+     "views": 2
+    },
+    "text80": "عرض من أمازون: كلينكس مناديل وجه نايلون فائق القوة طبقتان حزمة بخصم 57% لفترة مح"
+   },
+   {
+    "id": "1821",
+    "platform": "telegram",
+    "kind": "coupon",
+    "sent_at": "2026-11-30T22:15:09+03:00",
+    "hour_riyadh": "22:00",
+    "url": "https://t.me/promoredotme/1821",
+    "metrics": {
+     "views": 2
+    },
+    "text80": "✨ كود خصم جديد لـ أوسما خصم 5% على الموقع الكود: GRR2 للمزيد من الكوبونات 👇 http"
+   },
+   {
+    "id": "1820",
+    "platform": "telegram",
+    "kind": "amazon",
+    "sent_at": "2026-11-30T22:10:07+03:00",
+    "hour_riyadh": "22:00",
+    "url": "https://t.me/promoredotme/1820",
+    "metrics": {
+     "views": 4
+    },
+    "text80": "عرض من أمازون: غسول فم كول مينت من ليسترين للعناية كاملة بخصم 68% لفترة محدودة 👇"
+   },
+   {
+    "id": "1819",
+    "platform": "telegram",
+    "kind": "coupon",
+    "sent_at": "2026-11-30T22:05:11+03:00",
+    "hour_riyadh": "22:00",
+    "url": "https://t.me/promoredotme/1819",
+    "metrics": {
+     "views": 4
+    },
+    "text80": "🛍️ سكوات وولف خصم 15% على الموقع الكود: kt38 للمزيد من الكوبونات 👇 https://www.p"
+   },
+   {
+    "id": "1818",
+    "platform": "telegram",
+    "kind": "amazon",
+    "sent_at": "2026-11-30T22:00:07+03:00",
+    "hour_riyadh": "22:00",
+    "url": "https://t.me/promoredotme/1818",
+    "metrics": {
+     "views": 4
+    },
+    "text80": "💥 ماكينة تحضير قهوة اسبريسو ديديكا بمضخة من ديلونجي بخصم 37% لدى أمازون العرض لف"
+   },
+   {
+    "id": "1817",
+    "platform": "telegram",
+    "kind": "coupon",
+    "sent_at": "2026-11-30T21:55:08+03:00",
+    "hour_riyadh": "21:00",
+    "url": "https://t.me/promoredotme/1817",
+    "metrics": {
+     "views": 4
+    },
+    "text80": "للتذكير: كوبون يولا خصم 15% على الموقع الكود: DENQ للمزيد من الكوبونات 👇 https:/"
+   },
+   {
+    "id": "1816",
+    "platform": "telegram",
+    "kind": "amazon",
+    "sent_at": "2026-11-30T21:50:07+03:00",
+    "hour_riyadh": "21:00",
+    "url": "https://t.me/promoredotme/1816",
+    "metrics": {
+     "views": 5
+    },
+    "text80": "عرض من أمازون: صابون سائل لغسيل الاطباق برائحة الليمون مع قوة بخصم 44% لفترة محد"
+   },
+   {
+    "id": "1815",
+    "platform": "telegram",
+    "kind": "coupon",
+    "sent_at": "2026-11-30T21:45:09+03:00",
+    "hour_riyadh": "21:00",
+    "url": "https://t.me/promoredotme/1815",
+    "metrics": {
+     "views": 4
+    },
+    "text80": "✨ كود خصم جديد لـ واتسونز خصم 10% على الموقع الكود: WA93 للمزيد من الكوبونات 👇 h"
+   },
+   {
+    "id": "1814",
+    "platform": "telegram",
+    "kind": "amazon",
+    "sent_at": "2026-11-30T21:40:32+03:00",
+    "hour_riyadh": "21:00",
+    "url": "https://t.me/promoredotme/1814",
+    "metrics": {
+     "views": 4
+    },
+    "text80": "🛒 عرض جديد: حفاضات أطفال من بيبي جوي خصم 47% لفترة محدودة على أمازون 👇 السعر قبل"
+   },
+   {
+    "id": "1813",
+    "platform": "telegram",
+    "kind": "amazon",
+    "sent_at": "2026-11-30T21:35:07+03:00",
+    "hour_riyadh": "21:00",
+    "url": "https://t.me/promoredotme/1813",
+    "metrics": {
+     "views": 9
+    },
+    "text80": "🌙 أفضل عروض اليوم على أمازون 2026-11-30 1. 🔥 خصم 64% — كريم مرطب لطيف لبشرة الأط"
+   },
+   {
+    "id": "1812",
+    "platform": "telegram",
+    "kind": "coupon",
+    "sent_at": "2026-11-30T21:30:09+03:00",
+    "hour_riyadh": "21:00",
+    "url": "https://t.me/promoredotme/1812",
+    "metrics": {
+     "views": 4
+    },
+    "text80": "للتذكير: كوبون نون كاش باك يصل حتى 10% الكود: NDC50 للمزيد من الكوبونات 👇 https:"
+   },
+   {
+    "id": "1811",
+    "platform": "telegram",
+    "kind": "amazon",
+    "sent_at": "2026-11-30T21:25:07+03:00",
+    "hour_riyadh": "21:00",
+    "url": "https://t.me/promoredotme/1811",
+    "metrics": {
+     "views": 4
+    },
+    "text80": "🔥 خصم 58% على بيوديرما من أمازون لفترة محدودة 👇 السعر قبل: ⁦155.25 ⃁⁩ بعد الخصم:"
+   },
+   {
+    "id": "1810",
+    "platform": "telegram",
+    "kind": "coupon",
+    "sent_at": "2026-11-30T21:20:09+03:00",
+    "hour_riyadh": "21:00",
+    "url": "https://t.me/promoredotme/1810",
+    "metrics": {
+     "views": 4
+    },
+    "text80": "💳 عرض من إيزاي هير خصم يصل حتى 10% استخدم الكود: ARABIC للمزيد من الكوبونات 👇 ht"
+   },
+   {
+    "id": "1809",
+    "platform": "telegram",
+    "kind": "amazon",
+    "sent_at": "2026-11-30T21:15:07+03:00",
+    "hour_riyadh": "21:00",
+    "url": "https://t.me/promoredotme/1809",
+    "metrics": {
+     "views": 4
+    },
+    "text80": "🛒 عرض جديد: زيت نباتي من نخلتين خصم 34% لفترة محدودة على أمازون 👇 السعر قبل: ⁦24"
+   },
+   {
+    "id": "1808",
+    "platform": "telegram",
+    "kind": "coupon",
+    "sent_at": "2026-11-30T21:10:09+03:00",
+    "hour_riyadh": "21:00",
+    "url": "https://t.me/promoredotme/1808",
+    "metrics": {
+     "views": 4
+    },
+    "text80": "للتذكير: كوبون مترو برازيل خصم 10% على الموقع الكود: DCM43 للمزيد من الكوبونات 👇"
+   },
+   {
+    "id": "1807",
+    "platform": "telegram",
+    "kind": "amazon",
+    "sent_at": "2026-11-30T21:05:07+03:00",
+    "hour_riyadh": "21:00",
+    "url": "https://t.me/promoredotme/1807",
+    "metrics": {
+     "views": 4
+    },
+    "text80": "خصم رائع 48% على حفاضات دايموند مضغوطة بحشوة ماسية مقاس 3 ميديوم عبر أمازون لفتر"
+   },
+   {
+    "id": "1806",
+    "platform": "telegram",
+    "kind": "coupon",
+    "sent_at": "2026-11-30T21:00:09+03:00",
+    "hour_riyadh": "21:00",
+    "url": "https://t.me/promoredotme/1806",
+    "metrics": {
+     "views": 4
+    },
+    "text80": "💳 عرض من مدركير خصم 5% على أول طلب استخدم الكود: DWCPI للمزيد من الكوبونات 👇 htt"
+   },
+   {
+    "id": "1805",
+    "platform": "telegram",
+    "kind": "amazon",
+    "sent_at": "2026-11-30T20:55:07+03:00",
+    "hour_riyadh": "20:00",
+    "url": "https://t.me/promoredotme/1805",
+    "metrics": {
+     "views": 4
+    },
+    "text80": "🔥 خصم 37% على مياه علبة كرتون من بيرين 48 × 200 مل من أمازون لفترة محدودة 👇 السع"
+   },
+   {
+    "id": "1804",
+    "platform": "telegram",
+    "kind": "coupon",
+    "sent_at": "2026-11-30T20:50:08+03:00",
+    "hour_riyadh": "20:00",
+    "url": "https://t.me/promoredotme/1804",
+    "metrics": {
+     "views": 4
+    },
+    "text80": "✨ كود خصم جديد لـ كولومبيا خصم 10% على الموقع الكود: CLM31 للمزيد من الكوبونات 👇"
+   },
+   {
+    "id": "1803",
+    "platform": "telegram",
+    "kind": "amazon",
+    "sent_at": "2026-11-30T20:45:07+03:00",
+    "hour_riyadh": "20:00",
+    "url": "https://t.me/promoredotme/1803",
+    "metrics": {
+     "views": 4
+    },
+    "text80": "عرض من أمازون: فيليبس ماكينة تشذيب وحلاقة للجسم BG5480/15 بخصم 62% لفترة محدودة "
+   },
+   {
+    "id": "1802",
+    "platform": "telegram",
+    "kind": "coupon",
+    "sent_at": "2026-11-30T20:40:09+03:00",
+    "hour_riyadh": "20:00",
+    "url": "https://t.me/promoredotme/1802",
+    "metrics": {
+     "views": 5
+    },
+    "text80": "🛍️ أندر 500 خصم 5% الكود: MEALS6 للمزيد من الكوبونات 👇 https://www.promore.me/p/"
+   },
+   {
+    "id": "1801",
+    "platform": "telegram",
+    "kind": "amazon",
+    "sent_at": "2026-11-30T20:35:07+03:00",
+    "hour_riyadh": "20:00",
+    "url": "https://t.me/promoredotme/1801",
+    "metrics": {
+     "views": 5
+    },
+    "text80": "خصم رائع 49% على ماكينة قهوة صانعة القهوة بالتقطير من فيليبس عبر أمازون لفترة مح"
+   },
+   {
+    "id": "1800",
+    "platform": "telegram",
+    "kind": "coupon",
+    "sent_at": "2026-11-30T20:30:08+03:00",
+    "hour_riyadh": "20:00",
+    "url": "https://t.me/promoredotme/1800",
+    "metrics": {
+     "views": 5
+    },
+    "text80": "✨ كود خصم جديد لـ فوغا كلوسيت خصم يصل حتى 80% على الموقع الكود: FRB للمزيد من ال"
+   },
+   {
+    "id": "1799",
+    "platform": "telegram",
+    "kind": "amazon",
+    "sent_at": "2026-11-30T20:25:07+03:00",
+    "hour_riyadh": "20:00",
+    "url": "https://t.me/promoredotme/1799",
+    "metrics": {
+     "views": 5
+    },
+    "text80": "خصم رائع 38% على سماعة رأس لاسلكية HyperX Cloud III S عبر أمازون لفترة محدودة 👇 "
+   },
+   {
+    "id": "1798",
+    "platform": "telegram",
+    "kind": "coupon",
+    "sent_at": "2026-11-30T20:20:09+03:00",
+    "hour_riyadh": "20:00",
+    "url": "https://t.me/promoredotme/1798",
+    "metrics": {
+     "views": 6
+    },
+    "text80": "💳 عرض من تويو خصم 10 ريال استخدم الكود: G206 للمزيد من الكوبونات 👇 https://www.p"
+   },
+   {
+    "id": "1797",
+    "platform": "telegram",
+    "kind": "amazon",
+    "sent_at": "2026-11-30T20:15:08+03:00",
+    "hour_riyadh": "20:00",
+    "url": "https://t.me/promoredotme/1797",
+    "metrics": {
+     "views": 5
+    },
+    "text80": "🛒 عرض جديد: كلوركس السائل المبيض 3.78 لتر خصم 45% لفترة محدودة على أمازون 👇 السع"
+   },
+   {
+    "id": "1796",
+    "platform": "telegram",
+    "kind": "coupon",
+    "sent_at": "2026-11-30T20:10:08+03:00",
+    "hour_riyadh": "20:00",
+    "url": "https://t.me/promoredotme/1796",
+    "metrics": {
+     "views": 4
+    },
+    "text80": "للتذكير: كوبون موجي خصم 10% على السعر الكامل الكود: D2096 للمزيد من الكوبونات 👇 "
+   },
+   {
+    "id": "1795",
+    "platform": "telegram",
+    "kind": "amazon",
+    "sent_at": "2026-11-30T20:05:07+03:00",
+    "hour_riyadh": "20:00",
+    "url": "https://t.me/promoredotme/1795",
+    "metrics": {
+     "views": 5
+    },
+    "text80": "🛒 عرض جديد: منظف غسيل مسحوق غسيل لغسالة أوتوماتيك من اومو خصم 53% لفترة محدودة ع"
+   },
+   {
+    "id": "1794",
+    "platform": "telegram",
+    "kind": "coupon",
+    "sent_at": "2026-11-30T20:00:10+03:00",
+    "hour_riyadh": "20:00",
+    "url": "https://t.me/promoredotme/1794",
+    "metrics": {
+     "views": 5
+    },
+    "text80": "✨ كود خصم جديد لـ رايت بايت خصم 15% الكود: RSA94 للمزيد من الكوبونات 👇 https://w"
+   },
+   {
+    "id": "1793",
+    "platform": "telegram",
+    "kind": "amazon",
+    "sent_at": "2026-11-30T19:50:45+03:00",
+    "hour_riyadh": "19:00",
+    "url": "https://t.me/promoredotme/1793",
+    "metrics": {
+     "views": 6
+    },
+    "text80": "🔥 خصم 24% على سماعات أذن كوايت كومفورت الترا لاسلكية بخاصية إلغاء من أمازون لفتر"
+   },
+   {
+    "id": "1792",
+    "platform": "telegram",
+    "kind": "coupon",
+    "sent_at": "2026-11-30T19:40:08+03:00",
+    "hour_riyadh": "19:00",
+    "url": "https://t.me/promoredotme/1792",
+    "metrics": {
+     "views": 6
+    },
+    "text80": "🎟 كوبون فوت لوكر خصم 10% على الموقع الكود: DG7J للمزيد من الكوبونات 👇 https://ww"
+   },
+   {
+    "id": "1791",
+    "platform": "telegram",
+    "kind": "amazon",
+    "sent_at": "2026-11-30T19:30:07+03:00",
+    "hour_riyadh": "19:00",
+    "url": "https://t.me/promoredotme/1791",
+    "metrics": {
+     "views": 5
+    },
+    "text80": "🛒 عرض جديد: شنطة يد لوشيا كلاسيكية للنساء من جيه دبليو خصم 28% لفترة محدودة على "
+   },
+   {
+    "id": "1790",
+    "platform": "telegram",
+    "kind": "coupon",
+    "sent_at": "2026-11-30T19:20:08+03:00",
+    "hour_riyadh": "19:00",
+    "url": "https://t.me/promoredotme/1790",
+    "metrics": {
+     "views": 5
+    },
+    "text80": "للتذكير: كوبون كروكس خصم 5% على الموقع الكود: RN للمزيد من الكوبونات 👇 https://w"
+   },
+   {
+    "id": "1789",
+    "platform": "telegram",
+    "kind": "amazon",
+    "sent_at": "2026-11-30T19:10:07+03:00",
+    "hour_riyadh": "19:00",
+    "url": "https://t.me/promoredotme/1789",
+    "metrics": {
+     "views": 6
+    },
+    "text80": "خصم رائع 30% على أرز بسمتي هندي طويل الحبة من الدرجة الأولى عبر أمازون لفترة محد"
+   },
+   {
+    "id": "1788",
+    "platform": "telegram",
+    "kind": "amazon",
+    "sent_at": "2026-11-30T19:00:07+03:00",
+    "hour_riyadh": "19:00",
+    "url": "https://t.me/promoredotme/1788",
+    "metrics": {
+     "views": 5
+    },
+    "text80": "عندك أحد يحب العروض؟ 🛍️ شاركه قناة ProMore ، كوبونات خصم وعروض أمازون السعودية أ"
+   },
+   {
+    "id": "1787",
+    "platform": "telegram",
+    "kind": "coupon",
+    "sent_at": "2026-11-30T18:50:08+03:00",
+    "hour_riyadh": "18:00",
+    "url": "https://t.me/promoredotme/1787",
+    "metrics": {
+     "views": 6
+    },
+    "text80": "💳 عرض من إستاي خصم 20% على الموقع استخدم الكود: EST36 للمزيد من الكوبونات 👇 http"
+   },
+   {
+    "id": "1786",
+    "platform": "telegram",
+    "kind": "amazon",
+    "sent_at": "2026-11-30T18:40:07+03:00",
+    "hour_riyadh": "18:00",
+    "url": "https://t.me/promoredotme/1786",
+    "metrics": {
+     "views": 6
+    },
+    "text80": "🛒 عرض جديد: مکنسة كروس ويف هايدرو ستريم بيت خصم 27% لفترة محدودة على أمازون 👇 ال"
+   },
+   {
+    "id": "1785",
+    "platform": "telegram",
+    "kind": "coupon",
+    "sent_at": "2026-11-30T18:30:09+03:00",
+    "hour_riyadh": "18:00",
+    "url": "https://t.me/promoredotme/1785",
+    "metrics": {
+     "views": 5
+    },
+    "text80": "🛍️ نيو بالانس خصم 10% على الموقع الكود: D1NV للمزيد من الكوبونات 👇 https://www.p"
+   },
+   {
+    "id": "1784",
+    "platform": "telegram",
+    "kind": "amazon",
+    "sent_at": "2026-11-30T18:20:07+03:00",
+    "hour_riyadh": "18:00",
+    "url": "https://t.me/promoredotme/1784",
+    "metrics": {
+     "views": 5
+    },
+    "text80": "عرض من أمازون: سكر ناعم من الاسرة 5 كغم بخصم 15% لفترة محدودة 👇 السعر قبل: 26 ر."
+   },
+   {
+    "id": "1783",
+    "platform": "telegram",
+    "kind": "coupon",
+    "sent_at": "2026-11-30T18:10:08+03:00",
+    "hour_riyadh": "18:00",
+    "url": "https://t.me/promoredotme/1783",
+    "metrics": {
+     "views": 4
+    },
+    "text80": "🎟 كوبون فيكتوريا سيكريت خصم 10% على السعر الكامل الكود: DTCJ للمزيد من الكوبونات"
+   },
+   {
+    "id": "1782",
+    "platform": "telegram",
+    "kind": "amazon",
+    "sent_at": "2026-11-30T18:00:08+03:00",
+    "hour_riyadh": "18:00",
+    "url": "https://t.me/promoredotme/1782",
+    "metrics": {
+     "views": 4
+    },
+    "text80": "عرض من أمازون: فيليبس ماكينة OneBlade QP1424/10 بخصم 44% لفترة محدودة 👇 السعر قب"
+   },
+   {
+    "id": "1781",
+    "platform": "telegram",
+    "kind": "coupon",
+    "sent_at": "2026-11-30T17:50:08+03:00",
+    "hour_riyadh": "17:00",
+    "url": "https://t.me/promoredotme/1781",
+    "metrics": {
+     "views": 5
+    },
+    "text80": "✨ كود خصم جديد لـ ماج خصم 15% على السعر الكامل الكود: MA9 للمزيد من الكوبونات 👇 "
+   },
+   {
+    "id": "1780",
+    "platform": "telegram",
+    "kind": "amazon",
+    "sent_at": "2026-11-30T17:40:07+03:00",
+    "hour_riyadh": "17:00",
+    "url": "https://t.me/promoredotme/1780",
+    "metrics": {
+     "views": 5
+    },
+    "text80": "عرض من أمازون: كلينكس مناديل حمام رول فائقة الجفاف 3 طبقات بخصم 40% لفترة محدودة"
+   },
+   {
+    "id": "1779",
+    "platform": "telegram",
+    "kind": "coupon",
+    "sent_at": "2026-11-30T17:30:08+03:00",
+    "hour_riyadh": "17:00",
+    "url": "https://t.me/promoredotme/1779",
+    "metrics": {
+     "views": 5
+    },
+    "text80": "🛍️ جيني خصم يصل حتى 40% على الموقع الكود: AAKW للمزيد من الكوبونات 👇 https://www"
+   },
+   {
+    "id": "1778",
+    "platform": "telegram",
+    "kind": "amazon",
+    "sent_at": "2026-11-30T17:20:08+03:00",
+    "hour_riyadh": "17:00",
+    "url": "https://t.me/promoredotme/1778",
+    "metrics": {
+     "views": 4
+    },
+    "text80": "🔥 خصم 19% على مكواة فرد الشعر ايرسترايت من دايسون من أمازون لفترة محدودة 👇 السعر"
+   },
+   {
+    "id": "1777",
+    "platform": "telegram",
+    "kind": "coupon",
+    "sent_at": "2026-11-30T17:10:08+03:00",
+    "hour_riyadh": "17:00",
+    "url": "https://t.me/promoredotme/1777",
+    "metrics": {
+     "views": 6
+    },
+    "text80": "🎟 كوبون إتش آند إم خصم 10% على السعر الكامل الكود: DIP7 للمزيد من الكوبونات 👇 ht"
+   },
+   {
+    "id": "1776",
+    "platform": "telegram",
+    "kind": "amazon",
+    "sent_at": "2026-11-30T17:00:07+03:00",
+    "hour_riyadh": "17:00",
+    "url": "https://t.me/promoredotme/1776",
+    "metrics": {
+     "views": 5
+    },
+    "text80": "عرض من أمازون: جوال سامسونج جالكسي S26 الترا 256 جيجابايت وذكاء بخصم 34% لفترة م"
+   },
+   {
+    "id": "1775",
+    "platform": "telegram",
+    "kind": "coupon",
+    "sent_at": "2026-11-30T16:50:08+03:00",
+    "hour_riyadh": "16:00",
+    "url": "https://t.me/promoredotme/1775",
+    "metrics": {
+     "views": 3
+    },
+    "text80": "للتذكير: كوبون صن آند ساند سبورتس خصم يصل حتى 20% الكود: GFD40 للمزيد من الكوبون"
+   },
+   {
+    "id": "1774",
+    "platform": "telegram",
+    "kind": "amazon",
+    "sent_at": "2026-11-30T16:40:47+03:00",
+    "hour_riyadh": "16:00",
+    "url": "https://t.me/promoredotme/1774",
+    "metrics": {
+     "views": 3
+    },
+    "text80": "💥 قلاية هوائية مقلاة هوائية رقمية مزدوجة المناطق فودي بخصم 45% لدى أمازون العرض "
+   },
+   {
+    "id": "1773",
+    "platform": "telegram",
+    "kind": "coupon",
+    "sent_at": "2026-11-30T16:30:08+03:00",
+    "hour_riyadh": "16:00",
+    "url": "https://t.me/promoredotme/1773",
+    "metrics": {
+     "views": 2
+    },
+    "text80": "🎟 كوبون شارلوت تيلبوري خصم 15% على السعر الكامل الكود: TT8L للمزيد من الكوبونات "
+   },
+   {
+    "id": "1772",
+    "platform": "telegram",
+    "kind": "amazon",
+    "sent_at": "2026-11-30T16:20:06+03:00",
+    "hour_riyadh": "16:00",
+    "url": "https://t.me/promoredotme/1772",
+    "metrics": {
+     "views": 2
+    },
+    "text80": "🛒 عرض جديد: رغوة للشعر 5% مينوكسيدل للرجال من ريجين خصم 19% لفترة محدودة على أما"
+   },
+   {
+    "id": "1771",
+    "platform": "telegram",
+    "kind": "coupon",
+    "sent_at": "2026-11-30T16:10:07+03:00",
+    "hour_riyadh": "16:00",
+    "url": "https://t.me/promoredotme/1771",
+    "metrics": {
+     "views": 2
+    },
+    "text80": "للتذكير: كوبون أوسما خصم 5% على الموقع الكود: GRR2 للمزيد من الكوبونات 👇 https:/"
+   },
+   {
+    "id": "1770",
+    "platform": "telegram",
+    "kind": "amazon",
+    "sent_at": "2026-11-30T16:00:06+03:00",
+    "hour_riyadh": "16:00",
+    "url": "https://t.me/promoredotme/1770",
+    "metrics": {
+     "views": 2
+    },
+    "text80": "💥 لابتوب اومنيبوك 3 15-fn0002nx شاشة 15.6 بوصة دقة بخصم 28% لدى أمازون العرض لفت"
+   },
+   {
+    "id": "1769",
+    "platform": "telegram",
+    "kind": "coupon",
+    "sent_at": "2026-11-30T15:50:07+03:00",
+    "hour_riyadh": "15:00",
+    "url": "https://t.me/promoredotme/1769",
+    "metrics": {
+     "views": 3
+    },
+    "text80": "💳 عرض من سكوات وولف خصم 15% على الموقع استخدم الكود: kt38 للمزيد من الكوبونات 👇 "
+   },
+   {
+    "id": "1768",
+    "platform": "telegram",
+    "kind": "amazon",
+    "sent_at": "2026-11-30T15:40:06+03:00",
+    "hour_riyadh": "15:00",
+    "url": "https://t.me/promoredotme/1768",
+    "metrics": {
+     "views": 5
+    },
+    "text80": "🛒 عرض جديد: ماكينة تحضير اسبريسو ستيلوسا من ديلونجي خصم 33% لفترة محدودة على أما"
+   },
+   {
+    "id": "1767",
+    "platform": "telegram",
+    "kind": "coupon",
+    "sent_at": "2026-11-30T15:30:07+03:00",
+    "hour_riyadh": "15:00",
+    "url": "https://t.me/promoredotme/1767",
+    "metrics": {
+     "views": 3
+    },
+    "text80": "✨ كود خصم جديد لـ نون كاش باك يصل حتى 10% الكود: NDX13 للمزيد من الكوبونات 👇 htt"
+   },
+   {
+    "id": "1766",
+    "platform": "telegram",
+    "kind": "amazon",
+    "sent_at": "2026-11-30T15:20:06+03:00",
+    "hour_riyadh": "15:00",
+    "url": "https://t.me/promoredotme/1766",
+    "metrics": {
+     "views": 4
+    },
+    "text80": "💥 مكنسة كهربائية لاسلكية بخصم 30% لدى أمازون العرض لفترة محدودة فقط! https://www"
+   },
+   {
+    "id": "1765",
+    "platform": "telegram",
+    "kind": "coupon",
+    "sent_at": "2026-11-30T15:10:07+03:00",
+    "hour_riyadh": "15:00",
+    "url": "https://t.me/promoredotme/1765",
+    "metrics": {
+     "views": 4
+    },
+    "text80": "💳 عرض من مترو برازيل خصم 10% على الموقع استخدم الكود: DCM43 للمزيد من الكوبونات "
+   },
+   {
+    "id": "1764",
+    "platform": "telegram",
+    "kind": "amazon",
+    "sent_at": "2026-11-30T15:00:44+03:00",
+    "hour_riyadh": "15:00",
+    "url": "https://t.me/promoredotme/1764",
+    "metrics": {
+     "views": 4
+    },
+    "text80": "🔥 خصم 31% على زيت زيتون الجوف عضوي بكر ممتاز من أمازون لفترة محدودة 👇 https://ww"
+   },
+   {
+    "id": "1763",
+    "platform": "telegram",
+    "kind": "coupon",
+    "sent_at": "2026-11-30T14:50:07+03:00",
+    "hour_riyadh": "14:00",
+    "url": "https://t.me/promoredotme/1763",
+    "metrics": {
+     "views": 4
+    },
+    "text80": "🎟 كوبون كولومبيا خصم 10% على الموقع الكود: CLM31 للمزيد من الكوبونات 👇 https://w"
+   },
+   {
+    "id": "1762",
+    "platform": "telegram",
+    "kind": "amazon",
+    "sent_at": "2026-11-30T14:40:06+03:00",
+    "hour_riyadh": "14:00",
+    "url": "https://t.me/promoredotme/1762",
+    "metrics": {
+     "views": 5
+    },
+    "text80": "🔥 خصم 29% على جهاز جلام لتصفيف الشعر وتجفيفه بالهواء من السيراميك من أمازون لفتر"
+   },
+   {
+    "id": "1761",
+    "platform": "telegram",
+    "kind": "coupon",
+    "sent_at": "2026-11-30T14:30:07+03:00",
+    "hour_riyadh": "14:00",
+    "url": "https://t.me/promoredotme/1761",
+    "metrics": {
+     "views": 5
+    },
+    "text80": "للتذكير: كوبون فوغا كلوسيت خصم يصل حتى 80% على الموقع الكود: FRB للمزيد من الكوب"
+   },
+   {
+    "id": "1760",
+    "platform": "telegram",
+    "kind": "amazon",
+    "sent_at": "2026-11-30T14:20:06+03:00",
+    "hour_riyadh": "14:00",
+    "url": "https://t.me/promoredotme/1760",
+    "metrics": {
+     "views": 4
+    },
+    "text80": "🛒 عرض جديد: ماكينة تحضير اسبرسو نصف اوتوماتيكية SES880BSS مع لمسة خصم 22% لفترة "
+   },
+   {
+    "id": "1759",
+    "platform": "telegram",
+    "kind": "coupon",
+    "sent_at": "2026-11-30T14:10:07+03:00",
+    "hour_riyadh": "14:00",
+    "url": "https://t.me/promoredotme/1759",
+    "metrics": {
+     "views": 4
+    },
+    "text80": "🎟 كوبون موجي خصم 10% على السعر الكامل الكود: D2096 للمزيد من الكوبونات 👇 https:/"
+   },
+   {
+    "id": "1758",
+    "platform": "telegram",
+    "kind": "amazon",
+    "sent_at": "2026-11-30T14:00:06+03:00",
+    "hour_riyadh": "14:00",
+    "url": "https://t.me/promoredotme/1758",
+    "metrics": {
+     "views": 3
+    },
+    "text80": "🔥 خصم 37% على سائل ديتول المطهر والمضاد للبكتيريا لحماية فعالة من أمازون لفترة م"
+   },
+   {
+    "id": "1757",
+    "platform": "telegram",
+    "kind": "coupon",
+    "sent_at": "2026-11-30T13:50:07+03:00",
+    "hour_riyadh": "13:00",
+    "url": "https://t.me/promoredotme/1757",
+    "metrics": {
+     "views": 4
+    },
+    "text80": "💳 عرض من رايت بايت خصم 15% استخدم الكود: RSA94 للمزيد من الكوبونات 👇 https://www"
+   },
+   {
+    "id": "1756",
+    "platform": "telegram",
+    "kind": "amazon",
+    "sent_at": "2026-11-30T13:40:05+03:00",
+    "hour_riyadh": "13:00",
+    "url": "https://t.me/promoredotme/1756",
+    "metrics": {
+     "views": 5
+    },
+    "text80": "💥 من فينيش عبوة من 4 قطع من منظف بخصم 53% لدى أمازون العرض لفترة محدودة فقط! htt"
+   },
+   {
+    "id": "1755",
+    "platform": "telegram",
+    "kind": "coupon",
+    "sent_at": "2026-11-30T13:30:07+03:00",
+    "hour_riyadh": "13:00",
+    "url": "https://t.me/promoredotme/1755",
+    "metrics": {
+     "views": 4
+    },
+    "text80": "للتذكير: كوبون واتسونز خصم 10% على الموقع الكود: WA93 للمزيد من الكوبونات 👇 http"
+   },
+   {
+    "id": "1754",
+    "platform": "telegram",
+    "kind": "amazon",
+    "sent_at": "2026-11-30T13:20:44+03:00",
+    "hour_riyadh": "13:00",
+    "url": "https://t.me/promoredotme/1754",
+    "metrics": {
+     "views": 4
+    },
+    "text80": "خصم رائع 48% على حفاضات أطفال من سانيتا بامبي عبر أمازون لفترة محدودة 👇 https://"
+   },
+   {
+    "id": "1753",
+    "platform": "telegram",
+    "kind": "coupon",
+    "sent_at": "2026-11-30T13:10:07+03:00",
+    "hour_riyadh": "13:00",
+    "url": "https://t.me/promoredotme/1753",
+    "metrics": {
+     "views": 4
+    },
+    "text80": "🎟 كوبون تويو خصم 10 ريال الكود: G206 للمزيد من الكوبونات 👇 https://www.promore.m"
+   },
+   {
+    "id": "1752",
+    "platform": "telegram",
+    "kind": "amazon",
+    "sent_at": "2026-11-30T13:00:06+03:00",
+    "hour_riyadh": "13:00",
+    "url": "https://t.me/promoredotme/1752",
+    "metrics": {
+     "views": 4
+    },
+    "text80": "عرض من أمازون: كريم مرطب لطيف لبشرة الأطفال الحساسة لا يسبب بخصم 64% لفترة محدود"
+   },
+   {
+    "id": "1751",
+    "platform": "telegram",
+    "kind": "coupon",
+    "sent_at": "2026-11-30T12:50:07+03:00",
+    "hour_riyadh": "12:00",
+    "url": "https://t.me/promoredotme/1751",
+    "metrics": {
+     "views": 6
+    },
+    "text80": "💳 عرض من كروكس خصم 5% على الموقع استخدم الكود: RN للمزيد من الكوبونات 👇 https://"
+   },
+   {
+    "id": "1750",
+    "platform": "telegram",
+    "kind": "amazon",
+    "sent_at": "2026-11-30T12:40:06+03:00",
+    "hour_riyadh": "12:00",
+    "url": "https://t.me/promoredotme/1750",
+    "metrics": {
+     "views": 5
+    },
+    "text80": "🛒 عرض جديد: زجاجة مياه بحجم 40×330 مل من بيرين خصم 38% لفترة محدودة على أمازون 👇"
+   },
+   {
+    "id": "1749",
+    "platform": "telegram",
+    "kind": "coupon",
+    "sent_at": "2026-11-30T12:30:07+03:00",
+    "hour_riyadh": "12:00",
+    "url": "https://t.me/promoredotme/1749",
+    "metrics": {
+     "views": 3
+    },
+    "text80": "✨ كود خصم جديد لـ نيو بالانس خصم 10% على الموقع الكود: D1NV للمزيد من الكوبونات "
+   },
+   {
+    "id": "1748",
+    "platform": "telegram",
+    "kind": "amazon",
+    "sent_at": "2026-11-30T12:20:06+03:00",
+    "hour_riyadh": "12:00",
+    "url": "https://t.me/promoredotme/1748",
+    "metrics": {
+     "views": 5
+    },
+    "text80": "🛒 عرض جديد: Echo Dot خصم 59% لفترة محدودة على أمازون 👇 https://www.amazon.sa/dp/"
+   },
+   {
+    "id": "1747",
+    "platform": "telegram",
+    "kind": "coupon",
+    "sent_at": "2026-11-30T12:10:07+03:00",
+    "hour_riyadh": "12:00",
+    "url": "https://t.me/promoredotme/1747",
+    "metrics": {
+     "views": 5
+    },
+    "text80": "🎟 كوبون فوت لوكر خصم 10% على الموقع الكود: DZP6 للمزيد من الكوبونات 👇 https://ww"
+   },
+   {
+    "id": "1746",
+    "platform": "telegram",
+    "kind": "amazon",
+    "sent_at": "2026-11-30T12:00:06+03:00",
+    "hour_riyadh": "12:00",
+    "url": "https://t.me/promoredotme/1746",
+    "metrics": {
+     "views": 5
+    },
+    "text80": "🔥 خصم 39% على كرسي ألعاب من إيفوماو للمكتب والألعاب والعمل إرجونومي من أمازون لف"
+   },
+   {
+    "id": "1745",
+    "platform": "telegram",
+    "kind": "coupon",
+    "sent_at": "2026-11-30T11:50:07+03:00",
+    "hour_riyadh": "11:00",
+    "url": "https://t.me/promoredotme/1745",
+    "metrics": {
+     "views": 5
+    },
+    "text80": "🛍️ فيكتوريا سيكريت خصم 10% على السعر الكامل الكود: DTCJ للمزيد من الكوبونات 👇 ht"
+   },
+   {
+    "id": "1744",
+    "platform": "telegram",
+    "kind": "amazon",
+    "sent_at": "2026-11-30T11:40:29+03:00",
+    "hour_riyadh": "11:00",
+    "url": "https://t.me/promoredotme/1744",
+    "metrics": {
+     "views": 5
+    },
+    "text80": "عرض من أمازون: SKY LAND Multifunctional Power Tower Home Gym Strength بخصم 19% ل"
+   },
+   {
+    "id": "1743",
+    "platform": "telegram",
+    "kind": "coupon",
+    "sent_at": "2026-11-30T11:30:07+03:00",
+    "hour_riyadh": "11:00",
+    "url": "https://t.me/promoredotme/1743",
+    "metrics": {
+     "views": 6
+    },
+    "text80": "💳 عرض من جيني خصم يصل حتى 40% على الموقع استخدم الكود: AAKW للمزيد من الكوبونات "
+   },
+   {
+    "id": "1742",
+    "platform": "telegram",
+    "kind": "amazon",
+    "sent_at": "2026-11-30T11:20:06+03:00",
+    "hour_riyadh": "11:00",
+    "url": "https://t.me/promoredotme/1742",
+    "metrics": {
+     "views": 6
+    },
+    "text80": "💥 حفاضات اطفال من بيبي جوي 60 قطعة مقاس بخصم 47% لدى أمازون العرض لفترة محدودة ف"
+   },
+   {
+    "id": "1741",
+    "platform": "telegram",
+    "kind": "coupon",
+    "sent_at": "2026-11-30T11:10:07+03:00",
+    "hour_riyadh": "11:00",
+    "url": "https://t.me/promoredotme/1741",
+    "metrics": {
+     "views": 6
+    },
+    "text80": "🛍️ إستاي خصم 20% على الموقع الكود: EST36 للمزيد من الكوبونات 👇 https://www.promo"
+   },
+   {
+    "id": "1740",
+    "platform": "telegram",
+    "kind": "amazon",
+    "sent_at": "2026-11-30T11:00:06+03:00",
+    "hour_riyadh": "11:00",
+    "url": "https://t.me/promoredotme/1740",
+    "metrics": {
+     "views": 5
+    },
+    "text80": "عرض من أمازون: سماعة سماعات أذن ايربودز برو 3 اللاسلكية من ابل بخصم 24% لفترة مح"
+   },
+   {
+    "id": "1739",
+    "platform": "telegram",
+    "kind": "coupon",
+    "sent_at": "2026-11-30T10:50:08+03:00",
+    "hour_riyadh": "10:00",
+    "url": "https://t.me/promoredotme/1739",
+    "metrics": {
+     "views": 4
+    },
+    "text80": "🎟 كوبون إتش آند إم خصم 10% على السعر الكامل الكود: DWMX للمزيد من الكوبونات 👇 ht"
+   },
+   {
+    "id": "1738",
+    "platform": "telegram",
+    "kind": "amazon",
+    "sent_at": "2026-11-30T10:40:06+03:00",
+    "hour_riyadh": "10:00",
+    "url": "https://t.me/promoredotme/1738",
+    "metrics": {
+     "views": 4
+    },
+    "text80": "خصم رائع 49% على بيبانثين كريم مرطب للبشرة عبر أمازون لفترة محدودة 👇 https://www"
+   },
+   {
+    "id": "1737",
+    "platform": "telegram",
+    "kind": "coupon",
+    "sent_at": "2026-11-30T10:33:03+03:00",
+    "hour_riyadh": "10:00",
+    "url": "https://t.me/promoredotme/1737",
+    "metrics": {
+     "views": 4
+    },
+    "text80": "✨ كود خصم جديد لـ صن آند ساند سبورتس خصم يصل حتى 20% الكود: GFD40 للمزيد من الكو"
+   },
+   {
+    "id": "1736",
+    "platform": "telegram",
+    "kind": "amazon",
+    "sent_at": "2026-11-30T10:28:25+03:00",
+    "hour_riyadh": "10:00",
+    "url": "https://t.me/promoredotme/1736",
+    "metrics": {
+     "views": 6
+    },
+    "text80": "🛒 عرض جديد: طابعة حبر ملون منزلية 3 في 1 ايكو خصم 32% لفترة محدودة على أمازون 👇 "
+   },
+   {
+    "id": "1735",
+    "platform": "telegram",
+    "kind": "amazon",
+    "sent_at": "2026-11-30T10:01:07+03:00",
+    "hour_riyadh": "10:00",
+    "url": "https://t.me/promoredotme/1735",
+    "metrics": {
+     "views": 6
+    },
+    "text80": "عرض من أمازون: جوال سامسونج ذكي جالكسي S25+ بتقنية الذكاء الاصطناعي بخصم 40% لفت"
+   },
+   {
+    "id": "1734",
+    "platform": "telegram",
+    "kind": "coupon",
+    "sent_at": "2026-11-30T09:50:03+03:00",
+    "hour_riyadh": "09:00",
+    "url": "https://t.me/promoredotme/1734",
+    "metrics": {
+     "views": 6
+    },
+    "text80": "للتذكير: كوبون سكوات وولف خصم 15% على الموقع الكود: kt38 للمزيد من الكوبونات 👇 h"
+   },
+   {
+    "id": "1733",
+    "platform": "telegram",
+    "kind": "amazon",
+    "sent_at": "2026-11-30T09:05:02+03:00",
+    "hour_riyadh": "09:00",
+    "url": "https://t.me/promoredotme/1733",
+    "metrics": {
+     "views": 8
+    },
+    "text80": "🔥 خصم 37% على سانيتا كلوب اكياس ربط 50 جالون 25 كيس من أمازون لفترة محدودة 👇 htt"
+   },
+   {
+    "id": "1732",
+    "platform": "telegram",
+    "kind": "coupon",
+    "sent_at": "2026-11-30T08:50:25+03:00",
+    "hour_riyadh": "08:00",
+    "url": "https://t.me/promoredotme/1732",
+    "metrics": {
+     "views": 9
+    },
+    "text80": "🛍️ مترو برازيل خصم 10% على الموقع الكود: DCM43 للمزيد من الكوبونات 👇 https://www"
+   },
+   {
+    "id": "1731",
+    "platform": "telegram",
+    "kind": "coupon",
+    "sent_at": "2026-11-30T08:20:02+03:00",
+    "hour_riyadh": "08:00",
+    "url": "https://t.me/promoredotme/1731",
+    "metrics": {
+     "views": 8
+    },
+    "text80": "💳 عرض من فوغا كلوسيت خصم يصل حتى 80% على الموقع استخدم الكود: FRB للمزيد من الكو"
+   },
+   {
+    "id": "1730",
+    "platform": "telegram",
+    "kind": "coupon",
+    "sent_at": "2026-11-29T23:40:38+03:00",
+    "hour_riyadh": "23:00",
+    "url": "https://t.me/promoredotme/1730",
+    "metrics": {
+     "views": null
+    },
+    "text80": "Channel name was changed to « ProMore | عروض وكوبونات خصم السعودية »"
+   },
+   {
+    "id": "1729",
+    "platform": "telegram",
+    "kind": "amazon",
+    "sent_at": "2026-11-29T23:35:01+03:00",
+    "hour_riyadh": "23:00",
+    "url": "https://t.me/promoredotme/1729",
+    "metrics": {
+     "views": 8
+    },
+    "text80": "عرض من أمازون: سماعة رأس لاسلكية Wh-1000Xm5 بخاصية إلغاء الضوضاء WH1000XM5B بخصم"
+   },
+   {
+    "id": "1728",
+    "platform": "telegram",
+    "kind": "amazon",
+    "sent_at": "2026-11-29T23:22:22+03:00",
+    "hour_riyadh": "23:00",
+    "url": "https://t.me/promoredotme/1728",
+    "metrics": {
+     "views": null
+    },
+    "text80": "Channel name was changed to « ProMore | عروض أمازون السعودية وكوبونات خصم »"
+   },
+   {
+    "id": "1727",
+    "platform": "telegram",
+    "kind": "coupon",
+    "sent_at": "2026-11-29T23:20:03+03:00",
+    "hour_riyadh": "23:00",
+    "url": "https://t.me/promoredotme/1727",
+    "metrics": {
+     "views": 12
+    },
+    "text80": "خصم يصل حتى 80% على الموقع من فوغا كلوسيت بالكود FRB #كوبون_خصم كوبونات خصم للعد"
+   },
+   {
+    "id": "1725",
+    "platform": "telegram",
+    "kind": "coupon",
+    "sent_at": "2026-11-29T22:40:07+03:00",
+    "hour_riyadh": "22:00",
+    "url": "https://t.me/promoredotme/1725",
+    "metrics": {
+     "views": 15
+    },
+    "text80": "مرحبًا بكم في قناة ProMore 👋 عروض وكوبونات خصم لأشهر المتاجر في السعودية (نون، ن"
+   },
+   {
+    "id": "1726",
+    "platform": "telegram",
+    "kind": "coupon",
+    "sent_at": "2026-11-29T22:40:07+03:00",
+    "hour_riyadh": "22:00",
+    "url": "https://t.me/promoredotme/1726",
+    "metrics": {
+     "views": null
+    },
+    "text80": "ProMore | عروض وكوبونات خصم السعودية pinned « مرحبًا بكم في قناة ProMore 👋 عروض "
+   },
+   {
+    "id": "1724",
+    "platform": "telegram",
+    "kind": "amazon",
+    "sent_at": "2026-11-29T22:15:56+03:00",
+    "hour_riyadh": "22:00",
+    "url": "https://t.me/promoredotme/1724",
+    "metrics": {
+     "views": 19
+    },
+    "text80": "💢 مكنسة كهربائية روبوتية من روبوروك بتفريغ ذاتي وغسيل بخصم 51% لدى #أمازون ⚠️ لف"
+   }
+  ],
+  "posts_totals": {
+   "posts": 416,
+   "views_sum": 1665,
+   "views_max": 19,
+   "views_median": 4
+  },
+  "posts_source": "t.me/s/promoredotme",
+  "posts_pages": 22
+ },
+ "x": {
+  "handle": "ProMore_Me",
+  "followers": 1393,
+  "followers_source": "x.com_public_profile",
+  "error": null
+ },
+ "buffer": {
+  "available": true,
+  "channels": {
+   "threads": {
+    "id": "6b0db4618541f09ecbf95544",
+    "name": "promore_me",
+    "displayName": "promore_me",
+    "type": "profile",
+    "disconnected": false,
+    "locked": false,
+    "url": "https://www.threads.net/@promore_me"
+   },
+   "twitter": {
+    "id": "6b0c729f8541f09ecbe855db",
+    "name": "ProMore_Me",
+    "displayName": "ProMore_Me",
+    "type": "profile",
+    "disconnected": false,
+    "locked": false,
+    "url": "https://twitter.com/ProMore_Me"
+   },
+   "instagram": {
+    "id": "6118ec14db64ddcba09dc6cd",
+    "name": "promore_me",
+    "displayName": "promore_me",
+    "type": "business",
+    "disconnected": false,
+    "locked": false,
+    "url": "https://instagram.com/promore_me"
+   }
+  },
+  "aggregates_7d": {
+   "all": {
+    "metricsUpdatedAt": "2026-12-04T20:16:04.360Z",
+    "metrics": {
+     "postCount": 72,
+     "reactions": 165,
+     "comments": 7,
+     "engagementRate": 4.05
+    }
+   },
+   "instagram": {
+    "metricsUpdatedAt": "2026-12-04T17:37:34.286Z",
+    "metrics": {
+     "postCount": 10,
+     "reactions": 0,
+     "comments": 0,
+     "engagementRate": 0,
+     "views": 8,
+     "shares": 0,
+     "saves": 0,
+     "follows": 0,
+     "reach": 7,
+     "totalTimeWatched": 0.39,
+     "averageTimeWatched": 3.86
+    }
+   },
+   "threads": {
+    "metricsUpdatedAt": "2026-12-04T18:55:32.805Z",
+    "metrics": {
+     "postCount": 25,
+     "reactions": 1,
+     "comments": 0,
+     "engagementRate": 0.54,
+     "views": 184,
+     "quotes": 0,
+     "reposts": 0
+    }
+   },
+   "twitter": {
+    "metricsUpdatedAt": "2026-12-04T20:16:04.360Z",
+    "metrics": {
+     "postCount": 37,
+     "reactions": 164,
+     "comments": 7,
+     "engagementRate": 4.11,
+     "reposts": 63,
+     "impressions": 10626,
+     "clicks": 46
+    }
+   }
+  },
+  "posts_7d": [
+   {
+    "id": "6b131f7ad295acd3383844fd",
+    "platform": "x",
+    "kind": "amazon",
+    "sent_at": "2026-12-04T23:15:55+03:00",
+    "hour_riyadh": "23:00",
+    "url": "https://x.com/1428228994219094018/status/2128946419855757688",
+    "metrics_updated_at": "2026-12-04T20:16:04.360Z",
+    "metrics": {
+     "reactions": 0,
+     "comments": 0,
+     "engagementRate": 0,
+     "reposts": 0,
+     "impressions": 0,
+     "clicks": 0
+    },
+    "text80": "للتذكير.. خصم 20% على مكنسة وممسحة روبوت كيو فيو 2 برو 20000 من روبوروك من #أماز"
+   },
+   {
+    "id": "6b131ec01925655da3bf942c",
+    "platform": "instagram",
+    "kind": "roundup",
+    "sent_at": "2026-12-04T23:12:58+03:00",
+    "hour_riyadh": "23:00",
+    "url": "https://www.instagram.com/p/DgiiQUKjZOO/",
+    "metrics_updated_at": "2026-12-04T20:12:48.017Z",
+    "metrics": {},
+    "text80": "أقوى كوبونات اليوم في منشور واحد 🔥  1. فوغا كلوسيت: خصم يصل حتى 80% على الموقع  "
+   },
+   {
+    "id": "6b130c996a4ff8487fa77cba",
+    "platform": "threads",
+    "kind": "coupon",
+    "sent_at": "2026-12-04T21:55:31+03:00",
+    "hour_riyadh": "21:00",
+    "url": "https://www.threads.com/@promore_me/post/DgiZZKam2o2",
+    "metrics_updated_at": "2026-12-04T18:55:32.805Z",
+    "metrics": {
+     "reactions": 0,
+     "comments": 0,
+     "engagementRate": 0,
+     "views": 0,
+     "quotes": 0,
+     "reposts": 0
+    },
+    "text80": "للتذكير.. كوبون خصم جديد لدى مترو برازيل، خصم 10% على الموقع الكود DCM43 كوبون_خ"
+   },
+   {
+    "id": "6b130c93e6d8f4e4b99c89bc",
+    "platform": "x",
+    "kind": "coupon",
+    "sent_at": "2026-12-04T21:55:16+03:00",
+    "hour_riyadh": "21:00",
+    "url": "https://x.com/1428228994219094018/status/2128926124931486113",
+    "metrics_updated_at": "2026-12-04T18:55:25.694Z",
+    "metrics": {
+     "reactions": 0,
+     "comments": 0,
+     "engagementRate": 0,
+     "reposts": 0,
+     "impressions": 0,
+     "clicks": 0
+    },
+    "text80": "للتذكير.. كوبون خصم جديد لدى مترو برازيل، خصم 10% على الموقع الكود DCM43 وش المت"
+   },
+   {
+    "id": "6b13036a806128bcd4478a7e",
+    "platform": "x",
+    "kind": "amazon",
+    "sent_at": "2026-12-04T21:16:12+03:00",
+    "hour_riyadh": "21:00",
+    "url": "https://x.com/1428228994219094018/status/2128916290240663603",
+    "metrics_updated_at": "2026-12-04T18:16:21.118Z",
+    "metrics": {
+     "reactions": 0,
+     "comments": 0,
+     "engagementRate": 0,
+     "reposts": 0,
+     "impressions": 0,
+     "clicks": 0
+    },
+    "text80": "🔥 كانون RF 70-200 ملم f/2.8 L IS USM الآن بخصم 26% من #أمازون لفترة محدودة، التف"
+   },
+   {
+    "id": "6b12ec0e41f94409ba149af7",
+    "platform": "threads",
+    "kind": "roundup",
+    "sent_at": "2026-12-04T19:36:39+03:00",
+    "hour_riyadh": "19:00",
+    "url": "https://www.threads.com/@promore_me/post/DgiJgL2lN0o",
+    "metrics_updated_at": "2026-12-04T16:36:40.207Z",
+    "metrics": {
+     "reactions": 0,
+     "comments": 0,
+     "engagementRate": 0,
+     "views": 0,
+     "quotes": 0,
+     "reposts": 0
+    },
+    "text80": "قبل تطلب، استخدم واحد من هذي 👇 • جيني: خصم يصل حتى 40% على الموقع، الكود AAKW • "
+   },
+   {
+    "id": "6b12eb9554549588972a8f9c",
+    "platform": "instagram",
+    "kind": "reel",
+    "sent_at": "2026-12-04T19:35:27+03:00",
+    "hour_riyadh": "19:00",
+    "url": "https://www.instagram.com/reel/DgiJSCIANoH/",
+    "metrics_updated_at": "2026-12-04T17:37:34.280Z",
+    "metrics": {
+     "reactions": 0,
+     "comments": 0,
+     "engagementRate": 0,
+     "views": 0,
+     "shares": 0,
+     "saves": 0,
+     "totalTimeWatched": 0,
+     "averageTimeWatched": 0,
+     "reach": 0
+    },
+    "text80": "طلبك الجاي أوفر مع هذي الأكواد ✅  1. أندر آرمور: خصم 20% على الموقع   الكود: BH5"
+   },
+   {
+    "id": "6b12ce8827b613328e9722a3",
+    "platform": "x",
+    "kind": "coupon",
+    "sent_at": "2026-12-04T17:30:34+03:00",
+    "hour_riyadh": "17:00",
+    "url": "https://x.com/1428228994219094018/status/2128859510001238394",
+    "metrics_updated_at": "2026-12-04T14:30:43.475Z",
+    "metrics": {
+     "reactions": 0,
+     "comments": 0,
+     "engagementRate": 0,
+     "reposts": 0,
+     "impressions": 0,
+     "clicks": 0
+    },
+    "text80": "الآن كوبون خصم جديد لـ فيكتوريا سيكريت يعطيك خصم 10% على السعر الكامل الكود: DTC"
+   },
+   {
+    "id": "6b12ce7bb8335b08b40c048b",
+    "platform": "threads",
+    "kind": "question",
+    "sent_at": "2026-12-04T17:30:27+03:00",
+    "hour_riyadh": "17:00",
+    "url": "https://www.threads.com/@promore_me/post/Dgh7EANEfQf",
+    "metrics_updated_at": "2026-12-04T14:30:29.630Z",
+    "metrics": {
+     "reactions": 0,
+     "comments": 0,
+     "engagementRate": 0,
+     "views": 0,
+     "quotes": 0,
+     "reposts": 0
+    },
+    "text80": "قبل ما تضغط «إتمام الطلب» وش تسوي؟ 🛒 1️⃣ أدور كود خصم 2️⃣ أقارن السعر بمتجر ثاني"
+   },
+   {
+    "id": "6b12b89fc8db71093f71b59d",
+    "platform": "instagram",
+    "kind": "coupon",
+    "sent_at": "2026-12-04T15:57:13+03:00",
+    "hour_riyadh": "15:00",
+    "url": "https://www.instagram.com/p/DghwY6Pje6x/",
+    "metrics_updated_at": "2026-12-04T17:37:34.205Z",
+    "metrics": {
+     "reactions": 0,
+     "comments": 0,
+     "engagementRate": 0,
+     "views": 0,
+     "shares": 0,
+     "saves": 0,
+     "follows": 0,
+     "reach": 0
+    },
+    "text80": "طلبك من نمشي صار أوفر 👌 الكود NM553 يعطيك كاش باك 5%  👥 أرسله لصديق يحتاجه  🚀 قن"
+   },
+   {
+    "id": "6b128f6dce89b8f0ddc95c80",
+    "platform": "threads",
+    "kind": "amazon",
+    "sent_at": "2026-12-04T13:02:05+03:00",
+    "hour_riyadh": "13:00",
+    "url": "https://www.threads.com/@promore_me/post/DghcVuCleaF",
+    "metrics_updated_at": "2026-12-04T13:45:02.468Z",
+    "metrics": {
+     "reactions": 0,
+     "comments": 0,
+     "engagementRate": 0,
+     "views": 0,
+     "quotes": 0,
+     "reposts": 0
+    },
+    "text80": "خصم رائع 44% على غسالة ملابس من هاير عبر أمازون العرض لفترة محدودة 👇 https://www"
+   },
+   {
+    "id": "6b128f6894f2610a0aebd210",
+    "platform": "x",
+    "kind": "amazon",
+    "sent_at": "2026-12-04T13:01:13+03:00",
+    "hour_riyadh": "13:00",
+    "url": "https://x.com/1428228994219094018/status/2128791724851880017",
+    "metrics_updated_at": "2026-12-04T13:45:31.081Z",
+    "metrics": {
+     "reactions": 0,
+     "comments": 0,
+     "engagementRate": 10.26,
+     "reposts": 0,
+     "impressions": 78,
+     "clicks": 3
+    },
+    "text80": "خصم رائع 44% على غسالة ملابس من هاير عبر #أمازون تشترونه بهالسعر؟ 🤔 العرض لفترة "
+   },
+   {
+    "id": "6b1265518bc82fb2c6109ed9",
+    "platform": "x",
+    "kind": "amazon",
+    "sent_at": "2026-12-04T10:01:38+03:00",
+    "hour_riyadh": "10:00",
+    "url": "https://x.com/1428228994219094018/status/2128746531385745841",
+    "metrics_updated_at": "2026-12-04T13:45:31.081Z",
+    "metrics": {
+     "reactions": 0,
+     "comments": 0,
+     "engagementRate": 4.84,
+     "reposts": 0,
+     "impressions": 62,
+     "clicks": 1
+    },
+    "text80": "عرض جديد من #أمازون: مكنسة وممسحة روبوتية ديبوت T30S برو من ايكوفاكس بخصم 70% لف"
+   },
+   {
+    "id": "6b11da09f15d227c1806af20",
+    "platform": "x",
+    "kind": "amazon",
+    "sent_at": "2026-12-04T00:07:12+03:00",
+    "hour_riyadh": "00:00",
+    "url": "https://x.com/1428228994219094018/status/2128596938358452559",
+    "metrics_updated_at": "2026-12-04T13:45:31.081Z",
+    "metrics": {
+     "reactions": 0,
+     "comments": 0,
+     "engagementRate": 0,
+     "reposts": 0,
+     "impressions": 115,
+     "clicks": 0
+    },
+    "text80": "الآن وجدنا ماكينة نقش وقطع بالليزر M2 بقدرة من xTool بخصم رائع على #أمازون بنسبة"
+   },
+   {
+    "id": "6b11cf7f11e26b238c400144",
+    "platform": "x",
+    "kind": "amazon",
+    "sent_at": "2026-12-03T23:22:24+03:00",
+    "hour_riyadh": "23:00",
+    "url": "https://x.com/1428228994219094018/status/2128585662815187385",
+    "metrics_updated_at": "2026-12-04T13:45:31.081Z",
+    "metrics": {
+     "reactions": 0,
+     "comments": 0,
+     "engagementRate": 3.75,
+     "reposts": 0,
+     "impressions": 80,
+     "clicks": 1
+    },
+    "text80": "الآن وجدنا ماكينة نقش وقطع بالليزر M2 بقدرة من xTool بخصم رائع على #أمازون بنسبة"
+   },
+   {
+    "id": "6b11cdc0ec832d74e3101b19",
+    "platform": "instagram",
+    "kind": "roundup",
+    "sent_at": "2026-12-03T23:15:05+03:00",
+    "hour_riyadh": "23:00",
+    "url": "https://www.instagram.com/p/Dgf9tLhjTfM/",
+    "metrics_updated_at": "2026-12-04T17:37:34.220Z",
+    "metrics": {
+     "reactions": 0,
+     "comments": 0,
+     "engagementRate": 0,
+     "views": 0,
+     "shares": 0,
+     "saves": 0,
+     "follows": 0,
+     "reach": 0
+    },
+    "text80": "قبل لا تكمّل أي طلب الليلة، شوف كودك هنا 👀  1. نون: كاش باك يصل حتى 10%  الكود: "
+   },
+   {
+    "id": "6b11ba859500881264b2fbde",
+    "platform": "threads",
+    "kind": "coupon",
+    "sent_at": "2026-12-03T21:53:03+03:00",
+    "hour_riyadh": "21:00",
+    "url": "https://www.threads.com/@promore_me/post/Dgf0UK7mwVw",
+    "metrics_updated_at": "2026-12-04T13:45:02.468Z",
+    "metrics": {
+     "reactions": 0,
+     "comments": 0,
+     "engagementRate": 0,
+     "views": 2,
+     "quotes": 0,
+     "reposts": 0
+    },
+    "text80": "خصم 10 ريال من تويو بالكود G206 كوبون_خصم كوبونات خصم للعديد من المتاجر https://"
+   },
+   {
+    "id": "6b11ba7f4689bb56a2ce05c7",
+    "platform": "x",
+    "kind": "coupon",
+    "sent_at": "2026-12-03T21:52:48+03:00",
+    "hour_riyadh": "21:00",
+    "url": "https://x.com/1428228994219094018/status/2128563113976795200",
+    "metrics_updated_at": "2026-12-04T13:45:31.081Z",
+    "metrics": {
+     "reactions": 0,
+     "comments": 1,
+     "engagementRate": 2.74,
+     "reposts": 0,
+     "impressions": 73,
+     "clicks": 0
+    },
+    "text80": "خصم 10 ريال من تويو بالكود G206 تطلبون من هالمتجر عادة؟ 🛍️ #كوبون_خصم"
+   },
+   {
+    "id": "6b11a643a85095147ed7b08d",
+    "platform": "x",
+    "kind": "amazon",
+    "sent_at": "2026-12-03T20:26:28+03:00",
+    "hour_riyadh": "20:00",
+    "url": "https://x.com/1428228994219094018/status/2128541389071794258",
+    "metrics_updated_at": "2026-12-04T13:45:31.081Z",
+    "metrics": {
+     "reactions": 0,
+     "comments": 0,
+     "engagementRate": 2.82,
+     "reposts": 0,
+     "impressions": 142,
+     "clicks": 1
+    },
+    "text80": "خصم رائع 22% على آلة نقش بالليزر مزدوجة F1 من اكس تول عبر #أمازون العرض لفترة مح"
+   },
+   {
+    "id": "6b119b283492fe7ac0c59a68",
+    "platform": "threads",
+    "kind": "telegram_card",
+    "sent_at": "2026-12-03T19:39:11+03:00",
+    "hour_riyadh": "19:00",
+    "url": "https://www.threads.com/@promore_me/post/DgflADIG3Ia",
+    "metrics_updated_at": "2026-12-04T13:45:02.468Z",
+    "metrics": {
+     "reactions": 0,
+     "comments": 0,
+     "engagementRate": 0,
+     "views": 21,
+     "quotes": 0,
+     "reposts": 0
+    },
+    "text80": "عروض اليوم نزلت على قناتنا في تيليجرام 😉 انضم الحين قبل لا تخلص https://t.me/+kg"
+   },
+   {
+    "id": "6b1190f80b6844dfee22ebb8",
+    "platform": "x",
+    "kind": "coupon",
+    "sent_at": "2026-12-03T18:55:37+03:00",
+    "hour_riyadh": "18:00",
+    "url": "https://x.com/1428228994219094018/status/2128518524809158723",
+    "metrics_updated_at": "2026-12-04T13:45:31.081Z",
+    "metrics": {
+     "reactions": 0,
+     "comments": 0,
+     "engagementRate": 0,
+     "reposts": 0,
+     "impressions": 65,
+     "clicks": 0
+    },
+    "text80": "عرض على نون: كاش باك يصل حتى 10% الكود: NDX13 جربتوا الكود؟ علمونا اشتغل معكم ✅ "
+   },
+   {
+    "id": "6b117bae856820aba05ff0c3",
+    "platform": "instagram",
+    "kind": "telegram",
+    "sent_at": "2026-12-03T17:24:54+03:00",
+    "hour_riyadh": "17:00",
+    "url": "https://www.instagram.com/p/DgfVodfDZKX/",
+    "metrics_updated_at": "2026-12-04T17:37:34.231Z",
+    "metrics": {
+     "reactions": 0,
+     "comments": 0,
+     "engagementRate": 0,
+     "views": 3,
+     "shares": 0,
+     "saves": 0,
+     "follows": 0,
+     "reach": 2
+    },
+    "text80": "ليش تدفع السعر الكامل؟ 🤔 في قناتنا على تيليجرام ننشر كل يوم: ✅ كوبونات خصم لأشهر"
+   },
+   {
+    "id": "6b117ba3856820aba05fea70",
+    "platform": "threads",
+    "kind": "question",
+    "sent_at": "2026-12-03T17:24:42+03:00",
+    "hour_riyadh": "17:00",
+    "url": "https://www.threads.com/@promore_me/post/DgfVnAtm852",
+    "metrics_updated_at": "2026-12-04T13:45:02.468Z",
+    "metrics": {
+     "reactions": 0,
+     "comments": 0,
+     "engagementRate": 0,
+     "views": 8,
+     "quotes": 0,
+     "reposts": 0
+    },
+    "text80": "وش أكثر شي يضايقك في التسوق أونلاين؟ 🙃"
+   },
+   {
+    "id": "6b113dea183745de97a4c5cc",
+    "platform": "threads",
+    "kind": "amazon",
+    "sent_at": "2026-12-03T13:01:38+03:00",
+    "hour_riyadh": "13:00",
+    "url": "https://www.threads.com/@promore_me/post/Dge3f75m6au",
+    "metrics_updated_at": "2026-12-04T13:45:02.468Z",
+    "metrics": {
+     "reactions": 0,
+     "comments": 0,
+     "engagementRate": 0,
+     "views": 22,
+     "quotes": 0,
+     "reposts": 0
+    },
+    "text80": "الآن وجدنا نيبولا جهاز عرض صغير مارس 3 من انكر بخصم رائع على أمازون بنسبة 40% لف"
+   },
+   {
+    "id": "6b113de5fb03a4c74691861a",
+    "platform": "x",
+    "kind": "amazon",
+    "sent_at": "2026-12-03T13:01:10+03:00",
+    "hour_riyadh": "13:00",
+    "url": "https://x.com/1428228994219094018/status/2128429324063633749",
+    "metrics_updated_at": "2026-12-04T13:45:31.081Z",
+    "metrics": {
+     "reactions": 0,
+     "comments": 0,
+     "engagementRate": 0,
+     "reposts": 0,
+     "impressions": 139,
+     "clicks": 0
+    },
+    "text80": "الآن وجدنا نيبولا جهاز عرض صغير مارس 3 من انكر بخصم رائع على #أمازون بنسبة 40% ل"
+   },
+   {
+    "id": "6b111255f0f85dd52c639038",
+    "platform": "x",
+    "kind": "amazon",
+    "sent_at": "2026-12-03T09:55:18+03:00",
+    "hour_riyadh": "09:00",
+    "url": "https://x.com/1428228994219094018/status/2128382549164466573",
+    "metrics_updated_at": "2026-12-04T13:45:31.081Z",
+    "metrics": {
+     "reactions": 0,
+     "comments": 0,
+     "engagementRate": 3.97,
+     "reposts": 0,
+     "impressions": 126,
+     "clicks": 4
+    },
+    "text80": "🔥 خصم جديد بنسبة 33% على مكنسة كهربائية فلور ون S9 ارتيست من تينيكو من #أمازون ل"
+   },
+   {
+    "id": "6b107bff6562679aa6bc0dce",
+    "platform": "x",
+    "kind": "amazon",
+    "sent_at": "2026-12-02T23:13:52+03:00",
+    "hour_riyadh": "23:00",
+    "url": "https://x.com/1428228994219094018/status/2128221130884284501",
+    "metrics_updated_at": "2026-12-04T13:45:31.081Z",
+    "metrics": {
+     "reactions": 0,
+     "comments": 0,
+     "engagementRate": 7.81,
+     "reposts": 0,
+     "impressions": 128,
+     "clicks": 3
+    },
+    "text80": "🔥 كرسي ألعاب من إيفوماو للمكتب و الألعاب الآن بخصم 39% من #أمازون لفترة محدودة، "
+   },
+   {
+    "id": "6b10648fbf816da5070b2346",
+    "platform": "threads",
+    "kind": "coupon",
+    "sent_at": "2026-12-02T21:34:00+03:00",
+    "hour_riyadh": "21:00",
+    "url": "https://www.threads.com/@promore_me/post/DgdNV_UlBL8",
+    "metrics_updated_at": "2026-12-04T13:45:02.468Z",
+    "metrics": {
+     "reactions": 0,
+     "comments": 0,
+     "engagementRate": 0,
+     "views": 16,
+     "quotes": 0,
+     "reposts": 0
+    },
+    "text80": "الآن كوبون خصم جديد لـ نيو بالانس يعطيك خصم 10% على الموقع الكود: D1NV كوبون_خصم"
+   },
+   {
+    "id": "6b10648bd500e15f1367ef4b",
+    "platform": "x",
+    "kind": "coupon",
+    "sent_at": "2026-12-02T21:33:47+03:00",
+    "hour_riyadh": "21:00",
+    "url": "https://x.com/1428228994219094018/status/2128195944176882062",
+    "metrics_updated_at": "2026-12-04T13:45:31.081Z",
+    "metrics": {
+     "reactions": 0,
+     "comments": 0,
+     "engagementRate": 0,
+     "reposts": 0,
+     "impressions": 49,
+     "clicks": 0
+    },
+    "text80": "الآن كوبون خصم جديد لـ نيو بالانس يعطيك خصم 10% على الموقع الكود: D1NV مين يحتاج"
+   },
+   {
+    "id": "6b1060bcbf816da5070904fa",
+    "platform": "instagram",
+    "kind": "reel",
+    "sent_at": "2026-12-02T21:20:31+03:00",
+    "hour_riyadh": "21:00",
+    "url": "https://www.instagram.com/reel/DgdLi2YBD5P/",
+    "metrics_updated_at": "2026-12-04T17:37:34.233Z",
+    "metrics": {
+     "reactions": 0,
+     "comments": 0,
+     "engagementRate": 0,
+     "views": 2,
+     "shares": 0,
+     "saves": 0,
+     "totalTimeWatched": 0.39,
+     "averageTimeWatched": 7.71,
+     "reach": 2
+    },
+    "text80": "أكواد خصم اليوم في 15 ثانية ⏱️ انسخ كود متجرك 👇  1. نمشي: كاش باك 5%  الكود: NM5"
+   },
+   {
+    "id": "6b1054424974c2e1ff66c3be",
+    "platform": "x",
+    "kind": "amazon",
+    "sent_at": "2026-12-02T20:24:19+03:00",
+    "hour_riyadh": "20:00",
+    "url": "https://x.com/1428228994219094018/status/2128178458563874957",
+    "metrics_updated_at": "2026-12-04T13:45:31.081Z",
+    "metrics": {
+     "reactions": 0,
+     "comments": 0,
+     "engagementRate": 3.74,
+     "reposts": 0,
+     "impressions": 107,
+     "clicks": 1
+    },
+    "text80": "خصم رائع 22% على ماكينة تحضير اسبرسو نصف اوتوماتيكية SES880BSS من سايج عبر #أماز"
+   },
+   {
+    "id": "6b104052f2991563b5294d14",
+    "platform": "threads",
+    "kind": "blog-article",
+    "sent_at": "2026-12-02T18:59:24+03:00",
+    "hour_riyadh": "18:00",
+    "url": "https://www.threads.com/@promore_me/post/Dgc7piBiT4X",
+    "metrics_updated_at": "2026-12-04T13:45:02.468Z",
+    "metrics": {
+     "reactions": 0,
+     "comments": 0,
+     "engagementRate": 0,
+     "views": 17,
+     "quotes": 0,
+     "reposts": 0
+    },
+    "text80": "مقالة تستاهل القراءة 📖 مراجعة خاتم RingConn Gen 3: التطور الأذكى لتتبع صحتك بدون"
+   },
+   {
+    "id": "6b104050745b801104b650e8",
+    "platform": "x",
+    "kind": "telegram_card",
+    "sent_at": "2026-12-02T18:59:13+03:00",
+    "hour_riyadh": "18:00",
+    "url": "https://x.com/1428228994219094018/status/2128157042334376381",
+    "metrics_updated_at": "2026-12-04T13:45:31.081Z",
+    "metrics": {
+     "reactions": 0,
+     "comments": 0,
+     "engagementRate": 4.44,
+     "reposts": 0,
+     "impressions": 45,
+     "clicks": 1
+    },
+    "text80": "مقالة تستاهل القراءة 📖 مراجعة خاتم RingConn Gen 3: التطور الأذكى لتتبع صحتك بدون"
+   },
+   {
+    "id": "6b104048e614dbf9f2800ef8",
+    "platform": "x",
+    "kind": "coupon",
+    "sent_at": "2026-12-02T18:59:06+03:00",
+    "hour_riyadh": "18:00",
+    "url": "https://x.com/1428228994219094018/status/2128157012370378984",
+    "metrics_updated_at": "2026-12-04T13:45:31.081Z",
+    "metrics": {
+     "reactions": 0,
+     "comments": 1,
+     "engagementRate": 5.26,
+     "reposts": 0,
+     "impressions": 38,
+     "clicks": 0
+    },
+    "text80": "كوبون خصم جديد من إتش آند إم: خصم 10% على السعر الكامل، الكود DWMX وش المتجر الل"
+   },
+   {
+    "id": "6b101d59aca318e85e6d36e9",
+    "platform": "threads",
+    "kind": "question",
+    "sent_at": "2026-12-02T16:30:09+03:00",
+    "hour_riyadh": "16:00",
+    "url": "https://www.threads.com/@promore_me/post/DgcqklcHDKw",
+    "metrics_updated_at": "2026-12-04T13:45:02.469Z",
+    "metrics": {
+     "reactions": 1,
+     "comments": 0,
+     "engagementRate": 8.33,
+     "views": 12,
+     "quotes": 0,
+     "reposts": 0
+    },
+    "text80": "كم تصرف تقريبًا على التسوق أونلاين بالشهر؟ 1️⃣ أقل من 200 2️⃣ 200 إلى 500 3️⃣ أك"
+   },
+   {
+    "id": "6b0ff6be9321515409fcb149",
+    "platform": "instagram",
+    "kind": "coupon",
+    "sent_at": "2026-12-02T13:45:30+03:00",
+    "hour_riyadh": "13:00",
+    "url": "https://www.instagram.com/p/DgcXusIDSCv/",
+    "metrics_updated_at": "2026-12-04T17:37:34.278Z",
+    "metrics": {
+     "reactions": 0,
+     "comments": 0,
+     "engagementRate": 0,
+     "views": 0,
+     "shares": 0,
+     "saves": 0,
+     "follows": 0,
+     "reach": 0
+    },
+    "text80": "وفّر في طلبك القادم من نون 💸 كاش باك يصل حتى 10% مع الكود 👈 NDX13  👥 أرسله لصديق"
+   },
+   {
+    "id": "6b0fece071e0130981811ba7",
+    "platform": "threads",
+    "kind": "amazon",
+    "sent_at": "2026-12-02T13:04:20+03:00",
+    "hour_riyadh": "13:00",
+    "url": "https://www.threads.com/@promore_me/post/DgcTAwfG3VG",
+    "metrics_updated_at": "2026-12-04T13:45:02.469Z",
+    "metrics": {
+     "reactions": 0,
+     "comments": 0,
+     "engagementRate": 0,
+     "views": 9,
+     "quotes": 0,
+     "reposts": 0
+    },
+    "text80": "عرض جديد من أمازون: جهاز مشي كهربائي 8275 للياقة البدنية من التيس بخصم 35% لفترة"
+   },
+   {
+    "id": "6b0fecdb29a622a20f4da603",
+    "platform": "x",
+    "kind": "amazon",
+    "sent_at": "2026-12-02T13:03:08+03:00",
+    "hour_riyadh": "13:00",
+    "url": "https://x.com/1428228994219094018/status/2128067432753316021",
+    "metrics_updated_at": "2026-12-04T13:45:31.081Z",
+    "metrics": {
+     "reactions": 0,
+     "comments": 0,
+     "engagementRate": 3.16,
+     "reposts": 0,
+     "impressions": 95,
+     "clicks": 0
+    },
+    "text80": "عرض جديد من #أمازون: جهاز مشي كهربائي 8275 للياقة البدنية من التيس بخصم 35% لفتر"
+   },
+   {
+    "id": "6b0fb3eff77e1a4f4ab6a626",
+    "platform": "threads",
+    "kind": "event",
+    "sent_at": "2026-12-02T09:00:27+03:00",
+    "hour_riyadh": "09:00",
+    "url": "https://www.threads.com/@promore_me/post/Dgb3GkLFh5t",
+    "metrics_updated_at": "2026-12-02T06:00:38.758Z",
+    "metrics": {
+     "reactions": 0,
+     "comments": 0,
+     "engagementRate": 0,
+     "views": 0,
+     "quotes": 0,
+     "reposts": 0
+    },
+    "text80": "بدأت عروض تخفيضات الجمعة البيضاء 2026- أكبر تخفيضات السنة على أمازون 🔥 https://w"
+   },
+   {
+    "id": "6b0fb3e64d8d8b8a736b1ef4",
+    "platform": "x",
+    "kind": "amazon",
+    "sent_at": "2026-12-02T09:00:08+03:00",
+    "hour_riyadh": "09:00",
+    "url": "https://x.com/1428228994219094018/status/2128006280014934449",
+    "metrics_updated_at": "2026-12-02T06:00:19.159Z",
+    "metrics": {
+     "reactions": 0,
+     "comments": 0,
+     "engagementRate": 0,
+     "reposts": 0,
+     "impressions": 0,
+     "clicks": 0
+    },
+    "text80": "بدأت عروض تخفيضات الجمعة البيضاء 2026- أكبر تخفيضات السنة على #أمازون 🔥 https://"
+   },
+   {
+    "id": "6b0fac62a547c92df8448965",
+    "platform": "instagram",
+    "kind": "event",
+    "sent_at": "2026-12-02T08:28:09+03:00",
+    "hour_riyadh": "08:00",
+    "url": "https://www.instagram.com/p/DgbzadDje2G/",
+    "metrics_updated_at": "2026-12-02T05:28:02.731Z",
+    "metrics": {},
+    "text80": "بدأت عروض تخفيضات الجمعة البيضاء 2026- أكبر تخفيضات السنة على #أمازون 🔥  اشترك ف"
+   },
+   {
+    "id": "6b0f0d5789c8f313a527e25a",
+    "platform": "instagram",
+    "kind": "amazon",
+    "sent_at": "2026-12-02T00:15:30+03:00",
+    "hour_riyadh": "00:00",
+    "url": "https://www.instagram.com/p/Dga7B4dDVOU/",
+    "metrics_updated_at": "2026-12-04T17:37:34.271Z",
+    "metrics": {
+     "reactions": 0,
+     "comments": 0,
+     "engagementRate": 0,
+     "views": 2,
+     "shares": 0,
+     "saves": 0,
+     "follows": 0,
+     "reach": 2
+    },
+    "text80": "أبرز عروض أمازون السعودية هذا الأسبوع (26 نوفمبر – 1 ديسمبر 2026) #أمازون  كل ال"
+   },
+   {
+    "id": "6b0f212a7b49d470618b1b44",
+    "platform": "x",
+    "kind": "amazon",
+    "sent_at": "2026-12-01T22:34:04+03:00",
+    "hour_riyadh": "22:00",
+    "url": "https://x.com/1428228994219094018/status/2127848723682078798",
+    "metrics_updated_at": "2026-12-04T13:45:31.081Z",
+    "metrics": {
+     "reactions": 0,
+     "comments": 0,
+     "engagementRate": 6.93,
+     "reposts": 0,
+     "impressions": 101,
+     "clicks": 1
+    },
+    "text80": "🔥 خصم جديد بنسبة 26% على مجفف ومصفف شعر دايسون اير راب متعدد الاستخدامات من #أما"
+   },
+   {
+    "id": "6b0f1d797b49d4706189482b",
+    "platform": "threads",
+    "kind": "coupon",
+    "sent_at": "2026-12-01T22:18:27+03:00",
+    "hour_riyadh": "22:00",
+    "url": "https://www.threads.com/@promore_me/post/Dgatof7CczH",
+    "metrics_updated_at": "2026-12-04T13:45:02.469Z",
+    "metrics": {
+     "reactions": 0,
+     "comments": 0,
+     "engagementRate": 0,
+     "views": 6,
+     "quotes": 0,
+     "reposts": 0
+    },
+    "text80": "للتذكير.. كوبون خصم جديد لدى جيني، خصم يصل حتى 40% على الموقع الكود AAKW كوبون_خ"
+   },
+   {
+    "id": "6b0f1d737b49d470618945d1",
+    "platform": "x",
+    "kind": "coupon",
+    "sent_at": "2026-12-01T22:18:12+03:00",
+    "hour_riyadh": "22:00",
+    "url": "https://x.com/1428228994219094018/status/2127844732273349071",
+    "metrics_updated_at": "2026-12-04T13:45:31.081Z",
+    "metrics": {
+     "reactions": 0,
+     "comments": 1,
+     "engagementRate": 4.5,
+     "reposts": 0,
+     "impressions": 111,
+     "clicks": 0
+    },
+    "text80": "للتذكير.. كوبون خصم جديد لدى جيني، خصم يصل حتى 40% على الموقع الكود AAKW مين يحت"
+   },
+   {
+    "id": "6b0f0d4bbeceb189cf80e3ae",
+    "platform": "threads",
+    "kind": "article",
+    "sent_at": "2026-12-01T21:09:25+03:00",
+    "hour_riyadh": "21:00",
+    "url": "https://www.threads.com/@promore_me/post/Dgalu3Mmh3N",
+    "metrics_updated_at": "2026-12-04T13:45:02.469Z",
+    "metrics": {
+     "reactions": 0,
+     "comments": 0,
+     "engagementRate": 0,
+     "views": 5,
+     "quotes": 0,
+     "reposts": 0
+    },
+    "text80": "أبرز عروض أمازون السعودية هذا الأسبوع (26 نوفمبر – 1 ديسمبر 2026) أمازون https:/"
+   },
+   {
+    "id": "6b0f0d4789c8f313a527d6af",
+    "platform": "x",
+    "kind": "amazon",
+    "sent_at": "2026-12-01T21:09:12+03:00",
+    "hour_riyadh": "21:00",
+    "url": "https://x.com/1428228994219094018/status/2127827367364039114",
+    "metrics_updated_at": "2026-12-04T13:45:31.081Z",
+    "metrics": {
+     "reactions": 0,
+     "comments": 0,
+     "engagementRate": 8.7,
+     "reposts": 1,
+     "impressions": 92,
+     "clicks": 2
+    },
+    "text80": "أبرز عروض أمازون السعودية هذا الأسبوع (26 نوفمبر – 1 ديسمبر 2026) #أمازون https:"
+   },
+   {
+    "id": "6b0efd5ec40959aa1d78b1ec",
+    "platform": "threads",
+    "kind": "amazon",
+    "sent_at": "2026-12-01T20:01:35+03:00",
+    "hour_riyadh": "20:00",
+    "url": "https://www.threads.com/@promore_me/post/Dgad-TlFJaK",
+    "metrics_updated_at": "2026-12-04T13:45:02.469Z",
+    "metrics": {
+     "reactions": 0,
+     "comments": 0,
+     "engagementRate": 0,
+     "views": 1,
+     "quotes": 0,
+     "reposts": 0
+    },
+    "text80": "عرض جديد من أمازون: جوال سامسونج جالكسي S25 الترا بخصم 44% لفترة محدودة 👇 https:"
+   },
+   {
+    "id": "6b0efd4f1a963de047ff3d13",
+    "platform": "x",
+    "kind": "amazon",
+    "sent_at": "2026-12-01T20:06:13+03:00",
+    "hour_riyadh": "20:00",
+    "url": "https://x.com/1428228994219094018/status/2127811519010255067",
+    "metrics_updated_at": "2026-12-04T13:45:31.081Z",
+    "metrics": {
+     "reactions": 0,
+     "comments": 0,
+     "engagementRate": 8.64,
+     "reposts": 0,
+     "impressions": 81,
+     "clicks": 1
+    },
+    "text80": "عرض جديد من #أمازون: جوال سامسونج جالكسي S25 الترا بخصم 44% لفترة محدودة سعر ممت"
+   },
+   {
+    "id": "6b0ef796398cfd50b7f4f125",
+    "platform": "threads",
+    "kind": "roundup",
+    "sent_at": "2026-12-01T19:36:46+03:00",
+    "hour_riyadh": "19:00",
+    "url": "https://www.threads.com/@promore_me/post/DgabIgtIbJO",
+    "metrics_updated_at": "2026-12-04T13:45:02.469Z",
+    "metrics": {
+     "reactions": 0,
+     "comments": 0,
+     "engagementRate": 0,
+     "views": 1,
+     "quotes": 0,
+     "reposts": 0
+    },
+    "text80": "أكواد خصم شغّالة اليوم 🔥 • نون: كاش باك يصل حتى 10%، الكود NDX13 • فوت لوكر: خصم"
+   },
+   {
+    "id": "6b0ef765856b2f964f5e1c49",
+    "platform": "threads",
+    "kind": "roundup",
+    "sent_at": "2026-12-01T19:35:59+03:00",
+    "hour_riyadh": "19:00",
+    "url": "https://www.threads.com/@promore_me/post/DgabCbXG5e5",
+    "metrics_updated_at": "2026-12-04T13:45:02.469Z",
+    "metrics": {
+     "reactions": 0,
+     "comments": 0,
+     "engagementRate": 0,
+     "views": 0,
+     "quotes": 0,
+     "reposts": 0
+    },
+    "text80": "أكواد خصم شغّالة اليوم 🔥 • فوت لوكر: خصم 10% على الموقع، الكود DZP6 • سكوات وولف"
+   },
+   {
+    "id": "6b0ed9f3982df3dcd0789bfc",
+    "platform": "threads",
+    "kind": "coupon",
+    "sent_at": "2026-12-01T17:30:23+03:00",
+    "hour_riyadh": "17:00",
+    "url": "https://www.threads.com/@promore_me/post/DgaMqahkYQ-",
+    "metrics_updated_at": "2026-12-04T13:45:02.469Z",
+    "metrics": {
+     "reactions": 0,
+     "comments": 0,
+     "engagementRate": 0,
+     "views": 12,
+     "quotes": 0,
+     "reposts": 0
+    },
+    "text80": "عرض على مترو برازيل: خصم 10% على الموقع الكود: DCM43 كوبون_خصم تفقدو المزيد من ه"
+   },
+   {
+    "id": "6b0ed9ed982df3dcd07892e4",
+    "platform": "x",
+    "kind": "coupon",
+    "sent_at": "2026-12-01T17:30:07+03:00",
+    "hour_riyadh": "17:00",
+    "url": "https://x.com/1428228994219094018/status/2127772232520704327",
+    "metrics_updated_at": "2026-12-04T13:45:31.081Z",
+    "metrics": {
+     "reactions": 0,
+     "comments": 0,
+     "engagementRate": 2.13,
+     "reposts": 0,
+     "impressions": 47,
+     "clicks": 1
+    },
+    "text80": "عرض على مترو برازيل: خصم 10% على الموقع الكود: DCM43 وش أكثر متجر تطلبون منه؟ اك"
+   },
+   {
+    "id": "6b0eb385eb0236ec6aa153c0",
+    "platform": "instagram",
+    "kind": "amazon",
+    "sent_at": "2026-12-01T16:16:13+03:00",
+    "hour_riyadh": "16:00",
+    "url": "https://www.instagram.com/p/DgaELf_Cfbf/",
+    "metrics_updated_at": "2026-12-04T17:37:34.282Z",
+    "metrics": {
+     "reactions": 0,
+     "comments": 0,
+     "engagementRate": 0,
+     "views": 1,
+     "shares": 0,
+     "saves": 0,
+     "follows": 0,
+     "reach": 1
+    },
+    "text80": "بدأت عروض بطاقات ميم على #أمازون 🔥 خصم 20٪ حتى 150 ⃁ — الكود Meem20 — حتى 14 ديس"
+   },
+   {
+    "id": "6b0eb378a534b9f435e01813",
+    "platform": "threads",
+    "kind": "event",
+    "sent_at": "2026-12-01T14:46:11+03:00",
+    "hour_riyadh": "14:00",
+    "url": "https://www.threads.com/@promore_me/post/DgZ5377IFoa",
+    "metrics_updated_at": "2026-12-04T13:45:02.469Z",
+    "metrics": {
+     "reactions": 0,
+     "comments": 0,
+     "engagementRate": 0,
+     "views": 17,
+     "quotes": 0,
+     "reposts": 0
+    },
+    "text80": "بدأت عروض بطاقات ميم على أمازون 🔥 خصم 20٪ حتى 150 ⃁ — الكود Meem20 — حتى 14 ديسم"
+   },
+   {
+    "id": "6b0eb37373104974df470784",
+    "platform": "x",
+    "kind": "amazon",
+    "sent_at": "2026-12-01T14:45:56+03:00",
+    "hour_riyadh": "14:00",
+    "url": "https://x.com/1428228994219094018/status/2127730916621480127",
+    "metrics_updated_at": "2026-12-04T13:45:31.081Z",
+    "metrics": {
+     "reactions": 0,
+     "comments": 0,
+     "engagementRate": 4.51,
+     "reposts": 0,
+     "impressions": 133,
+     "clicks": 1
+    },
+    "text80": "بدأت عروض بطاقات ميم على #أمازون 🔥 خصم 20٪ حتى 150 ⃁ — الكود Meem20 — حتى 14 ديس"
+   },
+   {
+    "id": "6b0e9e286335155110e875b8",
+    "platform": "instagram",
+    "kind": "coupon",
+    "sent_at": "2026-12-01T13:15:12+03:00",
+    "hour_riyadh": "13:00",
+    "url": "https://www.instagram.com/p/DgZvdyrje7d/",
+    "metrics_updated_at": "2026-12-04T17:37:34.286Z",
+    "metrics": {
+     "reactions": 0,
+     "comments": 0,
+     "engagementRate": 0,
+     "views": 0,
+     "shares": 0,
+     "saves": 0,
+     "follows": 0,
+     "reach": 0
+    },
+    "text80": "لا تكمّل الطلب من أندر آرمور قبل ما تستخدم الكود BH54 ✅ خصم 20% على الموقع  📌 اح"
+   },
+   {
+    "id": "6b0e9c98839abde2f0b41f1c",
+    "platform": "threads",
+    "kind": "amazon",
+    "sent_at": "2026-12-01T13:08:39+03:00",
+    "hour_riyadh": "13:00",
+    "url": "https://www.threads.com/@promore_me/post/DgZutDYkXLl",
+    "metrics_updated_at": "2026-12-04T13:45:02.469Z",
+    "metrics": {
+     "reactions": 0,
+     "comments": 0,
+     "engagementRate": 0,
+     "views": 3,
+     "quotes": 0,
+     "reposts": 0
+    },
+    "text80": "خصم رائع 20% على ‎التخفي عبر أمازون العرض لفترة محدودة 👇 https://www.amazon.sa/d"
+   },
+   {
+    "id": "6b0e9c91839abde2f0b41b39",
+    "platform": "x",
+    "kind": "amazon",
+    "sent_at": "2026-12-01T13:08:17+03:00",
+    "hour_riyadh": "13:00",
+    "url": "https://x.com/1428228994219094018/status/2127706342966137265",
+    "metrics_updated_at": "2026-12-04T13:45:31.082Z",
+    "metrics": {
+     "reactions": 0,
+     "comments": 0,
+     "engagementRate": 3.13,
+     "reposts": 0,
+     "impressions": 64,
+     "clicks": 1
+    },
+    "text80": "خصم رائع 20% على ‎التخفي عبر #أمازون جربتوه قبل؟ شاركونا رأيكم 💬 العرض لفترة محد"
+   },
+   {
+    "id": "6b0dc7be359e7c09036057a6",
+    "platform": "threads",
+    "kind": "amazon",
+    "sent_at": "2026-11-30T22:00:28+03:00",
+    "hour_riyadh": "22:00",
+    "url": "https://www.threads.com/@promore_me/post/DgYGxaxlqvm",
+    "metrics_updated_at": "2026-12-04T13:45:02.469Z",
+    "metrics": {
+     "reactions": 0,
+     "comments": 0,
+     "engagementRate": 0,
+     "views": 2,
+     "quotes": 0,
+     "reposts": 0
+    },
+    "text80": "للتذكير.. خصم 34% على سامسونج جوال جالكسي زد فولد 7 من أمازون لفترة محدودة جدا h"
+   },
+   {
+    "id": "6b0dc7b2dc84347a51c2a3af",
+    "platform": "x",
+    "kind": "amazon",
+    "sent_at": "2026-11-30T22:00:05+03:00",
+    "hour_riyadh": "22:00",
+    "url": "https://x.com/1428228994219094018/status/2127477785945915495",
+    "metrics_updated_at": "2026-12-04T13:45:31.082Z",
+    "metrics": {
+     "reactions": 0,
+     "comments": 0,
+     "engagementRate": 17.07,
+     "reposts": 1,
+     "impressions": 82,
+     "clicks": 3
+    },
+    "text80": "للتذكير.. خصم 34% على سامسونج جوال جالكسي زد فولد 7 من #أمازون لفترة محدودة جدا "
+   },
+   {
+    "id": "6b0dc0e02d23d9dedf60bf0a",
+    "platform": "threads",
+    "kind": "coupon",
+    "sent_at": "2026-11-30T21:31:10+03:00",
+    "hour_riyadh": "21:00",
+    "url": "https://www.threads.com/@promore_me/post/DgYDa1FIxI3",
+    "metrics_updated_at": "2026-12-04T13:45:02.469Z",
+    "metrics": {
+     "reactions": 0,
+     "comments": 0,
+     "engagementRate": 0,
+     "views": 12,
+     "quotes": 0,
+     "reposts": 0
+    },
+    "text80": "كوبون فوغا_كلوسيت الجديد: خصم يصل حتى 80% على الموقع الكود FRB #كوبون_خصم للمزيد"
+   },
+   {
+    "id": "6b0dc0d79c86623073edfdbc",
+    "platform": "x",
+    "kind": "coupon",
+    "sent_at": "2026-11-30T21:30:48+03:00",
+    "hour_riyadh": "21:00",
+    "url": "https://x.com/1428228994219094018/status/2127470417212244294",
+    "metrics_updated_at": "2026-12-04T13:45:31.082Z",
+    "metrics": {
+     "reactions": 0,
+     "comments": 0,
+     "engagementRate": 0,
+     "reposts": 0,
+     "impressions": 66,
+     "clicks": 0
+    },
+    "text80": "كوبون #فوغا_كلوسيت الجديد: خصم يصل حتى 80% على الموقع الكود FRB #كوبون_خصم للمزي"
+   },
+   {
+    "id": "6b0dbd28a5d374c1a86dc3b4",
+    "platform": "instagram",
+    "kind": "coupon",
+    "sent_at": "2026-11-30T21:15:13+03:00",
+    "hour_riyadh": "21:00",
+    "url": "https://www.instagram.com/p/DgYBmjhjTTT/",
+    "metrics_updated_at": "2026-12-04T17:37:34.284Z",
+    "metrics": {
+     "reactions": 0,
+     "comments": 0,
+     "engagementRate": 0,
+     "views": 0,
+     "shares": 0,
+     "saves": 0,
+     "follows": 0,
+     "reach": 0
+    },
+    "text80": "نيو بالانس 🛍️ خصم 10% على الموقع انسخ الكود: D1NV  📌 احفظه لطلبك الجاي  📲 لا يفو"
+   },
+   {
+    "id": "6b0dbbcfab3d991795e5df47",
+    "platform": "threads",
+    "kind": "telegram_card",
+    "sent_at": "2026-11-30T21:09:27+03:00",
+    "hour_riyadh": "21:00",
+    "url": "https://www.threads.com/@promore_me/post/DgYA8YwGMNO",
+    "metrics_updated_at": "2026-12-04T13:45:02.469Z",
+    "metrics": {
+     "reactions": 0,
+     "comments": 0,
+     "engagementRate": 0,
+     "views": 10,
+     "quotes": 0,
+     "reposts": 0
+    },
+    "text80": "قناتنا على تيليجرام ما توقف: عروض وكوبونات طول اليوم 🔥 انضم ولا يفوتك شي https:/"
+   },
+   {
+    "id": "6b0db5f659bf9fca9f102f1e",
+    "platform": "threads",
+    "kind": "telegram_card",
+    "sent_at": "2026-11-30T20:44:08+03:00",
+    "hour_riyadh": "20:00",
+    "url": "https://www.threads.com/@promore_me/post/DgX-D2vCCXl",
+    "metrics_updated_at": "2026-12-04T13:45:02.469Z",
+    "metrics": {
+     "reactions": 0,
+     "comments": 0,
+     "engagementRate": 0,
+     "views": 8,
+     "quotes": 0,
+     "reposts": 0
+    },
+    "text80": "كل جديد من أهم العروض وكوبونات الخصم ينزل أول بأول على قناتنا في تيليجرام 🔔 انضم"
+   },
+   {
+    "id": "6b0dae77254107416ddb341a",
+    "platform": "x",
+    "kind": "amazon",
+    "sent_at": "2026-11-30T20:12:23+03:00",
+    "hour_riyadh": "20:00",
+    "url": "https://x.com/1428228994219094018/status/2127450682353385712",
+    "metrics_updated_at": "2026-12-04T13:45:31.082Z",
+    "metrics": {
+     "reactions": 0,
+     "comments": 0,
+     "engagementRate": 2.63,
+     "reposts": 0,
+     "impressions": 76,
+     "clicks": 2
+    },
+    "text80": "🔥 خصم جديد بنسبة 52% على لاروش بوزيه ميلا بي 3 سيروم للوجه النياسيناميد من #أماز"
+   },
+   {
+    "id": "6b0dadefc338cfde970d66ac",
+    "platform": "x",
+    "kind": "amazon",
+    "sent_at": "2026-11-30T20:10:07+03:00",
+    "hour_riyadh": "20:00",
+    "url": "https://x.com/1428228994219094018/status/2127450112280478192",
+    "metrics_updated_at": "2026-12-04T13:45:31.082Z",
+    "metrics": {
+     "reactions": 0,
+     "comments": 0,
+     "engagementRate": 0,
+     "reposts": 0,
+     "impressions": 58,
+     "clicks": 0
+    },
+    "text80": "الآن وجدنا شامبو الترا دوكس المغذي من غارنييه بخصم رائع على #أمازون بنسبة 69% لف"
+   },
+   {
+    "id": "6b0dac8ec338cfde970c8e7a",
+    "platform": "x",
+    "kind": "telegram_card",
+    "sent_at": "2026-11-30T20:04:16+03:00",
+    "hour_riyadh": "20:00",
+    "url": "https://x.com/1428228994219094018/status/2127448636892062131",
+    "metrics_updated_at": "2026-12-04T13:45:31.082Z",
+    "metrics": {
+     "reactions": 164,
+     "comments": 4,
+     "engagementRate": 4.09,
+     "reposts": 59,
+     "impressions": 7943,
+     "clicks": 15
+    },
+    "text80": "كل جديد من أهم العروض وكوبونات الخصم تنزل أول بأول على قناتنا في تيليجرام 🔔 انضم"
+   },
+   {
+    "id": "6b0d227afdca5b489442a57a",
+    "platform": "x",
+    "kind": "amazon",
+    "sent_at": "2026-11-30T10:15:07+03:00",
+    "hour_riyadh": "10:00",
+    "url": "https://x.com/1428228994219094018/status/2127300373069050255",
+    "metrics_updated_at": "2026-12-04T13:45:31.082Z",
+    "metrics": {
+     "reactions": 0,
+     "comments": 0,
+     "engagementRate": 5.95,
+     "reposts": 0,
+     "impressions": 84,
+     "clicks": 2
+    },
+    "text80": "خصم رائع 56% على ماسكارا بانوراما من لوريال باريس عبر #أمازون العرض لفترة محدودة"
+   },
+   {
+    "id": "6b0d1153fdca5b48943a8943",
+    "platform": "x",
+    "kind": "coupon",
+    "sent_at": "2026-11-30T09:01:56+03:00",
+    "hour_riyadh": "09:00",
+    "url": "https://x.com/1428228994219094018/status/2127281958132556067",
+    "metrics_updated_at": "2026-12-04T13:45:31.082Z",
+    "metrics": {
+     "reactions": 0,
+     "comments": 0,
+     "engagementRate": 4.29,
+     "reposts": 2,
+     "impressions": 70,
+     "clicks": 0
+    },
+    "text80": "للتذكير.. كوبون خصم جديد لدى نمشي، كاش باك 5% الكود NM553 #كوبون_خصم لمشاهدة الم"
+   },
+   {
+    "id": "6b0d06563e3c7401221b2f58",
+    "platform": "x",
+    "kind": "amazon",
+    "sent_at": "2026-11-30T08:15:03+03:00",
+    "hour_riyadh": "08:00",
+    "url": "https://x.com/1428228994219094018/status/2127270157210796113",
+    "metrics_updated_at": "2026-12-04T13:45:31.082Z",
+    "metrics": {
+     "reactions": 0,
+     "comments": 0,
+     "engagementRate": 1.03,
+     "reposts": 0,
+     "impressions": 194,
+     "clicks": 0
+    },
+    "text80": "الآن وجدنا فيشي مزيل العرق ملطف للبشرة الحساسة يدوم لمدة بخصم رائع على #أمازون ب"
+   },
+   {
+    "id": "6b0c796329c771e720ccac9d",
+    "platform": "x",
+    "kind": "amazon",
+    "sent_at": "2026-11-29T22:13:39+03:00",
+    "hour_riyadh": "22:00",
+    "url": "https://x.com/1428228994219094018/status/2127118813078360480",
+    "metrics_updated_at": "2026-12-04T13:45:31.082Z",
+    "metrics": {
+     "reactions": 0,
+     "comments": 0,
+     "engagementRate": 4.88,
+     "reposts": 0,
+     "impressions": 82,
+     "clicks": 2
+    },
+    "text80": "💢 مكنسة كهربائية روبوتية من روبوروك بتفريغ ذاتي وغسيل بخصم 51% لدى #أمازون ⚠️ لف"
+   },
+   {
+    "id": "6b0c7569dec7a48026285b0b",
+    "platform": "x",
+    "kind": "other",
+    "sent_at": "2026-11-29T21:56:32+03:00",
+    "hour_riyadh": "21:00",
+    "url": "https://x.com/1428228994219094018/status/2127114503573708954",
+    "metrics_updated_at": "2026-11-29T18:56:41.361Z",
+    "metrics": {
+     "reactions": 0,
+     "comments": 0,
+     "engagementRate": 0,
+     "reposts": 0,
+     "impressions": 0,
+     "clicks": 0
+    },
+    "text80": "TEST"
+   }
+  ],
+  "metrics_note": "Free Buffer plan: aggregate window last 31 days. Per-post metrics refresh about once a day and can lag the network by up to ~24h (new posts often show 0 or null until then).",
+  "follower_counts_via_buffer": "unavailable: Channel type has no follower field on the GraphQL API.",
+  "errors": []
+ },
+ "attribution": {
+  "joins_7d_by_source": {
+   "x-pinned": 4,
+   "username/search": 3,
+   "x-posts": 2
+  },
+  "posts_7d_by_platform_kind": {
+   "x:amazon": {
+    "posts": 24,
+    "impressions": 2119,
+    "clicks": 29,
+    "views": 0,
+    "reactions": 0,
+    "reposts": 2
+   },
+   "instagram:roundup": {
+    "posts": 2,
+    "impressions": 0,
+    "clicks": 0,
+    "views": 0,
+    "reactions": 0,
+    "reposts": 0
+   },
+   "threads:coupon": {
+    "posts": 6,
+    "impressions": 0,
+    "clicks": 0,
+    "views": 48,
+    "reactions": 0,
+    "reposts": 0
+   },
+   "x:coupon": {
+    "posts": 10,
+    "impressions": 519,
+    "clicks": 1,
+    "views": 0,
+    "reactions": 0,
+    "reposts": 2
+   },
+   "threads:roundup": {
+    "posts": 3,
+    "impressions": 0,
+    "clicks": 0,
+    "views": 1,
+    "reactions": 0,
+    "reposts": 0
+   },
+   "instagram:reel": {
+    "posts": 2,
+    "impressions": 0,
+    "clicks": 0,
+    "views": 2,
+    "reactions": 0,
+    "reposts": 0
+   },
+   "threads:question": {
+    "posts": 3,
+    "impressions": 0,
+    "clicks": 0,
+    "views": 20,
+    "reactions": 1,
+    "reposts": 0
+   },
+   "instagram:coupon": {
+    "posts": 4,
+    "impressions": 0,
+    "clicks": 0,
+    "views": 0,
+    "reactions": 0,
+    "reposts": 0
+   },
+   "threads:amazon": {
+    "posts": 6,
+    "impressions": 0,
+    "clicks": 0,
+    "views": 37,
+    "reactions": 0,
+    "reposts": 0
+   },
+   "threads:telegram_card": {
+    "posts": 3,
+    "impressions": 0,
+    "clicks": 0,
+    "views": 39,
+    "reactions": 0,
+    "reposts": 0
+   },
+   "instagram:telegram": {
+    "posts": 1,
+    "impressions": 0,
+    "clicks": 0,
+    "views": 3,
+    "reactions": 0,
+    "reposts": 0
+   },
+   "threads:blog-article": {
+    "posts": 1,
+    "impressions": 0,
+    "clicks": 0,
+    "views": 17,
+    "reactions": 0,
+    "reposts": 0
+   },
+   "x:telegram_card": {
+    "posts": 2,
+    "impressions": 7988,
+    "clicks": 16,
+    "views": 0,
+    "reactions": 164,
+    "reposts": 59
+   },
+   "threads:event": {
+    "posts": 2,
+    "impressions": 0,
+    "clicks": 0,
+    "views": 17,
+    "reactions": 0,
+    "reposts": 0
+   },
+   "instagram:event": {
+    "posts": 1,
+    "impressions": 0,
+    "clicks": 0,
+    "views": 0,
+    "reactions": 0,
+    "reposts": 0
+   },
+   "instagram:amazon": {
+    "posts": 2,
+    "impressions": 0,
+    "clicks": 0,
+    "views": 3,
+    "reactions": 0,
+    "reposts": 0
+   },
+   "threads:article": {
+    "posts": 1,
+    "impressions": 0,
+    "clicks": 0,
+    "views": 5,
+    "reactions": 0,
+    "reposts": 0
+   },
+   "x:other": {
+    "posts": 1,
+    "impressions": 0,
+    "clicks": 0,
+    "views": 0,
+    "reactions": 0,
+    "reposts": 0
+   }
+  },
+  "posts_7d_by_slot": {
+   "peak_21-23": {
+    "posts": 26,
+    "impressions": 864,
+    "clicks": 12,
+    "views": 55
+   },
+   "evening_17-20": {
+    "posts": 23,
+    "impressions": 8602,
+    "clicks": 22,
+    "views": 71
+   },
+   "afternoon_12-16": {
+    "posts": 15,
+    "impressions": 509,
+    "clicks": 5,
+    "views": 64
+   },
+   "morning_08-11": {
+    "posts": 8,
+    "impressions": 536,
+    "clicks": 7,
+    "views": 0
+   },
+   "night_00-07": {
+    "posts": 2,
+    "impressions": 115,
+    "clicks": 0,
+    "views": 2
+   }
+  },
+  "top_posts_7d": [
+   {
+    "platform": "x",
+    "kind": "telegram_card",
+    "sent_at": "2026-11-30T20:04:16+03:00",
+    "url": "https://x.com/1428228994219094018/status/2127448636892062131",
+    "impressions": 7943,
+    "clicks": 15,
+    "text80": "كل جديد من أهم العروض وكوبونات الخصم تنزل أول بأول على قناتنا في تيليجرام 🔔 انضم"
+   },
+   {
+    "platform": "x",
+    "kind": "amazon",
+    "sent_at": "2026-11-30T08:15:03+03:00",
+    "url": "https://x.com/1428228994219094018/status/2127270157210796113",
+    "impressions": 194,
+    "clicks": 0,
+    "text80": "الآن وجدنا فيشي مزيل العرق ملطف للبشرة الحساسة يدوم لمدة بخصم رائع على #أمازون ب"
+   },
+   {
+    "platform": "x",
+    "kind": "amazon",
+    "sent_at": "2026-12-03T09:55:18+03:00",
+    "url": "https://x.com/1428228994219094018/status/2128382549164466573",
+    "impressions": 126,
+    "clicks": 4,
+    "text80": "🔥 خصم جديد بنسبة 33% على مكنسة كهربائية فلور ون S9 ارتيست من تينيكو من #أمازون ل"
+   },
+   {
+    "platform": "x",
+    "kind": "amazon",
+    "sent_at": "2026-12-02T23:13:52+03:00",
+    "url": "https://x.com/1428228994219094018/status/2128221130884284501",
+    "impressions": 128,
+    "clicks": 3,
+    "text80": "🔥 كرسي ألعاب من إيفوماو للمكتب و الألعاب الآن بخصم 39% من #أمازون لفترة محدودة، "
+   },
+   {
+    "platform": "x",
+    "kind": "amazon",
+    "sent_at": "2026-12-03T20:26:28+03:00",
+    "url": "https://x.com/1428228994219094018/status/2128541389071794258",
+    "impressions": 142,
+    "clicks": 1,
+    "text80": "خصم رائع 22% على آلة نقش بالليزر مزدوجة F1 من اكس تول عبر #أمازون العرض لفترة مح"
+   }
+  ],
+  "notes": [
+   "x-pinned (x_pinned → x): 4 انضمام",
+   "username/search (username_or_search → unknown): 3 انضمام",
+   "x-posts (x_replies_and_posts → x): 2 انضمام",
+   "تاريخ المنشورات المتاح 6 يوم فقط؛ علاقة النوع/الساعة بالانضمام تُعتمد بعد أسبوع من اللقطات اليومية."
+  ]
+ },
+ "ab_test": {
+  "test": "coupon-link-2026-12",
+  "window": "2026-12-01..2026-12-15 (Asia/Riyadh)",
+  "arms": {
+   "A": {
+    "posts": 4,
+    "posts_with_metrics": 4,
+    "impressions": 161,
+    "clicks": 1,
+    "reactions": 0,
+    "comments": 0,
+    "reposts": 0,
+    "tg_joins": 0,
+    "avg_impressions": 40.2,
+    "ctr_pct": 0.62,
+    "joins_per_post": 0.0
+   },
+   "B": {
+    "posts": 4,
+    "posts_with_metrics": 4,
+    "impressions": 222,
+    "clicks": 0,
+    "reactions": 0,
+    "comments": 3,
+    "reposts": 0,
+    "tg_joins": 0,
+    "avg_impressions": 55.5,
+    "ctr_pct": 0.0,
+    "joins_per_post": 0.0
+   }
+  },
+  "note": "A = current layout (links in tweet). B = no links in tweet, links in first self-reply. Buffer clicks for B count the main tweet only (reply-link clicks may be missing), so compare impressions and tg_joins first. After 2026-12-15 code stays on A."
+ },
+ "collector_errors": []
+}
