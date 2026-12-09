@@ -4743,30 +4743,50 @@
       "url": "https://www.amazon.sa/dp/B0CT3SGHXL?tag=pmme06-21",
       "price": 970.83,
       "was_price": 1299.01
+    },
+    {
+      "asin": "B0DXFB6FZV",
+      "ts": "2026-12-09T08:40:08+00:00",
+      "discount_percent": 15,
+      "name": "حقيبة كتف هارلي للنساء من جيه دبليو باي",
+      "title": "حقيبة كتف هارلي للنساء من جيه دبليو باي",
+      "product_key": [
+        "حقيبه",
+        "كتف",
+        "هارلي",
+        "للنساء",
+        "من",
+        "جيه",
+        "دبليو",
+        "باي"
+      ],
+      "url": "https://www.amazon.sa/dp/B0DXFB6FZV?tag=pmme06-21",
+      "price": 539.75,
+      "was_price": 635.0
     }
   ],
   "last_draft": {
-    "asin": "B0CT3SGHXL",
-    "template": 5,
+    "asin": "B0DXFB6FZV",
+    "template": 1,
     "cta": null,
-    "product_type": "WEARABLE_COMPUTER",
-    "discount_percent": 25,
-    "name": "جارمين ساعة ذكية للجري من فوررنر 165",
-    "title": "جارمين ساعة ذكية للجري من فوررنر 165، 43 ملم، شاشة لمس اموليد ملونة، نظام تحديد المواقع، مقاييس التدريب ورؤى الاسترداد، عمر بطارية يصل الى 11 يوم، اسود/رمادي داكن",
-    "url": "https://www.amazon.sa/dp/B0CT3SGHXL?tag=pmme06-21",
-    "fee_bucket": "baby_beauty_health_sports_auto",
-    "fee_rate": 0.07,
-    "estimated_commission": 67.9581,
-    "ts": "2026-12-09T08:20:07+00:00",
+    "product_type": "HANDBAG",
+    "discount_percent": 15,
+    "name": "حقيبة كتف هارلي للنساء من جيه دبليو باي",
+    "title": "حقيبة كتف هارلي للنساء من جيه دبليو باي",
+    "url": "https://www.amazon.sa/dp/B0DXFB6FZV?tag=pmme06-21",
+    "fee_bucket": "luggage_apparel_shoes",
+    "fee_rate": 0.09,
+    "estimated_commission": 48.5775,
+    "ts": "2026-12-09T08:40:07+00:00",
     "promo_codes": [
-      "NEW20",
-      "APPX30"
+      "APPX30",
+      "NEW20"
     ],
-    "promo_line": "🎟️ كود إضافي: <b>NEW20</b> (للعملاء الجدد، 20% حتى 30 ريال) و<b>APPX30</b> (التطبيق، 10% حتى 30 ريال)",
-    "price": 970.83,
-    "was_price": 1299.01
+    "promo_line": "🎟️ كود إضافي: <b>APPX30</b> (التطبيق، 10% حتى 30 ريال) و<b>NEW20</b> (للعملاء الجدد، 20% حتى 30 ريال)",
+    "price": 539.75,
+    "was_price": 635.0
   },
-  "last_template": 5,
-  "last_type": "WEARABLE_COMPUTER",
-  "last_fee_bucket": "baby_beauty_health_sports_auto"
+  "last_template": 1,
+  "last_type": "HANDBAG",
+  "last_fee_bucket": "luggage_apparel_shoes"
 }
