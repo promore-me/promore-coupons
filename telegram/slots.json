@@ -5794,6 +5794,15 @@
       "message_id": 2443,
       "event_id": null,
       "ts": "2026-12-09T20:30:06+03:00"
+    },
+    "2026-12-09T20:40": {
+      "kind": "coupon",
+      "asin": null,
+      "store_key": "squatwolf",
+      "code": null,
+      "message_id": 2444,
+      "event_id": null,
+      "ts": "2026-12-09T20:40:06+03:00"
     }
   }
 }
