@@ -69,10 +69,10 @@
    "comments": 0,
    "engagementRate": 0,
    "reposts": 0,
-   "impressions": 84,
+   "impressions": 89,
    "clicks": 0
   },
-  "metrics_updated_at": "2026-12-08T09:46:11.388Z"
+  "metrics_updated_at": "2026-12-09T08:46:21.361Z"
  },
  "6b11ba7f4689bb56a2ce05c7": {
   "arm": "B",
@@ -82,12 +82,12 @@
   "metrics": {
    "reactions": 0,
    "comments": 1,
-   "engagementRate": 2.56,
+   "engagementRate": 2.5,
    "reposts": 0,
-   "impressions": 78,
+   "impressions": 80,
    "clicks": 0
   },
-  "metrics_updated_at": "2026-12-08T09:46:11.388Z"
+  "metrics_updated_at": "2026-12-09T08:46:21.361Z"
  },
  "6b12ce8827b613328e9722a3": {
   "arm": "B",
@@ -97,12 +97,12 @@
   "metrics": {
    "reactions": 0,
    "comments": 1,
-   "engagementRate": 3.08,
+   "engagementRate": 3.03,
    "reposts": 0,
-   "impressions": 65,
+   "impressions": 66,
    "clicks": 0
   },
-  "metrics_updated_at": "2026-12-08T09:46:11.388Z"
+  "metrics_updated_at": "2026-12-09T08:46:21.361Z"
  },
  "6b130c93e6d8f4e4b99c89bc": {
   "arm": "A",
@@ -114,10 +114,10 @@
    "comments": 0,
    "engagementRate": 0,
    "reposts": 0,
-   "impressions": 47,
+   "impressions": 48,
    "clicks": 0
   },
-  "metrics_updated_at": "2026-12-08T09:46:11.388Z"
+  "metrics_updated_at": "2026-12-09T08:46:21.361Z"
  },
  "6b142778d6128a66acb4f292": {
   "arm": "A",
@@ -132,7 +132,7 @@
    "impressions": 68,
    "clicks": 0
   },
-  "metrics_updated_at": "2026-12-08T09:46:11.387Z"
+  "metrics_updated_at": "2026-12-09T08:46:21.361Z"
  },
  "6b15a9b00b3f568c37cc3ee3": {
   "arm": "A",
@@ -142,12 +142,12 @@
   "metrics": {
    "reactions": 0,
    "comments": 0,
-   "engagementRate": 2.78,
+   "engagementRate": 2.7,
    "reposts": 0,
-   "impressions": 108,
+   "impressions": 111,
    "clicks": 1
   },
-  "metrics_updated_at": "2026-12-08T09:46:11.387Z"
+  "metrics_updated_at": "2026-12-09T08:46:21.361Z"
  },
  "6b181651088aeec15a59b183": {
   "arm": "B",
@@ -156,13 +156,13 @@
   "url": "https://x.com/1428228994219094018/status/2130310972971585540",
   "metrics": {
    "reactions": 0,
-   "comments": 0,
-   "engagementRate": 0,
+   "comments": 1,
+   "engagementRate": 2.63,
    "reposts": 0,
-   "impressions": 0,
+   "impressions": 38,
    "clicks": 0
   },
-  "metrics_updated_at": "2026-12-08T14:38:19.188Z"
+  "metrics_updated_at": "2026-12-09T08:46:21.360Z"
  },
  "6b184d8f8d18d3afeeea8f47": {
   "arm": "A",
@@ -174,9 +174,9 @@
    "comments": 0,
    "engagementRate": 0,
    "reposts": 0,
-   "impressions": 0,
+   "impressions": 54,
    "clicks": 0
   },
-  "metrics_updated_at": "2026-12-08T18:34:01.992Z"
+  "metrics_updated_at": "2026-12-09T08:46:21.360Z"
  }
 }
