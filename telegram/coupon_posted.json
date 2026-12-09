@@ -2550,6 +2550,12 @@
       "posted_at": "2026-12-09T23:10:09+0300",
       "template_id": 3,
       "code": "BB27"
+    },
+    {
+      "store_key": "cartlow",
+      "posted_at": "2026-12-09T23:15:09+0300",
+      "template_id": 3,
+      "code": "ZZ92"
     }
   ]
 }

@@ -203,3 +203,4 @@
 2026-12-09 | telegram | كوبون+raising-canes | https://t.me/promoredotme/2463
 2026-12-09 | telegram | كوبون+fashion-sa | https://t.me/promoredotme/2464
 2026-12-09 | telegram | كوبون+the-entertainer | https://t.me/promoredotme/2465
+2026-12-09 | telegram | كوبون+cartlow | https://t.me/promoredotme/2466
