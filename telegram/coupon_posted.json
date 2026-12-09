@@ -2394,6 +2394,12 @@
       "posted_at": "2026-12-09T18:50:08+0300",
       "template_id": 3,
       "code": "ARABIC"
+    },
+    {
+      "store_key": "new-balance",
+      "posted_at": "2026-12-09T19:10:30+0300",
+      "template_id": 3,
+      "code": "D1NV"
     }
   ]
 }
