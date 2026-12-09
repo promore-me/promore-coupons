@@ -5951,6 +5951,15 @@
       "message_id": 2462,
       "event_id": null,
       "ts": "2026-12-09T22:50:06+03:00"
+    },
+    "2026-12-09T22:55": {
+      "kind": "coupon",
+      "asin": null,
+      "store_key": "raising-canes",
+      "code": null,
+      "message_id": 2463,
+      "event_id": null,
+      "ts": "2026-12-09T22:55:07+03:00"
     }
   }
 }
