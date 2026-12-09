@@ -4650,30 +4650,47 @@
       "url": "https://www.amazon.sa/dp/B0CY9Y18HB?tag=pmme06-21",
       "price": 340.0,
       "was_price": 449.0
+    },
+    {
+      "asin": "B0DSTX34PL",
+      "ts": "2026-12-09T07:00:09+00:00",
+      "discount_percent": 19,
+      "name": "أرز كالروز مصري من اورلاندا",
+      "title": "أرز كالروز مصري من اورلاندا، 5 كيلوجرام | أرز مصري",
+      "product_key": [
+        "ارز",
+        "كالروز",
+        "مصري",
+        "من",
+        "اورلاندا"
+      ],
+      "url": "https://www.amazon.sa/dp/B0DSTX34PL?tag=pmme06-21",
+      "price": 28.95,
+      "was_price": 35.95
     }
   ],
   "last_draft": {
-    "asin": "B0CY9Y18HB",
-    "template": 0,
+    "asin": "B0DSTX34PL",
+    "template": 6,
     "cta": null,
-    "product_type": "TOY_BUILDING_BLOCK",
-    "discount_percent": 24,
-    "name": "ليغو أيدياز قطّ توكسيدو 21349",
-    "title": "ليغو أيدياز قطّ توكسيدو 21349 | نموذج حيوانات للعرض، مجموعة بناء للبالغين، ديكور للمنزل، هدية لمحبّي القطط، ١٧١٠ قطعة",
-    "url": "https://www.amazon.sa/dp/B0CY9Y18HB?tag=pmme06-21",
+    "product_type": "CEREAL",
+    "discount_percent": 19,
+    "name": "أرز كالروز مصري من اورلاندا",
+    "title": "أرز كالروز مصري من اورلاندا، 5 كيلوجرام | أرز مصري",
+    "url": "https://www.amazon.sa/dp/B0DSTX34PL?tag=pmme06-21",
     "fee_bucket": "home_grocery_outdoor_appliances_pets_toys",
     "fee_rate": 0.04,
-    "estimated_commission": 13.6,
-    "ts": "2026-12-09T06:40:07+00:00",
+    "estimated_commission": 1.158,
+    "ts": "2026-12-09T07:00:07+00:00",
     "promo_codes": [
-      "APPX30",
-      "NEW20"
+      "NEW20",
+      "APPX30"
     ],
-    "promo_line": "🎟️ كود إضافي: <b>APPX30</b> (التطبيق، 10% حتى 30 ريال) و<b>NEW20</b> (للعملاء الجدد، 20% حتى 30 ريال)",
-    "price": 340.0,
-    "was_price": 449.0
+    "promo_line": "🎟️ كود إضافي: <b>NEW20</b> (للعملاء الجدد، 20% حتى 30 ريال) و<b>APPX30</b> (التطبيق، 10% حتى 30 ريال)",
+    "price": 28.95,
+    "was_price": 35.95
   },
-  "last_template": 0,
-  "last_type": "TOY_BUILDING_BLOCK",
+  "last_template": 6,
+  "last_type": "CEREAL",
   "last_fee_bucket": "home_grocery_outdoor_appliances_pets_toys"
 }
