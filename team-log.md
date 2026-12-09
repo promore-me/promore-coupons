@@ -193,3 +193,4 @@
 2026-12-09 | telegram | كوبون+foot-locker | https://t.me/promoredotme/2453
 2026-12-09 | telegram | كوبون+maje | https://t.me/promoredotme/2454
 2026-12-09 | telegram | كوبون+vogacloset | https://t.me/promoredotme/2455
+2026-12-09 | telegram | كوبون+muji | https://t.me/promoredotme/2456
