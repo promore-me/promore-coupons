@@ -1,20 +1,25 @@
-# ملخص النمو — 2026-12-08
+# ملخص النمو — 2026-12-09
 
-آخر تحديث: 2026-12-07T23:59:38+03:00 (توقيت الرياض، Asia/Riyadh). جمع سكربت بدون رصيد ذكاء اصطناعي.
-الملف التفصيلي: `/workspace/social/metrics/2026-12-08.json`
+آخر تحديث: 2026-12-09T10:26:22+03:00 (توقيت الرياض، Asia/Riyadh). جمع سكربت بدون رصيد ذكاء اصطناعي.
+الملف التفصيلي: `/workspace/social/metrics/2026-12-09.json`
 
 ## تيليجرام @promoredotme
-- الأعضاء الآن: **61** (المصدر: getChatMemberCount)
-- التغيّر عن أمس (2026-12-07): — — عن قبل 7 أيام (2026-12-01): +5
-- اليوم: انضمام 1 / مغادرة 1 / صافٍ 0 — حسب المصدر: {'x-posts': 1}
-- آخر 7 أيام (من 2026-12-01): انضمام 6 / مغادرة 2 / صافٍ 4
+- الأعضاء الآن: **62** (المصدر: getChatMemberCount)
+- التغيّر عن أمس (2026-12-08): +1 — عن قبل 7 أيام (2026-12-02): +6
+- اليوم: انضمام 1 / مغادرة 0 / صافٍ 1 — حسب المصدر: {'username/search': 1}
+- آخر 7 أيام (من 2026-12-03): انضمام 6 / مغادرة 1 / صافٍ 5
 - مصادر الانضمام (7 أيام):
-  - `x-posts` (x_replies_and_posts): **5** — https://t.me/+TM1JdLhG35kzN2Y8
+  - `x-posts` (x_replies_and_posts): **4** — https://t.me/+TM1JdLhG35kzN2Y8
   - `x-pinned` (x_pinned): **1** — https://t.me/+Bhu8vzAhMWs2NGJk
-- منشورات 7 أيام (صفحة القناة العامة): 494 منشور، مجموع المشاهدات 1936، الوسيط 4، الأعلى 8 (المصدر: t.me/s/promoredotme)
+  - `username/search` (username_or_search): **1** — —
+- منشورات 7 أيام (صفحة القناة العامة): 466 منشور، مجموع المشاهدات 1841، الوسيط 4، الأعلى 7 (المصدر: t.me/s/promoredotme)
 - أعلى منشورات تيليجرام حسب المشاهدات (أول 15، القائمة كاملة في ملف JSON):
-  - 2026-12-01T14:00:28+03:00 | amazon | views=8 | https://t.me/promoredotme/1871 | عرض من أمازون: طابعة كرياليتي اندر 3 في 3 اس اي بخصم 19% لفترة محدودة 👇 السعر قب
+  - 2026-12-07T09:00:08+03:00 | amazon | views=7 | https://t.me/promoredotme/2263 | 🔥 خصم 36% على كرسي كلاسيكي من إن هاوس للمسرح المنزلي من أمازون لفترة محدودة 👇 ال
+  - 2026-12-07T08:30:08+03:00 | amazon | views=7 | https://t.me/promoredotme/2262 | 🛒 عرض جديد: عربة أطفال جولد باليوس اس من سايبيكس خصم 29% لفترة محدودة على أمازون
   - 2026-12-06T21:35:06+03:00 | amazon | views=7 | https://t.me/promoredotme/2248 | 🌙 أفضل عروض اليوم على أمازون 2026-12-06 1. 🔥 خصم 23% — LG فريزر علوي 21.6 قدم مك
+  - 2026-12-05T19:50:11+03:00 | amazon | views=7 | https://t.me/promoredotme/2179 | 💥 ايباد اير من آبل بخصم 17% لدى أمازون العرض لفترة محدودة فقط! السعر قبل: ⁦3499 
+  - 2026-12-05T17:30:07+03:00 | coupon | views=7 | https://t.me/promoredotme/2172 | للتذكير: كوبون مدركير خصم 5% على أول طلب الكود: DWCPI للمزيد من الكوبونات 👇 http
+  - 2026-12-05T17:10:07+03:00 | amazon | views=7 | https://t.me/promoredotme/2171 | خصم رائع 25% على جينتو سائل غسيل باور جل عبر أمازون لفترة محدودة 👇 السعر قبل: ⁦6
   - 2026-12-05T14:45:07+03:00 | amazon | views=7 | https://t.me/promoredotme/2162 | 🔥 خصم 16% على KTC شاشة العاب منحنية 32 انش 240 هرتز من أمازون لفترة محدودة 👇 الس
   - 2026-12-05T01:00:09+03:00 | coupon | views=7 | https://t.me/promoredotme/2143 | للتذكير: كوبون The Entertainer خصم 10% على أول طلب الكود: BB27 للمزيد من الكوبون
   - 2026-12-03T01:10:28+03:00 | amazon | views=7 | https://t.me/promoredotme/2045 | عرض من أمازون: تلفزيون سامسونج OLED بخصم 30% لفترة محدودة 👇 السعر قبل: ⁦6699 ⃁⁩ 
@@ -22,86 +27,89 @@
   - 2026-12-02T14:00:07+03:00 | amazon | views=7 | https://t.me/promoredotme/1972 | 🛒 عرض جديد: LG غسالة صحون بـ14 مكان خصم 56% لفترة محدودة على أمازون 👇 السعر قبل:
   - 2026-12-02T13:50:08+03:00 | coupon | views=7 | https://t.me/promoredotme/1971 | 🎟 كوبون فيكتوريا سيكريت خصم 10% على السعر الكامل الكود: DTCJ للمزيد من الكوبونات
   - 2026-12-02T13:40:07+03:00 | amazon | views=7 | https://t.me/promoredotme/1970 | 🛒 عرض جديد: مكنسة كهربائية روبوتية من إيكوفاكس خصم 63% لفترة محدودة على أمازون 👇
-  - 2026-12-07T13:20:07+03:00 | amazon | views=6 | https://t.me/promoredotme/2279 | عرض من أمازون: ساوند كور سماعات Q30 من انكر بخصم 26% لفترة محدودة 👇 السعر قبل: ⁦
-  - 2026-12-07T09:00:08+03:00 | amazon | views=6 | https://t.me/promoredotme/2263 | 🔥 خصم 36% على كرسي كلاسيكي من إن هاوس للمسرح المنزلي من أمازون لفترة محدودة 👇 ال
-  - 2026-12-07T08:30:08+03:00 | amazon | views=6 | https://t.me/promoredotme/2262 | 🛒 عرض جديد: عربة أطفال جولد باليوس اس من سايبيكس خصم 29% لفترة محدودة على أمازون
-  - 2026-12-06T22:50:28+03:00 | amazon | views=6 | https://t.me/promoredotme/2252 | عرض من أمازون: خزانة ملابس بـ4 ابواب من بان هوم كلين بخصم 62% لفترة محدودة 👇 الس
-  - 2026-12-06T22:45:07+03:00 | amazon | views=6 | https://t.me/promoredotme/2251 | 🔥 خصم 37% على هجيز العناية الفائقة حفائض بشريط لاصق من أمازون لفترة محدودة 👇 الس
-  - 2026-12-06T22:00:08+03:00 | coupon | views=6 | https://t.me/promoredotme/2249 | 🛍️ فوغا كلوسيت خصم يصل حتى 80% على الموقع الكود: FRB للمزيد من الكوبونات 👇 https
+  - 2026-12-08T20:30:08+03:00 | coupon | views=6 | https://t.me/promoredotme/2382 | للتذكير: كوبون نون كاش باك يصل حتى 10% الكود: NDC50 للمزيد من الكوبونات 👇 https:
+  - 2026-12-08T20:05:07+03:00 | amazon | views=6 | https://t.me/promoredotme/2378 | خصم رائع 31% على شاشة العاب اي بي اس من جوفولك عبر أمازون لفترة محدودة 👇 السعر ق
 
 ## إكس @ProMore_Me
-- المتابعون: **1391** (المصدر: x.com_public_profile)
-- التغيّر عن أمس: — — عن قبل 7 أيام: +5
-- آخر 7 أيام عبر Buffer (رسمي، منشورات عبر Buffer فقط): منشورات 42، ظهور 3555، نقرات 39، تعليقات 4، إعادة نشر 2، معدل تفاعل 3.6%
-- عدد منشورات Buffer خلال 7 أيام: 42
+- المتابعون: **1391** (المصدر: stale_2026-12-08)
+- قراءة الصفحة العامة فشلت (HTTP Error 403: Forbidden)؛ الرقم أعلاه قديم. البديل الرسمي: روتين السبت يستدعي `user-X/get_users_me` مرة واحدة.
+- التغيّر عن أمس: 0 — عن قبل 7 أيام: +4
+- آخر 7 أيام عبر Buffer (رسمي، منشورات عبر Buffer فقط): منشورات 43، ظهور 3570، نقرات 34، تعليقات 4، إعادة نشر 1، معدل تفاعل 2.91%
+- عدد منشورات Buffer خلال 7 أيام: 43
 - تفاعل كل منشور على إكس (مرتّبة بالظهور):
-  - 2026-12-05T14:52:48+03:00 | amazon | impressions=171, clicks=2, reactions=0, comments=0, reposts=0, معدل 2.34% | https://x.com/1428228994219094018/status/2129182194660782364 | الآن وجدنا خاتم ذكي Oura Ring 5 بخصم رائع على #أمازون بنسبة 25% لفترة محدودة، ول
-  - 2026-12-03T20:26:28+03:00 | amazon | impressions=159, clicks=1, reactions=0, comments=0, reposts=0, معدل 2.52% | https://x.com/1428228994219094018/status/2128541389071794258 | خصم رائع 22% على آلة نقش بالليزر مزدوجة F1 من اكس تول عبر #أمازون العرض لفترة مح
-  - 2026-12-01T14:45:56+03:00 | amazon | impressions=151, clicks=1, reactions=0, comments=0, reposts=0, معدل 3.97% | https://x.com/1428228994219094018/status/2127730916621480127 | بدأت عروض بطاقات ميم على #أمازون 🔥 خصم 20٪ حتى 150 ⃁ — الكود Meem20 — حتى 14 ديس
-  - 2026-12-03T13:01:10+03:00 | amazon | impressions=149, clicks=0, reactions=0, comments=0, reposts=0, معدل 0% | https://x.com/1428228994219094018/status/2128429324063633749 | الآن وجدنا نيبولا جهاز عرض صغير مارس 3 من انكر بخصم رائع على #أمازون بنسبة 40% ل
-  - 2026-12-06T22:05:08+03:00 | amazon | impressions=148, clicks=4, reactions=0, comments=0, reposts=0, معدل 5.41% | https://x.com/1428228994219094018/status/2129653384407888101 | 🔥 خصم جديد بنسبة 20% على تلفزيون ذكي 98UT90006LA من ال جي من #أمازون لفترة محدود
-  - 2026-12-02T23:13:52+03:00 | amazon | impressions=137, clicks=3, reactions=0, comments=0, reposts=0, معدل 7.3% | https://x.com/1428228994219094018/status/2128221130884284501 | 🔥 كرسي ألعاب من إيفوماو للمكتب و الألعاب الآن بخصم 39% من #أمازون لفترة محدودة، 
-  - 2026-12-04T00:07:12+03:00 | amazon | impressions=134, clicks=0, reactions=0, comments=0, reposts=0, معدل 0% | https://x.com/1428228994219094018/status/2128596938358452559 | الآن وجدنا ماكينة نقش وقطع بالليزر M2 بقدرة من xTool بخصم رائع على #أمازون بنسبة
-  - 2026-12-01T22:18:12+03:00 | coupon | impressions=134, clicks=0, reactions=0, comments=1, reposts=0, معدل 3.73% | https://x.com/1428228994219094018/status/2127844732273349071 | للتذكير.. كوبون خصم جديد لدى جيني، خصم يصل حتى 40% على الموقع الكود AAKW مين يحت
-  - 2026-12-03T09:55:18+03:00 | amazon | impressions=133, clicks=4, reactions=0, comments=0, reposts=0, معدل 3.76% | https://x.com/1428228994219094018/status/2128382549164466573 | 🔥 خصم جديد بنسبة 33% على مكنسة كهربائية فلور ون S9 ارتيست من تينيكو من #أمازون ل
-  - 2026-12-06T20:49:44+03:00 | amazon | impressions=125, clicks=0, reactions=0, comments=0, reposts=0, معدل 3.2% | https://x.com/1428228994219094018/status/2129634408965570736 | خصم رائع 33% على كرسي مكتب كبير وطويل من القماش للمكتب المنزلي من ايفوماو عبر #أ
-  - 2026-12-02T20:24:19+03:00 | amazon | impressions=123, clicks=1, reactions=0, comments=0, reposts=0, معدل 3.25% | https://x.com/1428228994219094018/status/2128178458563874957 | خصم رائع 22% على ماكينة تحضير اسبرسو نصف اوتوماتيكية SES880BSS من سايج عبر #أماز
-  - 2026-12-04T23:15:55+03:00 | amazon | impressions=120, clicks=4, reactions=0, comments=0, reposts=0, معدل 5.83% | https://x.com/1428228994219094018/status/2128946419855757688 | للتذكير.. خصم 20% على مكنسة وممسحة روبوت كيو فيو 2 برو 20000 من روبوروك من #أماز
-  - 2026-12-04T21:16:12+03:00 | amazon | impressions=119, clicks=0, reactions=0, comments=0, reposts=0, معدل 0% | https://x.com/1428228994219094018/status/2128916290240663603 | 🔥 كانون RF 70-200 ملم f/2.8 L IS USM الآن بخصم 26% من #أمازون لفترة محدودة، التف
-  - 2026-12-01T22:34:04+03:00 | amazon | impressions=116, clicks=1, reactions=0, comments=0, reposts=0, معدل 6.03% | https://x.com/1428228994219094018/status/2127848723682078798 | 🔥 خصم جديد بنسبة 26% على مجفف ومصفف شعر دايسون اير راب متعدد الاستخدامات من #أما
-  - 2026-12-04T13:01:13+03:00 | amazon | impressions=105, clicks=3, reactions=0, comments=0, reposts=0, معدل 7.62% | https://x.com/1428228994219094018/status/2128791724851880017 | خصم رائع 44% على غسالة ملابس من هاير عبر #أمازون تشترونه بهالسعر؟ 🤔 العرض لفترة 
-  - 2026-12-06T21:30:10+03:00 | amazon | impressions=105, clicks=1, reactions=0, comments=0, reposts=0, معدل 2.86% | https://x.com/1428228994219094018/status/2129644583696859335 | كوبون إستاي الجديد: خصم 20% على الموقع الكود EST36 وش المتجر اللي تبون كوبونه ال
-  - 2026-12-02T13:03:08+03:00 | amazon | impressions=101, clicks=0, reactions=0, comments=0, reposts=0, معدل 2.97% | https://x.com/1428228994219094018/status/2128067432753316021 | عرض جديد من #أمازون: جهاز مشي كهربائي 8275 للياقة البدنية من التيس بخصم 35% لفتر
-  - 2026-12-01T21:09:12+03:00 | amazon | impressions=97, clicks=2, reactions=0, comments=0, reposts=1, معدل 8.25% | https://x.com/1428228994219094018/status/2127827367364039114 | أبرز عروض أمازون السعودية هذا الأسبوع (26 نوفمبر – 1 ديسمبر 2026) #أمازون https:
-  - 2026-12-01T20:06:13+03:00 | amazon | impressions=95, clicks=1, reactions=0, comments=0, reposts=0, معدل 7.37% | https://x.com/1428228994219094018/status/2127811519010255067 | عرض جديد من #أمازون: جوال سامسونج جالكسي S25 الترا بخصم 44% لفترة محدودة سعر ممت
-  - 2026-12-05T20:15:22+03:00 | amazon | impressions=91, clicks=0, reactions=0, comments=0, reposts=0, معدل 3.3% | https://x.com/1428228994219094018/status/2129263371685974409 | 🔥 خصم جديد بنسبة 36% على مكنسة كهربائية روبوتية من روبوروك بتفريغ ذاتي من #أمازو
-  - 2026-12-04T10:01:38+03:00 | amazon | impressions=85, clicks=1, reactions=0, comments=0, reposts=0, معدل 4.71% | https://x.com/1428228994219094018/status/2128746531385745841 | عرض جديد من #أمازون: مكنسة وممسحة روبوتية ديبوت T30S برو من ايكوفاكس بخصم 70% لف
-  - 2026-12-07T10:18:40+03:00 | amazon | impressions=84, clicks=0, reactions=0, comments=0, reposts=0, معدل 2.38% | https://x.com/1428228994219094018/status/2129837982739800153 | خصم رائع 29% على عربة أطفال جولد باليوس اس من سايبيكس عبر #أمازون العرض لفترة مح
+  - 2026-12-07T22:30:17+03:00 | amazon | impressions=297, clicks=2, reactions=0, comments=0, reposts=0, معدل 2.36% | https://x.com/1428228994219094018/status/2130022098693222745 | عرض جديد من #أمازون: غسالة 25 كيلوجرام من ال جي بخصم 15% لفترة محدودة 👇 🎟️ كود إ
+  - 2026-12-05T14:52:48+03:00 | amazon | impressions=177, clicks=2, reactions=0, comments=0, reposts=0, معدل 2.26% | https://x.com/1428228994219094018/status/2129182194660782364 | الآن وجدنا خاتم ذكي Oura Ring 5 بخصم رائع على #أمازون بنسبة 25% لفترة محدودة، ول
+  - 2026-12-03T20:26:28+03:00 | amazon | impressions=165, clicks=1, reactions=0, comments=0, reposts=0, معدل 2.42% | https://x.com/1428228994219094018/status/2128541389071794258 | خصم رائع 22% على آلة نقش بالليزر مزدوجة F1 من اكس تول عبر #أمازون العرض لفترة مح
+  - 2026-12-03T13:01:10+03:00 | amazon | impressions=154, clicks=0, reactions=0, comments=0, reposts=0, معدل 0% | https://x.com/1428228994219094018/status/2128429324063633749 | الآن وجدنا نيبولا جهاز عرض صغير مارس 3 من انكر بخصم رائع على #أمازون بنسبة 40% ل
+  - 2026-12-06T22:05:08+03:00 | amazon | impressions=152, clicks=4, reactions=0, comments=0, reposts=0, معدل 5.26% | https://x.com/1428228994219094018/status/2129653384407888101 | 🔥 خصم جديد بنسبة 20% على تلفزيون ذكي 98UT90006LA من ال جي من #أمازون لفترة محدود
+  - 2026-12-02T23:13:52+03:00 | amazon | impressions=138, clicks=3, reactions=0, comments=0, reposts=0, معدل 7.25% | https://x.com/1428228994219094018/status/2128221130884284501 | 🔥 كرسي ألعاب من إيفوماو للمكتب و الألعاب الآن بخصم 39% من #أمازون لفترة محدودة، 
+  - 2026-12-04T00:07:12+03:00 | amazon | impressions=138, clicks=0, reactions=0, comments=0, reposts=0, معدل 0% | https://x.com/1428228994219094018/status/2128596938358452559 | الآن وجدنا ماكينة نقش وقطع بالليزر M2 بقدرة من xTool بخصم رائع على #أمازون بنسبة
+  - 2026-12-03T09:55:18+03:00 | amazon | impressions=135, clicks=4, reactions=0, comments=0, reposts=0, معدل 3.7% | https://x.com/1428228994219094018/status/2128382549164466573 | 🔥 خصم جديد بنسبة 33% على مكنسة كهربائية فلور ون S9 ارتيست من تينيكو من #أمازون ل
+  - 2026-12-02T20:24:19+03:00 | amazon | impressions=129, clicks=1, reactions=0, comments=0, reposts=0, معدل 3.1% | https://x.com/1428228994219094018/status/2128178458563874957 | خصم رائع 22% على ماكينة تحضير اسبرسو نصف اوتوماتيكية SES880BSS من سايج عبر #أماز
+  - 2026-12-06T20:49:44+03:00 | amazon | impressions=128, clicks=0, reactions=0, comments=0, reposts=0, معدل 3.13% | https://x.com/1428228994219094018/status/2129634408965570736 | خصم رائع 33% على كرسي مكتب كبير وطويل من القماش للمكتب المنزلي من ايفوماو عبر #أ
+  - 2026-12-04T21:16:12+03:00 | amazon | impressions=126, clicks=0, reactions=0, comments=0, reposts=0, معدل 0% | https://x.com/1428228994219094018/status/2128916290240663603 | 🔥 كانون RF 70-200 ملم f/2.8 L IS USM الآن بخصم 26% من #أمازون لفترة محدودة، التف
+  - 2026-12-04T23:15:55+03:00 | amazon | impressions=123, clicks=4, reactions=0, comments=0, reposts=0, معدل 5.69% | https://x.com/1428228994219094018/status/2128946419855757688 | للتذكير.. خصم 20% على مكنسة وممسحة روبوت كيو فيو 2 برو 20000 من روبوروك من #أماز
+  - 2026-12-06T21:30:10+03:00 | amazon | impressions=108, clicks=1, reactions=0, comments=0, reposts=0, معدل 2.78% | https://x.com/1428228994219094018/status/2129644583696859335 | كوبون إستاي الجديد: خصم 20% على الموقع الكود EST36 وش المتجر اللي تبون كوبونه ال
+  - 2026-12-04T13:01:13+03:00 | amazon | impressions=107, clicks=3, reactions=0, comments=0, reposts=0, معدل 7.48% | https://x.com/1428228994219094018/status/2128791724851880017 | خصم رائع 44% على غسالة ملابس من هاير عبر #أمازون تشترونه بهالسعر؟ 🤔 العرض لفترة 
+  - 2026-12-02T13:03:08+03:00 | amazon | impressions=102, clicks=0, reactions=0, comments=0, reposts=0, معدل 2.94% | https://x.com/1428228994219094018/status/2128067432753316021 | عرض جديد من #أمازون: جهاز مشي كهربائي 8275 للياقة البدنية من التيس بخصم 35% لفتر
+  - 2026-12-07T10:18:40+03:00 | amazon | impressions=96, clicks=0, reactions=0, comments=0, reposts=0, معدل 2.08% | https://x.com/1428228994219094018/status/2129837982739800153 | خصم رائع 29% على عربة أطفال جولد باليوس اس من سايبيكس عبر #أمازون العرض لفترة مح
+  - 2026-12-05T20:15:22+03:00 | amazon | impressions=92, clicks=0, reactions=0, comments=0, reposts=0, معدل 3.26% | https://x.com/1428228994219094018/status/2129263371685974409 | 🔥 خصم جديد بنسبة 36% على مكنسة كهربائية روبوتية من روبوروك بتفريغ ذاتي من #أمازو
+  - 2026-12-05T09:57:31+03:00 | amazon | impressions=86, clicks=4, reactions=0, comments=0, reposts=0, معدل 8.14% | https://x.com/1428228994219094018/status/2129107882146738371 | عرض جديد من #أمازون: ايباد اير من آبل بخصم 17% لفترة محدودة مين كان يدور عليه؟ 👇
+  - 2026-12-04T10:01:38+03:00 | amazon | impressions=86, clicks=1, reactions=0, comments=0, reposts=0, معدل 4.65% | https://x.com/1428228994219094018/status/2128746531385745841 | عرض جديد من #أمازون: مكنسة وممسحة روبوتية ديبوت T30S برو من ايكوفاكس بخصم 70% لف
+  - 2026-12-07T20:00:22+03:00 | amazon | impressions=84, clicks=0, reactions=0, comments=0, reposts=0, معدل 1.19% | https://x.com/1428228994219094018/status/2129984374082818079 | خصم رائع 33% على كرسي مكتب كبير وطويل من القماش للمكتب المنزلي من ايفوماو عبر #أ
   - 2026-12-03T18:55:37+03:00 | coupon | impressions=84, clicks=0, reactions=0, comments=0, reposts=0, معدل 0% | https://x.com/1428228994219094018/status/2128518524809158723 | عرض على نون: كاش باك يصل حتى 10% الكود: NDX13 جربتوا الكود؟ علمونا اشتغل معكم ✅ 
   - 2026-12-03T23:22:24+03:00 | amazon | impressions=81, clicks=1, reactions=0, comments=0, reposts=0, معدل 3.7% | https://x.com/1428228994219094018/status/2128585662815187385 | الآن وجدنا ماكينة نقش وقطع بالليزر M2 بقدرة من xTool بخصم رائع على #أمازون بنسبة
-  - 2026-12-05T09:57:31+03:00 | amazon | impressions=79, clicks=4, reactions=0, comments=0, reposts=0, معدل 7.59% | https://x.com/1428228994219094018/status/2129107882146738371 | عرض جديد من #أمازون: ايباد اير من آبل بخصم 17% لفترة محدودة مين كان يدور عليه؟ 👇
   - 2026-12-03T21:52:48+03:00 | coupon | impressions=78, clicks=0, reactions=0, comments=1, reposts=0, معدل 2.56% | https://x.com/1428228994219094018/status/2128563113976795200 | خصم 10 ريال من تويو بالكود G206 تطلبون من هالمتجر عادة؟ 🛍️ #كوبون_خصم
-  - 2026-12-02T18:59:13+03:00 | telegram_card | impressions=68, clicks=1, reactions=0, comments=0, reposts=0, معدل 2.94% | https://x.com/1428228994219094018/status/2128157042334376381 | مقالة تستاهل القراءة 📖 مراجعة خاتم RingConn Gen 3: التطور الأذكى لتتبع صحتك بدون
+  - 2026-12-02T18:59:13+03:00 | telegram_card | impressions=69, clicks=1, reactions=0, comments=0, reposts=0, معدل 2.9% | https://x.com/1428228994219094018/status/2128157042334376381 | مقالة تستاهل القراءة 📖 مراجعة خاتم RingConn Gen 3: التطور الأذكى لتتبع صحتك بدون
   - 2026-12-05T18:02:17+03:00 | coupon | impressions=68, clicks=0, reactions=0, comments=0, reposts=0, معدل 0% | https://x.com/1428228994219094018/status/2129229879161806974 | خصم يصل حتى 80% على الموقع من فوغا كلوسيت بالكود FRB وش أكثر متجر تطلبون منه؟ اك
-  - 2026-12-01T13:08:17+03:00 | amazon | impressions=66, clicks=1, reactions=0, comments=0, reposts=0, معدل 3.03% | https://x.com/1428228994219094018/status/2127706342966137265 | خصم رائع 20% على ‎التخفي عبر #أمازون جربتوه قبل؟ شاركونا رأيكم 💬 العرض لفترة محد
-  - 2026-12-06T19:32:19+03:00 | telegram_card | impressions=60, clicks=2, reactions=0, comments=0, reposts=1, معدل 10% | https://x.com/1428228994219094018/status/2129614926607978516 | كوبونات خصم شغّالة لأبرز المتاجر 🛍️ صفحتها هنا 👇 https://www.promore.me/p/discou
-  - 2026-12-02T21:33:47+03:00 | coupon | impressions=60, clicks=0, reactions=0, comments=0, reposts=0, معدل 0% | https://x.com/1428228994219094018/status/2128195944176882062 | الآن كوبون خصم جديد لـ نيو بالانس يعطيك خصم 10% على الموقع الكود: D1NV مين يحتاج
-  - 2026-12-04T17:30:34+03:00 | coupon | impressions=56, clicks=0, reactions=0, comments=1, reposts=0, معدل 3.57% | https://x.com/1428228994219094018/status/2128859510001238394 | الآن كوبون خصم جديد لـ فيكتوريا سيكريت يعطيك خصم 10% على السعر الكامل الكود: DTC
-  - 2026-12-01T17:30:07+03:00 | coupon | impressions=50, clicks=1, reactions=0, comments=0, reposts=0, معدل 2% | https://x.com/1428228994219094018/status/2127772232520704327 | عرض على مترو برازيل: خصم 10% على الموقع الكود: DCM43 وش أكثر متجر تطلبون منه؟ اك
-  - 2026-12-04T21:55:16+03:00 | coupon | impressions=46, clicks=0, reactions=0, comments=0, reposts=0, معدل 0% | https://x.com/1428228994219094018/status/2128926124931486113 | للتذكير.. كوبون خصم جديد لدى مترو برازيل، خصم 10% على الموقع الكود DCM43 وش المت
+  - 2026-12-06T19:32:19+03:00 | telegram_card | impressions=65, clicks=2, reactions=0, comments=0, reposts=1, معدل 9.23% | https://x.com/1428228994219094018/status/2129614926607978516 | كوبونات خصم شغّالة لأبرز المتاجر 🛍️ صفحتها هنا 👇 https://www.promore.me/p/discou
+  - 2026-12-04T17:30:34+03:00 | coupon | impressions=65, clicks=0, reactions=0, comments=1, reposts=0, معدل 3.08% | https://x.com/1428228994219094018/status/2128859510001238394 | الآن كوبون خصم جديد لـ فيكتوريا سيكريت يعطيك خصم 10% على السعر الكامل الكود: DTC
+  - 2026-12-02T21:33:47+03:00 | coupon | impressions=61, clicks=0, reactions=0, comments=0, reposts=0, معدل 0% | https://x.com/1428228994219094018/status/2128195944176882062 | الآن كوبون خصم جديد لـ نيو بالانس يعطيك خصم 10% على الموقع الكود: D1NV مين يحتاج
+  - 2026-12-07T12:59:16+03:00 | amazon | impressions=60, clicks=0, reactions=0, comments=0, reposts=0, معدل 1.67% | https://x.com/1428228994219094018/status/2129878398310769069 | للتذكير.. خصم 43% على مقعد أثقال قابل للتعديل من UUKEE من #أمازون لفترة محدودة ج
+  - 2026-12-07T21:53:19+03:00 | telegram_card | impressions=52, clicks=0, reactions=0, comments=0, reposts=0, معدل 1.92% | https://x.com/1428228994219094018/status/2130012798381883678 | كود خصم نمشي Namshi 2026 فعال https://www.promore.me/2026/12/2026.html  عروض مست
+  - 2026-12-07T21:10:35+03:00 | telegram_card | impressions=49, clicks=0, reactions=0, comments=0, reposts=0, معدل 0% | https://x.com/1428228994219094018/status/2130002045163769936 | كود خصم نمشي NM553 يعطيك استرداد نقدي 5% (بحد أقصى 10 ريال)، ومعه 5 منتجات من نم
+  - 2026-12-04T21:55:16+03:00 | coupon | impressions=47, clicks=0, reactions=0, comments=0, reposts=0, معدل 0% | https://x.com/1428228994219094018/status/2128926124931486113 | للتذكير.. كوبون خصم جديد لدى مترو برازيل، خصم 10% على الموقع الكود DCM43 وش المت
+  - 2026-12-08T08:21:32+03:00 | other | impressions=45, clicks=0, reactions=0, comments=0, reposts=0, معدل 0% | https://x.com/1428228994219094018/status/2130170894769119477 | وش المتجر اللي تبون له كود خصم هالأسبوع؟ 👇 اكتبوه بالرد ونجيب لكم أفضل كود متوفر
+  - 2026-12-07T21:31:39+03:00 | coupon | impressions=42, clicks=0, reactions=0, comments=1, reposts=0, معدل 2.38% | https://x.com/1428228994219094018/status/2130007343236599963 | اللي ناوي على مشتريات حاليا.. كوبون إتش آند إم الجديد يعطيك خصم 10% على السعر ال
   - 2026-12-02T18:59:06+03:00 | coupon | impressions=42, clicks=0, reactions=0, comments=1, reposts=0, معدل 4.76% | https://x.com/1428228994219094018/status/2128157012370378984 | كوبون خصم جديد من إتش آند إم: خصم 10% على السعر الكامل، الكود DWMX وش المتجر الل
-  - 2026-12-07T12:59:16+03:00 | amazon | impressions=35, clicks=0, reactions=0, comments=0, reposts=0, معدل 0% | https://x.com/1428228994219094018/status/2129878398310769069 | للتذكير.. خصم 43% على مقعد أثقال قابل للتعديل من UUKEE من #أمازون لفترة محدودة ج
-  - 2026-12-07T22:30:17+03:00 | amazon | impressions=0, clicks=0, reactions=0, comments=0, reposts=0, معدل 0% | https://x.com/1428228994219094018/status/2130022098693222745 | عرض جديد من #أمازون: غسالة 25 كيلوجرام من ال جي بخصم 15% لفترة محدودة 👇 🎟️ كود إ
-  - 2026-12-07T21:53:19+03:00 | telegram_card | impressions=0, clicks=0, reactions=0, comments=0, reposts=0, معدل 0% | https://x.com/1428228994219094018/status/2130012798381883678 | كود خصم نمشي Namshi 2026 فعال https://www.promore.me/2026/12/2026.html  عروض مست
-  - 2026-12-07T21:31:39+03:00 | coupon | impressions=0, clicks=0, reactions=0, comments=0, reposts=0, معدل 0% | https://x.com/1428228994219094018/status/2130007343236599963 | اللي ناوي على مشتريات حاليا.. كوبون إتش آند إم الجديد يعطيك خصم 10% على السعر ال
-  - 2026-12-07T21:10:35+03:00 | telegram_card | impressions=0, clicks=0, reactions=0, comments=0, reposts=0, معدل 0% | https://x.com/1428228994219094018/status/2130002045163769936 | كود خصم نمشي NM553 يعطيك استرداد نقدي 5% (بحد أقصى 10 ريال)، ومعه 5 منتجات من نم
-  - 2026-12-07T20:00:22+03:00 | amazon | impressions=0, clicks=0, reactions=0, comments=0, reposts=0, معدل 0% | https://x.com/1428228994219094018/status/2129984374082818079 | خصم رائع 33% على كرسي مكتب كبير وطويل من القماش للمكتب المنزلي من ايفوماو عبر #أ
-  - 2026-12-02T09:00:08+03:00 | amazon | impressions=0, clicks=0, reactions=0, comments=0, reposts=0, معدل 0% | https://x.com/1428228994219094018/status/2128006280014934449 | بدأت عروض تخفيضات الجمعة البيضاء 2026- أكبر تخفيضات السنة على #أمازون 🔥 https://
+  - 2026-12-08T10:26:32+03:00 | amazon | impressions=39, clicks=0, reactions=0, comments=0, reposts=0, معدل 0% | https://x.com/1428228994219094018/status/2130202350610514162 | 💢 نظارة لوما برو اكس ار/ ايه من فيتشر بخصم 50% لدى #أمازون ⚠️ لفترة محدودة فقط! 
+  - 2026-12-09T10:18:59+03:00 | amazon | impressions=0, clicks=0, reactions=0, comments=0, reposts=0, معدل 0% | https://x.com/1428228994219094018/status/2130562836933890350 | 🔥 خصم جديد بنسبة 36% على كرسي حديث من سيهو للمكتب والألعاب بمسند رأس من #أمازون 
+  - 2026-12-09T08:36:33+03:00 | telegram_card | impressions=0, clicks=0, reactions=0, comments=0, reposts=0, معدل 0% | https://x.com/1428228994219094018/status/2130537060670775606 | عروض نون 12.12 بدأت 🔥 من 9 إلى 13 ديسمبر استخدم كود الخصم NDC50 وشوف أقوى العروض
+  - 2026-12-08T22:33:00+03:00 | amazon | impressions=0, clicks=0, reactions=0, comments=0, reposts=0, معدل 0% | https://x.com/1428228994219094018/status/2130385171052363779 | 🔥 كاميرا سيارة M550 ماكس ثلاث قنوات من جيجابايت الآن بخصم 19% من #أمازون لفترة م
+  - 2026-12-08T21:33:52+03:00 | coupon | impressions=0, clicks=0, reactions=0, comments=0, reposts=0, معدل 0% | https://x.com/1428228994219094018/status/2130370292191043703 | للتذكير.. كوبون خصم جديد لدى مترو برازيل، خصم 10% على الموقع الكود DCM43 وش المت
+  - 2026-12-08T20:00:18+03:00 | amazon | impressions=0, clicks=0, reactions=0, comments=0, reposts=0, معدل 0% | https://x.com/1428228994219094018/status/2130346742792999036 | خصم رائع 20% على لابتوب ACEMAGIC 15.6" من جيجابايت عبر #أمازون العرض لفترة محدود
+  - 2026-12-08T17:38:10+03:00 | coupon | impressions=0, clicks=0, reactions=0, comments=0, reposts=0, معدل 0% | https://x.com/1428228994219094018/status/2130310972971585540 | اللي ناوي على مشتريات حاليا.. كوبون إتش آند إم الجديد يعطيك خصم 10% على السعر ال
+  - 2026-12-08T13:00:12+03:00 | amazon | impressions=0, clicks=0, reactions=0, comments=0, reposts=0, معدل 0% | https://x.com/1428228994219094018/status/2130241021002887198 | 🔥 خصم جديد بنسبة 33% على كرسي مكتب كبير وطويل من القماش للمكتب المنزلي من ايفوما
 
 ## انستجرام promore_me (عبر Buffer)
 - عدد المتابعين: **غير متاح** من خطة Buffer المجانية وواجهة GraphQL (لا حقل متابعين). لا مسار سكربت رخيص موثوق.
-- آخر 7 أيام: منشورات 13، مشاهدات 15 — منشورات مرصودة: 16
-  - 2026-12-07T21:15:12+03:00 | coupon | المقاييس لم تُحدَّث بعد (تأخير حتى ~24 ساعة) | https://www.instagram.com/p/DgqDKqWjICI/ | وفّر في طلبك القادم من فوغا كلوسيت 💸 خصم يصل حتى 80% على الموقع مع الكود 👈 FRB  
-  - 2026-12-07T21:13:48+03:00 | coupon | المقاييس لم تُحدَّث بعد (تأخير حتى ~24 ساعة) | https://www.instagram.com/p/DgqCzO9jLNE/ | كود خصم نمشي NM553 يعطيك استرداد نقدي 5% (بحد أقصى 10 ريال)، ومعه 5 منتجات من نم
-  - 2026-12-06T21:15:15+03:00 | roundup | views=0, reach=1, reactions=0, comments=0, saves=0, shares=0, follows=0, معدل 0% | https://www.instagram.com/p/DgneYFNjBet/ | الأحد: كوبونات جديدة جاهزة 🛍️  1. نون: كاش باك يصل حتى 10%  الكود: NDX13 2. نمشي
+- آخر 7 أيام: منشورات 14، مشاهدات 16، تفاعل 1، معدل تفاعل 3.57% — منشورات مرصودة: 16
+  - 2026-12-09T08:39:34+03:00 | telegram_card | المقاييس لم تُحدَّث بعد (تأخير حتى ~24 ساعة) | https://www.instagram.com/p/Dgt2SGfl3cz/ | عروض نون 12.12 بدأت 🔥 من 9 إلى 13 ديسمبر استخدم كود الخصم NDC50 وشوف أقوى العروض
+  - 2026-12-08T21:34:44+03:00 | coupon | المقاييس لم تُحدَّث بعد (تأخير حتى ~24 ساعة) | https://www.instagram.com/p/DgsqMr1l3LV/ | طلبك من إتش آند إم صار أوفر 👌 الكود DWMX يعطيك خصم 10% على السعر الكامل  📌 خله م
+  - 2026-12-08T13:32:28+03:00 | coupon | views=0, reach=0, reactions=0, comments=0, saves=0, shares=0, follows=0, معدل 0% | https://www.instagram.com/p/DgrzAa3l9V3/ | لا تكمّل الطلب من سكوات وولف قبل ما تستخدم الكود kt38 ✅ خصم 15% على الموقع  📌 اح
+  - 2026-12-08T00:16:07+03:00 | coupon | views=2, reach=2, reactions=0, comments=0, saves=0, shares=0, follows=0, معدل 0% | https://www.instagram.com/p/DgqX39BjdNH/ | كود خصم نمشي Namshi 2026 فعال  انضم لقناتنا في تيليجرام 🔥 عروض مستمرة أول بأول ا
+  - 2026-12-07T21:15:12+03:00 | coupon | views=2, reach=0, reactions=0, comments=0, saves=0, shares=0, follows=0, معدل 0% | https://www.instagram.com/p/DgqDKqWjICI/ | وفّر في طلبك القادم من فوغا كلوسيت 💸 خصم يصل حتى 80% على الموقع مع الكود 👈 FRB  
+  - 2026-12-07T21:13:48+03:00 | coupon | views=1, reach=0, reactions=0, comments=0, saves=0, shares=0, follows=0, معدل 0% | https://www.instagram.com/p/DgqCzO9jLNE/ | كود خصم نمشي NM553 يعطيك استرداد نقدي 5% (بحد أقصى 10 ريال)، ومعه 5 منتجات من نم
+  - 2026-12-06T21:15:15+03:00 | roundup | views=0, reach=11, reactions=1, comments=0, saves=0, shares=0, follows=0, معدل 9.09% | https://www.instagram.com/p/DgneYFNjBet/ | الأحد: كوبونات جديدة جاهزة 🛍️  1. نون: كاش باك يصل حتى 10%  الكود: NDX13 2. نمشي
   - 2026-12-06T13:47:48+03:00 | coupon | views=0, reach=0, reactions=0, comments=0, saves=0, shares=0, follows=0, معدل 0% | https://www.instagram.com/p/DgmrLNXjOe_/ | 🔥 كود خصم جيني خصم يصل حتى 40% على الموقع  الكود: AAKW  📌 احفظه لطلبك الجاي  🔔 ك
   - 2026-12-05T17:21:08+03:00 | amazon | views=0, reach=1, reactions=0, comments=0, saves=0, shares=0, follows=0, معدل 0% | https://www.instagram.com/p/DgkeyZqjL8B/ | 🔥 خصم 33% على كرسي مكتب كبير وطويل من القماش للمكتب المنزلي من ايفوماو من #أمازو
   - 2026-12-04T23:12:58+03:00 | roundup | views=1, reach=2, reactions=0, comments=0, saves=0, shares=0, follows=0, معدل 0% | https://www.instagram.com/p/DgiiQUKjZOO/ | أقوى كوبونات اليوم في منشور واحد 🔥  1. فوغا كلوسيت: خصم يصل حتى 80% على الموقع  
   - 2026-12-04T19:35:27+03:00 | reel | views=3, reach=4, reactions=0, comments=0, saves=0, shares=0, معدل 0% | https://www.instagram.com/reel/DgiJSCIANoH/ | طلبك الجاي أوفر مع هذي الأكواد ✅  1. أندر آرمور: خصم 20% على الموقع   الكود: BH5
   - 2026-12-04T15:57:13+03:00 | coupon | views=2, reach=2, reactions=0, comments=0, saves=0, shares=0, follows=0, معدل 0% | https://www.instagram.com/p/DghwY6Pje6x/ | طلبك من نمشي صار أوفر 👌 الكود NM553 يعطيك كاش باك 5%  👥 أرسله لصديق يحتاجه  🚀 قن
-  - 2026-12-03T23:15:05+03:00 | roundup | views=0, reach=0, reactions=0, comments=0, saves=0, shares=0, follows=0, معدل 0% | https://www.instagram.com/p/Dgf9tLhjTfM/ | قبل لا تكمّل أي طلب الليلة، شوف كودك هنا 👀  1. نون: كاش باك يصل حتى 10%  الكود: 
+  - 2026-12-03T23:15:05+03:00 | roundup | views=0, reach=1, reactions=0, comments=0, saves=0, shares=0, follows=0, معدل 0% | https://www.instagram.com/p/Dgf9tLhjTfM/ | قبل لا تكمّل أي طلب الليلة، شوف كودك هنا 👀  1. نون: كاش باك يصل حتى 10%  الكود: 
   - 2026-12-03T17:24:54+03:00 | telegram | views=3, reach=2, reactions=0, comments=0, saves=0, shares=0, follows=0, معدل 0% | https://www.instagram.com/p/DgfVodfDZKX/ | ليش تدفع السعر الكامل؟ 🤔 في قناتنا على تيليجرام ننشر كل يوم: ✅ كوبونات خصم لأشهر
   - 2026-12-02T21:20:31+03:00 | reel | views=2, reach=2, reactions=0, comments=0, saves=0, shares=0, معدل 0% | https://www.instagram.com/reel/DgdLi2YBD5P/ | أكواد خصم اليوم في 15 ثانية ⏱️ انسخ كود متجرك 👇  1. نمشي: كاش باك 5%  الكود: NM5
   - 2026-12-02T13:45:30+03:00 | coupon | views=0, reach=1, reactions=0, comments=0, saves=0, shares=0, follows=0, معدل 0% | https://www.instagram.com/p/DgcXusIDSCv/ | وفّر في طلبك القادم من نون 💸 كاش باك يصل حتى 10% مع الكود 👈 NDX13  👥 أرسله لصديق
-  - 2026-12-02T08:28:09+03:00 | event | المقاييس لم تُحدَّث بعد (تأخير حتى ~24 ساعة) | https://www.instagram.com/p/DgbzadDje2G/ | بدأت عروض تخفيضات الجمعة البيضاء 2026- أكبر تخفيضات السنة على #أمازون 🔥  اشترك ف
-  - 2026-12-02T00:15:30+03:00 | amazon | views=2, reach=2, reactions=0, comments=0, saves=0, shares=0, follows=0, معدل 0% | https://www.instagram.com/p/Dga7B4dDVOU/ | أبرز عروض أمازون السعودية هذا الأسبوع (26 نوفمبر – 1 ديسمبر 2026) #أمازون  كل ال
-  - 2026-12-01T16:16:13+03:00 | amazon | views=1, reach=1, reactions=0, comments=0, saves=0, shares=0, follows=0, معدل 0% | https://www.instagram.com/p/DgaELf_Cfbf/ | بدأت عروض بطاقات ميم على #أمازون 🔥 خصم 20٪ حتى 150 ⃁ — الكود Meem20 — حتى 14 ديس
-  - 2026-12-01T13:15:12+03:00 | coupon | views=1, reach=1, reactions=0, comments=0, saves=0, shares=0, follows=0, معدل 0% | https://www.instagram.com/p/DgZvdyrje7d/ | لا تكمّل الطلب من أندر آرمور قبل ما تستخدم الكود BH54 ✅ خصم 20% على الموقع  📌 اح
 
 ## ثريدز promore_me (عبر Buffer)
 - عدد المتابعين: **غير متاح** من Buffer API.
-- آخر 7 أيام: منشورات 29، مشاهدات 257، تفاعل 1، تعليقات 1، معدل تفاعل 0.78% — منشورات مرصودة: 29
-  - 2026-12-07T21:53:32+03:00 | article | views=0, reactions=0, comments=0, reposts=0, quotes=0, معدل 0% | https://www.threads.com/@promore_me/post/DgqHjUCCYFK | كود خصم نمشي Namshi 2026 فعال https://www.promore.me/2026/12/2026.html  كل العرو
+- آخر 7 أيام: منشورات 25، مشاهدات 234، تفاعل 1، تعليقات 1، معدل تفاعل 0.85% — منشورات مرصودة: 25
+  - 2026-12-09T08:36:44+03:00 | telegram_card | views=0, reactions=0, comments=0, reposts=0, quotes=0, معدل 0% | https://www.threads.com/@promore_me/post/Dgt18-_lgV8 | عروض نون 12.12 بدأت 🔥 من 9 إلى 13 ديسمبر استخدم كود الخصم NDC50 وشوف أقوى العروض
+  - 2026-12-08T21:34:07+03:00 | coupon | views=0, reactions=0, comments=0, reposts=0, quotes=0, معدل 0% | https://www.threads.com/@promore_me/post/DgsqH4oFEY3 | للتذكير.. كوبون خصم جديد لدى مترو برازيل، خصم 10% على الموقع الكود DCM43 كوبون_خ
+  - 2026-12-08T19:46:04+03:00 | telegram_card | views=0, reactions=0, comments=0, reposts=0, quotes=0, معدل 0% | https://www.threads.com/@promore_me/post/Dgsdwwxls24 | كل جديد من أهم العروض وكوبونات الخصم ينزل أول بأول على قناتنا في تيليجرام 🔔 http
+  - 2026-12-08T13:00:32+03:00 | amazon | views=0, reactions=0, comments=0, reposts=0, quotes=0, معدل 0% | https://www.threads.com/@promore_me/post/DgrvWIGoNaX | 🔥 خصم جديد بنسبة 33% على كرسي مكتب كبير وطويل من القماش للمكتب المنزلي من ايفوما
+  - 2026-12-08T08:21:40+03:00 | other | views=0, reactions=0, comments=0, reposts=0, quotes=0, معدل 0% | https://www.threads.com/@promore_me/post/DgrPcEAEc5u | وش المتجر اللي تبون له كود خصم هالأسبوع؟ 👇 اكتبوه بالرد ونجيب لكم أفضل كود متوفر
+  - 2026-12-07T21:53:32+03:00 | article | views=26, reactions=0, comments=0, reposts=0, quotes=0, معدل 0% | https://www.threads.com/@promore_me/post/DgqHjUCCYFK | كود خصم نمشي Namshi 2026 فعال https://www.promore.me/2026/12/2026.html  كل العرو
   - 2026-12-07T21:10:47+03:00 | telegram_card | views=0, reactions=0, comments=0, reposts=0, quotes=0, معدل 0% | https://www.threads.com/@promore_me/post/DgqCp8RHbaM | كود خصم نمشي NM553 يعطيك استرداد نقدي 5% (بحد أقصى 10 ريال)، ومعه 5 منتجات من نم
   - 2026-12-06T22:05:29+03:00 | amazon | views=3, reactions=0, comments=1, reposts=0, quotes=0, معدل 33.33% | https://www.threads.com/@promore_me/post/DgnkG_rH95L | 🔥 خصم جديد بنسبة 20% على تلفزيون ذكي 98UT90006LA من ال جي من أمازون لفترة محدودة
   - 2026-12-06T21:30:30+03:00 | coupon | views=11, reactions=0, comments=0, reposts=0, quotes=0, معدل 0% | https://www.threads.com/@promore_me/post/DgngHX3IKCj | كوبون إستاي الجديد: خصم 20% على الموقع الكود EST36 كوبون_خصم للمزيد زيارة الرابط
@@ -116,42 +124,34 @@
   - 2026-12-03T21:53:03+03:00 | coupon | views=2, reactions=0, comments=0, reposts=0, quotes=0, معدل 0% | https://www.threads.com/@promore_me/post/Dgf0UK7mwVw | خصم 10 ريال من تويو بالكود G206 كوبون_خصم كوبونات خصم للعديد من المتاجر https://
   - 2026-12-03T19:39:11+03:00 | telegram_card | views=21, reactions=0, comments=0, reposts=0, quotes=0, معدل 0% | https://www.threads.com/@promore_me/post/DgflADIG3Ia | عروض اليوم نزلت على قناتنا في تيليجرام 😉 انضم الحين قبل لا تخلص https://t.me/+kg
   - 2026-12-03T17:24:42+03:00 | question | views=11, reactions=0, comments=0, reposts=0, quotes=0, معدل 0% | https://www.threads.com/@promore_me/post/DgfVnAtm852 | وش أكثر شي يضايقك في التسوق أونلاين؟ 🙃
-  - 2026-12-03T13:01:38+03:00 | amazon | views=35, reactions=0, comments=0, reposts=0, quotes=0, معدل 0% | https://www.threads.com/@promore_me/post/Dge3f75m6au | الآن وجدنا نيبولا جهاز عرض صغير مارس 3 من انكر بخصم رائع على أمازون بنسبة 40% لف
+  - 2026-12-03T13:01:38+03:00 | amazon | views=37, reactions=0, comments=0, reposts=0, quotes=0, معدل 0% | https://www.threads.com/@promore_me/post/Dge3f75m6au | الآن وجدنا نيبولا جهاز عرض صغير مارس 3 من انكر بخصم رائع على أمازون بنسبة 40% لف
   - 2026-12-02T21:34:00+03:00 | coupon | views=16, reactions=0, comments=0, reposts=0, quotes=0, معدل 0% | https://www.threads.com/@promore_me/post/DgdNV_UlBL8 | الآن كوبون خصم جديد لـ نيو بالانس يعطيك خصم 10% على الموقع الكود: D1NV كوبون_خصم
   - 2026-12-02T18:59:24+03:00 | blog-article | views=17, reactions=0, comments=0, reposts=0, quotes=0, معدل 0% | https://www.threads.com/@promore_me/post/Dgc7piBiT4X | مقالة تستاهل القراءة 📖 مراجعة خاتم RingConn Gen 3: التطور الأذكى لتتبع صحتك بدون
   - 2026-12-02T16:30:09+03:00 | question | views=12, reactions=1, comments=0, reposts=0, quotes=0, معدل 8.33% | https://www.threads.com/@promore_me/post/DgcqklcHDKw | كم تصرف تقريبًا على التسوق أونلاين بالشهر؟ 1️⃣ أقل من 200 2️⃣ 200 إلى 500 3️⃣ أك
-  - 2026-12-02T13:04:20+03:00 | amazon | views=19, reactions=0, comments=0, reposts=0, quotes=0, معدل 0% | https://www.threads.com/@promore_me/post/DgcTAwfG3VG | عرض جديد من أمازون: جهاز مشي كهربائي 8275 للياقة البدنية من التيس بخصم 35% لفترة
-  - 2026-12-02T09:00:27+03:00 | event | views=0, reactions=0, comments=0, reposts=0, quotes=0, معدل 0% | https://www.threads.com/@promore_me/post/Dgb3GkLFh5t | بدأت عروض تخفيضات الجمعة البيضاء 2026- أكبر تخفيضات السنة على أمازون 🔥 https://w
-  - 2026-12-01T22:18:27+03:00 | coupon | views=6, reactions=0, comments=0, reposts=0, quotes=0, معدل 0% | https://www.threads.com/@promore_me/post/Dgatof7CczH | للتذكير.. كوبون خصم جديد لدى جيني، خصم يصل حتى 40% على الموقع الكود AAKW كوبون_خ
-  - 2026-12-01T21:09:25+03:00 | article | views=5, reactions=0, comments=0, reposts=0, quotes=0, معدل 0% | https://www.threads.com/@promore_me/post/Dgalu3Mmh3N | أبرز عروض أمازون السعودية هذا الأسبوع (26 نوفمبر – 1 ديسمبر 2026) أمازون https:/
-  - 2026-12-01T20:01:35+03:00 | amazon | views=2, reactions=0, comments=0, reposts=0, quotes=0, معدل 0% | https://www.threads.com/@promore_me/post/Dgad-TlFJaK | عرض جديد من أمازون: جوال سامسونج جالكسي S25 الترا بخصم 44% لفترة محدودة 👇 https:
-  - 2026-12-01T19:36:46+03:00 | roundup | views=1, reactions=0, comments=0, reposts=0, quotes=0, معدل 0% | https://www.threads.com/@promore_me/post/DgabIgtIbJO | أكواد خصم شغّالة اليوم 🔥 • نون: كاش باك يصل حتى 10%، الكود NDX13 • فوت لوكر: خصم
-  - 2026-12-01T19:35:59+03:00 | roundup | views=0, reactions=0, comments=0, reposts=0, quotes=0, معدل 0% | https://www.threads.com/@promore_me/post/DgabCbXG5e5 | أكواد خصم شغّالة اليوم 🔥 • فوت لوكر: خصم 10% على الموقع، الكود DZP6 • سكوات وولف
-  - 2026-12-01T17:30:23+03:00 | coupon | views=12, reactions=0, comments=0, reposts=0, quotes=0, معدل 0% | https://www.threads.com/@promore_me/post/DgaMqahkYQ- | عرض على مترو برازيل: خصم 10% على الموقع الكود: DCM43 كوبون_خصم تفقدو المزيد من ه
-  - 2026-12-01T14:46:11+03:00 | event | views=23, reactions=0, comments=0, reposts=0, quotes=0, معدل 0% | https://www.threads.com/@promore_me/post/DgZ5377IFoa | بدأت عروض بطاقات ميم على أمازون 🔥 خصم 20٪ حتى 150 ⃁ — الكود Meem20 — حتى 14 ديسم
-  - 2026-12-01T13:08:39+03:00 | amazon | views=3, reactions=0, comments=0, reposts=0, quotes=0, معدل 0% | https://www.threads.com/@promore_me/post/DgZutDYkXLl | خصم رائع 20% على ‎التخفي عبر أمازون العرض لفترة محدودة 👇 https://www.amazon.sa/d
+  - 2026-12-02T13:04:20+03:00 | amazon | views=20, reactions=0, comments=0, reposts=0, quotes=0, معدل 0% | https://www.threads.com/@promore_me/post/DgcTAwfG3VG | عرض جديد من أمازون: جهاز مشي كهربائي 8275 للياقة البدنية من التيس بخصم 35% لفترة
 
 ## تجربة A/B: مكان الروابط في تغريدات كوبونات إكس
 - الفترة: 2026-12-01..2026-12-15 (Asia/Riyadh) — A: الروابط داخل التغريدة (الشكل الحالي) | B: بدون روابط، والروابط في أول رد
-- A: منشورات 6 (بمقاييس 6) | ظهور 413 (متوسط 68.8) | نقرات 2 (CTR 0.48%) | ردود 0 | انضمام تيليجرام 0 (0.0/منشور)
-- B: منشورات 4 (بمقاييس 4) | ظهور 310 (متوسط 77.5) | نقرات 0 (CTR 0.0%) | ردود 4 | انضمام تيليجرام 0 (0.0/منشور)
+- A: منشورات 7 (بمقاييس 7) | ظهور 418 (متوسط 59.7) | نقرات 2 (CTR 0.48%) | ردود 0 | انضمام تيليجرام 0 (0.0/منشور)
+- B: منشورات 5 (بمقاييس 5) | ظهور 319 (متوسط 63.8) | نقرات 0 (CTR 0.0%) | ردود 4 | انضمام تيليجرام 0 (0.0/منشور)
 - ملاحظة: A = current layout (links in tweet). B = no links in tweet, links in first self-reply. Buffer clicks for B count the main tweet only (reply-link clicks may be missing), so compare impressions and tg_joins first. After 2026-12-15 code stays on A.
 
 ## الإسناد: ما الذي يجلب مشتركي تيليجرام؟
-- x-posts (x_replies_and_posts → x): 5 انضمام
+- x-posts (x_replies_and_posts → x): 4 انضمام
 - x-pinned (x_pinned → x): 1 انضمام
+- username/search (username_or_search → unknown): 1 انضمام
 - أقوى منشورات الأسبوع (ظهور/نقرات) للمقارنة مع مصادر الانضمام:
-  - 2026-12-05T14:52:48+03:00 | x/amazon | ظهور/مشاهدات 171 | نقرات 2 | https://x.com/1428228994219094018/status/2129182194660782364 | الآن وجدنا خاتم ذكي Oura Ring 5 بخصم رائع على #أمازون بنسبة 25% لفترة محدودة، ول
-  - 2026-12-06T22:05:08+03:00 | x/amazon | ظهور/مشاهدات 148 | نقرات 4 | https://x.com/1428228994219094018/status/2129653384407888101 | 🔥 خصم جديد بنسبة 20% على تلفزيون ذكي 98UT90006LA من ال جي من #أمازون لفترة محدود
-  - 2026-12-03T09:55:18+03:00 | x/amazon | ظهور/مشاهدات 133 | نقرات 4 | https://x.com/1428228994219094018/status/2128382549164466573 | 🔥 خصم جديد بنسبة 33% على مكنسة كهربائية فلور ون S9 ارتيست من تينيكو من #أمازون ل
-  - 2026-12-03T20:26:28+03:00 | x/amazon | ظهور/مشاهدات 159 | نقرات 1 | https://x.com/1428228994219094018/status/2128541389071794258 | خصم رائع 22% على آلة نقش بالليزر مزدوجة F1 من اكس تول عبر #أمازون العرض لفترة مح
-  - 2026-12-02T23:13:52+03:00 | x/amazon | ظهور/مشاهدات 137 | نقرات 3 | https://x.com/1428228994219094018/status/2128221130884284501 | 🔥 كرسي ألعاب من إيفوماو للمكتب و الألعاب الآن بخصم 39% من #أمازون لفترة محدودة، 
+  - 2026-12-07T22:30:17+03:00 | x/amazon | ظهور/مشاهدات 297 | نقرات 2 | https://x.com/1428228994219094018/status/2130022098693222745 | عرض جديد من #أمازون: غسالة 25 كيلوجرام من ال جي بخصم 15% لفترة محدودة 👇 🎟️ كود إ
+  - 2026-12-05T14:52:48+03:00 | x/amazon | ظهور/مشاهدات 177 | نقرات 2 | https://x.com/1428228994219094018/status/2129182194660782364 | الآن وجدنا خاتم ذكي Oura Ring 5 بخصم رائع على #أمازون بنسبة 25% لفترة محدودة، ول
+  - 2026-12-06T22:05:08+03:00 | x/amazon | ظهور/مشاهدات 152 | نقرات 4 | https://x.com/1428228994219094018/status/2129653384407888101 | 🔥 خصم جديد بنسبة 20% على تلفزيون ذكي 98UT90006LA من ال جي من #أمازون لفترة محدود
+  - 2026-12-03T20:26:28+03:00 | x/amazon | ظهور/مشاهدات 165 | نقرات 1 | https://x.com/1428228994219094018/status/2128541389071794258 | خصم رائع 22% على آلة نقش بالليزر مزدوجة F1 من اكس تول عبر #أمازون العرض لفترة مح
+  - 2026-12-03T09:55:18+03:00 | x/amazon | ظهور/مشاهدات 135 | نقرات 4 | https://x.com/1428228994219094018/status/2128382549164466573 | 🔥 خصم جديد بنسبة 33% على مكنسة كهربائية فلور ون S9 ارتيست من تينيكو من #أمازون ل
 - التوزيع حسب الفترة (توقيت الرياض):
-  - afternoon_12-16: {'posts': 19, 'impressions': 778, 'clicks': 7, 'views': 104}
-  - evening_17-20: {'posts': 28, 'impressions': 1021, 'clicks': 7, 'views': 98}
-  - morning_08-11: {'posts': 7, 'impressions': 381, 'clicks': 9, 'views': 0}
-  - night_00-07: {'posts': 2, 'impressions': 134, 'clicks': 0, 'views': 2}
-  - peak_21-23: {'posts': 31, 'impressions': 1241, 'clicks': 16, 'views': 68}
+  - afternoon_12-16: {'posts': 16, 'impressions': 600, 'clicks': 5, 'views': 79}
+  - evening_17-20: {'posts': 25, 'impressions': 991, 'clicks': 5, 'views': 83}
+  - morning_08-11: {'posts': 11, 'impressions': 487, 'clicks': 9, 'views': 0}
+  - night_00-07: {'posts': 2, 'impressions': 138, 'clicks': 0, 'views': 2}
+  - peak_21-23: {'posts': 30, 'impressions': 1354, 'clicks': 15, 'views': 86}
 
 ## غير متاح / حدود
 - مشاهدات منشورات تيليجرام: غير موجودة في Bot API؛ تُجمع من الصفحة العامة t.me/s/promoredotme (آخر ~7 أيام).
