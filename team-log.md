@@ -175,3 +175,4 @@
 2026-12-09 | telegram | أمازون | https://t.me/promoredotme/2433
 2026-12-09 | telegram | كوبون+ezhire | https://t.me/promoredotme/2434
 2026-12-09 | telegram | كوبون+new-balance | https://t.me/promoredotme/2436
+2026-12-09 | telegram | كوبون+jeeny | https://t.me/promoredotme/2437
