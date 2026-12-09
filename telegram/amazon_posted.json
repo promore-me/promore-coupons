@@ -4763,30 +4763,47 @@
       "url": "https://www.amazon.sa/dp/B0DXFB6FZV?tag=pmme06-21",
       "price": 539.75,
       "was_price": 635.0
+    },
+    {
+      "asin": "B0CRM8CCFN",
+      "ts": "2026-12-09T09:00:08+00:00",
+      "discount_percent": 47,
+      "name": "كاميرا Ring الداخلية من أمازون",
+      "title": "كاميرا Ring الداخلية (الجيل الثاني) من أمازون | فيديو بجودة 1080p HD، محادثة باتجاهين، غطاء للخصوصية، تركيب ذاتي | بديل لنظام كاميرات المراقبة CCTV | تجربة مجانية لمدة 30 يومًا من إشتراك Ring",
+      "product_key": [
+        "كاميرا",
+        "ring",
+        "الداخليه",
+        "من",
+        "امازون"
+      ],
+      "url": "https://www.amazon.sa/dp/B0CRM8CCFN?tag=pmme06-21",
+      "price": 79.0,
+      "was_price": 149.0
     }
   ],
   "last_draft": {
-    "asin": "B0DXFB6FZV",
-    "template": 1,
+    "asin": "B0CRM8CCFN",
+    "template": 5,
     "cta": null,
-    "product_type": "HANDBAG",
-    "discount_percent": 15,
-    "name": "حقيبة كتف هارلي للنساء من جيه دبليو باي",
-    "title": "حقيبة كتف هارلي للنساء من جيه دبليو باي",
-    "url": "https://www.amazon.sa/dp/B0DXFB6FZV?tag=pmme06-21",
-    "fee_bucket": "luggage_apparel_shoes",
-    "fee_rate": 0.09,
-    "estimated_commission": 48.5775,
-    "ts": "2026-12-09T08:40:07+00:00",
+    "product_type": "VDO_DEVICES",
+    "discount_percent": 47,
+    "name": "كاميرا Ring الداخلية من أمازون",
+    "title": "كاميرا Ring الداخلية (الجيل الثاني) من أمازون | فيديو بجودة 1080p HD، محادثة باتجاهين، غطاء للخصوصية، تركيب ذاتي | بديل لنظام كاميرات المراقبة CCTV | تجربة مجانية لمدة 30 يومًا من إشتراك Ring",
+    "url": "https://www.amazon.sa/dp/B0CRM8CCFN?tag=pmme06-21",
+    "fee_bucket": "electronics_pc_wireless_camera_video_games_giftcard",
+    "fee_rate": 0.02,
+    "estimated_commission": 1.58,
+    "ts": "2026-12-09T09:00:07+00:00",
     "promo_codes": [
-      "APPX30",
-      "NEW20"
+      "NEW20",
+      "APPX30"
     ],
-    "promo_line": "🎟️ كود إضافي: <b>APPX30</b> (التطبيق، 10% حتى 30 ريال) و<b>NEW20</b> (للعملاء الجدد، 20% حتى 30 ريال)",
-    "price": 539.75,
-    "was_price": 635.0
+    "promo_line": "🎟️ كود إضافي: <b>NEW20</b> (للعملاء الجدد، 20% حتى 30 ريال) و<b>APPX30</b> (التطبيق، 10% حتى 30 ريال)",
+    "price": 79.0,
+    "was_price": 149.0
   },
-  "last_template": 1,
-  "last_type": "HANDBAG",
-  "last_fee_bucket": "luggage_apparel_shoes"
+  "last_template": 5,
+  "last_type": "VDO_DEVICES",
+  "last_fee_bucket": "electronics_pc_wireless_camera_video_games_giftcard"
 }
