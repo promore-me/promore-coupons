@@ -4576,30 +4576,52 @@
       "url": "https://www.amazon.sa/dp/B0FBLP5K9G?tag=pmme06-21",
       "price": 1039.0,
       "was_price": 1299.0
+    },
+    {
+      "asin": "B0HM9233ZR",
+      "ts": "2026-12-09T05:30:10+00:00",
+      "discount_percent": 60,
+      "name": "جهاز سبوتلس ميني محمول لتنظيف البقع من السجاد من هوفر",
+      "title": "جهاز سبوتلس ميني محمول لتنظيف البقع من السجاد والمفروشات (CDSW-MCME) مناسب لتنظيف السلالم والأثاث وبقع الحيوانات الأليفة والسيارات بتصميم مدمج وخزان سهل التعبئة وخرطوم ذاتي التنظيف ووزن خفيف من هوفر",
+      "product_key": [
+        "جهاز",
+        "سبوتلس",
+        "ميني",
+        "محمول",
+        "لتنظيف",
+        "البقع",
+        "من",
+        "السجاد",
+        "من",
+        "هوفر"
+      ],
+      "url": "https://www.amazon.sa/dp/B0HM9233ZR?tag=pmme06-21",
+      "price": 319.0,
+      "was_price": 799.0
     }
   ],
   "last_draft": {
-    "asin": "B0FBLP5K9G",
-    "template": 5,
+    "asin": "B0HM9233ZR",
+    "template": 4,
     "cta": null,
-    "product_type": "MONITOR",
-    "discount_percent": 20,
-    "name": "موسع شاشة لاب توب من كيفيا",
-    "title": "موسع شاشة لاب توب من كيفيا، شاشة IPS محمولة بخاصية التوصيل والتشغيل لاجهزة اللاب توب مقاس 15.6 انش، شاشات ثلاثية IPS للابتوب",
-    "url": "https://www.amazon.sa/dp/B0FBLP5K9G?tag=pmme06-21",
-    "fee_bucket": "electronics_pc_wireless_camera_video_games_giftcard",
-    "fee_rate": 0.02,
-    "estimated_commission": 20.78,
-    "ts": "2026-12-09T05:00:09+00:00",
+    "product_type": "CARPET_UPHOLSTERY_CLEANING_MACHINE",
+    "discount_percent": 60,
+    "name": "جهاز سبوتلس ميني محمول لتنظيف البقع من السجاد من هوفر",
+    "title": "جهاز سبوتلس ميني محمول لتنظيف البقع من السجاد والمفروشات (CDSW-MCME) مناسب لتنظيف السلالم والأثاث وبقع الحيوانات الأليفة والسيارات بتصميم مدمج وخزان سهل التعبئة وخرطوم ذاتي التنظيف ووزن خفيف من هوفر",
+    "url": "https://www.amazon.sa/dp/B0HM9233ZR?tag=pmme06-21",
+    "fee_bucket": "home_grocery_outdoor_appliances_pets_toys",
+    "fee_rate": 0.04,
+    "estimated_commission": 12.76,
+    "ts": "2026-12-09T05:30:08+00:00",
     "promo_codes": [
-      "APPX30",
-      "NEW20"
+      "NEW20",
+      "APPX30"
     ],
-    "promo_line": "🎟️ كود إضافي: <b>APPX30</b> (التطبيق، 10% حتى 30 ريال) و<b>NEW20</b> (للعملاء الجدد، 20% حتى 30 ريال)",
-    "price": 1039.0,
-    "was_price": 1299.0
+    "promo_line": "🎟️ كود إضافي: <b>NEW20</b> (للعملاء الجدد، 20% حتى 30 ريال) و<b>APPX30</b> (التطبيق، 10% حتى 30 ريال)",
+    "price": 319.0,
+    "was_price": 799.0
   },
-  "last_template": 5,
-  "last_type": "MONITOR",
-  "last_fee_bucket": "electronics_pc_wireless_camera_video_games_giftcard"
+  "last_template": 4,
+  "last_type": "CARPET_UPHOLSTERY_CLEANING_MACHINE",
+  "last_fee_bucket": "home_grocery_outdoor_appliances_pets_toys"
 }
