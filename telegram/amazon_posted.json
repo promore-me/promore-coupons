@@ -4838,30 +4838,50 @@
       "url": "https://www.amazon.sa/dp/B0B87W6L9X?tag=pmme06-21",
       "price": 1299.0,
       "was_price": 1899.0
+    },
+    {
+      "asin": "B0DJ8ZS766",
+      "ts": "2026-12-09T11:40:08+00:00",
+      "discount_percent": 16,
+      "name": "كاميرا تابلوه من دي دي بي ايه اي",
+      "title": "كاميرا تابلوه أمامية وخلفية 4K 2160P+1080P IPS 3 يوصة بطاقة ذاكرة اي ام ام سي 32G ونظام تحديد مواقع من دي دي بي ايه اي، رؤية ليلية 24 ساعة مراقبة موقف سيارات 5G واي فاي ADAS تحكم تطبيق 512G، Z60 | 5GHz WiFi6, 3\" IPS, GPS, AI ISP Night Vision, 24H Parking Monitor, ADAS, G-Sensor, 4G Available",
+      "product_key": [
+        "كاميرا",
+        "تابلوه",
+        "من",
+        "دي",
+        "دي",
+        "بي",
+        "ايه",
+        "اي"
+      ],
+      "url": "https://www.amazon.sa/dp/B0DJ8ZS766?tag=pmme06-21",
+      "price": 475.98,
+      "was_price": 569.99
     }
   ],
   "last_draft": {
-    "asin": "B0B87W6L9X",
-    "template": 4,
+    "asin": "B0DJ8ZS766",
+    "template": 2,
     "cta": null,
-    "product_type": "SECURITY_CAMERA",
-    "discount_percent": 32,
-    "name": "كاميرا مراقبة لاسلكية خارجية يوفي كام 3 بـ4",
-    "title": "كاميرا مراقبة لاسلكية خارجية يوفي كام 3 بـ4 كاميرات من يوفي سيكوريتي، كاميرا 4K مع لوح شمسي مدمج، طاقة دائمة، التعرف على الوجه بالذكاء الاصطناعي، تخزين داخلي قابلة للتمديد، سبوتلايت، بدون رسوم شهرية | Wireless Security Camera for Home, Integrated Solar Panel, Face Recognition AI, Spotlight, No Monthly Fee",
-    "url": "https://www.amazon.sa/dp/B0B87W6L9X?tag=pmme06-21",
+    "product_type": "ONBOARD_CAMERA",
+    "discount_percent": 16,
+    "name": "كاميرا تابلوه من دي دي بي ايه اي",
+    "title": "كاميرا تابلوه أمامية وخلفية 4K 2160P+1080P IPS 3 يوصة بطاقة ذاكرة اي ام ام سي 32G ونظام تحديد مواقع من دي دي بي ايه اي، رؤية ليلية 24 ساعة مراقبة موقف سيارات 5G واي فاي ADAS تحكم تطبيق 512G، Z60 | 5GHz WiFi6, 3\" IPS, GPS, AI ISP Night Vision, 24H Parking Monitor, ADAS, G-Sensor, 4G Available",
+    "url": "https://www.amazon.sa/dp/B0DJ8ZS766?tag=pmme06-21",
     "fee_bucket": "electronics_pc_wireless_camera_video_games_giftcard",
     "fee_rate": 0.02,
-    "estimated_commission": 25.98,
-    "ts": "2026-12-09T11:20:07+00:00",
+    "estimated_commission": 9.5196,
+    "ts": "2026-12-09T11:40:07+00:00",
     "promo_codes": [
-      "NEW20",
-      "APPX30"
+      "APPX30",
+      "NEW20"
     ],
-    "promo_line": "🎟️ كود إضافي: <b>NEW20</b> (للعملاء الجدد، 20% حتى 30 ريال) و<b>APPX30</b> (التطبيق، 10% حتى 30 ريال)",
-    "price": 1299.0,
-    "was_price": 1899.0
+    "promo_line": "🎟️ كود إضافي: <b>APPX30</b> (التطبيق، 10% حتى 30 ريال) و<b>NEW20</b> (للعملاء الجدد، 20% حتى 30 ريال)",
+    "price": 475.98,
+    "was_price": 569.99
   },
-  "last_template": 4,
-  "last_type": "SECURITY_CAMERA",
+  "last_template": 2,
+  "last_type": "ONBOARD_CAMERA",
   "last_fee_bucket": "electronics_pc_wireless_camera_video_games_giftcard"
 }
