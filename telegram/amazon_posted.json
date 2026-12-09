@@ -4858,30 +4858,49 @@
       "url": "https://www.amazon.sa/dp/B0DJ8ZS766?tag=pmme06-21",
       "price": 475.98,
       "was_price": 569.99
+    },
+    {
+      "asin": "B0F2SSSRXN",
+      "ts": "2026-12-09T12:40:29+00:00",
+      "discount_percent": 25,
+      "name": "غسالة بالضغط الكهربائية مثبتة من جيراف تولز",
+      "title": "غسالة بالضغط الكهربائية مثبتة على الحائط بلس+ تعمل بالضغط العالي 169 كجم/سم² مع خرطوم قابل للسحب بطول 30 م، مدفع رغوة منظف ضغط لغسيل السيارات للمنزل والمركبات من جيراف تولز",
+      "product_key": [
+        "غساله",
+        "بالضغط",
+        "الكهرباييه",
+        "مثبته",
+        "من",
+        "جيراف",
+        "تولز"
+      ],
+      "url": "https://www.amazon.sa/dp/B0F2SSSRXN?tag=pmme06-21",
+      "price": 1199.99,
+      "was_price": 1599.99
     }
   ],
   "last_draft": {
-    "asin": "B0DJ8ZS766",
-    "template": 2,
+    "asin": "B0F2SSSRXN",
+    "template": 5,
     "cta": null,
-    "product_type": "ONBOARD_CAMERA",
-    "discount_percent": 16,
-    "name": "كاميرا تابلوه من دي دي بي ايه اي",
-    "title": "كاميرا تابلوه أمامية وخلفية 4K 2160P+1080P IPS 3 يوصة بطاقة ذاكرة اي ام ام سي 32G ونظام تحديد مواقع من دي دي بي ايه اي، رؤية ليلية 24 ساعة مراقبة موقف سيارات 5G واي فاي ADAS تحكم تطبيق 512G، Z60 | 5GHz WiFi6, 3\" IPS, GPS, AI ISP Night Vision, 24H Parking Monitor, ADAS, G-Sensor, 4G Available",
-    "url": "https://www.amazon.sa/dp/B0DJ8ZS766?tag=pmme06-21",
-    "fee_bucket": "electronics_pc_wireless_camera_video_games_giftcard",
-    "fee_rate": 0.02,
-    "estimated_commission": 9.5196,
-    "ts": "2026-12-09T11:40:07+00:00",
+    "product_type": "PRESSURE_WASHER",
+    "discount_percent": 25,
+    "name": "غسالة بالضغط الكهربائية مثبتة من جيراف تولز",
+    "title": "غسالة بالضغط الكهربائية مثبتة على الحائط بلس+ تعمل بالضغط العالي 169 كجم/سم² مع خرطوم قابل للسحب بطول 30 م، مدفع رغوة منظف ضغط لغسيل السيارات للمنزل والمركبات من جيراف تولز",
+    "url": "https://www.amazon.sa/dp/B0F2SSSRXN?tag=pmme06-21",
+    "fee_bucket": "home_grocery_outdoor_appliances_pets_toys",
+    "fee_rate": 0.04,
+    "estimated_commission": 47.9996,
+    "ts": "2026-12-09T12:40:28+00:00",
     "promo_codes": [
-      "APPX30",
-      "NEW20"
+      "NEW20",
+      "APPX30"
     ],
-    "promo_line": "🎟️ كود إضافي: <b>APPX30</b> (التطبيق، 10% حتى 30 ريال) و<b>NEW20</b> (للعملاء الجدد، 20% حتى 30 ريال)",
-    "price": 475.98,
-    "was_price": 569.99
+    "promo_line": "🎟️ كود إضافي: <b>NEW20</b> (للعملاء الجدد، 20% حتى 30 ريال) و<b>APPX30</b> (التطبيق، 10% حتى 30 ريال)",
+    "price": 1199.99,
+    "was_price": 1599.99
   },
-  "last_template": 2,
-  "last_type": "ONBOARD_CAMERA",
-  "last_fee_bucket": "electronics_pc_wireless_camera_video_games_giftcard"
+  "last_template": 5,
+  "last_type": "PRESSURE_WASHER",
+  "last_fee_bucket": "home_grocery_outdoor_appliances_pets_toys"
 }

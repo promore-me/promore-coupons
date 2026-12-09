@@ -171,3 +171,4 @@
 2026-12-09 | telegram | أمازون | https://t.me/promoredotme/2429
 2026-12-09 | telegram | أمازون | https://t.me/promoredotme/2430
 2026-12-09 | telegram | أمازون | https://t.me/promoredotme/2431
+2026-12-09 | telegram | أمازون | https://t.me/promoredotme/2432
