@@ -4558,30 +4558,48 @@
       "url": "https://www.amazon.sa/dp/B0D4726F7Y?tag=pmme06-21",
       "price": 323.0,
       "was_price": 380.0
+    },
+    {
+      "asin": "B0FBLP5K9G",
+      "ts": "2026-12-09T05:00:10+00:00",
+      "discount_percent": 20,
+      "name": "موسع شاشة لاب توب من كيفيا",
+      "title": "موسع شاشة لاب توب من كيفيا، شاشة IPS محمولة بخاصية التوصيل والتشغيل لاجهزة اللاب توب مقاس 15.6 انش، شاشات ثلاثية IPS للابتوب",
+      "product_key": [
+        "موسع",
+        "شاشه",
+        "لاب",
+        "توب",
+        "من",
+        "كيفيا"
+      ],
+      "url": "https://www.amazon.sa/dp/B0FBLP5K9G?tag=pmme06-21",
+      "price": 1039.0,
+      "was_price": 1299.0
     }
   ],
   "last_draft": {
-    "asin": "B0D4726F7Y",
-    "template": 3,
+    "asin": "B0FBLP5K9G",
+    "template": 5,
     "cta": null,
-    "product_type": "HANDBAG",
-    "discount_percent": 15,
-    "name": "شنطة كتف اديسين من جيه دبليو بي اي",
-    "title": "شنطة كتف اديسين للنساء من جيه دبليو بي اي اي",
-    "url": "https://www.amazon.sa/dp/B0D4726F7Y?tag=pmme06-21",
-    "fee_bucket": "luggage_apparel_shoes",
-    "fee_rate": 0.09,
-    "estimated_commission": 29.07,
-    "ts": "2026-12-09T04:30:08+00:00",
+    "product_type": "MONITOR",
+    "discount_percent": 20,
+    "name": "موسع شاشة لاب توب من كيفيا",
+    "title": "موسع شاشة لاب توب من كيفيا، شاشة IPS محمولة بخاصية التوصيل والتشغيل لاجهزة اللاب توب مقاس 15.6 انش، شاشات ثلاثية IPS للابتوب",
+    "url": "https://www.amazon.sa/dp/B0FBLP5K9G?tag=pmme06-21",
+    "fee_bucket": "electronics_pc_wireless_camera_video_games_giftcard",
+    "fee_rate": 0.02,
+    "estimated_commission": 20.78,
+    "ts": "2026-12-09T05:00:09+00:00",
     "promo_codes": [
-      "NEW20",
-      "APPX30"
+      "APPX30",
+      "NEW20"
     ],
-    "promo_line": "🎟️ كود إضافي: <b>NEW20</b> (للعملاء الجدد، 20% حتى 30 ريال) و<b>APPX30</b> (التطبيق، 10% حتى 30 ريال)",
-    "price": 323.0,
-    "was_price": 380.0
+    "promo_line": "🎟️ كود إضافي: <b>APPX30</b> (التطبيق، 10% حتى 30 ريال) و<b>NEW20</b> (للعملاء الجدد، 20% حتى 30 ريال)",
+    "price": 1039.0,
+    "was_price": 1299.0
   },
-  "last_template": 3,
-  "last_type": "HANDBAG",
-  "last_fee_bucket": "luggage_apparel_shoes"
+  "last_template": 5,
+  "last_type": "MONITOR",
+  "last_fee_bucket": "electronics_pc_wireless_camera_video_games_giftcard"
 }
