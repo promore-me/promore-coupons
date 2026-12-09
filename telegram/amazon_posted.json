@@ -4780,30 +4780,49 @@
       "url": "https://www.amazon.sa/dp/B0CRM8CCFN?tag=pmme06-21",
       "price": 79.0,
       "was_price": 149.0
+    },
+    {
+      "asin": "B0BRMBNRJV",
+      "ts": "2026-12-09T09:20:30+00:00",
+      "discount_percent": 53,
+      "name": "ميزان رقمي من يوفي مصنوع من ITO",
+      "title": "ميزان رقمي من يوفي مصنوع من ITO باللون الأسود بسعة قصوى 440.0 باوند يقيس وزن (أونصات، غرامات)",
+      "product_key": [
+        "ميزان",
+        "رقمي",
+        "من",
+        "يوفي",
+        "مصنوع",
+        "من",
+        "ito"
+      ],
+      "url": "https://www.amazon.sa/dp/B0BRMBNRJV?tag=pmme06-21",
+      "price": 189.0,
+      "was_price": 399.0
     }
   ],
   "last_draft": {
-    "asin": "B0CRM8CCFN",
-    "template": 5,
+    "asin": "B0BRMBNRJV",
+    "template": 3,
     "cta": null,
-    "product_type": "VDO_DEVICES",
-    "discount_percent": 47,
-    "name": "كاميرا Ring الداخلية من أمازون",
-    "title": "كاميرا Ring الداخلية (الجيل الثاني) من أمازون | فيديو بجودة 1080p HD، محادثة باتجاهين، غطاء للخصوصية، تركيب ذاتي | بديل لنظام كاميرات المراقبة CCTV | تجربة مجانية لمدة 30 يومًا من إشتراك Ring",
-    "url": "https://www.amazon.sa/dp/B0CRM8CCFN?tag=pmme06-21",
-    "fee_bucket": "electronics_pc_wireless_camera_video_games_giftcard",
-    "fee_rate": 0.02,
-    "estimated_commission": 1.58,
-    "ts": "2026-12-09T09:00:07+00:00",
+    "product_type": "WEIGH_SCALE",
+    "discount_percent": 53,
+    "name": "ميزان رقمي من يوفي مصنوع من ITO",
+    "title": "ميزان رقمي من يوفي مصنوع من ITO باللون الأسود بسعة قصوى 440.0 باوند يقيس وزن (أونصات، غرامات)",
+    "url": "https://www.amazon.sa/dp/B0BRMBNRJV?tag=pmme06-21",
+    "fee_bucket": "baby_beauty_health_sports_auto",
+    "fee_rate": 0.07,
+    "estimated_commission": 13.23,
+    "ts": "2026-12-09T09:20:29+00:00",
     "promo_codes": [
-      "NEW20",
-      "APPX30"
+      "APPX30",
+      "NEW20"
     ],
-    "promo_line": "🎟️ كود إضافي: <b>NEW20</b> (للعملاء الجدد، 20% حتى 30 ريال) و<b>APPX30</b> (التطبيق، 10% حتى 30 ريال)",
-    "price": 79.0,
-    "was_price": 149.0
+    "promo_line": "🎟️ كود إضافي: <b>APPX30</b> (التطبيق، 10% حتى 30 ريال) و<b>NEW20</b> (للعملاء الجدد، 20% حتى 30 ريال)",
+    "price": 189.0,
+    "was_price": 399.0
   },
-  "last_template": 5,
-  "last_type": "VDO_DEVICES",
-  "last_fee_bucket": "electronics_pc_wireless_camera_video_games_giftcard"
+  "last_template": 3,
+  "last_type": "WEIGH_SCALE",
+  "last_fee_bucket": "baby_beauty_health_sports_auto"
 }
