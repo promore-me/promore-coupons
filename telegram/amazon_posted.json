@@ -4685,30 +4685,50 @@
       "url": "https://www.amazon.sa/dp/B0C3HMGCBN?tag=pmme06-21",
       "price": 344.0,
       "was_price": 449.0
+    },
+    {
+      "asin": "B0D6BCWN5B",
+      "ts": "2026-12-09T07:40:44+00:00",
+      "discount_percent": 41,
+      "name": "ساعة يد انالوج أوتوماتيكية للرجال من سيتيزن 32028116",
+      "title": "ساعة يد انالوج أوتوماتيكية للرجال من سيتيزن 32028116",
+      "product_key": [
+        "ساعه",
+        "يد",
+        "انالوج",
+        "اوتوماتيكيه",
+        "للرجال",
+        "من",
+        "سيتيزن",
+        "32028116"
+      ],
+      "url": "https://www.amazon.sa/dp/B0D6BCWN5B?tag=pmme06-21",
+      "price": 1509.0,
+      "was_price": 2555.0
     }
   ],
   "last_draft": {
-    "asin": "B0C3HMGCBN",
-    "template": 4,
+    "asin": "B0D6BCWN5B",
+    "template": 5,
     "cta": null,
-    "product_type": "ONBOARD_CAMERA",
-    "discount_percent": 23,
-    "name": "كاميرا M550 برو 5G من ازدوم",
-    "title": "كاميرا M550 برو 5G مع واي فاي بثلاث قنوات ونظام GPS مدمج، كاميرا أمامية وخلفية 4K+1080P تدعم 512GB بشاشة 3.2 بوصة IPS مع رؤية ليلية بالأشعة تحت الحمراء ووضع مراقبة وقوف السيارات 24 ساعة من ازدوم",
-    "url": "https://www.amazon.sa/dp/B0C3HMGCBN?tag=pmme06-21",
-    "fee_bucket": "electronics_pc_wireless_camera_video_games_giftcard",
-    "fee_rate": 0.02,
-    "estimated_commission": 6.88,
-    "ts": "2026-12-09T07:20:07+00:00",
+    "product_type": "WATCH",
+    "discount_percent": 41,
+    "name": "ساعة يد انالوج أوتوماتيكية للرجال من سيتيزن 32028116",
+    "title": "ساعة يد انالوج أوتوماتيكية للرجال من سيتيزن 32028116",
+    "url": "https://www.amazon.sa/dp/B0D6BCWN5B?tag=pmme06-21",
+    "fee_bucket": "book_jewelry_watch",
+    "fee_rate": 0.08,
+    "estimated_commission": 120.72,
+    "ts": "2026-12-09T07:40:43+00:00",
     "promo_codes": [
-      "APPX30",
-      "NEW20"
+      "NEW20",
+      "APPX30"
     ],
-    "promo_line": "🎟️ كود إضافي: <b>APPX30</b> (التطبيق، 10% حتى 30 ريال) و<b>NEW20</b> (للعملاء الجدد، 20% حتى 30 ريال)",
-    "price": 344.0,
-    "was_price": 449.0
+    "promo_line": "🎟️ كود إضافي: <b>NEW20</b> (للعملاء الجدد، 20% حتى 30 ريال) و<b>APPX30</b> (التطبيق، 10% حتى 30 ريال)",
+    "price": 1509.0,
+    "was_price": 2555.0
   },
-  "last_template": 4,
-  "last_type": "ONBOARD_CAMERA",
-  "last_fee_bucket": "electronics_pc_wireless_camera_video_games_giftcard"
+  "last_template": 5,
+  "last_type": "WATCH",
+  "last_fee_bucket": "book_jewelry_watch"
 }
