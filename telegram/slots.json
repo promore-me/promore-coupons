@@ -5740,6 +5740,15 @@
       "message_id": 2437,
       "event_id": null,
       "ts": "2026-12-09T19:28:12+03:00"
+    },
+    "2026-12-09T19:40": {
+      "kind": "coupon",
+      "asin": null,
+      "store_key": "victorias-secret",
+      "code": null,
+      "message_id": 2438,
+      "event_id": null,
+      "ts": "2026-12-09T19:40:06+03:00"
     }
   }
 }
