@@ -4896,30 +4896,50 @@
       "url": "https://www.amazon.sa/dp/B0CD9YQMKS?tag=pmme06-21",
       "price": 399.0,
       "was_price": 559.0
+    },
+    {
+      "asin": "B0BCQWFRGT",
+      "ts": "2026-12-09T17:45:45+00:00",
+      "discount_percent": 20,
+      "name": "كنبة سرير منجد 2 في 1 من مونتيلا",
+      "title": "كنبة سرير منجد 2 في 1 من مونتيلا - رمادي فاتح",
+      "product_key": [
+        "كنبه",
+        "سرير",
+        "منجد",
+        "2",
+        "في",
+        "1",
+        "من",
+        "مونتيلا"
+      ],
+      "url": "https://www.amazon.sa/dp/B0BCQWFRGT?tag=pmme06-21",
+      "price": 737.1,
+      "was_price": 919.0
     }
   ],
   "last_draft": {
-    "asin": "B0CD9YQMKS",
-    "template": 3,
+    "asin": "B0BCQWFRGT",
+    "template": 2,
     "cta": null,
-    "product_type": "SECURITY_CAMERA",
-    "discount_percent": 29,
-    "name": "كاميرا مراقبة داخلية S350 مزدوجة من يوفي",
-    "title": "كاميرا مراقبة داخلية S350 مزدوجة بدقة 4K UHD مع تكبير 8 مرات وPTZ 360 درجة من يوفي، مثالية لمراقبة الأطفال/كاميرا الحيوانات الأليفة/كاميرا الكلاب/أمن المنزل، واي فاي ثنائي النطاق 6، لاسلكي، ابيض | Camera for Home, 360° Pan & Tilt, Pet Camera/Baby Monitor, AI Auto Tracking, Human/Pet/Cry Detection, No Subscription",
-    "url": "https://www.amazon.sa/dp/B0CD9YQMKS?tag=pmme06-21",
-    "fee_bucket": "electronics_pc_wireless_camera_video_games_giftcard",
-    "fee_rate": 0.02,
-    "estimated_commission": 7.98,
-    "ts": "2026-12-09T14:20:28+00:00",
+    "product_type": "SOFA",
+    "discount_percent": 20,
+    "name": "كنبة سرير منجد 2 في 1 من مونتيلا",
+    "title": "كنبة سرير منجد 2 في 1 من مونتيلا - رمادي فاتح",
+    "url": "https://www.amazon.sa/dp/B0BCQWFRGT?tag=pmme06-21",
+    "fee_bucket": "furniture_music_office_tools",
+    "fee_rate": 0.05,
+    "estimated_commission": 36.855,
+    "ts": "2026-12-09T17:45:43+00:00",
     "promo_codes": [
       "APPX30",
       "NEW20"
     ],
     "promo_line": "🎟️ كود إضافي: <b>APPX30</b> (التطبيق، 10% حتى 30 ريال) و<b>NEW20</b> (للعملاء الجدد، 20% حتى 30 ريال)",
-    "price": 399.0,
-    "was_price": 559.0
+    "price": 737.1,
+    "was_price": 919.0
   },
-  "last_template": 3,
-  "last_type": "SECURITY_CAMERA",
-  "last_fee_bucket": "electronics_pc_wireless_camera_video_games_giftcard"
+  "last_template": 2,
+  "last_type": "SOFA",
+  "last_fee_bucket": "furniture_music_office_tools"
 }
