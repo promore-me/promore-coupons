@@ -4799,30 +4799,49 @@
       "url": "https://www.amazon.sa/dp/B0BRMBNRJV?tag=pmme06-21",
       "price": 189.0,
       "was_price": 399.0
+    },
+    {
+      "asin": "B0GZDJKPRJ",
+      "ts": "2026-12-09T11:00:28+00:00",
+      "discount_percent": 23,
+      "name": "LG فريزر علوي 21.6 قدم مكعب",
+      "title": "LG فريزر علوي 21.6 قدم مكعب | ثين كيو™ فضي",
+      "product_key": [
+        "lg",
+        "فريزر",
+        "علوي",
+        "21",
+        "6",
+        "قدم",
+        "مكعب"
+      ],
+      "url": "https://www.amazon.sa/dp/B0GZDJKPRJ?tag=pmme06-21",
+      "price": 3749.25,
+      "was_price": 4849.0
     }
   ],
   "last_draft": {
-    "asin": "B0BRMBNRJV",
-    "template": 3,
+    "asin": "B0GZDJKPRJ",
+    "template": 1,
     "cta": null,
-    "product_type": "WEIGH_SCALE",
-    "discount_percent": 53,
-    "name": "ميزان رقمي من يوفي مصنوع من ITO",
-    "title": "ميزان رقمي من يوفي مصنوع من ITO باللون الأسود بسعة قصوى 440.0 باوند يقيس وزن (أونصات، غرامات)",
-    "url": "https://www.amazon.sa/dp/B0BRMBNRJV?tag=pmme06-21",
-    "fee_bucket": "baby_beauty_health_sports_auto",
-    "fee_rate": 0.07,
-    "estimated_commission": 13.23,
-    "ts": "2026-12-09T09:20:29+00:00",
+    "product_type": "REFRIGERATOR",
+    "discount_percent": 23,
+    "name": "LG فريزر علوي 21.6 قدم مكعب",
+    "title": "LG فريزر علوي 21.6 قدم مكعب | ثين كيو™ فضي",
+    "url": "https://www.amazon.sa/dp/B0GZDJKPRJ?tag=pmme06-21",
+    "fee_bucket": "home_grocery_outdoor_appliances_pets_toys",
+    "fee_rate": 0.04,
+    "estimated_commission": 149.97,
+    "ts": "2026-12-09T11:00:27+00:00",
     "promo_codes": [
       "APPX30",
       "NEW20"
     ],
     "promo_line": "🎟️ كود إضافي: <b>APPX30</b> (التطبيق، 10% حتى 30 ريال) و<b>NEW20</b> (للعملاء الجدد، 20% حتى 30 ريال)",
-    "price": 189.0,
-    "was_price": 399.0
+    "price": 3749.25,
+    "was_price": 4849.0
   },
-  "last_template": 3,
-  "last_type": "WEIGH_SCALE",
-  "last_fee_bucket": "baby_beauty_health_sports_auto"
+  "last_template": 1,
+  "last_type": "REFRIGERATOR",
+  "last_fee_bucket": "home_grocery_outdoor_appliances_pets_toys"
 }
