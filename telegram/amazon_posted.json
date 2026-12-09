@@ -4916,30 +4916,50 @@
       "url": "https://www.amazon.sa/dp/B0BCQWFRGT?tag=pmme06-21",
       "price": 737.1,
       "was_price": 919.0
+    },
+    {
+      "asin": "B0DSTXZ4C7",
+      "ts": "2026-12-09T17:50:09+00:00",
+      "discount_percent": 40,
+      "name": "أرز بسمتي هندي طويل الحبة من تاج الهند",
+      "title": "أرز بسمتي هندي طويل الحبة من الدرجة الأولى من تاج الهند، 5 كجم | أرز بسمتي أبيض",
+      "product_key": [
+        "ارز",
+        "بسمتي",
+        "هندي",
+        "طويل",
+        "الحبه",
+        "من",
+        "تاج",
+        "الهند"
+      ],
+      "url": "https://www.amazon.sa/dp/B0DSTXZ4C7?tag=pmme06-21",
+      "price": 29.99,
+      "was_price": 49.95
     }
   ],
   "last_draft": {
-    "asin": "B0BCQWFRGT",
-    "template": 2,
+    "asin": "B0DSTXZ4C7",
+    "template": 6,
     "cta": null,
-    "product_type": "SOFA",
-    "discount_percent": 20,
-    "name": "كنبة سرير منجد 2 في 1 من مونتيلا",
-    "title": "كنبة سرير منجد 2 في 1 من مونتيلا - رمادي فاتح",
-    "url": "https://www.amazon.sa/dp/B0BCQWFRGT?tag=pmme06-21",
-    "fee_bucket": "furniture_music_office_tools",
-    "fee_rate": 0.05,
-    "estimated_commission": 36.855,
-    "ts": "2026-12-09T17:45:43+00:00",
+    "product_type": "CEREAL",
+    "discount_percent": 40,
+    "name": "أرز بسمتي هندي طويل الحبة من تاج الهند",
+    "title": "أرز بسمتي هندي طويل الحبة من الدرجة الأولى من تاج الهند، 5 كجم | أرز بسمتي أبيض",
+    "url": "https://www.amazon.sa/dp/B0DSTXZ4C7?tag=pmme06-21",
+    "fee_bucket": "home_grocery_outdoor_appliances_pets_toys",
+    "fee_rate": 0.04,
+    "estimated_commission": 1.1996,
+    "ts": "2026-12-09T17:50:08+00:00",
     "promo_codes": [
-      "APPX30",
-      "NEW20"
+      "NEW20",
+      "APPX30"
     ],
-    "promo_line": "🎟️ كود إضافي: <b>APPX30</b> (التطبيق، 10% حتى 30 ريال) و<b>NEW20</b> (للعملاء الجدد، 20% حتى 30 ريال)",
-    "price": 737.1,
-    "was_price": 919.0
+    "promo_line": "🎟️ كود إضافي: <b>NEW20</b> (للعملاء الجدد، 20% حتى 30 ريال) و<b>APPX30</b> (التطبيق، 10% حتى 30 ريال)",
+    "price": 29.99,
+    "was_price": 49.95
   },
-  "last_template": 2,
-  "last_type": "SOFA",
-  "last_fee_bucket": "furniture_music_office_tools"
+  "last_template": 6,
+  "last_type": "CEREAL",
+  "last_fee_bucket": "home_grocery_outdoor_appliances_pets_toys"
 }
