@@ -5906,6 +5906,15 @@
       "message_id": 2457,
       "event_id": null,
       "ts": "2026-12-09T22:20:06+03:00"
+    },
+    "2026-12-09T22:30": {
+      "kind": "coupon",
+      "asin": null,
+      "store_key": "under-500",
+      "code": null,
+      "message_id": 2458,
+      "event_id": null,
+      "ts": "2026-12-09T22:30:06+03:00"
     }
   }
 }
