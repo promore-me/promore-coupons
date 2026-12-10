@@ -2694,6 +2694,12 @@
       "posted_at": "2026-12-10T22:45:11+0300",
       "template_id": 3,
       "code": "DWCPI"
+    },
+    {
+      "store_key": "under-500",
+      "posted_at": "2026-12-10T22:55:08+0300",
+      "template_id": 3,
+      "code": "MEALS6"
     }
   ]
 }

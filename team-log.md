@@ -259,3 +259,4 @@
 2026-12-10 | telegram | كوبون+toyou | https://t.me/promoredotme/2520
 2026-12-10 | telegram | كوبون+mothercare | https://t.me/promoredotme/2521
 2026-12-10 | telegram | أمازون | https://t.me/promoredotme/2522
+2026-12-10 | telegram | كوبون+under-500 | https://t.me/promoredotme/2523
