@@ -251,3 +251,4 @@
 2026-12-10 | telegram | كوبون+crocs | https://t.me/promoredotme/2512
 2026-12-10 | telegram | كوبون+under-armour | https://t.me/promoredotme/2513
 2026-12-10 | telegram | كوبون+osma | https://t.me/promoredotme/2514
+2026-12-10 | telegram | كوبون+foot-locker | https://t.me/promoredotme/2515
