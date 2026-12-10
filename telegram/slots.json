@@ -6432,6 +6432,15 @@
       "message_id": 2517,
       "event_id": null,
       "ts": "2026-12-10T22:20:06+03:00"
+    },
+    "2026-12-10T22:25": {
+      "kind": "coupon",
+      "asin": null,
+      "store_key": "maje",
+      "code": null,
+      "message_id": 2518,
+      "event_id": null,
+      "ts": "2026-12-10T22:25:06+03:00"
     }
   }
 }
