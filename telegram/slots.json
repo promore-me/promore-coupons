@@ -6212,6 +6212,15 @@
       "message_id": 2491,
       "event_id": null,
       "ts": "2026-12-10T18:00:06+03:00"
+    },
+    "2026-12-10T18:50": {
+      "kind": "coupon",
+      "asin": null,
+      "store_key": "ezhire",
+      "code": null,
+      "message_id": 2492,
+      "event_id": null,
+      "ts": "2026-12-10T18:50:09+03:00"
     }
   }
 }
