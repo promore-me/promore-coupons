@@ -5071,30 +5071,52 @@
       "url": "https://www.amazon.sa/dp/B0B1249JDF?tag=pmme06-21",
       "price": 899.99,
       "was_price": 1399.0
+    },
+    {
+      "asin": "B099JZT1WR",
+      "ts": "2026-12-10T06:40:09+00:00",
+      "discount_percent": 30,
+      "name": "مقعد حديد قابل للطي وقابل للتعديل لتدريبات الجسم من يوليو",
+      "title": "مقعد حديد قابل للطي وقابل للتعديل لتدريبات الجسم بالكامل؛ مقعد رياضي متعدد الاستخدامات مع طي وتعديل سريعين من يوليو",
+      "product_key": [
+        "مقعد",
+        "حديد",
+        "قابل",
+        "للطي",
+        "قابل",
+        "للتعديل",
+        "لتدريبات",
+        "الجسم",
+        "من",
+        "يوليو"
+      ],
+      "url": "https://www.amazon.sa/dp/B099JZT1WR?tag=pmme06-21",
+      "price": 278.99,
+      "was_price": 399.99
     }
   ],
   "last_draft": {
-    "asin": "B0B1249JDF",
-    "template": 3,
+    "asin": "B099JZT1WR",
+    "template": 5,
     "cta": null,
-    "product_type": "CHAIR",
-    "discount_percent": 36,
-    "name": "كرسي من إيفوماو للمكتب المنزلي",
-    "title": "كرسي من إيفوماو للمكتب المنزلي والألعاب والدراسة والعمل على الكمبيوتر، يدور 360 درجة ويستلقي 135 درجة مع دعم لومبار ومسند للقدم وقاعدة قوية، مصنوع من الجلد الصناعي، باللون البني | Comfortable 60cm wide dual layer cushion 135 recline PU leather desk chair with footrest and lumbar pillow",
-    "url": "https://www.amazon.sa/dp/B0B1249JDF?tag=pmme06-21",
-    "fee_bucket": "furniture_music_office_tools",
-    "fee_rate": 0.05,
-    "estimated_commission": 44.9995,
-    "ts": "2026-12-10T06:20:29+00:00",
+    "product_type": "FITNESS_BENCH",
+    "discount_percent": 30,
+    "name": "مقعد حديد قابل للطي وقابل للتعديل لتدريبات الجسم من يوليو",
+    "title": "مقعد حديد قابل للطي وقابل للتعديل لتدريبات الجسم بالكامل؛ مقعد رياضي متعدد الاستخدامات مع طي وتعديل سريعين من يوليو",
+    "url": "https://www.amazon.sa/dp/B099JZT1WR?tag=pmme06-21",
+    "fee_bucket": "baby_beauty_health_sports_auto",
+    "fee_rate": 0.07,
+    "estimated_commission": 19.5293,
+    "ts": "2026-12-10T06:40:08+00:00",
     "promo_codes": [
-      "APPX30",
-      "NEW20"
+      "NEW20",
+      "APPX30"
     ],
-    "promo_line": "🎟️ كود إضافي: <b>APPX30</b> (التطبيق، 10% حتى 30 ريال) و<b>NEW20</b> (للعملاء الجدد، 20% حتى 30 ريال)",
-    "price": 899.99,
-    "was_price": 1399.0
+    "promo_line": "🎟️ كود إضافي: <b>NEW20</b> (للعملاء الجدد، 20% حتى 30 ريال) و<b>APPX30</b> (التطبيق، 10% حتى 30 ريال)",
+    "price": 278.99,
+    "was_price": 399.99
   },
-  "last_template": 3,
-  "last_type": "CHAIR",
-  "last_fee_bucket": "furniture_music_office_tools"
+  "last_template": 5,
+  "last_type": "FITNESS_BENCH",
+  "last_fee_bucket": "baby_beauty_health_sports_auto"
 }
