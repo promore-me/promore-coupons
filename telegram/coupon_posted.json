@@ -2610,6 +2610,12 @@
       "posted_at": "2026-12-10T20:20:09+0300",
       "template_id": 3,
       "code": "GFD40"
+    },
+    {
+      "store_key": "metro-brazil",
+      "posted_at": "2026-12-10T20:30:10+0300",
+      "template_id": 3,
+      "code": "DCM43"
     }
   ]
 }
