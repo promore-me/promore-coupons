@@ -5546,30 +5546,46 @@
       "url": "https://www.amazon.sa/dp/B09TQG813W?tag=pmme06-21",
       "price": 249.49,
       "was_price": 359.99
+    },
+    {
+      "asin": "B0C4ZJKRLY",
+      "ts": "2026-12-10T23:40:28+00:00",
+      "discount_percent": 21,
+      "name": "قلادة جيما من سواروفسكي",
+      "title": "قلادة جيما من سواروفسكي، فيرشيدين شليف، متعددة الألوان",
+      "product_key": [
+        "قلاده",
+        "جيما",
+        "من",
+        "سواروفسكي"
+      ],
+      "url": "https://www.amazon.sa/dp/B0C4ZJKRLY?tag=pmme06-21",
+      "price": 1330.0,
+      "was_price": 1676.51
     }
   ],
   "last_draft": {
-    "asin": "B09TQG813W",
-    "template": 5,
+    "asin": "B0C4ZJKRLY",
+    "template": 6,
     "cta": null,
-    "product_type": "LAMP",
-    "discount_percent": 31,
-    "name": "مصباح ارضي RGBIC من جوفي",
-    "title": "مصباح ارضي RGBIC من جوفي، مصباح زاوية LED يعمل مع اليكسا، اسود | مصباح أرضي حديث ذكي مع 85 وضع مشهد، مزامنة الموسيقى، 16 مليون لون يمكنك تركيبه بنفسك، مصباح أرضي لغرفة المعيشة وغرفة النوم",
-    "url": "https://www.amazon.sa/dp/B09TQG813W?tag=pmme06-21",
-    "fee_bucket": "home_grocery_outdoor_appliances_pets_toys",
-    "fee_rate": 0.04,
-    "estimated_commission": 9.9796,
-    "ts": "2026-12-10T21:25:41+00:00",
+    "product_type": "NECKLACE",
+    "discount_percent": 21,
+    "name": "قلادة جيما من سواروفسكي",
+    "title": "قلادة جيما من سواروفسكي، فيرشيدين شليف، متعددة الألوان",
+    "url": "https://www.amazon.sa/dp/B0C4ZJKRLY?tag=pmme06-21",
+    "fee_bucket": "book_jewelry_watch",
+    "fee_rate": 0.08,
+    "estimated_commission": 106.4,
+    "ts": "2026-12-10T23:40:27+00:00",
     "promo_codes": [
-      "NEW20",
-      "APPX30"
+      "APPX30",
+      "NEW20"
     ],
-    "promo_line": "🎟️ كود إضافي: <b>NEW20</b> (للعملاء الجدد، 20% حتى 30 ريال) و<b>APPX30</b> (التطبيق، 10% حتى 30 ريال)",
-    "price": 249.49,
-    "was_price": 359.99
+    "promo_line": "🎟️ كود إضافي: <b>APPX30</b> (التطبيق، 10% حتى 30 ريال) و<b>NEW20</b> (للعملاء الجدد، 20% حتى 30 ريال)",
+    "price": 1330.0,
+    "was_price": 1676.51
   },
-  "last_template": 5,
-  "last_type": "LAMP",
-  "last_fee_bucket": "home_grocery_outdoor_appliances_pets_toys"
+  "last_template": 6,
+  "last_type": "NECKLACE",
+  "last_fee_bucket": "book_jewelry_watch"
 }
