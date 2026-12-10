@@ -243,3 +243,4 @@
 2026-12-10 | telegram | كوبون+noon | https://t.me/promoredotme/2503
 2026-12-10 | telegram | كوبون+squatwolf | https://t.me/promoredotme/2504
 2026-12-10 | telegram | أمازون | https://t.me/promoredotme/2505
+2026-12-10 | telegram | أمازون | https://t.me/promoredotme/2506
