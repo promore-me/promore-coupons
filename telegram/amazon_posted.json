@@ -5222,30 +5222,50 @@
       "url": "https://www.amazon.sa/dp/B0DC696KZQ?tag=pmme06-21",
       "price": 1853.4,
       "was_price": 2202.3
+    },
+    {
+      "asin": "B0CL4J76TM",
+      "ts": "2026-12-10T10:00:09+00:00",
+      "discount_percent": 20,
+      "name": "اضاءة خلفية ليد تي في 3 من جوفي",
+      "title": "اضاءة خلفية ليد تي في 3 لايت من جوفي، 5 أمتار، لتلفزيونات مقاس 75 - 85 بوصة | وظيفة تصحيح عين السمكة، واي فاي RGBICW مع كاميرا، 4 ألوان في خرزة مصباح واحدة، تحكم بالصوت والتطبيق، محول",
+      "product_key": [
+        "اضاءه",
+        "خلفيه",
+        "ليد",
+        "تي",
+        "في",
+        "3",
+        "من",
+        "جوفي"
+      ],
+      "url": "https://www.amazon.sa/dp/B0CL4J76TM?tag=pmme06-21",
+      "price": 359.99,
+      "was_price": 449.99
     }
   ],
   "last_draft": {
-    "asin": "B0DC696KZQ",
-    "template": 5,
+    "asin": "B0CL4J76TM",
+    "template": 4,
     "cta": null,
-    "product_type": "STROLLER",
-    "discount_percent": 16,
-    "name": "عربة أطفال جولد باليوس اس من سايبيكس",
-    "title": "عربة أطفال جولد باليوس اس بتصميم فاخر من سايبيكس، لون مون بلاك، PU1",
-    "url": "https://www.amazon.sa/dp/B0DC696KZQ?tag=pmme06-21",
-    "fee_bucket": "baby_beauty_health_sports_auto",
-    "fee_rate": 0.07,
-    "estimated_commission": 129.738,
-    "ts": "2026-12-10T09:50:29+00:00",
+    "product_type": "STRING_LIGHT",
+    "discount_percent": 20,
+    "name": "اضاءة خلفية ليد تي في 3 من جوفي",
+    "title": "اضاءة خلفية ليد تي في 3 لايت من جوفي، 5 أمتار، لتلفزيونات مقاس 75 - 85 بوصة | وظيفة تصحيح عين السمكة، واي فاي RGBICW مع كاميرا، 4 ألوان في خرزة مصباح واحدة، تحكم بالصوت والتطبيق، محول",
+    "url": "https://www.amazon.sa/dp/B0CL4J76TM?tag=pmme06-21",
+    "fee_bucket": "home_grocery_outdoor_appliances_pets_toys",
+    "fee_rate": 0.04,
+    "estimated_commission": 14.3996,
+    "ts": "2026-12-10T10:00:08+00:00",
     "promo_codes": [
-      "APPX30",
-      "NEW20"
+      "NEW20",
+      "APPX30"
     ],
-    "promo_line": "🎟️ كود إضافي: <b>APPX30</b> (التطبيق، 10% حتى 30 ريال) و<b>NEW20</b> (للعملاء الجدد، 20% حتى 30 ريال)",
-    "price": 1853.4,
-    "was_price": 2202.3
+    "promo_line": "🎟️ كود إضافي: <b>NEW20</b> (للعملاء الجدد، 20% حتى 30 ريال) و<b>APPX30</b> (التطبيق، 10% حتى 30 ريال)",
+    "price": 359.99,
+    "was_price": 449.99
   },
-  "last_template": 5,
-  "last_type": "STROLLER",
-  "last_fee_bucket": "baby_beauty_health_sports_auto"
+  "last_template": 4,
+  "last_type": "STRING_LIGHT",
+  "last_fee_bucket": "home_grocery_outdoor_appliances_pets_toys"
 }
