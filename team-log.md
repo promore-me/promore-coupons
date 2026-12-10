@@ -267,3 +267,4 @@
 2026-12-10 | telegram | كوبون+the-entertainer | https://t.me/promoredotme/2528
 2026-12-10 | telegram | كوبون+cartlow | https://t.me/promoredotme/2529
 2026-12-10 | telegram | كوبون+kanaa | https://t.me/promoredotme/2530
+2026-12-10 | telegram | كوبون+florose | https://t.me/promoredotme/2531
