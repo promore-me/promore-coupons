@@ -5110,30 +5110,50 @@
       "url": "https://www.amazon.sa/dp/B0F32DMBKY?tag=pmme06-21",
       "price": 610.0,
       "was_price": 719.0
+    },
+    {
+      "asin": "B0G393WVZD",
+      "ts": "2026-12-10T07:20:09+00:00",
+      "discount_percent": 20,
+      "name": "جهاز سير كهربائي ذكي ووكينج باد من روفيفوتا",
+      "title": "جهاز سير كهربائي ذكي ووكينج باد 3 في 1 ومزدوج الطي، أجهزة سير قابلة للطي للمنزل والمكتب، جهاز سير هادئ بقدرة 3 حصان وسعة حمولة 154.2 كجم مزود بتطبيق للتحكم وجهاز تحكم عن بعد من روفيفوتا",
+      "product_key": [
+        "جهاز",
+        "سير",
+        "كهربايي",
+        "ذكي",
+        "وكينج",
+        "باد",
+        "من",
+        "روفيفوتا"
+      ],
+      "url": "https://www.amazon.sa/dp/B0G393WVZD?tag=pmme06-21",
+      "price": 799.99,
+      "was_price": 999.99
     }
   ],
   "last_draft": {
-    "asin": "B0F32DMBKY",
-    "template": 3,
+    "asin": "B0G393WVZD",
+    "template": 5,
     "cta": null,
-    "product_type": "MONITOR",
-    "discount_percent": 15,
-    "name": "شاشة مزدوجة دلتا من يوبيرفيكت",
-    "title": "شاشة مزدوجة دلتا 15.6 بوصة بخاصية تصوير بمدى ديناميكي عالي ودقة 1080P من يوبيرفيكت|موسع شاشة ثلاثي قابل للطي 360 درجة وحامل للابتوب والكمبيوتر والجوال ووحدة التحكم في الألعاب(لا حاجة إلى برنامج تعريف)",
-    "url": "https://www.amazon.sa/dp/B0F32DMBKY?tag=pmme06-21",
-    "fee_bucket": "electronics_pc_wireless_camera_video_games_giftcard",
-    "fee_rate": 0.02,
-    "estimated_commission": 12.2,
-    "ts": "2026-12-10T07:00:08+00:00",
+    "product_type": "TREADMILL",
+    "discount_percent": 20,
+    "name": "جهاز سير كهربائي ذكي ووكينج باد من روفيفوتا",
+    "title": "جهاز سير كهربائي ذكي ووكينج باد 3 في 1 ومزدوج الطي، أجهزة سير قابلة للطي للمنزل والمكتب، جهاز سير هادئ بقدرة 3 حصان وسعة حمولة 154.2 كجم مزود بتطبيق للتحكم وجهاز تحكم عن بعد من روفيفوتا",
+    "url": "https://www.amazon.sa/dp/B0G393WVZD?tag=pmme06-21",
+    "fee_bucket": "baby_beauty_health_sports_auto",
+    "fee_rate": 0.07,
+    "estimated_commission": 55.9993,
+    "ts": "2026-12-10T07:20:08+00:00",
     "promo_codes": [
-      "APPX30",
-      "NEW20"
+      "NEW20",
+      "APPX30"
     ],
-    "promo_line": "🎟️ كود إضافي: <b>APPX30</b> (التطبيق، 10% حتى 30 ريال) و<b>NEW20</b> (للعملاء الجدد، 20% حتى 30 ريال)",
-    "price": 610.0,
-    "was_price": 719.0
+    "promo_line": "🎟️ كود إضافي: <b>NEW20</b> (للعملاء الجدد، 20% حتى 30 ريال) و<b>APPX30</b> (التطبيق، 10% حتى 30 ريال)",
+    "price": 799.99,
+    "was_price": 999.99
   },
-  "last_template": 3,
-  "last_type": "MONITOR",
-  "last_fee_bucket": "electronics_pc_wireless_camera_video_games_giftcard"
+  "last_template": 5,
+  "last_type": "TREADMILL",
+  "last_fee_bucket": "baby_beauty_health_sports_auto"
 }
