@@ -5054,30 +5054,47 @@
       "url": "https://www.amazon.sa/dp/B07BYXHYLY?tag=pmme06-21",
       "price": 584.98,
       "was_price": 699.99
+    },
+    {
+      "asin": "B0B1249JDF",
+      "ts": "2026-12-10T06:20:30+00:00",
+      "discount_percent": 36,
+      "name": "كرسي من إيفوماو للمكتب المنزلي",
+      "title": "كرسي من إيفوماو للمكتب المنزلي والألعاب والدراسة والعمل على الكمبيوتر، يدور 360 درجة ويستلقي 135 درجة مع دعم لومبار ومسند للقدم وقاعدة قوية، مصنوع من الجلد الصناعي، باللون البني | Comfortable 60cm wide dual layer cushion 135 recline PU leather desk chair with footrest and lumbar pillow",
+      "product_key": [
+        "كرسي",
+        "من",
+        "ايفوماو",
+        "للمكتب",
+        "المنزلي"
+      ],
+      "url": "https://www.amazon.sa/dp/B0B1249JDF?tag=pmme06-21",
+      "price": 899.99,
+      "was_price": 1399.0
     }
   ],
   "last_draft": {
-    "asin": "B07BYXHYLY",
-    "template": 0,
+    "asin": "B0B1249JDF",
+    "template": 3,
     "cta": null,
-    "product_type": "BREAD_MAKING_MACHINE",
-    "discount_percent": 16,
-    "name": "ماكينة خبز برو من الفولاذ المقاوم للصدأ من كيه اس",
-    "title": "ماكينة خبز برو من الفولاذ المقاوم للصدأ من كيه بي اس، 17 وظيفة قابلة للبرمجة، موزع للفواكه والمكسرات، مقلاة سيراميك غير لاصقة، لوحة تحكم رقمية باللمس، 3 أحجام للرغيف، 3 ألوان للقشرة، سعة 90 جم | Upgraded Stainless Steel Bread Machine, Ceramic Pan, Automatic Nut Dispenser, Touch Panel, Gluten-Free, Sourdough, 15H Timer",
-    "url": "https://www.amazon.sa/dp/B07BYXHYLY?tag=pmme06-21",
-    "fee_bucket": "home_grocery_outdoor_appliances_pets_toys",
-    "fee_rate": 0.04,
-    "estimated_commission": 23.3992,
-    "ts": "2026-12-10T06:00:07+00:00",
+    "product_type": "CHAIR",
+    "discount_percent": 36,
+    "name": "كرسي من إيفوماو للمكتب المنزلي",
+    "title": "كرسي من إيفوماو للمكتب المنزلي والألعاب والدراسة والعمل على الكمبيوتر، يدور 360 درجة ويستلقي 135 درجة مع دعم لومبار ومسند للقدم وقاعدة قوية، مصنوع من الجلد الصناعي، باللون البني | Comfortable 60cm wide dual layer cushion 135 recline PU leather desk chair with footrest and lumbar pillow",
+    "url": "https://www.amazon.sa/dp/B0B1249JDF?tag=pmme06-21",
+    "fee_bucket": "furniture_music_office_tools",
+    "fee_rate": 0.05,
+    "estimated_commission": 44.9995,
+    "ts": "2026-12-10T06:20:29+00:00",
     "promo_codes": [
-      "NEW20",
-      "APPX30"
+      "APPX30",
+      "NEW20"
     ],
-    "promo_line": "🎟️ كود إضافي: <b>NEW20</b> (للعملاء الجدد، 20% حتى 30 ريال) و<b>APPX30</b> (التطبيق، 10% حتى 30 ريال)",
-    "price": 584.98,
-    "was_price": 699.99
+    "promo_line": "🎟️ كود إضافي: <b>APPX30</b> (التطبيق، 10% حتى 30 ريال) و<b>NEW20</b> (للعملاء الجدد، 20% حتى 30 ريال)",
+    "price": 899.99,
+    "was_price": 1399.0
   },
-  "last_template": 0,
-  "last_type": "BREAD_MAKING_MACHINE",
-  "last_fee_bucket": "home_grocery_outdoor_appliances_pets_toys"
+  "last_template": 3,
+  "last_type": "CHAIR",
+  "last_fee_bucket": "furniture_music_office_tools"
 }
