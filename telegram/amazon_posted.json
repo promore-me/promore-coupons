@@ -5442,30 +5442,49 @@
       "url": "https://www.amazon.sa/dp/B0GR43T78K?tag=pmme06-21",
       "price": 365.0,
       "was_price": 499.0
+    },
+    {
+      "asin": "B0DR8WHJQ8",
+      "ts": "2026-12-10T18:15:28+00:00",
+      "discount_percent": 25,
+      "name": "مكنسة كهربائية روبوتية من يوفي بنظام هيدروجيت",
+      "title": "مكنسة كهربائية روبوتية من يوفي بنظام هيدروجيت وشفط 20000 باسكال وفك تشابك تلقائي للأرضيات الصلبة والسجاد والخشب والبلاط تعمل بالبطارية | 20,000 Pa Turbo Suction, Spot Cleaner, HydroJet System, Tangle-Free, Corner-to-Edge Cleaning, All-In-One Station",
+      "product_key": [
+        "مكنسه",
+        "كهرباييه",
+        "روبوتيه",
+        "من",
+        "يوفي",
+        "بنظام",
+        "هيدروجيت"
+      ],
+      "url": "https://www.amazon.sa/dp/B0DR8WHJQ8?tag=pmme06-21",
+      "price": 2999.0,
+      "was_price": 3999.0
     }
   ],
   "last_draft": {
-    "asin": "B0GR43T78K",
-    "template": 2,
+    "asin": "B0DR8WHJQ8",
+    "template": 3,
     "cta": null,
-    "product_type": "HEADPHONES",
-    "discount_percent": 27,
-    "name": "ساوند كور سماعات سبيس 2 من انكر",
-    "title": "ساوند كور سماعات سبيس 2 من انكر بخاصية الغاء الضوضاء النشطة، مقاس مريح، وقت تشغيل 50 ساعة، صوت لاسلكي عالي الدقة LDAC، اتصال مزدوج، مكالمات واضحة، بلوتوث 6.1 (ابيض)",
-    "url": "https://www.amazon.sa/dp/B0GR43T78K?tag=pmme06-21",
-    "fee_bucket": "electronics_pc_wireless_camera_video_games_giftcard",
-    "fee_rate": 0.02,
-    "estimated_commission": 7.3,
-    "ts": "2026-12-10T17:05:08+00:00",
+    "product_type": "ROBOTIC_VACUUM_CLEANER",
+    "discount_percent": 25,
+    "name": "مكنسة كهربائية روبوتية من يوفي بنظام هيدروجيت",
+    "title": "مكنسة كهربائية روبوتية من يوفي بنظام هيدروجيت وشفط 20000 باسكال وفك تشابك تلقائي للأرضيات الصلبة والسجاد والخشب والبلاط تعمل بالبطارية | 20,000 Pa Turbo Suction, Spot Cleaner, HydroJet System, Tangle-Free, Corner-to-Edge Cleaning, All-In-One Station",
+    "url": "https://www.amazon.sa/dp/B0DR8WHJQ8?tag=pmme06-21",
+    "fee_bucket": "home_grocery_outdoor_appliances_pets_toys",
+    "fee_rate": 0.04,
+    "estimated_commission": 119.96,
+    "ts": "2026-12-10T18:15:27+00:00",
     "promo_codes": [
-      "NEW20",
-      "APPX30"
+      "APPX30",
+      "NEW20"
     ],
-    "promo_line": "🎟️ كود إضافي: <b>NEW20</b> (للعملاء الجدد، 20% حتى 30 ريال) و<b>APPX30</b> (التطبيق، 10% حتى 30 ريال)",
-    "price": 365.0,
-    "was_price": 499.0
+    "promo_line": "🎟️ كود إضافي: <b>APPX30</b> (التطبيق، 10% حتى 30 ريال) و<b>NEW20</b> (للعملاء الجدد، 20% حتى 30 ريال)",
+    "price": 2999.0,
+    "was_price": 3999.0
   },
-  "last_template": 2,
-  "last_type": "HEADPHONES",
-  "last_fee_bucket": "electronics_pc_wireless_camera_video_games_giftcard"
+  "last_template": 3,
+  "last_type": "ROBOTIC_VACUUM_CLEANER",
+  "last_fee_bucket": "home_grocery_outdoor_appliances_pets_toys"
 }
