@@ -4973,30 +4973,50 @@
       "url": "https://www.amazon.sa/dp/B0CX89K7LK?tag=pmme06-21",
       "price": 823.49,
       "was_price": 1059.99
+    },
+    {
+      "asin": "B0CRR1HFZF",
+      "ts": "2026-12-10T04:30:29+00:00",
+      "discount_percent": 20,
+      "name": "طابعة كرياليتي اندر 3 في 3 اس اي",
+      "title": "طابعة كرياليتي اندر 3 في 3 اس اي ثلاثية الابعاد بسرعة طباعة 250 ملم/ ثانية، طابعات ثلاثية الابعاد اف دي ام ذات مستوى تلقائي، باثق سبرايت مباشر مع تحميل تلقائي للفتيل",
+      "product_key": [
+        "طابعه",
+        "كرياليتي",
+        "اندر",
+        "3",
+        "في",
+        "3",
+        "اس",
+        "اي"
+      ],
+      "url": "https://www.amazon.sa/dp/B0CRR1HFZF?tag=pmme06-21",
+      "price": 799.0,
+      "was_price": 999.0
     }
   ],
   "last_draft": {
-    "asin": "B0CX89K7LK",
-    "template": 0,
+    "asin": "B0CRR1HFZF",
+    "template": 4,
     "cta": null,
-    "product_type": "DESK",
-    "discount_percent": 22,
-    "name": "هيكل مكتب كهربائي قابل لتعديل من ايرجو ميكر",
-    "title": "هيكل مكتب كهربائي قابل لتعديل الارتفاع وللتحويل بين وضع الجلوس والوقوف مزود بمحركين بمرحلتين لضبط الارتفاع مع وحدة تحكم بذاكرة مناسب للمكتب المنزلي من ايرجو ميكر، أسود",
-    "url": "https://www.amazon.sa/dp/B0CX89K7LK?tag=pmme06-21",
-    "fee_bucket": "furniture_music_office_tools",
-    "fee_rate": 0.05,
-    "estimated_commission": 41.1745,
-    "ts": "2026-12-09T21:10:08+00:00",
+    "product_type": "3D_PRINTER",
+    "discount_percent": 20,
+    "name": "طابعة كرياليتي اندر 3 في 3 اس اي",
+    "title": "طابعة كرياليتي اندر 3 في 3 اس اي ثلاثية الابعاد بسرعة طباعة 250 ملم/ ثانية، طابعات ثلاثية الابعاد اف دي ام ذات مستوى تلقائي، باثق سبرايت مباشر مع تحميل تلقائي للفتيل",
+    "url": "https://www.amazon.sa/dp/B0CRR1HFZF?tag=pmme06-21",
+    "fee_bucket": "all_other",
+    "fee_rate": 0.08,
+    "estimated_commission": 63.92,
+    "ts": "2026-12-10T04:30:28+00:00",
     "promo_codes": [
-      "NEW20",
-      "APPX30"
+      "APPX30",
+      "NEW20"
     ],
-    "promo_line": "🎟️ كود إضافي: <b>NEW20</b> (للعملاء الجدد، 20% حتى 30 ريال) و<b>APPX30</b> (التطبيق، 10% حتى 30 ريال)",
-    "price": 823.49,
-    "was_price": 1059.99
+    "promo_line": "🎟️ كود إضافي: <b>APPX30</b> (التطبيق، 10% حتى 30 ريال) و<b>NEW20</b> (للعملاء الجدد، 20% حتى 30 ريال)",
+    "price": 799.0,
+    "was_price": 999.0
   },
-  "last_template": 0,
-  "last_type": "DESK",
-  "last_fee_bucket": "furniture_music_office_tools"
+  "last_template": 4,
+  "last_type": "3D_PRINTER",
+  "last_fee_bucket": "all_other"
 }
