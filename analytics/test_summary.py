@@ -672,7 +672,7 @@ def test_repo_files():
     check(len(COLUMNS) == len(set(COLUMNS)), "duplicate columns")
     workflow = (ROOT / ".github/workflows/analytics.yml").read_text(encoding="utf-8")
     for needle in (
-        'cron: "30 6 * * *"',
+        'cron: "30 4 * * *"',
         "workflow_dispatch",
         "GOOGLE_SA_JSON",
         "GA4_PROPERTY_ID",
