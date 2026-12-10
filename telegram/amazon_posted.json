@@ -5479,30 +5479,49 @@
       "url": "https://www.amazon.sa/dp/B0DWF5S6K3?tag=pmme06-21",
       "price": 439.0,
       "was_price": 699.0
+    },
+    {
+      "asin": "B0D9W9T1WB",
+      "ts": "2026-12-10T18:25:09+00:00",
+      "discount_percent": 25,
+      "name": "مكنسة كهربائية روبوتية من يوفي بتفريغ تلقائي",
+      "title": "مكنسة كهربائية روبوتية من يوفي بتفريغ تلقائي وشفط 7000 باسكال وتصميم نحيف للأرضية الصلبة والسجاد تعمل بالبطارية | 60 Days Self Emptying, Auto Mop Washing& Drying, Anti-Tangle for Pet Hair, Liftable Mop, Powerful Suction, Carpet Detection",
+      "product_key": [
+        "مكنسه",
+        "كهرباييه",
+        "روبوتيه",
+        "من",
+        "يوفي",
+        "بتفريغ",
+        "تلقايي"
+      ],
+      "url": "https://www.amazon.sa/dp/B0D9W9T1WB?tag=pmme06-21",
+      "price": 1349.0,
+      "was_price": 1799.0
     }
   ],
   "last_draft": {
-    "asin": "B0DWF5S6K3",
-    "template": 6,
+    "asin": "B0D9W9T1WB",
+    "template": 5,
     "cta": null,
-    "product_type": "HEADPHONES",
-    "discount_percent": 37,
-    "name": "سماعات SHOKZ OpenDots ONE المفتوحة للأذن",
-    "title": "سماعات SHOKZ OpenDots ONE المفتوحة للأذن، تجربة صوت دولبي مريحة وفائقة الجودة، تصميم مشبك خفيف الوزن (6.5 جرام)، بلوتوث 5.4، لاسلكية مع ميكروفون، شحن سريع 40 ساعة، IP54، مثالية للمشي (لون أسود)",
-    "url": "https://www.amazon.sa/dp/B0DWF5S6K3?tag=pmme06-21",
-    "fee_bucket": "electronics_pc_wireless_camera_video_games_giftcard",
-    "fee_rate": 0.02,
-    "estimated_commission": 8.78,
-    "ts": "2026-12-10T18:20:08+00:00",
+    "product_type": "ROBOTIC_VACUUM_CLEANER",
+    "discount_percent": 25,
+    "name": "مكنسة كهربائية روبوتية من يوفي بتفريغ تلقائي",
+    "title": "مكنسة كهربائية روبوتية من يوفي بتفريغ تلقائي وشفط 7000 باسكال وتصميم نحيف للأرضية الصلبة والسجاد تعمل بالبطارية | 60 Days Self Emptying, Auto Mop Washing& Drying, Anti-Tangle for Pet Hair, Liftable Mop, Powerful Suction, Carpet Detection",
+    "url": "https://www.amazon.sa/dp/B0D9W9T1WB?tag=pmme06-21",
+    "fee_bucket": "home_grocery_outdoor_appliances_pets_toys",
+    "fee_rate": 0.04,
+    "estimated_commission": 53.96,
+    "ts": "2026-12-10T18:25:08+00:00",
     "promo_codes": [
-      "NEW20",
-      "APPX30"
+      "APPX30",
+      "NEW20"
     ],
-    "promo_line": "🎟️ كود إضافي: <b>NEW20</b> (للعملاء الجدد، 20% حتى 30 ريال) و<b>APPX30</b> (التطبيق، 10% حتى 30 ريال)",
-    "price": 439.0,
-    "was_price": 699.0
+    "promo_line": "🎟️ كود إضافي: <b>APPX30</b> (التطبيق، 10% حتى 30 ريال) و<b>NEW20</b> (للعملاء الجدد، 20% حتى 30 ريال)",
+    "price": 1349.0,
+    "was_price": 1799.0
   },
-  "last_template": 6,
-  "last_type": "HEADPHONES",
-  "last_fee_bucket": "electronics_pc_wireless_camera_video_games_giftcard"
+  "last_template": 5,
+  "last_type": "ROBOTIC_VACUUM_CLEANER",
+  "last_fee_bucket": "home_grocery_outdoor_appliances_pets_toys"
 }
