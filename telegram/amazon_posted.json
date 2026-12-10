@@ -5498,30 +5498,47 @@
       "url": "https://www.amazon.sa/dp/B0D9W9T1WB?tag=pmme06-21",
       "price": 1349.0,
       "was_price": 1799.0
+    },
+    {
+      "asin": "B0FPXHC19W",
+      "ts": "2026-12-10T18:30:09+00:00",
+      "discount_percent": 24,
+      "name": "ليغو Harry Potter حجر الفيلسوف",
+      "title": "ليغو Harry Potter حجر الفيلسوف - إصدار هواة التجميع 76466 | مجموعة للعرض، البومة هدويغ و٣ نماذج صغيرة، مجموعة بناء للبالغين، هدية هاري بوتر للبالغين، ١٥٧١ قطعة",
+      "product_key": [
+        "ليغو",
+        "harry",
+        "potter",
+        "حجر",
+        "الفيلسوف"
+      ],
+      "url": "https://www.amazon.sa/dp/B0FPXHC19W?tag=pmme06-21",
+      "price": 559.99,
+      "was_price": 739.0
     }
   ],
   "last_draft": {
-    "asin": "B0D9W9T1WB",
-    "template": 5,
+    "asin": "B0FPXHC19W",
+    "template": 1,
     "cta": null,
-    "product_type": "ROBOTIC_VACUUM_CLEANER",
-    "discount_percent": 25,
-    "name": "مكنسة كهربائية روبوتية من يوفي بتفريغ تلقائي",
-    "title": "مكنسة كهربائية روبوتية من يوفي بتفريغ تلقائي وشفط 7000 باسكال وتصميم نحيف للأرضية الصلبة والسجاد تعمل بالبطارية | 60 Days Self Emptying, Auto Mop Washing& Drying, Anti-Tangle for Pet Hair, Liftable Mop, Powerful Suction, Carpet Detection",
-    "url": "https://www.amazon.sa/dp/B0D9W9T1WB?tag=pmme06-21",
+    "product_type": "TOY_BUILDING_BLOCK",
+    "discount_percent": 24,
+    "name": "ليغو Harry Potter حجر الفيلسوف",
+    "title": "ليغو Harry Potter حجر الفيلسوف - إصدار هواة التجميع 76466 | مجموعة للعرض، البومة هدويغ و٣ نماذج صغيرة، مجموعة بناء للبالغين، هدية هاري بوتر للبالغين، ١٥٧١ قطعة",
+    "url": "https://www.amazon.sa/dp/B0FPXHC19W?tag=pmme06-21",
     "fee_bucket": "home_grocery_outdoor_appliances_pets_toys",
     "fee_rate": 0.04,
-    "estimated_commission": 53.96,
-    "ts": "2026-12-10T18:25:08+00:00",
+    "estimated_commission": 22.3996,
+    "ts": "2026-12-10T18:30:08+00:00",
     "promo_codes": [
-      "APPX30",
-      "NEW20"
+      "NEW20",
+      "APPX30"
     ],
-    "promo_line": "🎟️ كود إضافي: <b>APPX30</b> (التطبيق، 10% حتى 30 ريال) و<b>NEW20</b> (للعملاء الجدد، 20% حتى 30 ريال)",
-    "price": 1349.0,
-    "was_price": 1799.0
+    "promo_line": "🎟️ كود إضافي: <b>NEW20</b> (للعملاء الجدد، 20% حتى 30 ريال) و<b>APPX30</b> (التطبيق، 10% حتى 30 ريال)",
+    "price": 559.99,
+    "was_price": 739.0
   },
-  "last_template": 5,
-  "last_type": "ROBOTIC_VACUUM_CLEANER",
+  "last_template": 1,
+  "last_type": "TOY_BUILDING_BLOCK",
   "last_fee_bucket": "home_grocery_outdoor_appliances_pets_toys"
 }
