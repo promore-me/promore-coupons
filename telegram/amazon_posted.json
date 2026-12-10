@@ -5515,30 +5515,44 @@
       "url": "https://www.amazon.sa/dp/B0FPXHC19W?tag=pmme06-21",
       "price": 559.99,
       "was_price": 739.0
+    },
+    {
+      "asin": "B09B12MGXM",
+      "ts": "2026-12-10T19:50:28+00:00",
+      "discount_percent": 27,
+      "name": "سونوس بيم",
+      "title": "سونوس بيم (الجيل الثاني)، مكبر صوت ذكي ساوند بار مدمج للتلفزيون والموسيقى وأكثر من ذلك (لون أسود)",
+      "product_key": [
+        "سونوس",
+        "بيم"
+      ],
+      "url": "https://www.amazon.sa/dp/B09B12MGXM?tag=pmme06-21",
+      "price": 1979.0,
+      "was_price": 2699.0
     }
   ],
   "last_draft": {
-    "asin": "B0FPXHC19W",
-    "template": 1,
+    "asin": "B09B12MGXM",
+    "template": 2,
     "cta": null,
-    "product_type": "TOY_BUILDING_BLOCK",
-    "discount_percent": 24,
-    "name": "ليغو Harry Potter حجر الفيلسوف",
-    "title": "ليغو Harry Potter حجر الفيلسوف - إصدار هواة التجميع 76466 | مجموعة للعرض، البومة هدويغ و٣ نماذج صغيرة، مجموعة بناء للبالغين، هدية هاري بوتر للبالغين، ١٥٧١ قطعة",
-    "url": "https://www.amazon.sa/dp/B0FPXHC19W?tag=pmme06-21",
-    "fee_bucket": "home_grocery_outdoor_appliances_pets_toys",
-    "fee_rate": 0.04,
-    "estimated_commission": 22.3996,
-    "ts": "2026-12-10T18:30:08+00:00",
+    "product_type": "CONSUMER_ELECTRONICS",
+    "discount_percent": 27,
+    "name": "سونوس بيم",
+    "title": "سونوس بيم (الجيل الثاني)، مكبر صوت ذكي ساوند بار مدمج للتلفزيون والموسيقى وأكثر من ذلك (لون أسود)",
+    "url": "https://www.amazon.sa/dp/B09B12MGXM?tag=pmme06-21",
+    "fee_bucket": "electronics_pc_wireless_camera_video_games_giftcard",
+    "fee_rate": 0.02,
+    "estimated_commission": 39.58,
+    "ts": "2026-12-10T19:50:27+00:00",
     "promo_codes": [
-      "NEW20",
-      "APPX30"
+      "APPX30",
+      "NEW20"
     ],
-    "promo_line": "🎟️ كود إضافي: <b>NEW20</b> (للعملاء الجدد، 20% حتى 30 ريال) و<b>APPX30</b> (التطبيق، 10% حتى 30 ريال)",
-    "price": 559.99,
-    "was_price": 739.0
+    "promo_line": "🎟️ كود إضافي: <b>APPX30</b> (التطبيق، 10% حتى 30 ريال) و<b>NEW20</b> (للعملاء الجدد، 20% حتى 30 ريال)",
+    "price": 1979.0,
+    "was_price": 2699.0
   },
-  "last_template": 1,
-  "last_type": "TOY_BUILDING_BLOCK",
-  "last_fee_bucket": "home_grocery_outdoor_appliances_pets_toys"
+  "last_template": 2,
+  "last_type": "CONSUMER_ELECTRONICS",
+  "last_fee_bucket": "electronics_pc_wireless_camera_video_games_giftcard"
 }

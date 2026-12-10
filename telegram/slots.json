@@ -6468,6 +6468,15 @@
       "message_id": 2521,
       "event_id": null,
       "ts": "2026-12-10T22:45:08+03:00"
+    },
+    "2026-12-10T22:50": {
+      "kind": "amazon",
+      "asin": "B09B12MGXM",
+      "store_key": null,
+      "code": null,
+      "message_id": 2522,
+      "event_id": null,
+      "ts": "2026-12-10T22:50:06+03:00"
     }
   }
 }
