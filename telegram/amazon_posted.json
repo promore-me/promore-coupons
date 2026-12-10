@@ -5300,30 +5300,50 @@
       "url": "https://www.amazon.sa/dp/B0H1LJNGM4?tag=pmme06-21",
       "price": 1399.99,
       "was_price": 1699.99
+    },
+    {
+      "asin": "B0CPDVV72T",
+      "ts": "2026-12-10T13:20:45+00:00",
+      "discount_percent": 20,
+      "name": "مكنسة وممسحة روبوتية X10 برو اومني من يوفي",
+      "title": "مكنسة وممسحة روبوتية X10 برو اومني مع شفط 8000 باسكال من يوفي، ممسحة مزدوجة مع رفع تلقائي 12 ملم وكشف عن السجاد، تجنب العوائق بالذكاء الصناعي/غسيل تلقائي/تجفيف وتفريغ وإعادة تعبئة ذاتية، أسود | Dual Mops with 12 mm Auto-Lift and Carpet Detection, AI Obstacle Avoidance, Auto Mop Washing&Drying, Self-Emptying&Refilling",
+      "product_key": [
+        "مكنسه",
+        "ممسحه",
+        "روبوتيه",
+        "x10",
+        "برو",
+        "اومني",
+        "من",
+        "يوفي"
+      ],
+      "url": "https://www.amazon.sa/dp/B0CPDVV72T?tag=pmme06-21",
+      "price": 1598.9,
+      "was_price": 1999.0
     }
   ],
   "last_draft": {
-    "asin": "B0H1LJNGM4",
-    "template": 2,
+    "asin": "B0CPDVV72T",
+    "template": 0,
     "cta": null,
-    "product_type": "CHAIR",
-    "discount_percent": 18,
-    "name": "كرسي حديث من سيهو للمكتب والألعاب والدراسة",
-    "title": "كرسي حديث من سيهو للمكتب والألعاب والدراسة، إرجونومي بدعم قطني ومسند رأس قابل للتعديل، مصنوع من الشبك، بلون كريم",
-    "url": "https://www.amazon.sa/dp/B0H1LJNGM4?tag=pmme06-21",
-    "fee_bucket": "furniture_music_office_tools",
-    "fee_rate": 0.05,
-    "estimated_commission": 69.9995,
-    "ts": "2026-12-10T12:00:08+00:00",
+    "product_type": "ROBOTIC_VACUUM_CLEANER",
+    "discount_percent": 20,
+    "name": "مكنسة وممسحة روبوتية X10 برو اومني من يوفي",
+    "title": "مكنسة وممسحة روبوتية X10 برو اومني مع شفط 8000 باسكال من يوفي، ممسحة مزدوجة مع رفع تلقائي 12 ملم وكشف عن السجاد، تجنب العوائق بالذكاء الصناعي/غسيل تلقائي/تجفيف وتفريغ وإعادة تعبئة ذاتية، أسود | Dual Mops with 12 mm Auto-Lift and Carpet Detection, AI Obstacle Avoidance, Auto Mop Washing&Drying, Self-Emptying&Refilling",
+    "url": "https://www.amazon.sa/dp/B0CPDVV72T?tag=pmme06-21",
+    "fee_bucket": "home_grocery_outdoor_appliances_pets_toys",
+    "fee_rate": 0.04,
+    "estimated_commission": 63.956,
+    "ts": "2026-12-10T13:20:43+00:00",
     "promo_codes": [
-      "APPX30",
-      "NEW20"
+      "NEW20",
+      "APPX30"
     ],
-    "promo_line": "🎟️ كود إضافي: <b>APPX30</b> (التطبيق، 10% حتى 30 ريال) و<b>NEW20</b> (للعملاء الجدد، 20% حتى 30 ريال)",
-    "price": 1399.99,
-    "was_price": 1699.99
+    "promo_line": "🎟️ كود إضافي: <b>NEW20</b> (للعملاء الجدد، 20% حتى 30 ريال) و<b>APPX30</b> (التطبيق، 10% حتى 30 ريال)",
+    "price": 1598.9,
+    "was_price": 1999.0
   },
-  "last_template": 2,
-  "last_type": "CHAIR",
-  "last_fee_bucket": "furniture_music_office_tools"
+  "last_template": 0,
+  "last_type": "ROBOTIC_VACUUM_CLEANER",
+  "last_fee_bucket": "home_grocery_outdoor_appliances_pets_toys"
 }
