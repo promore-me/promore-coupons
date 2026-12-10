@@ -5166,30 +5166,49 @@
       "url": "https://www.amazon.sa/dp/B0C5RKH5M4?tag=pmme06-21",
       "price": 969.99,
       "was_price": 1599.99
+    },
+    {
+      "asin": "B0H6XPV5GY",
+      "ts": "2026-12-10T08:20:09+00:00",
+      "discount_percent": 22,
+      "name": "مكنسة كهربائية روبوتية C28 اومني من يوفي",
+      "title": "مكنسة كهربائية روبوتية C28 اومني مع ممسحة دوارة ذاتية التنظيف هيدروجيت بشفط قوي 15000 باسكال، مكنسة روبوت 5 في 1 للمنزل بتصميم بدون تشابك وتجنب العوائق بالذكاء الاصطناعي من يوفي، ابيض",
+      "product_key": [
+        "مكنسه",
+        "كهرباييه",
+        "روبوتيه",
+        "c28",
+        "اومني",
+        "من",
+        "يوفي"
+      ],
+      "url": "https://www.amazon.sa/dp/B0H6XPV5GY?tag=pmme06-21",
+      "price": 1799.0,
+      "was_price": 2299.0
     }
   ],
   "last_draft": {
-    "asin": "B0C5RKH5M4",
-    "template": 5,
+    "asin": "B0H6XPV5GY",
+    "template": 2,
     "cta": null,
-    "product_type": "CHAIR",
-    "discount_percent": 39,
-    "name": "كرسي مكتب مريح من سيهو",
-    "title": "كرسي مكتب مريح مع دعم قطني قابل للتعديل ومساند ذراع ثلاثية الابعاد من سيهو، كرسي شبكي كامل بظهر مرتفع، جيد التهوية ومريح في المنزل او المكتب (لون اسود)..، خشب",
-    "url": "https://www.amazon.sa/dp/B0C5RKH5M4?tag=pmme06-21",
-    "fee_bucket": "furniture_music_office_tools",
-    "fee_rate": 0.05,
-    "estimated_commission": 48.4995,
-    "ts": "2026-12-10T08:00:28+00:00",
+    "product_type": "ROBOTIC_VACUUM_CLEANER",
+    "discount_percent": 22,
+    "name": "مكنسة كهربائية روبوتية C28 اومني من يوفي",
+    "title": "مكنسة كهربائية روبوتية C28 اومني مع ممسحة دوارة ذاتية التنظيف هيدروجيت بشفط قوي 15000 باسكال، مكنسة روبوت 5 في 1 للمنزل بتصميم بدون تشابك وتجنب العوائق بالذكاء الاصطناعي من يوفي، ابيض",
+    "url": "https://www.amazon.sa/dp/B0H6XPV5GY?tag=pmme06-21",
+    "fee_bucket": "home_grocery_outdoor_appliances_pets_toys",
+    "fee_rate": 0.04,
+    "estimated_commission": 71.96,
+    "ts": "2026-12-10T08:20:08+00:00",
     "promo_codes": [
-      "NEW20",
-      "APPX30"
+      "APPX30",
+      "NEW20"
     ],
-    "promo_line": "🎟️ كود إضافي: <b>NEW20</b> (للعملاء الجدد، 20% حتى 30 ريال) و<b>APPX30</b> (التطبيق، 10% حتى 30 ريال)",
-    "price": 969.99,
-    "was_price": 1599.99
+    "promo_line": "🎟️ كود إضافي: <b>APPX30</b> (التطبيق، 10% حتى 30 ريال) و<b>NEW20</b> (للعملاء الجدد، 20% حتى 30 ريال)",
+    "price": 1799.0,
+    "was_price": 2299.0
   },
-  "last_template": 5,
-  "last_type": "CHAIR",
-  "last_fee_bucket": "furniture_music_office_tools"
+  "last_template": 2,
+  "last_type": "ROBOTIC_VACUUM_CLEANER",
+  "last_fee_bucket": "home_grocery_outdoor_appliances_pets_toys"
 }
