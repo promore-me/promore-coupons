@@ -5013,30 +5013,49 @@
       "url": "https://www.amazon.sa/dp/B0G7Y2JZ82?tag=pmme06-21",
       "price": 1099.98,
       "was_price": 1299.99
+    },
+    {
+      "asin": "B07M5X7MH1",
+      "ts": "2026-12-10T05:30:09+00:00",
+      "discount_percent": 25,
+      "name": "لوح رسم رقمي من إكس بي بن",
+      "title": "لوح رسم رقمي من إكس بي بن بمقاس 39.6 سم، أسود، متوافق مع ويندوز 10/8/7 وماك، للفن الرقمي والتصميم الجرافيكي والرسم",
+      "product_key": [
+        "لوح",
+        "رسم",
+        "رقمي",
+        "من",
+        "اكس",
+        "بي",
+        "بن"
+      ],
+      "url": "https://www.amazon.sa/dp/B07M5X7MH1?tag=pmme06-21",
+      "price": 899.99,
+      "was_price": 1199.99
     }
   ],
   "last_draft": {
-    "asin": "B0G7Y2JZ82",
-    "template": 0,
+    "asin": "B07M5X7MH1",
+    "template": 5,
     "cta": null,
-    "product_type": "CHAIR",
-    "discount_percent": 15,
-    "name": "كرسي كلاسيكي من ANJ لغرفة المعيشة و النوم",
-    "title": "كرسي كلاسيكي من ANJ لغرفة المعيشة و النوم و المكتب بتدليك و تدفئة و قابل للاستلقاء، مصنوع من القماش، باللون الرمادي",
-    "url": "https://www.amazon.sa/dp/B0G7Y2JZ82?tag=pmme06-21",
-    "fee_bucket": "furniture_music_office_tools",
-    "fee_rate": 0.05,
-    "estimated_commission": 54.999,
-    "ts": "2026-12-10T05:00:08+00:00",
+    "product_type": "GRAPHIC_TABLET",
+    "discount_percent": 25,
+    "name": "لوح رسم رقمي من إكس بي بن",
+    "title": "لوح رسم رقمي من إكس بي بن بمقاس 39.6 سم، أسود، متوافق مع ويندوز 10/8/7 وماك، للفن الرقمي والتصميم الجرافيكي والرسم",
+    "url": "https://www.amazon.sa/dp/B07M5X7MH1?tag=pmme06-21",
+    "fee_bucket": "electronics_pc_wireless_camera_video_games_giftcard",
+    "fee_rate": 0.02,
+    "estimated_commission": 17.9998,
+    "ts": "2026-12-10T05:30:07+00:00",
     "promo_codes": [
-      "NEW20",
-      "APPX30"
+      "APPX30",
+      "NEW20"
     ],
-    "promo_line": "🎟️ كود إضافي: <b>NEW20</b> (للعملاء الجدد، 20% حتى 30 ريال) و<b>APPX30</b> (التطبيق، 10% حتى 30 ريال)",
-    "price": 1099.98,
-    "was_price": 1299.99
+    "promo_line": "🎟️ كود إضافي: <b>APPX30</b> (التطبيق، 10% حتى 30 ريال) و<b>NEW20</b> (للعملاء الجدد، 20% حتى 30 ريال)",
+    "price": 899.99,
+    "was_price": 1199.99
   },
-  "last_template": 0,
-  "last_type": "CHAIR",
-  "last_fee_bucket": "furniture_music_office_tools"
+  "last_template": 5,
+  "last_type": "GRAPHIC_TABLET",
+  "last_fee_bucket": "electronics_pc_wireless_camera_video_games_giftcard"
 }
