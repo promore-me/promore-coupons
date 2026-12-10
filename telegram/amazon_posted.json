@@ -5379,30 +5379,50 @@
       "url": "https://www.amazon.sa/dp/B0BDCQP6ZZ?tag=pmme06-21",
       "price": 2149.0,
       "was_price": 3999.0
+    },
+    {
+      "asin": "B0CC56W8P6",
+      "ts": "2026-12-10T16:40:28+00:00",
+      "discount_percent": 22,
+      "name": "آلة نقش بالليزر مزدوجة F1 من اكس تول",
+      "title": "آلة نقش بالليزر مزدوجة F1 بتصميم 2 في 1، ماكينة نقش ليزر محمولة بسرعة البرق فائقة الدقة من الفايبر لحفر المجوهرات والمعادن والخشب والجلد من اكس تول",
+      "product_key": [
+        "اله",
+        "نقش",
+        "بالليزر",
+        "مزدوجه",
+        "f1",
+        "من",
+        "اكس",
+        "تول"
+      ],
+      "url": "https://www.amazon.sa/dp/B0CC56W8P6?tag=pmme06-21",
+      "price": 3369.0,
+      "was_price": 4299.0
     }
   ],
   "last_draft": {
-    "asin": "B0BDCQP6ZZ",
-    "template": 3,
+    "asin": "B0CC56W8P6",
+    "template": 5,
     "cta": null,
-    "product_type": "VIDEO_DEVICE",
-    "discount_percent": 46,
-    "name": "جهاز عرض صغير نيبولا كابسول 3 من انكر",
-    "title": "جهاز عرض صغير نيبولا كابسول 3 بالليزر 1080p ذكي واي فاي من انكر، جهاز عرض محمول رقمي بتقنية دولبي وميزة التركيز التلقائي لعرض صورة 120 انش مزود ببطارية مدمجة ويوف وقت تشغيل 2.5 ساعة، اسود، 1920 x 1080",
-    "url": "https://www.amazon.sa/dp/B0BDCQP6ZZ?tag=pmme06-21",
-    "fee_bucket": "electronics_pc_wireless_camera_video_games_giftcard",
-    "fee_rate": 0.02,
-    "estimated_commission": 42.98,
-    "ts": "2026-12-10T15:00:29+00:00",
+    "product_type": "TOOLS",
+    "discount_percent": 22,
+    "name": "آلة نقش بالليزر مزدوجة F1 من اكس تول",
+    "title": "آلة نقش بالليزر مزدوجة F1 بتصميم 2 في 1، ماكينة نقش ليزر محمولة بسرعة البرق فائقة الدقة من الفايبر لحفر المجوهرات والمعادن والخشب والجلد من اكس تول",
+    "url": "https://www.amazon.sa/dp/B0CC56W8P6?tag=pmme06-21",
+    "fee_bucket": "furniture_music_office_tools",
+    "fee_rate": 0.05,
+    "estimated_commission": 168.45,
+    "ts": "2026-12-10T16:40:27+00:00",
     "promo_codes": [
-      "APPX30",
-      "NEW20"
+      "NEW20",
+      "APPX30"
     ],
-    "promo_line": "🎟️ كود إضافي: <b>APPX30</b> (التطبيق، 10% حتى 30 ريال) و<b>NEW20</b> (للعملاء الجدد، 20% حتى 30 ريال)",
-    "price": 2149.0,
-    "was_price": 3999.0
+    "promo_line": "🎟️ كود إضافي: <b>NEW20</b> (للعملاء الجدد، 20% حتى 30 ريال) و<b>APPX30</b> (التطبيق، 10% حتى 30 ريال)",
+    "price": 3369.0,
+    "was_price": 4299.0
   },
-  "last_template": 3,
-  "last_type": "VIDEO_DEVICE",
-  "last_fee_bucket": "electronics_pc_wireless_camera_video_games_giftcard"
+  "last_template": 5,
+  "last_type": "TOOLS",
+  "last_fee_bucket": "furniture_music_office_tools"
 }
