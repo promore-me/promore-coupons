@@ -5149,30 +5149,47 @@
       "url": "https://www.amazon.sa/dp/B0DQWPQK47?tag=pmme06-21",
       "price": 242.99,
       "was_price": 369.99
+    },
+    {
+      "asin": "B0C5RKH5M4",
+      "ts": "2026-12-10T08:00:30+00:00",
+      "discount_percent": 39,
+      "name": "كرسي مكتب مريح من سيهو",
+      "title": "كرسي مكتب مريح مع دعم قطني قابل للتعديل ومساند ذراع ثلاثية الابعاد من سيهو، كرسي شبكي كامل بظهر مرتفع، جيد التهوية ومريح في المنزل او المكتب (لون اسود)..، خشب",
+      "product_key": [
+        "كرسي",
+        "مكتب",
+        "مريح",
+        "من",
+        "سيهو"
+      ],
+      "url": "https://www.amazon.sa/dp/B0C5RKH5M4?tag=pmme06-21",
+      "price": 969.99,
+      "was_price": 1599.99
     }
   ],
   "last_draft": {
-    "asin": "B0DQWPQK47",
-    "template": 4,
+    "asin": "B0C5RKH5M4",
+    "template": 5,
     "cta": null,
-    "product_type": "ELECTRIC_FAN",
-    "discount_percent": 34,
-    "name": "مروحة سقف منخفضة بلمبات من اوني يو",
-    "title": "مروحة سقف منخفضة بلمبات، يمكن التحكم بها عن بعد أو عن طريق التطبيق، قابلة للتعتيم، محرك تيار مستمر صامت، للاستخدام الداخلي في غرف النوم والمطابخ من اوني يو، 46 بوصة، أبيض",
-    "url": "https://www.amazon.sa/dp/B0DQWPQK47?tag=pmme06-21",
-    "fee_bucket": "book_jewelry_watch",
-    "fee_rate": 0.08,
-    "estimated_commission": 19.4392,
-    "ts": "2026-12-10T07:40:08+00:00",
+    "product_type": "CHAIR",
+    "discount_percent": 39,
+    "name": "كرسي مكتب مريح من سيهو",
+    "title": "كرسي مكتب مريح مع دعم قطني قابل للتعديل ومساند ذراع ثلاثية الابعاد من سيهو، كرسي شبكي كامل بظهر مرتفع، جيد التهوية ومريح في المنزل او المكتب (لون اسود)..، خشب",
+    "url": "https://www.amazon.sa/dp/B0C5RKH5M4?tag=pmme06-21",
+    "fee_bucket": "furniture_music_office_tools",
+    "fee_rate": 0.05,
+    "estimated_commission": 48.4995,
+    "ts": "2026-12-10T08:00:28+00:00",
     "promo_codes": [
-      "APPX30",
-      "NEW20"
+      "NEW20",
+      "APPX30"
     ],
-    "promo_line": "🎟️ كود إضافي: <b>APPX30</b> (التطبيق، 10% حتى 30 ريال) و<b>NEW20</b> (للعملاء الجدد، 20% حتى 30 ريال)",
-    "price": 242.99,
-    "was_price": 369.99
+    "promo_line": "🎟️ كود إضافي: <b>NEW20</b> (للعملاء الجدد، 20% حتى 30 ريال) و<b>APPX30</b> (التطبيق، 10% حتى 30 ريال)",
+    "price": 969.99,
+    "was_price": 1599.99
   },
-  "last_template": 4,
-  "last_type": "ELECTRIC_FAN",
-  "last_fee_bucket": "book_jewelry_watch"
+  "last_template": 5,
+  "last_type": "CHAIR",
+  "last_fee_bucket": "furniture_music_office_tools"
 }
