@@ -5399,30 +5399,54 @@
       "url": "https://www.amazon.sa/dp/B0CC56W8P6?tag=pmme06-21",
       "price": 3369.0,
       "was_price": 4299.0
+    },
+    {
+      "asin": "B0HGL29Y25",
+      "ts": "2026-12-10T17:00:11+00:00",
+      "discount_percent": 15,
+      "name": "كاميرا Z90 ماستر 3CH بدقة 4K+4K+3K وHDR أمامي من DDPAI",
+      "title": "كاميرا Z90 ماستر 3CH بدقة 4K+4K+3K وHDR أمامي وداخلي وخلفي، STARVIS 2 IMX678 مزدوج وeMMC 64G مجانية، 3K/60FPS، واي فاي 5G وGPS وشاشة 3 بوصة IPS ورؤية ليلية AI ISP/وضع الوقوف 24 ساعة/4G متاح من DDPAI",
+      "product_key": [
+        "كاميرا",
+        "z90",
+        "ماستر",
+        "3ch",
+        "بدقه",
+        "4k",
+        "4k",
+        "3k",
+        "hdr",
+        "امامي",
+        "من",
+        "ddpai"
+      ],
+      "url": "https://www.amazon.sa/dp/B0HGL29Y25?tag=pmme06-21",
+      "price": 1159.99,
+      "was_price": 1359.99
     }
   ],
   "last_draft": {
-    "asin": "B0CC56W8P6",
-    "template": 5,
+    "asin": "B0HGL29Y25",
+    "template": 4,
     "cta": null,
-    "product_type": "TOOLS",
-    "discount_percent": 22,
-    "name": "آلة نقش بالليزر مزدوجة F1 من اكس تول",
-    "title": "آلة نقش بالليزر مزدوجة F1 بتصميم 2 في 1، ماكينة نقش ليزر محمولة بسرعة البرق فائقة الدقة من الفايبر لحفر المجوهرات والمعادن والخشب والجلد من اكس تول",
-    "url": "https://www.amazon.sa/dp/B0CC56W8P6?tag=pmme06-21",
-    "fee_bucket": "furniture_music_office_tools",
-    "fee_rate": 0.05,
-    "estimated_commission": 168.45,
-    "ts": "2026-12-10T16:40:27+00:00",
+    "product_type": "ONBOARD_CAMERA",
+    "discount_percent": 15,
+    "name": "كاميرا Z90 ماستر 3CH بدقة 4K+4K+3K وHDR أمامي من DDPAI",
+    "title": "كاميرا Z90 ماستر 3CH بدقة 4K+4K+3K وHDR أمامي وداخلي وخلفي، STARVIS 2 IMX678 مزدوج وeMMC 64G مجانية، 3K/60FPS، واي فاي 5G وGPS وشاشة 3 بوصة IPS ورؤية ليلية AI ISP/وضع الوقوف 24 ساعة/4G متاح من DDPAI",
+    "url": "https://www.amazon.sa/dp/B0HGL29Y25?tag=pmme06-21",
+    "fee_bucket": "electronics_pc_wireless_camera_video_games_giftcard",
+    "fee_rate": 0.02,
+    "estimated_commission": 23.1998,
+    "ts": "2026-12-10T17:00:06+00:00",
     "promo_codes": [
-      "NEW20",
-      "APPX30"
+      "APPX30",
+      "NEW20"
     ],
-    "promo_line": "🎟️ كود إضافي: <b>NEW20</b> (للعملاء الجدد، 20% حتى 30 ريال) و<b>APPX30</b> (التطبيق، 10% حتى 30 ريال)",
-    "price": 3369.0,
-    "was_price": 4299.0
+    "promo_line": "🎟️ كود إضافي: <b>APPX30</b> (التطبيق، 10% حتى 30 ريال) و<b>NEW20</b> (للعملاء الجدد، 20% حتى 30 ريال)",
+    "price": 1159.99,
+    "was_price": 1359.99
   },
-  "last_template": 5,
-  "last_type": "TOOLS",
-  "last_fee_bucket": "furniture_music_office_tools"
+  "last_template": 4,
+  "last_type": "ONBOARD_CAMERA",
+  "last_fee_bucket": "electronics_pc_wireless_camera_video_games_giftcard"
 }
