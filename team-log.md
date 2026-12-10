@@ -230,3 +230,4 @@
 2026-12-10 | telegram | أمازون | https://t.me/promoredotme/2490
 2026-12-10 | telegram | أمازون | https://t.me/promoredotme/2491
 2026-12-10 | telegram | كوبون+ezhire | https://t.me/promoredotme/2492
+2026-12-10 | telegram | كوبون+new-balance | https://t.me/promoredotme/2493
