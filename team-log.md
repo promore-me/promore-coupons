@@ -257,3 +257,4 @@
 2026-12-10 | telegram | كوبون+maje | https://t.me/promoredotme/2518
 2026-12-10 | telegram | كوبون+ubuy | https://t.me/promoredotme/2519
 2026-12-10 | telegram | كوبون+toyou | https://t.me/promoredotme/2520
+2026-12-10 | telegram | كوبون+mothercare | https://t.me/promoredotme/2521
