@@ -237,3 +237,4 @@
 2026-12-10 | telegram | أمازون | https://t.me/promoredotme/2497
 2026-12-10 | telegram | أمازون | https://t.me/promoredotme/2498
 2026-12-10 | telegram | كوبون+hm | https://t.me/promoredotme/2499
+2026-12-10 | telegram | كوبون+namshi | https://t.me/promoredotme/2500
