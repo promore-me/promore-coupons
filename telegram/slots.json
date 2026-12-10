@@ -6522,6 +6522,15 @@
       "message_id": 2527,
       "event_id": null,
       "ts": "2026-12-10T23:15:06+03:00"
+    },
+    "2026-12-10T23:20": {
+      "kind": "coupon",
+      "asin": null,
+      "store_key": "the-entertainer",
+      "code": null,
+      "message_id": 2528,
+      "event_id": null,
+      "ts": "2026-12-10T23:20:06+03:00"
     }
   }
 }

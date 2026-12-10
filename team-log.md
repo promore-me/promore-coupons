@@ -264,3 +264,4 @@
 2026-12-10 | telegram | كوبون+raising-canes | https://t.me/promoredotme/2525
 2026-12-10 | telegram | كوبون+fashion-sa | https://t.me/promoredotme/2526
 2026-12-10 | telegram | كوبون+yola | https://t.me/promoredotme/2527
+2026-12-10 | telegram | كوبون+the-entertainer | https://t.me/promoredotme/2528
