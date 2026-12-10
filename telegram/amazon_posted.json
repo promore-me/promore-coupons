@@ -5423,30 +5423,49 @@
       "url": "https://www.amazon.sa/dp/B0HGL29Y25?tag=pmme06-21",
       "price": 1159.99,
       "was_price": 1359.99
+    },
+    {
+      "asin": "B0GR43T78K",
+      "ts": "2026-12-10T17:05:09+00:00",
+      "discount_percent": 27,
+      "name": "ساوند كور سماعات سبيس 2 من انكر",
+      "title": "ساوند كور سماعات سبيس 2 من انكر بخاصية الغاء الضوضاء النشطة، مقاس مريح، وقت تشغيل 50 ساعة، صوت لاسلكي عالي الدقة LDAC، اتصال مزدوج، مكالمات واضحة، بلوتوث 6.1 (ابيض)",
+      "product_key": [
+        "ساوند",
+        "كور",
+        "سماعات",
+        "سبيس",
+        "2",
+        "من",
+        "انكر"
+      ],
+      "url": "https://www.amazon.sa/dp/B0GR43T78K?tag=pmme06-21",
+      "price": 365.0,
+      "was_price": 499.0
     }
   ],
   "last_draft": {
-    "asin": "B0HGL29Y25",
-    "template": 4,
+    "asin": "B0GR43T78K",
+    "template": 2,
     "cta": null,
-    "product_type": "ONBOARD_CAMERA",
-    "discount_percent": 15,
-    "name": "كاميرا Z90 ماستر 3CH بدقة 4K+4K+3K وHDR أمامي من DDPAI",
-    "title": "كاميرا Z90 ماستر 3CH بدقة 4K+4K+3K وHDR أمامي وداخلي وخلفي، STARVIS 2 IMX678 مزدوج وeMMC 64G مجانية، 3K/60FPS، واي فاي 5G وGPS وشاشة 3 بوصة IPS ورؤية ليلية AI ISP/وضع الوقوف 24 ساعة/4G متاح من DDPAI",
-    "url": "https://www.amazon.sa/dp/B0HGL29Y25?tag=pmme06-21",
+    "product_type": "HEADPHONES",
+    "discount_percent": 27,
+    "name": "ساوند كور سماعات سبيس 2 من انكر",
+    "title": "ساوند كور سماعات سبيس 2 من انكر بخاصية الغاء الضوضاء النشطة، مقاس مريح، وقت تشغيل 50 ساعة، صوت لاسلكي عالي الدقة LDAC، اتصال مزدوج، مكالمات واضحة، بلوتوث 6.1 (ابيض)",
+    "url": "https://www.amazon.sa/dp/B0GR43T78K?tag=pmme06-21",
     "fee_bucket": "electronics_pc_wireless_camera_video_games_giftcard",
     "fee_rate": 0.02,
-    "estimated_commission": 23.1998,
-    "ts": "2026-12-10T17:00:06+00:00",
+    "estimated_commission": 7.3,
+    "ts": "2026-12-10T17:05:08+00:00",
     "promo_codes": [
-      "APPX30",
-      "NEW20"
+      "NEW20",
+      "APPX30"
     ],
-    "promo_line": "🎟️ كود إضافي: <b>APPX30</b> (التطبيق، 10% حتى 30 ريال) و<b>NEW20</b> (للعملاء الجدد، 20% حتى 30 ريال)",
-    "price": 1159.99,
-    "was_price": 1359.99
+    "promo_line": "🎟️ كود إضافي: <b>NEW20</b> (للعملاء الجدد، 20% حتى 30 ريال) و<b>APPX30</b> (التطبيق، 10% حتى 30 ريال)",
+    "price": 365.0,
+    "was_price": 499.0
   },
-  "last_template": 4,
-  "last_type": "ONBOARD_CAMERA",
+  "last_template": 2,
+  "last_type": "HEADPHONES",
   "last_fee_bucket": "electronics_pc_wireless_camera_video_games_giftcard"
 }
