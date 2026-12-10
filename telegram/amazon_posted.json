@@ -5242,30 +5242,48 @@
       "url": "https://www.amazon.sa/dp/B0CL4J76TM?tag=pmme06-21",
       "price": 359.99,
       "was_price": 449.99
+    },
+    {
+      "asin": "B0DRFR4NQL",
+      "ts": "2026-12-10T10:10:09+00:00",
+      "discount_percent": 15,
+      "name": "مكتب كهربائي قائم بإطار أبيض من إيرجوميكر",
+      "title": "مكتب كهربائي قائم بإطار أبيض وسطح خشب بلوط ذهبي مسبق الضبط مع لوح توصيل للمكتب المنزلي وطاولة كمبيوتر من إيرجوميكر، ارتفاع قابل للتعديل حتى 1.40 م × عرض 60 سم",
+      "product_key": [
+        "مكتب",
+        "كهربايي",
+        "قايم",
+        "باطار",
+        "من",
+        "ايرجوميكر"
+      ],
+      "url": "https://www.amazon.sa/dp/B0DRFR4NQL?tag=pmme06-21",
+      "price": 552.99,
+      "was_price": 649.99
     }
   ],
   "last_draft": {
-    "asin": "B0CL4J76TM",
-    "template": 4,
+    "asin": "B0DRFR4NQL",
+    "template": 0,
     "cta": null,
-    "product_type": "STRING_LIGHT",
-    "discount_percent": 20,
-    "name": "اضاءة خلفية ليد تي في 3 من جوفي",
-    "title": "اضاءة خلفية ليد تي في 3 لايت من جوفي، 5 أمتار، لتلفزيونات مقاس 75 - 85 بوصة | وظيفة تصحيح عين السمكة، واي فاي RGBICW مع كاميرا، 4 ألوان في خرزة مصباح واحدة، تحكم بالصوت والتطبيق، محول",
-    "url": "https://www.amazon.sa/dp/B0CL4J76TM?tag=pmme06-21",
-    "fee_bucket": "home_grocery_outdoor_appliances_pets_toys",
-    "fee_rate": 0.04,
-    "estimated_commission": 14.3996,
-    "ts": "2026-12-10T10:00:08+00:00",
+    "product_type": "DESK",
+    "discount_percent": 15,
+    "name": "مكتب كهربائي قائم بإطار أبيض من إيرجوميكر",
+    "title": "مكتب كهربائي قائم بإطار أبيض وسطح خشب بلوط ذهبي مسبق الضبط مع لوح توصيل للمكتب المنزلي وطاولة كمبيوتر من إيرجوميكر، ارتفاع قابل للتعديل حتى 1.40 م × عرض 60 سم",
+    "url": "https://www.amazon.sa/dp/B0DRFR4NQL?tag=pmme06-21",
+    "fee_bucket": "furniture_music_office_tools",
+    "fee_rate": 0.05,
+    "estimated_commission": 27.6495,
+    "ts": "2026-12-10T10:10:08+00:00",
     "promo_codes": [
-      "NEW20",
-      "APPX30"
+      "APPX30",
+      "NEW20"
     ],
-    "promo_line": "🎟️ كود إضافي: <b>NEW20</b> (للعملاء الجدد، 20% حتى 30 ريال) و<b>APPX30</b> (التطبيق، 10% حتى 30 ريال)",
-    "price": 359.99,
-    "was_price": 449.99
+    "promo_line": "🎟️ كود إضافي: <b>APPX30</b> (التطبيق، 10% حتى 30 ريال) و<b>NEW20</b> (للعملاء الجدد، 20% حتى 30 ريال)",
+    "price": 552.99,
+    "was_price": 649.99
   },
-  "last_template": 4,
-  "last_type": "STRING_LIGHT",
-  "last_fee_bucket": "home_grocery_outdoor_appliances_pets_toys"
+  "last_template": 0,
+  "last_type": "DESK",
+  "last_fee_bucket": "furniture_music_office_tools"
 }
