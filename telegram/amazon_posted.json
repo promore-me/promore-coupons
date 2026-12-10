@@ -5320,30 +5320,50 @@
       "url": "https://www.amazon.sa/dp/B0CPDVV72T?tag=pmme06-21",
       "price": 1598.9,
       "was_price": 1999.0
+    },
+    {
+      "asin": "B0FQBQWWDP",
+      "ts": "2026-12-10T13:40:09+00:00",
+      "discount_percent": 34,
+      "name": "شاشة العاب 27 انش 4K 60Hz من جاوفولك",
+      "title": "شاشة العاب 27 انش 4K 60Hz IPS من جاوفولك | شاشة UHD (3840x2160P) 300 شمعة لكل متر مربع 100% sRGB فري سينك HDR10 مناسبة للترفيه والعمل المكتبي والفيديو وإنتاج الصور",
+      "product_key": [
+        "شاشه",
+        "العاب",
+        "27",
+        "انش",
+        "4k",
+        "60hz",
+        "من",
+        "جاوفولك"
+      ],
+      "url": "https://www.amazon.sa/dp/B0FQBQWWDP?tag=pmme06-21",
+      "price": 499.0,
+      "was_price": 759.99
     }
   ],
   "last_draft": {
-    "asin": "B0CPDVV72T",
-    "template": 0,
+    "asin": "B0FQBQWWDP",
+    "template": 1,
     "cta": null,
-    "product_type": "ROBOTIC_VACUUM_CLEANER",
-    "discount_percent": 20,
-    "name": "مكنسة وممسحة روبوتية X10 برو اومني من يوفي",
-    "title": "مكنسة وممسحة روبوتية X10 برو اومني مع شفط 8000 باسكال من يوفي، ممسحة مزدوجة مع رفع تلقائي 12 ملم وكشف عن السجاد، تجنب العوائق بالذكاء الصناعي/غسيل تلقائي/تجفيف وتفريغ وإعادة تعبئة ذاتية، أسود | Dual Mops with 12 mm Auto-Lift and Carpet Detection, AI Obstacle Avoidance, Auto Mop Washing&Drying, Self-Emptying&Refilling",
-    "url": "https://www.amazon.sa/dp/B0CPDVV72T?tag=pmme06-21",
-    "fee_bucket": "home_grocery_outdoor_appliances_pets_toys",
-    "fee_rate": 0.04,
-    "estimated_commission": 63.956,
-    "ts": "2026-12-10T13:20:43+00:00",
+    "product_type": "MONITOR",
+    "discount_percent": 34,
+    "name": "شاشة العاب 27 انش 4K 60Hz من جاوفولك",
+    "title": "شاشة العاب 27 انش 4K 60Hz IPS من جاوفولك | شاشة UHD (3840x2160P) 300 شمعة لكل متر مربع 100% sRGB فري سينك HDR10 مناسبة للترفيه والعمل المكتبي والفيديو وإنتاج الصور",
+    "url": "https://www.amazon.sa/dp/B0FQBQWWDP?tag=pmme06-21",
+    "fee_bucket": "electronics_pc_wireless_camera_video_games_giftcard",
+    "fee_rate": 0.02,
+    "estimated_commission": 9.98,
+    "ts": "2026-12-10T13:40:08+00:00",
     "promo_codes": [
-      "NEW20",
-      "APPX30"
+      "APPX30",
+      "NEW20"
     ],
-    "promo_line": "🎟️ كود إضافي: <b>NEW20</b> (للعملاء الجدد، 20% حتى 30 ريال) و<b>APPX30</b> (التطبيق، 10% حتى 30 ريال)",
-    "price": 1598.9,
-    "was_price": 1999.0
+    "promo_line": "🎟️ كود إضافي: <b>APPX30</b> (التطبيق، 10% حتى 30 ريال) و<b>NEW20</b> (للعملاء الجدد، 20% حتى 30 ريال)",
+    "price": 499.0,
+    "was_price": 759.99
   },
-  "last_template": 0,
-  "last_type": "ROBOTIC_VACUUM_CLEANER",
-  "last_fee_bucket": "home_grocery_outdoor_appliances_pets_toys"
+  "last_template": 1,
+  "last_type": "MONITOR",
+  "last_fee_bucket": "electronics_pc_wireless_camera_video_games_giftcard"
 }
