@@ -6378,6 +6378,15 @@
       "message_id": 2511,
       "event_id": null,
       "ts": "2026-12-10T21:45:06+03:00"
+    },
+    "2026-12-10T21:50": {
+      "kind": "coupon",
+      "asin": null,
+      "store_key": "crocs",
+      "code": null,
+      "message_id": 2512,
+      "event_id": null,
+      "ts": "2026-12-10T21:50:06+03:00"
     }
   }
 }
