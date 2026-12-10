@@ -5093,30 +5093,47 @@
       "url": "https://www.amazon.sa/dp/B099JZT1WR?tag=pmme06-21",
       "price": 278.99,
       "was_price": 399.99
+    },
+    {
+      "asin": "B0F32DMBKY",
+      "ts": "2026-12-10T07:00:09+00:00",
+      "discount_percent": 15,
+      "name": "شاشة مزدوجة دلتا من يوبيرفيكت",
+      "title": "شاشة مزدوجة دلتا 15.6 بوصة بخاصية تصوير بمدى ديناميكي عالي ودقة 1080P من يوبيرفيكت|موسع شاشة ثلاثي قابل للطي 360 درجة وحامل للابتوب والكمبيوتر والجوال ووحدة التحكم في الألعاب(لا حاجة إلى برنامج تعريف)",
+      "product_key": [
+        "شاشه",
+        "مزدوجه",
+        "دلتا",
+        "من",
+        "يوبيرفيكت"
+      ],
+      "url": "https://www.amazon.sa/dp/B0F32DMBKY?tag=pmme06-21",
+      "price": 610.0,
+      "was_price": 719.0
     }
   ],
   "last_draft": {
-    "asin": "B099JZT1WR",
-    "template": 5,
+    "asin": "B0F32DMBKY",
+    "template": 3,
     "cta": null,
-    "product_type": "FITNESS_BENCH",
-    "discount_percent": 30,
-    "name": "مقعد حديد قابل للطي وقابل للتعديل لتدريبات الجسم من يوليو",
-    "title": "مقعد حديد قابل للطي وقابل للتعديل لتدريبات الجسم بالكامل؛ مقعد رياضي متعدد الاستخدامات مع طي وتعديل سريعين من يوليو",
-    "url": "https://www.amazon.sa/dp/B099JZT1WR?tag=pmme06-21",
-    "fee_bucket": "baby_beauty_health_sports_auto",
-    "fee_rate": 0.07,
-    "estimated_commission": 19.5293,
-    "ts": "2026-12-10T06:40:08+00:00",
+    "product_type": "MONITOR",
+    "discount_percent": 15,
+    "name": "شاشة مزدوجة دلتا من يوبيرفيكت",
+    "title": "شاشة مزدوجة دلتا 15.6 بوصة بخاصية تصوير بمدى ديناميكي عالي ودقة 1080P من يوبيرفيكت|موسع شاشة ثلاثي قابل للطي 360 درجة وحامل للابتوب والكمبيوتر والجوال ووحدة التحكم في الألعاب(لا حاجة إلى برنامج تعريف)",
+    "url": "https://www.amazon.sa/dp/B0F32DMBKY?tag=pmme06-21",
+    "fee_bucket": "electronics_pc_wireless_camera_video_games_giftcard",
+    "fee_rate": 0.02,
+    "estimated_commission": 12.2,
+    "ts": "2026-12-10T07:00:08+00:00",
     "promo_codes": [
-      "NEW20",
-      "APPX30"
+      "APPX30",
+      "NEW20"
     ],
-    "promo_line": "🎟️ كود إضافي: <b>NEW20</b> (للعملاء الجدد، 20% حتى 30 ريال) و<b>APPX30</b> (التطبيق، 10% حتى 30 ريال)",
-    "price": 278.99,
-    "was_price": 399.99
+    "promo_line": "🎟️ كود إضافي: <b>APPX30</b> (التطبيق، 10% حتى 30 ريال) و<b>NEW20</b> (للعملاء الجدد، 20% حتى 30 ريال)",
+    "price": 610.0,
+    "was_price": 719.0
   },
-  "last_template": 5,
-  "last_type": "FITNESS_BENCH",
-  "last_fee_bucket": "baby_beauty_health_sports_auto"
+  "last_template": 3,
+  "last_type": "MONITOR",
+  "last_fee_bucket": "electronics_pc_wireless_camera_video_games_giftcard"
 }
