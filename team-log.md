@@ -262,3 +262,4 @@
 2026-12-10 | telegram | كوبون+under-500 | https://t.me/promoredotme/2523
 2026-12-10 | telegram | كوبون+watsons | https://t.me/promoredotme/2524
 2026-12-10 | telegram | كوبون+raising-canes | https://t.me/promoredotme/2525
+2026-12-10 | telegram | كوبون+fashion-sa | https://t.me/promoredotme/2526
