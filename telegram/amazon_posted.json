@@ -5529,30 +5529,47 @@
       "url": "https://www.amazon.sa/dp/B09B12MGXM?tag=pmme06-21",
       "price": 1979.0,
       "was_price": 2699.0
+    },
+    {
+      "asin": "B09TQG813W",
+      "ts": "2026-12-10T21:25:42+00:00",
+      "discount_percent": 31,
+      "name": "مصباح ارضي RGBIC من جوفي",
+      "title": "مصباح ارضي RGBIC من جوفي، مصباح زاوية LED يعمل مع اليكسا، اسود | مصباح أرضي حديث ذكي مع 85 وضع مشهد، مزامنة الموسيقى، 16 مليون لون يمكنك تركيبه بنفسك، مصباح أرضي لغرفة المعيشة وغرفة النوم",
+      "product_key": [
+        "مصباح",
+        "ارضي",
+        "rgbic",
+        "من",
+        "جوفي"
+      ],
+      "url": "https://www.amazon.sa/dp/B09TQG813W?tag=pmme06-21",
+      "price": 249.49,
+      "was_price": 359.99
     }
   ],
   "last_draft": {
-    "asin": "B09B12MGXM",
-    "template": 2,
+    "asin": "B09TQG813W",
+    "template": 5,
     "cta": null,
-    "product_type": "CONSUMER_ELECTRONICS",
-    "discount_percent": 27,
-    "name": "سونوس بيم",
-    "title": "سونوس بيم (الجيل الثاني)، مكبر صوت ذكي ساوند بار مدمج للتلفزيون والموسيقى وأكثر من ذلك (لون أسود)",
-    "url": "https://www.amazon.sa/dp/B09B12MGXM?tag=pmme06-21",
-    "fee_bucket": "electronics_pc_wireless_camera_video_games_giftcard",
-    "fee_rate": 0.02,
-    "estimated_commission": 39.58,
-    "ts": "2026-12-10T19:50:27+00:00",
+    "product_type": "LAMP",
+    "discount_percent": 31,
+    "name": "مصباح ارضي RGBIC من جوفي",
+    "title": "مصباح ارضي RGBIC من جوفي، مصباح زاوية LED يعمل مع اليكسا، اسود | مصباح أرضي حديث ذكي مع 85 وضع مشهد، مزامنة الموسيقى، 16 مليون لون يمكنك تركيبه بنفسك، مصباح أرضي لغرفة المعيشة وغرفة النوم",
+    "url": "https://www.amazon.sa/dp/B09TQG813W?tag=pmme06-21",
+    "fee_bucket": "home_grocery_outdoor_appliances_pets_toys",
+    "fee_rate": 0.04,
+    "estimated_commission": 9.9796,
+    "ts": "2026-12-10T21:25:41+00:00",
     "promo_codes": [
-      "APPX30",
-      "NEW20"
+      "NEW20",
+      "APPX30"
     ],
-    "promo_line": "🎟️ كود إضافي: <b>APPX30</b> (التطبيق، 10% حتى 30 ريال) و<b>NEW20</b> (للعملاء الجدد، 20% حتى 30 ريال)",
-    "price": 1979.0,
-    "was_price": 2699.0
+    "promo_line": "🎟️ كود إضافي: <b>NEW20</b> (للعملاء الجدد، 20% حتى 30 ريال) و<b>APPX30</b> (التطبيق، 10% حتى 30 ريال)",
+    "price": 249.49,
+    "was_price": 359.99
   },
-  "last_template": 2,
-  "last_type": "CONSUMER_ELECTRONICS",
-  "last_fee_bucket": "electronics_pc_wireless_camera_video_games_giftcard"
+  "last_template": 5,
+  "last_type": "LAMP",
+  "last_fee_bucket": "home_grocery_outdoor_appliances_pets_toys"
 }
