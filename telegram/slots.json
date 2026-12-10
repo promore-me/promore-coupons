@@ -6230,6 +6230,15 @@
       "message_id": 2493,
       "event_id": null,
       "ts": "2026-12-10T19:20:06+03:00"
+    },
+    "2026-12-10T19:30": {
+      "kind": "coupon",
+      "asin": null,
+      "store_key": "jeeny",
+      "code": null,
+      "message_id": 2494,
+      "event_id": null,
+      "ts": "2026-12-10T19:30:06+03:00"
     }
   }
 }
