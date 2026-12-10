@@ -5340,30 +5340,50 @@
       "url": "https://www.amazon.sa/dp/B0FQBQWWDP?tag=pmme06-21",
       "price": 499.0,
       "was_price": 759.99
+    },
+    {
+      "asin": "B08BBYG117",
+      "ts": "2026-12-10T14:00:09+00:00",
+      "discount_percent": 36,
+      "name": "كرسي حديث من سيهو للمكتب والألعاب بمسند رأس",
+      "title": "كرسي حديث من سيهو للمكتب والألعاب بمسند رأس قابل للتعديل ودعم قطني، مصنوع من الشبك والألومنيوم، باللون الأسود المات",
+      "product_key": [
+        "كرسي",
+        "حديث",
+        "من",
+        "سيهو",
+        "للمكتب",
+        "الالعاب",
+        "بمسند",
+        "راس"
+      ],
+      "url": "https://www.amazon.sa/dp/B08BBYG117?tag=pmme06-21",
+      "price": 899.99,
+      "was_price": 1409.99
     }
   ],
   "last_draft": {
-    "asin": "B0FQBQWWDP",
-    "template": 1,
+    "asin": "B08BBYG117",
+    "template": 4,
     "cta": null,
-    "product_type": "MONITOR",
-    "discount_percent": 34,
-    "name": "شاشة العاب 27 انش 4K 60Hz من جاوفولك",
-    "title": "شاشة العاب 27 انش 4K 60Hz IPS من جاوفولك | شاشة UHD (3840x2160P) 300 شمعة لكل متر مربع 100% sRGB فري سينك HDR10 مناسبة للترفيه والعمل المكتبي والفيديو وإنتاج الصور",
-    "url": "https://www.amazon.sa/dp/B0FQBQWWDP?tag=pmme06-21",
-    "fee_bucket": "electronics_pc_wireless_camera_video_games_giftcard",
-    "fee_rate": 0.02,
-    "estimated_commission": 9.98,
-    "ts": "2026-12-10T13:40:08+00:00",
+    "product_type": "CHAIR",
+    "discount_percent": 36,
+    "name": "كرسي حديث من سيهو للمكتب والألعاب بمسند رأس",
+    "title": "كرسي حديث من سيهو للمكتب والألعاب بمسند رأس قابل للتعديل ودعم قطني، مصنوع من الشبك والألومنيوم، باللون الأسود المات",
+    "url": "https://www.amazon.sa/dp/B08BBYG117?tag=pmme06-21",
+    "fee_bucket": "furniture_music_office_tools",
+    "fee_rate": 0.05,
+    "estimated_commission": 44.9995,
+    "ts": "2026-12-10T14:00:08+00:00",
     "promo_codes": [
-      "APPX30",
-      "NEW20"
+      "NEW20",
+      "APPX30"
     ],
-    "promo_line": "🎟️ كود إضافي: <b>APPX30</b> (التطبيق، 10% حتى 30 ريال) و<b>NEW20</b> (للعملاء الجدد، 20% حتى 30 ريال)",
-    "price": 499.0,
-    "was_price": 759.99
+    "promo_line": "🎟️ كود إضافي: <b>NEW20</b> (للعملاء الجدد، 20% حتى 30 ريال) و<b>APPX30</b> (التطبيق، 10% حتى 30 ريال)",
+    "price": 899.99,
+    "was_price": 1409.99
   },
-  "last_template": 1,
-  "last_type": "MONITOR",
-  "last_fee_bucket": "electronics_pc_wireless_camera_video_games_giftcard"
+  "last_template": 4,
+  "last_type": "CHAIR",
+  "last_fee_bucket": "furniture_music_office_tools"
 }
