@@ -4993,30 +4993,50 @@
       "url": "https://www.amazon.sa/dp/B0CRR1HFZF?tag=pmme06-21",
       "price": 799.0,
       "was_price": 999.0
+    },
+    {
+      "asin": "B0G7Y2JZ82",
+      "ts": "2026-12-10T05:00:10+00:00",
+      "discount_percent": 15,
+      "name": "كرسي كلاسيكي من ANJ لغرفة المعيشة و النوم",
+      "title": "كرسي كلاسيكي من ANJ لغرفة المعيشة و النوم و المكتب بتدليك و تدفئة و قابل للاستلقاء، مصنوع من القماش، باللون الرمادي",
+      "product_key": [
+        "كرسي",
+        "كلاسيكي",
+        "من",
+        "anj",
+        "لغرفه",
+        "المعيشه",
+        "و",
+        "النوم"
+      ],
+      "url": "https://www.amazon.sa/dp/B0G7Y2JZ82?tag=pmme06-21",
+      "price": 1099.98,
+      "was_price": 1299.99
     }
   ],
   "last_draft": {
-    "asin": "B0CRR1HFZF",
-    "template": 4,
+    "asin": "B0G7Y2JZ82",
+    "template": 0,
     "cta": null,
-    "product_type": "3D_PRINTER",
-    "discount_percent": 20,
-    "name": "طابعة كرياليتي اندر 3 في 3 اس اي",
-    "title": "طابعة كرياليتي اندر 3 في 3 اس اي ثلاثية الابعاد بسرعة طباعة 250 ملم/ ثانية، طابعات ثلاثية الابعاد اف دي ام ذات مستوى تلقائي، باثق سبرايت مباشر مع تحميل تلقائي للفتيل",
-    "url": "https://www.amazon.sa/dp/B0CRR1HFZF?tag=pmme06-21",
-    "fee_bucket": "all_other",
-    "fee_rate": 0.08,
-    "estimated_commission": 63.92,
-    "ts": "2026-12-10T04:30:28+00:00",
+    "product_type": "CHAIR",
+    "discount_percent": 15,
+    "name": "كرسي كلاسيكي من ANJ لغرفة المعيشة و النوم",
+    "title": "كرسي كلاسيكي من ANJ لغرفة المعيشة و النوم و المكتب بتدليك و تدفئة و قابل للاستلقاء، مصنوع من القماش، باللون الرمادي",
+    "url": "https://www.amazon.sa/dp/B0G7Y2JZ82?tag=pmme06-21",
+    "fee_bucket": "furniture_music_office_tools",
+    "fee_rate": 0.05,
+    "estimated_commission": 54.999,
+    "ts": "2026-12-10T05:00:08+00:00",
     "promo_codes": [
-      "APPX30",
-      "NEW20"
+      "NEW20",
+      "APPX30"
     ],
-    "promo_line": "🎟️ كود إضافي: <b>APPX30</b> (التطبيق، 10% حتى 30 ريال) و<b>NEW20</b> (للعملاء الجدد، 20% حتى 30 ريال)",
-    "price": 799.0,
-    "was_price": 999.0
+    "promo_line": "🎟️ كود إضافي: <b>NEW20</b> (للعملاء الجدد، 20% حتى 30 ريال) و<b>APPX30</b> (التطبيق، 10% حتى 30 ريال)",
+    "price": 1099.98,
+    "was_price": 1299.99
   },
-  "last_template": 4,
-  "last_type": "3D_PRINTER",
-  "last_fee_bucket": "all_other"
+  "last_template": 0,
+  "last_type": "CHAIR",
+  "last_fee_bucket": "furniture_music_office_tools"
 }
