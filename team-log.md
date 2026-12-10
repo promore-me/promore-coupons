@@ -233,3 +233,4 @@
 2026-12-10 | telegram | كوبون+new-balance | https://t.me/promoredotme/2493
 2026-12-10 | telegram | كوبون+jeeny | https://t.me/promoredotme/2494
 2026-12-10 | telegram | أمازون | https://t.me/promoredotme/2495
+2026-12-10 | telegram | كوبون+victorias-secret | https://t.me/promoredotme/2496
