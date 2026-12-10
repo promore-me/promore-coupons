@@ -5360,30 +5360,49 @@
       "url": "https://www.amazon.sa/dp/B08BBYG117?tag=pmme06-21",
       "price": 899.99,
       "was_price": 1409.99
+    },
+    {
+      "asin": "B0BDCQP6ZZ",
+      "ts": "2026-12-10T15:00:30+00:00",
+      "discount_percent": 46,
+      "name": "جهاز عرض صغير نيبولا كابسول 3 من انكر",
+      "title": "جهاز عرض صغير نيبولا كابسول 3 بالليزر 1080p ذكي واي فاي من انكر، جهاز عرض محمول رقمي بتقنية دولبي وميزة التركيز التلقائي لعرض صورة 120 انش مزود ببطارية مدمجة ويوف وقت تشغيل 2.5 ساعة، اسود، 1920 x 1080",
+      "product_key": [
+        "جهاز",
+        "عرض",
+        "نيبولا",
+        "كابسول",
+        "3",
+        "من",
+        "انكر"
+      ],
+      "url": "https://www.amazon.sa/dp/B0BDCQP6ZZ?tag=pmme06-21",
+      "price": 2149.0,
+      "was_price": 3999.0
     }
   ],
   "last_draft": {
-    "asin": "B08BBYG117",
-    "template": 4,
+    "asin": "B0BDCQP6ZZ",
+    "template": 3,
     "cta": null,
-    "product_type": "CHAIR",
-    "discount_percent": 36,
-    "name": "كرسي حديث من سيهو للمكتب والألعاب بمسند رأس",
-    "title": "كرسي حديث من سيهو للمكتب والألعاب بمسند رأس قابل للتعديل ودعم قطني، مصنوع من الشبك والألومنيوم، باللون الأسود المات",
-    "url": "https://www.amazon.sa/dp/B08BBYG117?tag=pmme06-21",
-    "fee_bucket": "furniture_music_office_tools",
-    "fee_rate": 0.05,
-    "estimated_commission": 44.9995,
-    "ts": "2026-12-10T14:00:08+00:00",
+    "product_type": "VIDEO_DEVICE",
+    "discount_percent": 46,
+    "name": "جهاز عرض صغير نيبولا كابسول 3 من انكر",
+    "title": "جهاز عرض صغير نيبولا كابسول 3 بالليزر 1080p ذكي واي فاي من انكر، جهاز عرض محمول رقمي بتقنية دولبي وميزة التركيز التلقائي لعرض صورة 120 انش مزود ببطارية مدمجة ويوف وقت تشغيل 2.5 ساعة، اسود، 1920 x 1080",
+    "url": "https://www.amazon.sa/dp/B0BDCQP6ZZ?tag=pmme06-21",
+    "fee_bucket": "electronics_pc_wireless_camera_video_games_giftcard",
+    "fee_rate": 0.02,
+    "estimated_commission": 42.98,
+    "ts": "2026-12-10T15:00:29+00:00",
     "promo_codes": [
-      "NEW20",
-      "APPX30"
+      "APPX30",
+      "NEW20"
     ],
-    "promo_line": "🎟️ كود إضافي: <b>NEW20</b> (للعملاء الجدد، 20% حتى 30 ريال) و<b>APPX30</b> (التطبيق، 10% حتى 30 ريال)",
-    "price": 899.99,
-    "was_price": 1409.99
+    "promo_line": "🎟️ كود إضافي: <b>APPX30</b> (التطبيق، 10% حتى 30 ريال) و<b>NEW20</b> (للعملاء الجدد، 20% حتى 30 ريال)",
+    "price": 2149.0,
+    "was_price": 3999.0
   },
-  "last_template": 4,
-  "last_type": "CHAIR",
-  "last_fee_bucket": "furniture_music_office_tools"
+  "last_template": 3,
+  "last_type": "VIDEO_DEVICE",
+  "last_fee_bucket": "electronics_pc_wireless_camera_video_games_giftcard"
 }
