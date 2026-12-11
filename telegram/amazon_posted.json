@@ -5837,30 +5837,49 @@
       "url": "https://www.amazon.sa/dp/B0C5RHJRQS?tag=pmme06-21",
       "price": 699.99,
       "was_price": 1209.99
+    },
+    {
+      "asin": "B0D2HHDKTD",
+      "ts": "2026-12-11T17:05:08+00:00",
+      "discount_percent": 20,
+      "name": "سماعات SHOKZ OpenRun Pro 2 Mini الرياضية",
+      "title": "سماعات SHOKZ OpenRun Pro 2 Mini الرياضية بالتوصيل العظمي، سماعات أذن مفتوحة لاسلكية مع بلوتوث 5.3، ميكروفونات لإلغاء الضوضاء، مقاومة للماء IP55، وقت تشغيل 12 ساعة للجري، شحن سريع USB-C، أسود",
+      "product_key": [
+        "سماعات",
+        "shokz",
+        "openrun",
+        "pro",
+        "2",
+        "mini",
+        "الرياضيه"
+      ],
+      "url": "https://www.amazon.sa/dp/B0D2HHDKTD?tag=pmme06-21",
+      "price": 639.0,
+      "was_price": 799.0
     }
   ],
   "last_draft": {
-    "asin": "B0C5RHJRQS",
-    "template": 5,
+    "asin": "B0D2HHDKTD",
+    "template": 3,
     "cta": null,
-    "product_type": "CHAIR",
-    "discount_percent": 42,
-    "name": "كرسي جيمنج من سيهو للمكتب و الألعاب",
-    "title": "كرسي جيمنج من سيهو للمكتب و الألعاب و الدراسة بمسند رأس قابل للتعديل و دعم قطني، مصنوع من الشبكي، باللون الأسود",
-    "url": "https://www.amazon.sa/dp/B0C5RHJRQS?tag=pmme06-21",
-    "fee_bucket": "furniture_music_office_tools",
-    "fee_rate": 0.05,
-    "estimated_commission": 34.9995,
-    "ts": "2026-12-11T16:50:06+00:00",
+    "product_type": "HEADPHONES",
+    "discount_percent": 20,
+    "name": "سماعات SHOKZ OpenRun Pro 2 Mini الرياضية",
+    "title": "سماعات SHOKZ OpenRun Pro 2 Mini الرياضية بالتوصيل العظمي، سماعات أذن مفتوحة لاسلكية مع بلوتوث 5.3، ميكروفونات لإلغاء الضوضاء، مقاومة للماء IP55، وقت تشغيل 12 ساعة للجري، شحن سريع USB-C، أسود",
+    "url": "https://www.amazon.sa/dp/B0D2HHDKTD?tag=pmme06-21",
+    "fee_bucket": "electronics_pc_wireless_camera_video_games_giftcard",
+    "fee_rate": 0.02,
+    "estimated_commission": 12.78,
+    "ts": "2026-12-11T17:05:06+00:00",
     "promo_codes": [
-      "APPX30",
-      "NEW20"
+      "NEW20",
+      "APPX30"
     ],
-    "promo_line": "🎟️ كود إضافي: <b>APPX30</b> (التطبيق، 10% حتى 30 ريال) و<b>NEW20</b> (للعملاء الجدد، 20% حتى 30 ريال)",
-    "price": 699.99,
-    "was_price": 1209.99
+    "promo_line": "🎟️ كود إضافي: <b>NEW20</b> (للعملاء الجدد، 20% حتى 30 ريال) و<b>APPX30</b> (التطبيق، 10% حتى 30 ريال)",
+    "price": 639.0,
+    "was_price": 799.0
   },
-  "last_template": 5,
-  "last_type": "CHAIR",
-  "last_fee_bucket": "furniture_music_office_tools"
+  "last_template": 3,
+  "last_type": "HEADPHONES",
+  "last_fee_bucket": "electronics_pc_wireless_camera_video_games_giftcard"
 }
