@@ -5603,30 +5603,50 @@
       "url": "https://www.amazon.sa/dp/B0F1CS4VC2?tag=pmme06-21",
       "price": 699.99,
       "was_price": 889.99
+    },
+    {
+      "asin": "B0H3399P28",
+      "ts": "2026-12-11T07:40:11+00:00",
+      "discount_percent": 19,
+      "name": "كاميرا سيارة M550 ماكس ثلاث قنوات من جيجابايت",
+      "title": "كاميرا سيارة M550 ماكس ثلاث قنوات، أمامية 4K 1080P+ خلفية وداخلية 2.5K، مقاومة للحرارة رؤية ليلية ستار فيز 2، تقنية واي فاي وأجهزة تحديد المواقع الجغرافية، مراقبة 24 ساعة وبطاقة 64 جيجابايت من AZDOME",
+      "product_key": [
+        "كاميرا",
+        "سياره",
+        "m550",
+        "ماكس",
+        "ثلاث",
+        "قنوات",
+        "من",
+        "جيجابايت"
+      ],
+      "url": "https://www.amazon.sa/dp/B0H3399P28?tag=pmme06-21",
+      "price": 412.29,
+      "was_price": 509.0
     }
   ],
   "last_draft": {
-    "asin": "B0F1CS4VC2",
-    "template": 6,
+    "asin": "B0H3399P28",
+    "template": 2,
     "cta": null,
-    "product_type": "LAMP",
-    "discount_percent": 21,
-    "name": "مصابيح ارضية ثلاثية المناطق مستقلة من جوفي",
-    "title": "مصابيح ارضية ثلاثية المناطق مستقلة من جوفي، مصباح اضاءة متموج RGBIC | إضاءة بيضاء دافئة وباردة RGBIC 1000 لومن، تعمل مع ماتر واليكسا، أكثر من 80 وضع مشهد، 2700-6500 كلفن، مثالية لغرفة المعيشة",
-    "url": "https://www.amazon.sa/dp/B0F1CS4VC2?tag=pmme06-21",
-    "fee_bucket": "home_grocery_outdoor_appliances_pets_toys",
-    "fee_rate": 0.04,
-    "estimated_commission": 27.9996,
-    "ts": "2026-12-11T07:20:07+00:00",
+    "product_type": "ONBOARD_CAMERA",
+    "discount_percent": 19,
+    "name": "كاميرا سيارة M550 ماكس ثلاث قنوات من جيجابايت",
+    "title": "كاميرا سيارة M550 ماكس ثلاث قنوات، أمامية 4K 1080P+ خلفية وداخلية 2.5K، مقاومة للحرارة رؤية ليلية ستار فيز 2، تقنية واي فاي وأجهزة تحديد المواقع الجغرافية، مراقبة 24 ساعة وبطاقة 64 جيجابايت من AZDOME",
+    "url": "https://www.amazon.sa/dp/B0H3399P28?tag=pmme06-21",
+    "fee_bucket": "electronics_pc_wireless_camera_video_games_giftcard",
+    "fee_rate": 0.02,
+    "estimated_commission": 8.2458,
+    "ts": "2026-12-11T07:40:07+00:00",
     "promo_codes": [
-      "NEW20",
-      "APPX30"
+      "APPX30",
+      "NEW20"
     ],
-    "promo_line": "🎟️ كود إضافي: <b>NEW20</b> (للعملاء الجدد، 20% حتى 30 ريال) و<b>APPX30</b> (التطبيق، 10% حتى 30 ريال)",
-    "price": 699.99,
-    "was_price": 889.99
+    "promo_line": "🎟️ كود إضافي: <b>APPX30</b> (التطبيق، 10% حتى 30 ريال) و<b>NEW20</b> (للعملاء الجدد، 20% حتى 30 ريال)",
+    "price": 412.29,
+    "was_price": 509.0
   },
-  "last_template": 6,
-  "last_type": "LAMP",
-  "last_fee_bucket": "home_grocery_outdoor_appliances_pets_toys"
+  "last_template": 2,
+  "last_type": "ONBOARD_CAMERA",
+  "last_fee_bucket": "electronics_pc_wireless_camera_video_games_giftcard"
 }
