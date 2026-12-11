@@ -2796,6 +2796,12 @@
       "posted_at": "2026-12-11T20:35:09+0300",
       "template_id": 3,
       "code": "DCM43"
+    },
+    {
+      "store_key": "noon",
+      "posted_at": "2026-12-11T20:40:09+0300",
+      "template_id": 3,
+      "code": "NDX13"
     }
   ]
 }
