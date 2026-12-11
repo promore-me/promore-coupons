@@ -6010,30 +6010,47 @@
       "url": "https://www.amazon.sa/dp/B0FKNB556Z?tag=pmme06-21",
       "price": 430.95,
       "was_price": 507.0
+    },
+    {
+      "asin": "B0CZ9LH53B",
+      "ts": "2026-12-11T21:20:09+00:00",
+      "discount_percent": 44,
+      "name": "انكر باور بانك من زولو",
+      "title": "انكر باور بانك من زولو، شاحن محمول عالي السرعة 20,000mAh 30 واط مع كيبل | ترقية 2025، شحن سريع، متوافق مع سلسلة ايفون 18/17/16/15 وسامسونج جالاكسي S26/S25 والمزيد",
+      "product_key": [
+        "انكر",
+        "باور",
+        "بانك",
+        "من",
+        "زولو"
+      ],
+      "url": "https://www.amazon.sa/dp/B0CZ9LH53B?tag=pmme06-21",
+      "price": 138.99,
+      "was_price": 249.0
     }
   ],
   "last_draft": {
-    "asin": "B0FKNB556Z",
-    "template": 1,
+    "asin": "B0CZ9LH53B",
+    "template": 3,
     "cta": null,
-    "product_type": "HANDBAG",
-    "discount_percent": 15,
-    "name": "شنطة كارمين بيد علوية من جيه دبليو باي",
-    "title": "شنطة كارمين بيد علوية للنساء من جيه دبليو باي",
-    "url": "https://www.amazon.sa/dp/B0FKNB556Z?tag=pmme06-21",
-    "fee_bucket": "luggage_apparel_shoes",
-    "fee_rate": 0.09,
-    "estimated_commission": 38.7855,
-    "ts": "2026-12-11T21:15:27+00:00",
+    "product_type": "POWER_BANK",
+    "discount_percent": 44,
+    "name": "انكر باور بانك من زولو",
+    "title": "انكر باور بانك من زولو، شاحن محمول عالي السرعة 20,000mAh 30 واط مع كيبل | ترقية 2025، شحن سريع، متوافق مع سلسلة ايفون 18/17/16/15 وسامسونج جالاكسي S26/S25 والمزيد",
+    "url": "https://www.amazon.sa/dp/B0CZ9LH53B?tag=pmme06-21",
+    "fee_bucket": "electronics_pc_wireless_camera_video_games_giftcard",
+    "fee_rate": 0.02,
+    "estimated_commission": 2.7798,
+    "ts": "2026-12-11T21:20:08+00:00",
     "promo_codes": [
-      "APPX30",
-      "NEW20"
+      "NEW20",
+      "APPX30"
     ],
-    "promo_line": "🎟️ كود إضافي: <b>APPX30</b> (التطبيق، 10% حتى 30 ريال) و<b>NEW20</b> (للعملاء الجدد، 20% حتى 30 ريال)",
-    "price": 430.95,
-    "was_price": 507.0
+    "promo_line": "🎟️ كود إضافي: <b>NEW20</b> (للعملاء الجدد، 20% حتى 30 ريال) و<b>APPX30</b> (التطبيق، 10% حتى 30 ريال)",
+    "price": 138.99,
+    "was_price": 249.0
   },
-  "last_template": 1,
-  "last_type": "HANDBAG",
-  "last_fee_bucket": "luggage_apparel_shoes"
+  "last_template": 3,
+  "last_type": "POWER_BANK",
+  "last_fee_bucket": "electronics_pc_wireless_camera_video_games_giftcard"
 }
