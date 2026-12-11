@@ -5701,30 +5701,50 @@
       "url": "https://www.amazon.sa/dp/B0H9LSMHWC?tag=pmme06-21",
       "price": 1599.98,
       "was_price": 1999.99
+    },
+    {
+      "asin": "B0CZ9M6X8Q",
+      "ts": "2026-12-11T12:00:08+00:00",
+      "discount_percent": 35,
+      "name": "شاحن باور بانك زولو 10000 مللي من انكر",
+      "title": "شاحن باور بانك زولو 10000 مللي امبير في الساعة بقدرة 30 واط من انكر، شاحن محمول فائق السرعة بكيبل USB-C مدمج متوافق مع سلسلة آيفون 15/16/17 وجالكسي والمزيد - أسود",
+      "product_key": [
+        "شاحن",
+        "باور",
+        "بانك",
+        "زولو",
+        "10000",
+        "مللي",
+        "من",
+        "انكر"
+      ],
+      "url": "https://www.amazon.sa/dp/B0CZ9M6X8Q?tag=pmme06-21",
+      "price": 108.78,
+      "was_price": 168.0
     }
   ],
   "last_draft": {
-    "asin": "B0H9LSMHWC",
-    "template": 6,
+    "asin": "B0CZ9M6X8Q",
+    "template": 3,
     "cta": null,
-    "product_type": "NOTEBOOK_COMPUTER",
-    "discount_percent": 20,
-    "name": "لابتوب ACEMAGIC 15.6\" من جيجابايت",
-    "title": "لابتوب ACEMAGIC 15.6\"، معالج رباعي النواة N95 (يصل إلى 3.4 جيجاهرتز)، رام DDR4 سعة 16 جيجابايت، SSD سعة 256 جيجابايت، أجهزة كمبيوتر محمولة بنظام ويندوز 11 برو",
-    "url": "https://www.amazon.sa/dp/B0H9LSMHWC?tag=pmme06-21",
+    "product_type": "POWER_BANK",
+    "discount_percent": 35,
+    "name": "شاحن باور بانك زولو 10000 مللي من انكر",
+    "title": "شاحن باور بانك زولو 10000 مللي امبير في الساعة بقدرة 30 واط من انكر، شاحن محمول فائق السرعة بكيبل USB-C مدمج متوافق مع سلسلة آيفون 15/16/17 وجالكسي والمزيد - أسود",
+    "url": "https://www.amazon.sa/dp/B0CZ9M6X8Q?tag=pmme06-21",
     "fee_bucket": "electronics_pc_wireless_camera_video_games_giftcard",
     "fee_rate": 0.02,
-    "estimated_commission": 31.9996,
-    "ts": "2026-12-11T11:45:07+00:00",
+    "estimated_commission": 2.1756,
+    "ts": "2026-12-11T12:00:07+00:00",
     "promo_codes": [
       "APPX30",
       "NEW20"
     ],
     "promo_line": "🎟️ كود إضافي: <b>APPX30</b> (التطبيق، 10% حتى 30 ريال) و<b>NEW20</b> (للعملاء الجدد، 20% حتى 30 ريال)",
-    "price": 1599.98,
-    "was_price": 1999.99
+    "price": 108.78,
+    "was_price": 168.0
   },
-  "last_template": 6,
-  "last_type": "NOTEBOOK_COMPUTER",
+  "last_template": 3,
+  "last_type": "POWER_BANK",
   "last_fee_bucket": "electronics_pc_wireless_camera_video_games_giftcard"
 }
