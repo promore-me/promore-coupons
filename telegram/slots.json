@@ -6926,6 +6926,15 @@
       "message_id": 2574,
       "event_id": null,
       "ts": "2026-12-11T22:40:06+03:00"
+    },
+    "2026-12-11T22:45": {
+      "kind": "coupon",
+      "asin": null,
+      "store_key": "toyou",
+      "code": null,
+      "message_id": 2575,
+      "event_id": null,
+      "ts": "2026-12-11T22:45:06+03:00"
     }
   }
 }
