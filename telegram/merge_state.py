@@ -15,6 +15,7 @@ LEDGER_FILES = (
     "telegram/slots.json",
     "telegram/amazon_posted.json",
     "telegram/coupon_posted.json",
+    "telegram/aliexpress_posted.json",
     "telegram/event_posted.json",
     "telegram/ops.json",
     "amazon-deals/posted.json",
@@ -78,7 +79,7 @@ def union_posted_list(a, b) -> list:
         if not isinstance(row, dict):
             continue
         key = (
-            str(row.get("asin") or row.get("event_id") or row.get("store_key") or ""),
+            str(row.get("asin") or row.get("event_id") or row.get("store_key") or row.get("product_id") or ""),
             _ts(row),
         )
         if not key[0] and not key[1]:
@@ -134,7 +135,22 @@ def union_slots(a: dict, b: dict) -> dict:
                 continue
             elif str(entry.get("ts") or "") > str(cur.get("ts") or ""):
                 posted[key] = entry
-    return {"posted_slots": dict(sorted(posted.items()))}
+    out = {"posted_slots": dict(sorted(posted.items()))}
+    campaigns = {}
+    for src in (a, b):
+        if not isinstance(src, dict):
+            continue
+        for eid, row in (src.get("campaigns") or {}).items():
+            if not eid or not isinstance(row, dict):
+                continue
+            cur = campaigns.get(eid)
+            stamp = str(row.get("updated_at") or row.get("ends_at") or "")
+            cur_stamp = str((cur or {}).get("updated_at") or (cur or {}).get("ends_at") or "")
+            if cur is None or stamp >= cur_stamp:
+                campaigns[eid] = row
+    if campaigns:
+        out["campaigns"] = campaigns
+    return out
 
 
 def union_posted_file(a, b) -> dict:

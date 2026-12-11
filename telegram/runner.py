@@ -1,12 +1,13 @@
 #!/usr/bin/env python3
 """Long-running Telegram slot runner for GitHub Actions.
 
-Wakes at each scheduled slot from schedule.json (peak-aware, 5-30 minute
+Wakes at each scheduled slot from schedule.json (peak-aware, 15-30 minute
 gaps, no slots in stop windows) and posts it via hourly.py (slots.json
-ledger). In stop windows it just sleeps (waking at most every 30 minutes
-for join counts), and still re-dispatches its successor on time. Pushes
-tg-state after every change, and also runs the daily digest and Friday
-pin at their times. After about 5h40m it exits so the workflow can
+ledger). It also wakes at least every couple of minutes so a newly synced
+sale campaign can be announced without waiting for the next slot. In stop
+windows it otherwise just sleeps, and still re-dispatches its successor on
+time. Pushes tg-state after every change, and also runs the daily digest
+and Friday pin at their times. After about 5h40m it exits so the workflow can
 stay under the 6h job limit; a successor is dispatched ~15 minutes
 before the deadline.
 
@@ -50,6 +51,8 @@ STATE_ADD_PATHS = (
     "telegram", "amazon-deals", "coupons", "README.md", ".gitignore", "team-log.md",
 )
 MAX_IDLE_SLEEP_SEC = int(os.environ.get("MAX_IDLE_SLEEP_SEC", "1800"))
+# A new event_pending.json / active campaign should not wait out a whole slot.
+CAMPAIGN_POLL_SEC = int(os.environ.get("CAMPAIGN_POLL_SEC", "120"))
 sys.path.insert(0, str(Path(__file__).resolve().parent))
 import schedule as sched  # noqa: E402
 PYTHON = sys.executable or "/usr/bin/python3"
@@ -61,7 +64,7 @@ def now_riyadh() -> datetime:
 
 def _redact(text) -> str:
     s = str(text)
-    for key in ("TG_BOT_TOKEN", "GITHUB_TOKEN", "GH_TOKEN"):
+    for key in ("TG_BOT_TOKEN", "GITHUB_TOKEN", "GH_TOKEN", "ALIEXPRESS_APP_SECRET", "ALIEXPRESS_APP_KEY"):
         tok = os.environ.get(key) or ""
         if tok:
             s = s.replace(tok, "***")
@@ -285,7 +288,7 @@ def run_py(script: Path, extra: list[str] | None = None) -> int:
 
 def open_slot_key(now: datetime) -> str | None:
     """Key of the due, still-unfilled schedule slot (digest/share take one so
-    they never land within the 5-minute gap of a deal post)."""
+    they never land within the 15-minute gap of a deal post)."""
     try:
         due = sched.due_slot(sched.load_config(), now)
     except Exception as exc:
@@ -356,27 +359,33 @@ def maybe_digest_or_pin(now: datetime) -> str | None:
 
 
 def seconds_until_next_wake(now: datetime) -> tuple[float, str]:
-    """Seconds to the next schedule slot (or Friday 09:02 pin), capped at 30m."""
+    """Seconds to the next schedule slot (or Friday 09:02 pin).
+
+    Capped at 30 minutes, and also at CAMPAIGN_POLL_SEC so a campaign file
+    synced mid-slot is announced without waiting for the next grid time.
+    """
     targets: list[tuple[datetime, str]] = []
     try:
         nxt = sched.next_slot(sched.load_config(), now)
         if nxt:
             targets.append((nxt[0] + timedelta(seconds=WAKE_GRACE_SEC), f"slot {nxt[0].strftime('%a %H:%M')} (every {nxt[1]}m)"))
     except Exception as exc:
-        log(f"warn: schedule: {exc}; falling back to 10-minute wakes")
-        minute = (now.minute // 10) * 10
+        log(f"warn: schedule: {exc}; falling back to 15-minute wakes")
+        minute = (now.minute // 15) * 15
         slot = now.replace(minute=minute, second=0, microsecond=0)
-        targets.append((slot + timedelta(minutes=10, seconds=WAKE_GRACE_SEC), "fallback 10m"))
+        targets.append((slot + timedelta(minutes=15, seconds=WAKE_GRACE_SEC), "fallback 15m"))
     if now.weekday() == 4:
         pin_at = now.replace(hour=9, minute=2, second=0, microsecond=0)
         if now < pin_at:
             targets.append((pin_at, "Friday pin"))
     if not targets:
-        return float(MAX_IDLE_SLEEP_SEC), "idle"
+        return float(min(MAX_IDLE_SLEEP_SEC, CAMPAIGN_POLL_SEC)), "idle"
     when, label = min(targets)
     secs = (when - now).total_seconds()
     if secs > MAX_IDLE_SLEEP_SEC:
-        return float(MAX_IDLE_SLEEP_SEC), f"idle check (next {label})"
+        secs, label = float(MAX_IDLE_SLEEP_SEC), f"idle check (next {label})"
+    if secs > CAMPAIGN_POLL_SEC:
+        return float(CAMPAIGN_POLL_SEC), f"campaign check (next {label})"
     return max(1.0, secs), label
 
 
