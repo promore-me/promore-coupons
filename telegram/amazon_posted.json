@@ -5663,30 +5663,50 @@
       "url": "https://www.amazon.sa/dp/B0FDKK9WW1?tag=pmme06-21",
       "price": 1399.0,
       "was_price": 1999.0
+    },
+    {
+      "asin": "B0CVVSP918",
+      "ts": "2026-12-11T11:36:53+00:00",
+      "discount_percent": 18,
+      "name": "مكتب وقوف كهربائي قابل لتعديل الارتفاع من فاساجيل",
+      "title": "مكتب وقوف كهربائي قابل لتعديل الارتفاع مع 4 إعدادات ذاكرة للارتفاع وجيب تخزين للمكتب المنزلي والدراسة LSD136W02 من فاساجيل، 70 سم × 1.6 م × (72 سم - 1.2 م)، أبيض (Cloud White)",
+      "product_key": [
+        "مكتب",
+        "قوف",
+        "كهربايي",
+        "قابل",
+        "لتعديل",
+        "الارتفاع",
+        "من",
+        "فاساجيل"
+      ],
+      "url": "https://www.amazon.sa/dp/B0CVVSP918?tag=pmme06-21",
+      "price": 575.99,
+      "was_price": 704.99
     }
   ],
   "last_draft": {
-    "asin": "B0FDKK9WW1",
-    "template": 2,
+    "asin": "B0CVVSP918",
+    "template": 0,
     "cta": null,
-    "product_type": "SECURITY_CAMERA",
-    "discount_percent": 30,
-    "name": "يوفي سيكيوريتي مجموعة كاميرات سولو كام E42 2",
-    "title": "يوفي سيكيوريتي مجموعة كاميرات سولو كام E42 2 كاميرا تعمل بالطاقة الشمسية | كاميرا مراقبة للمنزل، تتبع الحركة بالذكاء الاصطناعي، الدوران والإمالة، ضوء ستروب، التعرف على الوجه، بدون رسوم شهرية",
-    "url": "https://www.amazon.sa/dp/B0FDKK9WW1?tag=pmme06-21",
-    "fee_bucket": "electronics_pc_wireless_camera_video_games_giftcard",
-    "fee_rate": 0.02,
-    "estimated_commission": 27.98,
-    "ts": "2026-12-11T10:00:43+00:00",
+    "product_type": "DESK",
+    "discount_percent": 18,
+    "name": "مكتب وقوف كهربائي قابل لتعديل الارتفاع من فاساجيل",
+    "title": "مكتب وقوف كهربائي قابل لتعديل الارتفاع مع 4 إعدادات ذاكرة للارتفاع وجيب تخزين للمكتب المنزلي والدراسة LSD136W02 من فاساجيل، 70 سم × 1.6 م × (72 سم - 1.2 م)، أبيض (Cloud White)",
+    "url": "https://www.amazon.sa/dp/B0CVVSP918?tag=pmme06-21",
+    "fee_bucket": "furniture_music_office_tools",
+    "fee_rate": 0.05,
+    "estimated_commission": 28.7995,
+    "ts": "2026-12-11T11:36:52+00:00",
     "promo_codes": [
-      "APPX30",
-      "NEW20"
+      "NEW20",
+      "APPX30"
     ],
-    "promo_line": "🎟️ كود إضافي: <b>APPX30</b> (التطبيق، 10% حتى 30 ريال) و<b>NEW20</b> (للعملاء الجدد، 20% حتى 30 ريال)",
-    "price": 1399.0,
-    "was_price": 1999.0
+    "promo_line": "🎟️ كود إضافي: <b>NEW20</b> (للعملاء الجدد، 20% حتى 30 ريال) و<b>APPX30</b> (التطبيق، 10% حتى 30 ريال)",
+    "price": 575.99,
+    "was_price": 704.99
   },
-  "last_template": 2,
-  "last_type": "SECURITY_CAMERA",
-  "last_fee_bucket": "electronics_pc_wireless_camera_video_games_giftcard"
+  "last_template": 0,
+  "last_type": "DESK",
+  "last_fee_bucket": "furniture_music_office_tools"
 }

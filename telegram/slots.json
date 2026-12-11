@@ -6621,6 +6621,15 @@
       "message_id": 2539,
       "event_id": null,
       "ts": "2026-12-11T13:00:06+03:00"
+    },
+    "2026-12-11T14:30": {
+      "kind": "amazon",
+      "asin": "B0CVVSP918",
+      "store_key": null,
+      "code": null,
+      "message_id": 2540,
+      "event_id": null,
+      "ts": "2026-12-11T14:36:31+03:00"
     }
   }
 }
