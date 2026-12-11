@@ -293,3 +293,4 @@
 2026-12-11 | telegram | كوبون+hm | https://t.me/promoredotme/2556
 2026-12-11 | telegram | كوبون+namshi | https://t.me/promoredotme/2557
 2026-12-11 | telegram | كوبون+sun-and-sand-sports | https://t.me/promoredotme/2558
+2026-12-11 | telegram | كوبون+metro-brazil | https://t.me/promoredotme/2559
