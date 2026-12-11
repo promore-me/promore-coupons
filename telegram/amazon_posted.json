@@ -5892,30 +5892,49 @@
       "url": "https://www.amazon.sa/dp/B0F37S39N6?tag=pmme06-21",
       "price": 219.98,
       "was_price": 259.99
+    },
+    {
+      "asin": "B0DXK8ZGLD",
+      "ts": "2026-12-11T18:10:09+00:00",
+      "discount_percent": 33,
+      "name": "كرسي تنفيذي من إيفوماو للمكتب و العمل",
+      "title": "كرسي تنفيذي من إيفوماو للمكتب و العمل بارتفاع قابل للتعديل و دوار، مصنوع من الجلد و المعدن، باللون الأخضر | 23.5\" Wide Dual-Layer Foam Cushion, 135° Reclining PU Leather Desk Seat with Footrest, Independent Movable Lumbar Pillow",
+      "product_key": [
+        "كرسي",
+        "تنفيذي",
+        "من",
+        "ايفوماو",
+        "للمكتب",
+        "و",
+        "العمل"
+      ],
+      "url": "https://www.amazon.sa/dp/B0DXK8ZGLD?tag=pmme06-21",
+      "price": 868.97,
+      "was_price": 1299.0
     }
   ],
   "last_draft": {
-    "asin": "B0F37S39N6",
-    "template": 3,
+    "asin": "B0DXK8ZGLD",
+    "template": 5,
     "cta": null,
-    "product_type": "ANTI_FATIGUE_FLOOR_MAT",
-    "discount_percent": 15,
-    "name": "بساط أرضيات للصالة الرياضية من فوم ايفا",
-    "title": "بساط أرضيات للصالة الرياضية، بساط متداخل من فوم ايفا عالي الكثافة، قطع فوم متشابكة لتغطية أرضيات الصالات الرياضية المنزلية وغرف اللعب والمرائب والمطابخ من 12 قطعة من ايرهوب",
-    "url": "https://www.amazon.sa/dp/B0F37S39N6?tag=pmme06-21",
-    "fee_bucket": "baby_beauty_health_sports_auto",
-    "fee_rate": 0.07,
-    "estimated_commission": 15.3986,
-    "ts": "2026-12-11T18:05:27+00:00",
+    "product_type": "CHAIR",
+    "discount_percent": 33,
+    "name": "كرسي تنفيذي من إيفوماو للمكتب و العمل",
+    "title": "كرسي تنفيذي من إيفوماو للمكتب و العمل بارتفاع قابل للتعديل و دوار، مصنوع من الجلد و المعدن، باللون الأخضر | 23.5\" Wide Dual-Layer Foam Cushion, 135° Reclining PU Leather Desk Seat with Footrest, Independent Movable Lumbar Pillow",
+    "url": "https://www.amazon.sa/dp/B0DXK8ZGLD?tag=pmme06-21",
+    "fee_bucket": "furniture_music_office_tools",
+    "fee_rate": 0.05,
+    "estimated_commission": 43.4485,
+    "ts": "2026-12-11T18:10:08+00:00",
     "promo_codes": [
-      "APPX30",
-      "NEW20"
+      "NEW20",
+      "APPX30"
     ],
-    "promo_line": "🎟️ كود إضافي: <b>APPX30</b> (التطبيق، 10% حتى 30 ريال) و<b>NEW20</b> (للعملاء الجدد، 20% حتى 30 ريال)",
-    "price": 219.98,
-    "was_price": 259.99
+    "promo_line": "🎟️ كود إضافي: <b>NEW20</b> (للعملاء الجدد، 20% حتى 30 ريال) و<b>APPX30</b> (التطبيق، 10% حتى 30 ريال)",
+    "price": 868.97,
+    "was_price": 1299.0
   },
-  "last_template": 3,
-  "last_type": "ANTI_FATIGUE_FLOOR_MAT",
-  "last_fee_bucket": "baby_beauty_health_sports_auto"
+  "last_template": 5,
+  "last_type": "CHAIR",
+  "last_fee_bucket": "furniture_music_office_tools"
 }
