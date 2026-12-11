@@ -5643,30 +5643,50 @@
       "url": "https://www.amazon.sa/dp/B0CYC4M34S?tag=pmme06-21",
       "price": 206.0,
       "was_price": 249.0
+    },
+    {
+      "asin": "B0FDKK9WW1",
+      "ts": "2026-12-11T10:00:44+00:00",
+      "discount_percent": 30,
+      "name": "يوفي سيكيوريتي مجموعة كاميرات سولو كام E42 2",
+      "title": "يوفي سيكيوريتي مجموعة كاميرات سولو كام E42 2 كاميرا تعمل بالطاقة الشمسية | كاميرا مراقبة للمنزل، تتبع الحركة بالذكاء الاصطناعي، الدوران والإمالة، ضوء ستروب، التعرف على الوجه، بدون رسوم شهرية",
+      "product_key": [
+        "يوفي",
+        "سيكيوريتي",
+        "مجموعه",
+        "كاميرات",
+        "سولو",
+        "كام",
+        "e42",
+        "2"
+      ],
+      "url": "https://www.amazon.sa/dp/B0FDKK9WW1?tag=pmme06-21",
+      "price": 1399.0,
+      "was_price": 1999.0
     }
   ],
   "last_draft": {
-    "asin": "B0CYC4M34S",
-    "template": 3,
+    "asin": "B0FDKK9WW1",
+    "template": 2,
     "cta": null,
     "product_type": "SECURITY_CAMERA",
-    "discount_percent": 17,
-    "name": "كاميرا مراقبة مزدوجة C7 بعدسات مزدوجة من ايفزيز",
-    "title": "كاميرا مراقبة مزدوجة C7 بعدسات مزدوجة 2K و2K وواي فاي ورؤية ليلية بألوان النجوم وكشف الانسان والحيوانات الاليفة وتتبع تلقائي ومكالمات ثنائية الاتجاه ووضع الدورية والتحكم في اليكسا وجوجل من ايفزيز",
-    "url": "https://www.amazon.sa/dp/B0CYC4M34S?tag=pmme06-21",
+    "discount_percent": 30,
+    "name": "يوفي سيكيوريتي مجموعة كاميرات سولو كام E42 2",
+    "title": "يوفي سيكيوريتي مجموعة كاميرات سولو كام E42 2 كاميرا تعمل بالطاقة الشمسية | كاميرا مراقبة للمنزل، تتبع الحركة بالذكاء الاصطناعي، الدوران والإمالة، ضوء ستروب، التعرف على الوجه، بدون رسوم شهرية",
+    "url": "https://www.amazon.sa/dp/B0FDKK9WW1?tag=pmme06-21",
     "fee_bucket": "electronics_pc_wireless_camera_video_games_giftcard",
     "fee_rate": 0.02,
-    "estimated_commission": 4.12,
-    "ts": "2026-12-11T08:00:07+00:00",
+    "estimated_commission": 27.98,
+    "ts": "2026-12-11T10:00:43+00:00",
     "promo_codes": [
-      "NEW20",
-      "APPX30"
+      "APPX30",
+      "NEW20"
     ],
-    "promo_line": "🎟️ كود إضافي: <b>NEW20</b> (للعملاء الجدد، 20% حتى 30 ريال) و<b>APPX30</b> (التطبيق، 10% حتى 30 ريال)",
-    "price": 206.0,
-    "was_price": 249.0
+    "promo_line": "🎟️ كود إضافي: <b>APPX30</b> (التطبيق، 10% حتى 30 ريال) و<b>NEW20</b> (للعملاء الجدد، 20% حتى 30 ريال)",
+    "price": 1399.0,
+    "was_price": 1999.0
   },
-  "last_template": 3,
+  "last_template": 2,
   "last_type": "SECURITY_CAMERA",
   "last_fee_bucket": "electronics_pc_wireless_camera_video_games_giftcard"
 }
