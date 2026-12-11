@@ -5623,30 +5623,50 @@
       "url": "https://www.amazon.sa/dp/B0H3399P28?tag=pmme06-21",
       "price": 412.29,
       "was_price": 509.0
+    },
+    {
+      "asin": "B0CYC4M34S",
+      "ts": "2026-12-11T08:00:08+00:00",
+      "discount_percent": 17,
+      "name": "كاميرا مراقبة مزدوجة C7 بعدسات مزدوجة من ايفزيز",
+      "title": "كاميرا مراقبة مزدوجة C7 بعدسات مزدوجة 2K و2K وواي فاي ورؤية ليلية بألوان النجوم وكشف الانسان والحيوانات الاليفة وتتبع تلقائي ومكالمات ثنائية الاتجاه ووضع الدورية والتحكم في اليكسا وجوجل من ايفزيز",
+      "product_key": [
+        "كاميرا",
+        "مراقبه",
+        "مزدوجه",
+        "c7",
+        "بعدسات",
+        "مزدوجه",
+        "من",
+        "ايفزيز"
+      ],
+      "url": "https://www.amazon.sa/dp/B0CYC4M34S?tag=pmme06-21",
+      "price": 206.0,
+      "was_price": 249.0
     }
   ],
   "last_draft": {
-    "asin": "B0H3399P28",
-    "template": 2,
+    "asin": "B0CYC4M34S",
+    "template": 3,
     "cta": null,
-    "product_type": "ONBOARD_CAMERA",
-    "discount_percent": 19,
-    "name": "كاميرا سيارة M550 ماكس ثلاث قنوات من جيجابايت",
-    "title": "كاميرا سيارة M550 ماكس ثلاث قنوات، أمامية 4K 1080P+ خلفية وداخلية 2.5K، مقاومة للحرارة رؤية ليلية ستار فيز 2، تقنية واي فاي وأجهزة تحديد المواقع الجغرافية، مراقبة 24 ساعة وبطاقة 64 جيجابايت من AZDOME",
-    "url": "https://www.amazon.sa/dp/B0H3399P28?tag=pmme06-21",
+    "product_type": "SECURITY_CAMERA",
+    "discount_percent": 17,
+    "name": "كاميرا مراقبة مزدوجة C7 بعدسات مزدوجة من ايفزيز",
+    "title": "كاميرا مراقبة مزدوجة C7 بعدسات مزدوجة 2K و2K وواي فاي ورؤية ليلية بألوان النجوم وكشف الانسان والحيوانات الاليفة وتتبع تلقائي ومكالمات ثنائية الاتجاه ووضع الدورية والتحكم في اليكسا وجوجل من ايفزيز",
+    "url": "https://www.amazon.sa/dp/B0CYC4M34S?tag=pmme06-21",
     "fee_bucket": "electronics_pc_wireless_camera_video_games_giftcard",
     "fee_rate": 0.02,
-    "estimated_commission": 8.2458,
-    "ts": "2026-12-11T07:40:07+00:00",
+    "estimated_commission": 4.12,
+    "ts": "2026-12-11T08:00:07+00:00",
     "promo_codes": [
-      "APPX30",
-      "NEW20"
+      "NEW20",
+      "APPX30"
     ],
-    "promo_line": "🎟️ كود إضافي: <b>APPX30</b> (التطبيق، 10% حتى 30 ريال) و<b>NEW20</b> (للعملاء الجدد، 20% حتى 30 ريال)",
-    "price": 412.29,
-    "was_price": 509.0
+    "promo_line": "🎟️ كود إضافي: <b>NEW20</b> (للعملاء الجدد، 20% حتى 30 ريال) و<b>APPX30</b> (التطبيق، 10% حتى 30 ريال)",
+    "price": 206.0,
+    "was_price": 249.0
   },
-  "last_template": 2,
-  "last_type": "ONBOARD_CAMERA",
+  "last_template": 3,
+  "last_type": "SECURITY_CAMERA",
   "last_fee_bucket": "electronics_pc_wireless_camera_video_games_giftcard"
 }
