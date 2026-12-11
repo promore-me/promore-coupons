@@ -6688,6 +6688,15 @@
     "2026-12-11T19:00": {
       "kind": "share",
       "ts": "2026-12-11T19:00:06+03:00"
+    },
+    "2026-12-11T19:10": {
+      "kind": "coupon",
+      "asin": null,
+      "store_key": "ezhire",
+      "code": null,
+      "message_id": 2548,
+      "event_id": null,
+      "ts": "2026-12-11T19:10:06+03:00"
     }
   }
 }
