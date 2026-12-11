@@ -5930,30 +5930,49 @@
       "url": "https://www.amazon.sa/dp/B0BY5FTXLM?tag=pmme06-21",
       "price": 899.98,
       "was_price": 1399.0
+    },
+    {
+      "asin": "B0FS7S3FZ8",
+      "ts": "2026-12-11T19:40:29+00:00",
+      "discount_percent": 25,
+      "name": "مكنسة دايسون V16™ المكبس للغواصة الرطبة والجافة",
+      "title": "مكنسة دايسون V16™ المكبس للغواصة الرطبة والجافة، اسود غير لامع | وقت تشغيل يصل الى 70 دقيقة | كشف الغبار بالليزر | ضغط الغبار كلين كومباكتور",
+      "product_key": [
+        "مكنسه",
+        "دايسون",
+        "v16tm",
+        "المكبس",
+        "للغواصه",
+        "الرطبه",
+        "الجافه"
+      ],
+      "url": "https://www.amazon.sa/dp/B0FS7S3FZ8?tag=pmme06-21",
+      "price": 3134.0,
+      "was_price": 4199.0
     }
   ],
   "last_draft": {
-    "asin": "B0BY5FTXLM",
-    "template": 3,
+    "asin": "B0FS7S3FZ8",
+    "template": 2,
     "cta": null,
-    "product_type": "CHAIR",
-    "discount_percent": 36,
-    "name": "كرسي تنفيذي من إيفوماو للمكتب و الألعاب",
-    "title": "كرسي تنفيذي من إيفوماو للمكتب و الألعاب و الدراسة بارتفاع قابل للتعديل و دوران 360 درجة، مصنوع من الجلد، بيج داكن | Comfortable 60cm wide dual layer cushion 135 recline PU leather desk chair with footrest and lumbar pillow",
-    "url": "https://www.amazon.sa/dp/B0BY5FTXLM?tag=pmme06-21",
-    "fee_bucket": "furniture_music_office_tools",
-    "fee_rate": 0.05,
-    "estimated_commission": 44.999,
-    "ts": "2026-12-11T18:15:08+00:00",
+    "product_type": "VACUUM_CLEANER",
+    "discount_percent": 25,
+    "name": "مكنسة دايسون V16™ المكبس للغواصة الرطبة والجافة",
+    "title": "مكنسة دايسون V16™ المكبس للغواصة الرطبة والجافة، اسود غير لامع | وقت تشغيل يصل الى 70 دقيقة | كشف الغبار بالليزر | ضغط الغبار كلين كومباكتور",
+    "url": "https://www.amazon.sa/dp/B0FS7S3FZ8?tag=pmme06-21",
+    "fee_bucket": "home_grocery_outdoor_appliances_pets_toys",
+    "fee_rate": 0.04,
+    "estimated_commission": 125.36,
+    "ts": "2026-12-11T19:40:27+00:00",
     "promo_codes": [
-      "APPX30",
-      "NEW20"
+      "NEW20",
+      "APPX30"
     ],
-    "promo_line": "🎟️ كود إضافي: <b>APPX30</b> (التطبيق، 10% حتى 30 ريال) و<b>NEW20</b> (للعملاء الجدد، 20% حتى 30 ريال)",
-    "price": 899.98,
-    "was_price": 1399.0
+    "promo_line": "🎟️ كود إضافي: <b>NEW20</b> (للعملاء الجدد، 20% حتى 30 ريال) و<b>APPX30</b> (التطبيق، 10% حتى 30 ريال)",
+    "price": 3134.0,
+    "was_price": 4199.0
   },
-  "last_template": 3,
-  "last_type": "CHAIR",
-  "last_fee_bucket": "furniture_music_office_tools"
+  "last_template": 2,
+  "last_type": "VACUUM_CLEANER",
+  "last_fee_bucket": "home_grocery_outdoor_appliances_pets_toys"
 }

@@ -308,3 +308,4 @@
 2026-12-11 | telegram | كوبون+vogacloset | https://t.me/promoredotme/2571
 2026-12-11 | telegram | كوبون+muji | https://t.me/promoredotme/2572
 2026-12-11 | telegram | كوبون+maje | https://t.me/promoredotme/2573
+2026-12-11 | telegram | أمازون | https://t.me/promoredotme/2574
