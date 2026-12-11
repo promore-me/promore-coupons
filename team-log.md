@@ -270,3 +270,4 @@
 2026-12-10 | telegram | كوبون+florose | https://t.me/promoredotme/2531
 2026-12-11 | telegram | أمازون | https://t.me/promoredotme/2533
 2026-12-11 | telegram | أمازون | https://t.me/promoredotme/2534
+2026-12-11 | telegram | أمازون | https://t.me/promoredotme/2535

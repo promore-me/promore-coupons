@@ -5562,30 +5562,52 @@
       "url": "https://www.amazon.sa/dp/B0C4ZJKRLY?tag=pmme06-21",
       "price": 1330.0,
       "was_price": 1676.51
+    },
+    {
+      "asin": "B0GTQZW3VG",
+      "ts": "2026-12-11T07:00:44+00:00",
+      "discount_percent": 15,
+      "name": "ماكينة نقش وقطع بالليزر M2 بقدرة 10 واط من xTool",
+      "title": "ماكينة نقش وقطع بالليزر M2 بقدرة 10 واط، كاميرتين مدمجتين، تصميم مغلق آمن من الفئة الأولى للأعمال اليدوية والمشروعات المنزلية، تدعم النقش بالليزر على الخشب والجلد واللباد والأقمشة والورق من xTool",
+      "product_key": [
+        "ماكينه",
+        "نقش",
+        "قطع",
+        "بالليزر",
+        "m2",
+        "بقدره",
+        "10",
+        "واط",
+        "من",
+        "xtool"
+      ],
+      "url": "https://www.amazon.sa/dp/B0GTQZW3VG?tag=pmme06-21",
+      "price": 2151.94,
+      "was_price": 2539.0
     }
   ],
   "last_draft": {
-    "asin": "B0C4ZJKRLY",
-    "template": 6,
+    "asin": "B0GTQZW3VG",
+    "template": 1,
     "cta": null,
-    "product_type": "NECKLACE",
-    "discount_percent": 21,
-    "name": "قلادة جيما من سواروفسكي",
-    "title": "قلادة جيما من سواروفسكي، فيرشيدين شليف، متعددة الألوان",
-    "url": "https://www.amazon.sa/dp/B0C4ZJKRLY?tag=pmme06-21",
-    "fee_bucket": "book_jewelry_watch",
-    "fee_rate": 0.08,
-    "estimated_commission": 106.4,
-    "ts": "2026-12-10T23:40:27+00:00",
+    "product_type": "TOOLS",
+    "discount_percent": 15,
+    "name": "ماكينة نقش وقطع بالليزر M2 بقدرة 10 واط من xTool",
+    "title": "ماكينة نقش وقطع بالليزر M2 بقدرة 10 واط، كاميرتين مدمجتين، تصميم مغلق آمن من الفئة الأولى للأعمال اليدوية والمشروعات المنزلية، تدعم النقش بالليزر على الخشب والجلد واللباد والأقمشة والورق من xTool",
+    "url": "https://www.amazon.sa/dp/B0GTQZW3VG?tag=pmme06-21",
+    "fee_bucket": "furniture_music_office_tools",
+    "fee_rate": 0.05,
+    "estimated_commission": 107.597,
+    "ts": "2026-12-11T07:00:43+00:00",
     "promo_codes": [
       "APPX30",
       "NEW20"
     ],
     "promo_line": "🎟️ كود إضافي: <b>APPX30</b> (التطبيق، 10% حتى 30 ريال) و<b>NEW20</b> (للعملاء الجدد، 20% حتى 30 ريال)",
-    "price": 1330.0,
-    "was_price": 1676.51
+    "price": 2151.94,
+    "was_price": 2539.0
   },
-  "last_template": 6,
-  "last_type": "NECKLACE",
-  "last_fee_bucket": "book_jewelry_watch"
+  "last_template": 1,
+  "last_type": "TOOLS",
+  "last_fee_bucket": "furniture_music_office_tools"
 }
