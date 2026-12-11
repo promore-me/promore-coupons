@@ -5856,30 +5856,47 @@
       "url": "https://www.amazon.sa/dp/B0D2HHDKTD?tag=pmme06-21",
       "price": 639.0,
       "was_price": 799.0
+    },
+    {
+      "asin": "B0H8XJN7P6",
+      "ts": "2026-12-11T17:15:07+00:00",
+      "discount_percent": 33,
+      "name": "كرسي مكتب قماشي من اكسيبيت",
+      "title": "كرسي مكتب قماشي مع مسند قدم، كرسي ألعاب بظهر مرتفع بإمالة من 90° إلى 155°، مسندان قابلان لتعديل الارتفاع ووسادة رأس من اكسيبيت، لون أسود",
+      "product_key": [
+        "كرسي",
+        "مكتب",
+        "قماشي",
+        "من",
+        "اكسيبيت"
+      ],
+      "url": "https://www.amazon.sa/dp/B0H8XJN7P6?tag=pmme06-21",
+      "price": 799.99,
+      "was_price": 1199.0
     }
   ],
   "last_draft": {
-    "asin": "B0D2HHDKTD",
-    "template": 3,
+    "asin": "B0H8XJN7P6",
+    "template": 5,
     "cta": null,
-    "product_type": "HEADPHONES",
-    "discount_percent": 20,
-    "name": "سماعات SHOKZ OpenRun Pro 2 Mini الرياضية",
-    "title": "سماعات SHOKZ OpenRun Pro 2 Mini الرياضية بالتوصيل العظمي، سماعات أذن مفتوحة لاسلكية مع بلوتوث 5.3، ميكروفونات لإلغاء الضوضاء، مقاومة للماء IP55، وقت تشغيل 12 ساعة للجري، شحن سريع USB-C، أسود",
-    "url": "https://www.amazon.sa/dp/B0D2HHDKTD?tag=pmme06-21",
-    "fee_bucket": "electronics_pc_wireless_camera_video_games_giftcard",
-    "fee_rate": 0.02,
-    "estimated_commission": 12.78,
-    "ts": "2026-12-11T17:05:06+00:00",
+    "product_type": "CHAIR",
+    "discount_percent": 33,
+    "name": "كرسي مكتب قماشي من اكسيبيت",
+    "title": "كرسي مكتب قماشي مع مسند قدم، كرسي ألعاب بظهر مرتفع بإمالة من 90° إلى 155°، مسندان قابلان لتعديل الارتفاع ووسادة رأس من اكسيبيت، لون أسود",
+    "url": "https://www.amazon.sa/dp/B0H8XJN7P6?tag=pmme06-21",
+    "fee_bucket": "furniture_music_office_tools",
+    "fee_rate": 0.05,
+    "estimated_commission": 39.9995,
+    "ts": "2026-12-11T17:15:06+00:00",
     "promo_codes": [
-      "NEW20",
-      "APPX30"
+      "APPX30",
+      "NEW20"
     ],
-    "promo_line": "🎟️ كود إضافي: <b>NEW20</b> (للعملاء الجدد، 20% حتى 30 ريال) و<b>APPX30</b> (التطبيق، 10% حتى 30 ريال)",
-    "price": 639.0,
-    "was_price": 799.0
+    "promo_line": "🎟️ كود إضافي: <b>APPX30</b> (التطبيق، 10% حتى 30 ريال) و<b>NEW20</b> (للعملاء الجدد، 20% حتى 30 ريال)",
+    "price": 799.99,
+    "was_price": 1199.0
   },
-  "last_template": 3,
-  "last_type": "HEADPHONES",
-  "last_fee_bucket": "electronics_pc_wireless_camera_video_games_giftcard"
+  "last_template": 5,
+  "last_type": "CHAIR",
+  "last_fee_bucket": "furniture_music_office_tools"
 }
