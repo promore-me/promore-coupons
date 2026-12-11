@@ -6706,6 +6706,15 @@
       "message_id": 2549,
       "event_id": null,
       "ts": "2026-12-11T19:30:06+03:00"
+    },
+    "2026-12-11T19:40": {
+      "kind": "coupon",
+      "asin": null,
+      "store_key": "jeeny",
+      "code": null,
+      "message_id": 2550,
+      "event_id": null,
+      "ts": "2026-12-11T19:40:06+03:00"
     }
   }
 }

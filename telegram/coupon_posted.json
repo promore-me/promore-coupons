@@ -2754,6 +2754,12 @@
       "posted_at": "2026-12-11T19:10:08+0300",
       "template_id": 3,
       "code": "ARABIC"
+    },
+    {
+      "store_key": "jeeny",
+      "posted_at": "2026-12-11T19:40:08+0300",
+      "template_id": 3,
+      "code": "AAKW"
     }
   ]
 }
