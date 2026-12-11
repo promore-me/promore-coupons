@@ -315,3 +315,4 @@
 2026-12-11 | telegram | أمازون | https://t.me/promoredotme/2578
 2026-12-11 | telegram | كوبون+watsons | https://t.me/promoredotme/2579
 2026-12-11 | telegram | كوبون+raising-canes | https://t.me/promoredotme/2580
+2026-12-11 | telegram | كوبون+under-500 | https://t.me/promoredotme/2581

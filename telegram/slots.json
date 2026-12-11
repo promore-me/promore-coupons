@@ -6980,6 +6980,15 @@
       "message_id": 2580,
       "event_id": null,
       "ts": "2026-12-11T23:10:06+03:00"
+    },
+    "2026-12-11T23:15": {
+      "kind": "coupon",
+      "asin": null,
+      "store_key": "under-500",
+      "code": null,
+      "message_id": 2581,
+      "event_id": null,
+      "ts": "2026-12-11T23:15:06+03:00"
     }
   }
 }
