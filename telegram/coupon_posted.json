@@ -2826,6 +2826,12 @@
       "posted_at": "2026-12-11T22:00:09+0300",
       "template_id": 3,
       "code": "BH54"
+    },
+    {
+      "store_key": "osma",
+      "posted_at": "2026-12-11T22:05:09+0300",
+      "template_id": 3,
+      "code": "GRR2"
     }
   ]
 }
