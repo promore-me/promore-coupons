@@ -6899,6 +6899,15 @@
       "message_id": 2571,
       "event_id": null,
       "ts": "2026-12-11T22:20:06+03:00"
+    },
+    "2026-12-11T22:25": {
+      "kind": "coupon",
+      "asin": null,
+      "store_key": "muji",
+      "code": null,
+      "message_id": 2572,
+      "event_id": null,
+      "ts": "2026-12-11T22:25:06+03:00"
     }
   }
 }
