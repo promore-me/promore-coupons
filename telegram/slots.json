@@ -7034,6 +7034,15 @@
       "message_id": 2586,
       "event_id": null,
       "ts": "2026-12-11T23:40:06+03:00"
+    },
+    "2026-12-11T23:45": {
+      "kind": "coupon",
+      "asin": null,
+      "store_key": "florose",
+      "code": null,
+      "message_id": 2587,
+      "event_id": null,
+      "ts": "2026-12-11T23:45:06+03:00"
     }
   }
 }
