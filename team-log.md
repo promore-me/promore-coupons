@@ -283,3 +283,4 @@
 2026-12-11 | telegram | أمازون | https://t.me/promoredotme/2545
 2026-12-11 | telegram | أمازون | https://t.me/promoredotme/2546
 2026-12-11 | telegram | كوبون+ezhire | https://t.me/promoredotme/2548
+2026-12-11 | telegram | أمازون | https://t.me/promoredotme/2549
