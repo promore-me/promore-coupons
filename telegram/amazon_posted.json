@@ -5949,30 +5949,51 @@
       "url": "https://www.amazon.sa/dp/B0FS7S3FZ8?tag=pmme06-21",
       "price": 3134.0,
       "was_price": 4199.0
+    },
+    {
+      "asin": "B0G819R2Q2",
+      "ts": "2026-12-11T19:50:08+00:00",
+      "discount_percent": 36,
+      "name": "شاشة العاب 24.5 انش 300 هرتز من جاوفولك",
+      "title": "شاشة العاب 24.5 انش 300 هرتز 1080 بكسل من جاوفولك | شاشة كمبيوتر FHD (1920x1080) بسرعة 1 مللي ثانية (GTG) فري سينك 280 شمعة لكل متر مربع 100% sRGB مناسبة للألعاب الرياضية",
+      "product_key": [
+        "شاشه",
+        "العاب",
+        "24",
+        "5",
+        "انش",
+        "300",
+        "هرتز",
+        "من",
+        "جاوفولك"
+      ],
+      "url": "https://www.amazon.sa/dp/B0G819R2Q2?tag=pmme06-21",
+      "price": 359.0,
+      "was_price": 559.99
     }
   ],
   "last_draft": {
-    "asin": "B0FS7S3FZ8",
-    "template": 2,
+    "asin": "B0G819R2Q2",
+    "template": 0,
     "cta": null,
-    "product_type": "VACUUM_CLEANER",
-    "discount_percent": 25,
-    "name": "مكنسة دايسون V16™ المكبس للغواصة الرطبة والجافة",
-    "title": "مكنسة دايسون V16™ المكبس للغواصة الرطبة والجافة، اسود غير لامع | وقت تشغيل يصل الى 70 دقيقة | كشف الغبار بالليزر | ضغط الغبار كلين كومباكتور",
-    "url": "https://www.amazon.sa/dp/B0FS7S3FZ8?tag=pmme06-21",
-    "fee_bucket": "home_grocery_outdoor_appliances_pets_toys",
-    "fee_rate": 0.04,
-    "estimated_commission": 125.36,
-    "ts": "2026-12-11T19:40:27+00:00",
+    "product_type": "MONITOR",
+    "discount_percent": 36,
+    "name": "شاشة العاب 24.5 انش 300 هرتز من جاوفولك",
+    "title": "شاشة العاب 24.5 انش 300 هرتز 1080 بكسل من جاوفولك | شاشة كمبيوتر FHD (1920x1080) بسرعة 1 مللي ثانية (GTG) فري سينك 280 شمعة لكل متر مربع 100% sRGB مناسبة للألعاب الرياضية",
+    "url": "https://www.amazon.sa/dp/B0G819R2Q2?tag=pmme06-21",
+    "fee_bucket": "electronics_pc_wireless_camera_video_games_giftcard",
+    "fee_rate": 0.02,
+    "estimated_commission": 7.18,
+    "ts": "2026-12-11T19:50:06+00:00",
     "promo_codes": [
-      "NEW20",
-      "APPX30"
+      "APPX30",
+      "NEW20"
     ],
-    "promo_line": "🎟️ كود إضافي: <b>NEW20</b> (للعملاء الجدد، 20% حتى 30 ريال) و<b>APPX30</b> (التطبيق، 10% حتى 30 ريال)",
-    "price": 3134.0,
-    "was_price": 4199.0
+    "promo_line": "🎟️ كود إضافي: <b>APPX30</b> (التطبيق، 10% حتى 30 ريال) و<b>NEW20</b> (للعملاء الجدد، 20% حتى 30 ريال)",
+    "price": 359.0,
+    "was_price": 559.99
   },
-  "last_template": 2,
-  "last_type": "VACUUM_CLEANER",
-  "last_fee_bucket": "home_grocery_outdoor_appliances_pets_toys"
+  "last_template": 0,
+  "last_type": "MONITOR",
+  "last_fee_bucket": "electronics_pc_wireless_camera_video_games_giftcard"
 }
