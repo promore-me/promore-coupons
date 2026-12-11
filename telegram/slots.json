@@ -6760,6 +6760,15 @@
       "message_id": 2555,
       "event_id": null,
       "ts": "2026-12-11T20:15:06+03:00"
+    },
+    "2026-12-11T20:20": {
+      "kind": "coupon",
+      "asin": null,
+      "store_key": "hm",
+      "code": null,
+      "message_id": 2556,
+      "event_id": null,
+      "ts": "2026-12-11T20:20:06+03:00"
     }
   }
 }
