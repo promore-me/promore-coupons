@@ -53,6 +53,9 @@ PROMO_SRC="${AMAZON_PROMO_CODES:-/workspace/social/state/amazon_promo_codes.json
 copy_if "$PROMO_SRC" "$WORKDIR/amazon-deals/amazon_promo_codes.json"
 copy_if "$COUPONS_SRC/posted.json" "$WORKDIR/coupons/posted.json"
 copy_if "$COUPONS_SRC/demand.json" "$WORKDIR/coupons/demand.json"
+# Secret-free AliExpress product pool (affiliate links already generated on the PC).
+ALI_SRC="${ALIEXPRESS_STATE_DIR:-/workspace/aliexpress}"
+copy_if "$ALI_SRC/pool_cache.json" "$WORKDIR/aliexpress/pool_cache.json"
 
 # Sale-event announcements: pull runner marks, push a pending caption only if not yet posted.
 TG_SRC="${TELEGRAM_STATE_DIR:-/workspace/telegram}"
@@ -76,11 +79,14 @@ sys.exit(0 if any((r or {}).get("event_id")==sys.argv[2] for r in rows) else 1)'
     rm -f "$TG_SRC/event_pending.json"
   fi
 fi
+# Live sale campaigns (Amazon and AliExpress). Kept after the first announcement
+# so hourly.py can post reminders until ends_at. No secrets in this file.
+copy_if "$TG_SRC/active_campaigns.json" "$WORKDIR/telegram/active_campaigns.json"
 
 cd "$WORKDIR"
 git config user.name "ProMore sync"
 git config user.email "promore-me@users.noreply.github.com"
-git add amazon-deals/posted.json amazon-deals/pool_cache.json amazon-deals/amazon_promo_codes.json coupons/posted.json coupons/demand.json telegram/event_pending.json 2>/dev/null || true
+git add amazon-deals/posted.json amazon-deals/pool_cache.json amazon-deals/amazon_promo_codes.json coupons/posted.json coupons/demand.json telegram/event_pending.json telegram/active_campaigns.json aliexpress/pool_cache.json 2>/dev/null || true
 if git diff --cached --quiet; then
   exit 0
 fi

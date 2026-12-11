@@ -37,6 +37,12 @@ def log_type(kind: str, item: dict | None = None) -> str:
     if kind == "coupon":
         store = item.get("store_key") or item.get("store") or "متجر"
         return f"كوبون+{store}"
+    if kind == "aliexpress":
+        return "علي+منتج"
+    if kind == "event":
+        source = "علي" if item.get("source") == "aliexpress" else "أمازون"
+        role = "تذكير" if item.get("role") == "reminder" else "حملة"
+        return f"{role}+{source}"
     return "أمازون"
 
 

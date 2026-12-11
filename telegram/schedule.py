@@ -40,7 +40,7 @@ def windows(cfg: dict, profile: str) -> list[tuple[int, int, int]]:
 
 
 def validate(cfg: dict) -> None:
-    gap = int(cfg.get("min_gap_minutes", 5))
+    gap = int(cfg.get("min_gap_minutes", 15))
     for key in DAY_KEYS:
         if cfg["days"].get(key) not in cfg["profiles"]:
             raise ValueError(f"schedule: day {key} has no profile")
@@ -140,13 +140,46 @@ def health(cfg: dict, last_post: datetime | None, now: datetime) -> dict:
     }
 
 
+def _mix(minutes: list[int], coupon_cd: int, ali_cd: int) -> tuple[int, int, int]:
+    """How many slots would be coupon / AliExpress / Amazon if each kind is always available.
+
+    Campaign announcements and reminders are extra and are not counted here.
+    """
+    last_coupon = None
+    last_ali = None
+    coupon = ali = amazon = 0
+    for m in minutes:
+        if last_coupon is None or m - last_coupon >= coupon_cd:
+            coupon += 1
+            last_coupon = m
+        elif last_ali is None or m - last_ali >= ali_cd:
+            ali += 1
+            last_ali = m
+        else:
+            amazon += 1
+    return coupon, ali, amazon
+
+
 def counts(cfg: dict) -> dict:
+    gap = int(cfg.get("min_gap_minutes", 15))
+    coupon_cd = int(cfg.get("coupon_cooldown_minutes", 90))
+    ali_cd = int(cfg.get("aliexpress_min_gap_minutes", 45))
     out = {}
     for name in cfg["profiles"]:
         ws = windows(cfg, name)
-        total = sum(len(range(a, b, e)) for a, b, e in ws)
-        peak = sum(len(range(a, b, e)) for a, b, e in ws if e == cfg.get("min_gap_minutes", 5))
-        out[name] = {"slots": total, "peak_5min_slots": peak, "amazon": (total + 1) // 2, "coupon": total // 2}
+        slot_minutes = []
+        for a, b, every in ws:
+            slot_minutes.extend(range(a, b, every))
+        total = len(slot_minutes)
+        peak = sum(len(range(a, b, e)) for a, b, e in ws if e == gap)
+        coupon, ali, amazon = _mix(slot_minutes, coupon_cd, ali_cd)
+        out[name] = {
+            "slots": total,
+            "peak_slots": peak,
+            "amazon": amazon,
+            "coupon": coupon,
+            "aliexpress": ali,
+        }
     return out
 
 

@@ -1,26 +1,48 @@
 #!/usr/bin/env python3
 """Telegram posts to @promoredotme on a peak-aware schedule (Asia/Riyadh).
 
-Slot times come from schedule.json (see schedule.py): every 5 minutes at peak,
-tapering to 10/15/20/30 and stopping off-peak, with separate weekday,
-Thursday, Friday and Saturday profiles.
+Slot times come from schedule.json (see schedule.py). No window is faster than
+every 15 minutes (min_gap_minutes). Quieter stretches stay at 20 or 30 minutes
+and stop off-peak, with separate weekday, Thursday, Friday and Saturday profiles.
 
-Mix is 1:1: each post alternates Amazon deal / coupon (from the ledger's last
-kind). If the wanted kind has nothing fresh (coupon stores/codes all inside their
-72h cooldown, or no unposted Amazon deal), the other kind is used; if neither
-has anything, the slot is skipped rather than reposting a duplicate.
+One post per due slot, and never within min_gap_minutes of the previous post.
+What fills the slot, unless --kind forces it:
 
-A late run posts only the most recently due slot (and only while still inside
-that slot's interval), never posts the same slot twice (slots.json ledger),
-and never posts within min_gap_minutes of the previous post.
+  1. A new sale-campaign announcement (event_pending.json, or a live campaign in
+     active_campaigns.json whose event_id has never been posted). This one may
+     cut in without waiting for the slot or the 15-minute gap. The same
+     event_id is never announced twice (event_posted.json).
+  2. A periodic reminder for a campaign that is still inside its start/end,
+     once campaign_reminder_gap_minutes (default 180) have passed since that
+     campaign's last announcement or reminder.
+  3. A coupon, when coupon_cooldown_minutes (default 90) have passed since the
+     last coupon row in slots.json. If nothing is fresh, fall through.
+  4. An AliExpress product, when aliexpress_min_gap_minutes (default 45) have
+     passed since the last aliexpress row. The product is chosen from the
+     secret-free pool at aliexpress/pool_cache.json. If the pool is missing or
+     used up, fall through.
+  5. An Amazon deal. This fills every remaining slot. A failed coupon or
+     AliExpress draft falls back here only. A cooldown that has not elapsed
+     is never used as a fallback.
+
+--kind amazon|coupon|aliexpress|event posts only that kind (no fallback).
+A late run posts only the most recently due slot, and never the same slot twice.
+
+Campaign files (no secrets), synced to tg-state like event_pending.json:
+
+  telegram/event_pending.json — one immediate announcement
+    {"event_id", "caption", "image_url"?, "source"?: "amazon"|"aliexpress",
+     "starts_at"?, "ends_at"?}
+
+  telegram/active_campaigns.json — campaigns that stay up for reminders
+    {"campaigns": [ same fields, with starts_at and ends_at ]}
+
+  aliexpress/pool_cache.json — see aliexpress/make_product_post.py
 
 Usage:
   python3 hourly.py
   python3 hourly.py --dry-run
-  python3 hourly.py --dry-run --ignore-schedule --kind amazon|coupon|event
-
-A pending Amazon sale-event announcement (telegram/event_pending.json, synced
-from the box onto tg-state) takes the next due slot in place of amazon/coupon.
+  python3 hourly.py --dry-run --ignore-schedule --kind amazon|coupon|aliexpress|event
 """
 from __future__ import annotations
 
@@ -50,6 +72,10 @@ COUPON_PY = COUPONS_CODE / "make_coupon_post.py"
 TG_POST_PY = CODE_DIR / "tg_post.py"
 AMAZON_TG_STATE = STATE_DIR / "amazon_posted.json"
 COUPON_TG_STATE = STATE_DIR / "coupon_posted.json"
+ALIEXPRESS_CODE = Path(os.environ.get("ALIEXPRESS_CODE_DIR", str(CODE_DIR.parent / "aliexpress"))).resolve()
+ALIEXPRESS_PY = ALIEXPRESS_CODE / "make_product_post.py"
+ALIEXPRESS_TG_STATE = STATE_DIR / "aliexpress_posted.json"
+ACTIVE_CAMPAIGNS = STATE_DIR / "active_campaigns.json"
 
 RIYADH = timezone(timedelta(hours=3))
 sys.path.insert(0, str(CODE_DIR))
@@ -82,9 +108,10 @@ def load_dotenv() -> None:
 
 def _redact(text) -> str:
     s = str(text)
-    tok = os.environ.get("TG_BOT_TOKEN") or ""
-    if tok:
-        s = s.replace(tok, "***")
+    for env_key in ("TG_BOT_TOKEN", "ALIEXPRESS_APP_SECRET", "ALIEXPRESS_APP_KEY"):
+        tok = os.environ.get(env_key) or ""
+        if tok:
+            s = s.replace(tok, "***")
     s = re.sub(r"bot[0-9]{6,}:[A-Za-z0-9_-]{20,}", "bot***", s)
     return s
 
@@ -142,18 +169,279 @@ def save_json(path: Path, data) -> None:
     tmp.replace(path)
 
 
+def parse_dt(value) -> datetime | None:
+    if not value or not isinstance(value, str):
+        return None
+    try:
+        dt = datetime.fromisoformat(value)
+    except ValueError:
+        return None
+    if dt.tzinfo is None:
+        return dt.replace(tzinfo=RIYADH)
+    return dt
+
+
 def last_post(slots: dict) -> tuple[datetime | None, str | None]:
     best_ts, best_kind = None, None
     for entry in (slots.get("posted_slots") or {}).values():
         if not isinstance(entry, dict) or not entry.get("ts"):
             continue
-        try:
-            ts = datetime.fromisoformat(entry["ts"])
-        except ValueError:
+        ts = parse_dt(entry.get("ts"))
+        if ts is None:
             continue
         if best_ts is None or ts > best_ts:
             best_ts, best_kind = ts, entry.get("kind")
     return best_ts, best_kind
+
+
+def last_kind_ts(slots: dict, kind: str) -> datetime | None:
+    best = None
+    for entry in (slots.get("posted_slots") or {}).values():
+        if not isinstance(entry, dict) or entry.get("kind") != kind:
+            continue
+        ts = parse_dt(entry.get("ts"))
+        if ts and (best is None or ts > best):
+            best = ts
+    return best
+
+
+def cooldown_elapsed(slots: dict, kind: str, now: datetime, minutes: int) -> bool:
+    """True when this kind has never been posted, or the cooldown has fully elapsed."""
+    last = last_kind_ts(slots, kind)
+    if last is None:
+        return True
+    return now - last >= timedelta(minutes=int(minutes))
+
+
+def coupon_cooldown_minutes(cfg: dict) -> int:
+    return int(cfg.get("coupon_cooldown_minutes", 90))
+
+
+def aliexpress_gap_minutes(cfg: dict) -> int:
+    return int(cfg.get("aliexpress_min_gap_minutes", 45))
+
+
+def reminder_gap_minutes(cfg: dict) -> int:
+    return int(cfg.get("campaign_reminder_gap_minutes", 180))
+
+
+def min_gap_delta(cfg: dict) -> timedelta:
+    """Minimum time between two channel posts. No slack: the gap is always at least this long."""
+    return timedelta(minutes=int(cfg.get("min_gap_minutes", 15)))
+
+
+def content_kinds(slots: dict, now: datetime, cfg: dict, forced: str | None = None) -> list[str]:
+    """Kinds to try, in order. An explicit kind is alone — no fallback.
+
+    Coupon and AliExpress are included only when their own cooldown has elapsed,
+    so a miss on Amazon cannot turn into a coupon or an AliExpress post early.
+    Amazon is the fill for every non-forced slot.
+    """
+    if forced in ("amazon", "coupon", "aliexpress"):
+        return [forced]
+    kinds = []
+    if cooldown_elapsed(slots, "coupon", now, coupon_cooldown_minutes(cfg)):
+        kinds.append("coupon")
+    if cooldown_elapsed(slots, "aliexpress", now, aliexpress_gap_minutes(cfg)):
+        kinds.append("aliexpress")
+    kinds.append("amazon")
+    return kinds
+
+
+def normalize_campaign(raw) -> dict | None:
+    if not isinstance(raw, dict):
+        return None
+    event_id = raw.get("event_id")
+    caption = raw.get("caption")
+    if not event_id or not caption:
+        return None
+    source = str(raw.get("source") or raw.get("platform") or "amazon").strip().lower()
+    if source in ("ali", "ali_express", "ali-express"):
+        source = "aliexpress"
+    if source not in ("amazon", "aliexpress"):
+        source = "amazon"
+    return {
+        "event_id": str(event_id),
+        "caption": caption,
+        "image_url": raw.get("image_url") or "",
+        "source": source,
+        "starts_at": raw.get("starts_at") or raw.get("start") or "",
+        "ends_at": raw.get("ends_at") or raw.get("end") or "",
+    }
+
+
+def campaigns_from_doc(data) -> list[dict]:
+    if isinstance(data, list):
+        rows = data
+    elif isinstance(data, dict):
+        if data.get("event_id") and data.get("caption"):
+            rows = [data]
+        else:
+            rows = data.get("campaigns") or []
+    else:
+        rows = []
+    out = []
+    for row in rows:
+        item = normalize_campaign(row)
+        if item:
+            out.append(item)
+    return out
+
+
+def campaign_started(campaign: dict, now: datetime) -> bool:
+    start = parse_dt(campaign.get("starts_at") or "")
+    return start is None or now >= start
+
+
+def campaign_ended(campaign: dict, now: datetime) -> bool:
+    end = parse_dt(campaign.get("ends_at") or "")
+    return end is not None and now >= end
+
+
+def in_reminder_window(campaign: dict, now: datetime) -> bool:
+    """Reminders need an end time and a clock that is still inside the campaign."""
+    if not parse_dt(campaign.get("ends_at") or ""):
+        return False
+    return campaign_started(campaign, now) and not campaign_ended(campaign, now)
+
+
+def campaign_history(slots: dict, posted_rows: list) -> tuple[set[str], dict]:
+    """event_ids already announced, and the latest announcement/reminder time of each."""
+    ids: set[str] = set()
+    last: dict[str, datetime] = {}
+
+    def consider(eid, ts_value) -> None:
+        if not eid:
+            return
+        eid = str(eid)
+        ids.add(eid)
+        ts = parse_dt(ts_value) if not isinstance(ts_value, datetime) else ts_value
+        if ts and (eid not in last or ts > last[eid]):
+            last[eid] = ts
+
+    for row in posted_rows or []:
+        if isinstance(row, dict):
+            consider(row.get("event_id"), row.get("ts"))
+    for entry in (slots.get("posted_slots") or {}).values():
+        if isinstance(entry, dict) and entry.get("kind") == "event":
+            consider(entry.get("event_id"), entry.get("ts"))
+    return ids, last
+
+
+def pick_announcement(pending, active, posted_ids: set[str], now: datetime) -> dict | None:
+    """A campaign that has never been announced.
+
+    event_pending.json is an explicit "post now" queue (dates optional).
+    A row that exists only in active_campaigns.json waits until its window is open.
+    """
+    if pending and pending.get("event_id") and pending.get("caption"):
+        if str(pending["event_id"]) not in posted_ids:
+            return pending
+    for campaign in active or []:
+        eid = str(campaign.get("event_id") or "")
+        if not eid or not campaign.get("caption") or eid in posted_ids:
+            continue
+        if not campaign_started(campaign, now) or campaign_ended(campaign, now):
+            continue
+        return campaign
+    return None
+
+
+def pick_reminder(campaigns, posted_ids: set[str], last_ts: dict, now: datetime, gap_minutes: int) -> dict | None:
+    """The live campaign whose last post is the oldest, once its reminder gap has elapsed."""
+    due = []
+    gap = timedelta(minutes=int(gap_minutes))
+    for campaign in campaigns or []:
+        eid = str(campaign.get("event_id") or "")
+        if not eid or not campaign.get("caption") or not in_reminder_window(campaign, now):
+            continue
+        if eid not in posted_ids and eid not in last_ts:
+            continue  # the announcement path owns the first post
+        last = last_ts.get(eid)
+        if last is None or now - last < gap:
+            continue
+        due.append((last, campaign))
+    if not due:
+        return None
+    due.sort(key=lambda pair: pair[0])
+    return due[0][1]
+
+
+def plan_post(
+    *,
+    now: datetime,
+    cfg: dict,
+    due: bool,
+    slot_posted: bool,
+    last_post_ts: datetime | None,
+    ignore_schedule: bool,
+    forced_kind: str | None,
+    pending,
+    active,
+    posted_ids: set[str],
+    last_event_ts: dict,
+    slots: dict,
+) -> dict:
+    """Decide the single post for this run.
+
+    Returns action announce | reminder | content | skip.
+    A new announcement bypasses the slot and the 15-minute gap. Everything else
+    (reminder, coupon, AliExpress, Amazon) waits for a free slot and the gap.
+    """
+    forced = forced_kind or ""
+    explicit_content = forced in ("amazon", "coupon", "aliexpress")
+
+    if not explicit_content:
+        announcement = pick_announcement(pending, active, posted_ids, now)
+        if announcement and forced in ("", "event"):
+            return {
+                "action": "announce",
+                "reason": "new campaign",
+                "campaign": announcement,
+                "kinds": [],
+                "bypass_gap": True,
+            }
+        if forced == "event":
+            return {"action": "skip", "reason": "no pending event", "campaign": None, "kinds": [], "bypass_gap": False}
+
+    if not due and not ignore_schedule:
+        return {"action": "skip", "reason": "no slot due", "campaign": None, "kinds": [], "bypass_gap": False}
+    if slot_posted and not ignore_schedule:
+        return {"action": "skip", "reason": "slot already posted", "campaign": None, "kinds": [], "bypass_gap": False}
+    if (
+        last_post_ts is not None
+        and now - last_post_ts < min_gap_delta(cfg)
+        and not ignore_schedule
+    ):
+        return {"action": "skip", "reason": "under the min gap", "campaign": None, "kinds": [], "bypass_gap": False}
+
+    if not explicit_content:
+        reminder = pick_reminder(active, posted_ids, last_event_ts, now, reminder_gap_minutes(cfg))
+        if reminder:
+            return {
+                "action": "reminder",
+                "reason": "campaign reminder",
+                "campaign": reminder,
+                "kinds": [],
+                "bypass_gap": False,
+            }
+
+    return {
+        "action": "content",
+        "reason": "slot",
+        "campaign": None,
+        "kinds": content_kinds(slots, now, cfg, forced or None),
+        "bypass_gap": False,
+    }
+
+
+def remember_campaign(slots: dict, campaign: dict, now: datetime) -> None:
+    """Keep a dated campaign in the slot ledger so reminders survive deletion of event_pending.json."""
+    if not campaign.get("ends_at"):
+        return
+    saved = dict(campaign)
+    saved["updated_at"] = now.isoformat(timespec="seconds")
+    slots.setdefault("campaigns", {})[str(campaign["event_id"])] = saved
 
 
 def slot_key(slot: datetime) -> str:
@@ -206,12 +494,38 @@ def draft_coupon() -> dict:
     return run_json([PYTHON, str(COUPON_PY), "--state", str(COUPON_TG_STATE)], timeout=240)
 
 
+def aliexpress_pool_path() -> Path:
+    override = os.environ.get("ALIEXPRESS_POOL")
+    if override:
+        return Path(override)
+    state_dir = os.environ.get("ALIEXPRESS_STATE_DIR")
+    if state_dir:
+        return Path(state_dir) / "pool_cache.json"
+    return STATE_DIR.parent / "aliexpress" / "pool_cache.json"
+
+
+def draft_aliexpress() -> dict:
+    """Read the synced pool. A missing script or pool is 'nothing fresh', not a failed run."""
+    if not ALIEXPRESS_PY.is_file():
+        return {"error": "not configured", "detail": "aliexpress/make_product_post.py is missing"}
+    return run_json(
+        [PYTHON, str(ALIEXPRESS_PY), "--state", str(ALIEXPRESS_TG_STATE), "--pool", str(aliexpress_pool_path())],
+        timeout=120,
+    )
+
+
 def mark_amazon(asin: str) -> dict:
     return run_json([PYTHON, str(AMAZON_PY), "--state", str(AMAZON_TG_STATE), "--mark", asin])
 
 
 def mark_coupon(store_key: str) -> dict:
     return run_json([PYTHON, str(COUPON_PY), "--state", str(COUPON_TG_STATE), "--mark", store_key])
+
+
+def mark_aliexpress(product_id: str) -> dict:
+    if not ALIEXPRESS_PY.is_file():
+        return {"error": "not configured"}
+    return run_json([PYTHON, str(ALIEXPRESS_PY), "--state", str(ALIEXPRESS_TG_STATE), "--mark", product_id])
 
 
 def post_telegram(text: str, photo: str | None = None) -> dict:
@@ -224,8 +538,10 @@ def post_telegram(text: str, photo: str | None = None) -> dict:
 def summarize(kind: str, item: dict) -> str:
     if kind == "amazon":
         return f"amazon asin={item.get('asin')} discount={item.get('discount_percent')}"
+    if kind == "aliexpress":
+        return f"aliexpress product={item.get('product_id')}"
     if kind == "event":
-        return f"event id={item.get('event_id')}"
+        return f"event id={item.get('event_id')} source={item.get('source')} role={item.get('role')}"
     return f"coupon store={item.get('store_key')} image={item.get('image_path')}"
 
 
@@ -277,15 +593,35 @@ def mark_event_posted(data, message_id):
     posted = load_json(EVENT_POSTED, {"posted": []})
     posted.setdefault("posted", []).append({
         "event_id": data.get("event_id"),
+        "source": data.get("source"),
         "ts": now_riyadh().isoformat(timespec="seconds"),
         "message_id": message_id,
     })
     posted["posted"] = posted["posted"][-100:]
     save_json(EVENT_POSTED, posted)
-    try:
-        EVENT_PENDING.unlink()
-    except FileNotFoundError:
-        pass
+    # Only clear the pending file when it is the campaign we just announced.
+    pending = load_json(EVENT_PENDING, None)
+    if isinstance(pending, dict) and str(pending.get("event_id") or "") == str(data.get("event_id") or ""):
+        try:
+            EVENT_PENDING.unlink()
+        except FileNotFoundError:
+            pass
+
+
+def load_active_campaigns() -> list[dict]:
+    return campaigns_from_doc(load_json(ACTIVE_CAMPAIGNS, None))
+
+
+def merged_campaigns(slots: dict) -> list[dict]:
+    """Ledger copies of announced campaigns, overlaid by active_campaigns.json (the file wins)."""
+    by_id = {}
+    for row in (slots.get("campaigns") or {}).values():
+        item = normalize_campaign(row)
+        if item:
+            by_id[item["event_id"]] = item
+    for item in load_active_campaigns():
+        by_id[item["event_id"]] = item
+    return list(by_id.values())
 
 
 def _arabic_amazon_links(text: str) -> str:
@@ -304,33 +640,47 @@ def _arabic_amazon_links(text: str) -> str:
     return re.sub(r"https?://(?:www\.)?amazon\.sa/[^\s<>\"']*", fix, text or "")
 
 
-def try_event():
-    data = load_event_pending()
-    if not data:
+def campaign_item(data: dict, role: str) -> dict | None:
+    if not data or not data.get("caption") or not data.get("event_id"):
         return None
-    item = {"text": utm.tag_promore_links(_arabic_amazon_links(data["caption"])), "image_path": None, "event_id": data["event_id"], "event": data}
+    item = {
+        "text": utm.tag_promore_links(_arabic_amazon_links(data["caption"])),
+        "image_path": None,
+        "event_id": data["event_id"],
+        "source": data.get("source") or "amazon",
+        "role": role,
+        "event": data,
+    }
     try:
         item["image_path"] = event_photo(data)
     except Exception as exc:
         log(f"event image download failed, posting text only: {exc}")
     return {"ok": True, "kind": "event", "item": item}
 
+
 def try_kind(kind: str) -> dict:
-    item = draft_amazon() if kind == "amazon" else draft_coupon()
+    if kind == "amazon":
+        item = draft_amazon()
+    elif kind == "aliexpress":
+        item = draft_aliexpress()
+    else:
+        item = draft_coupon()
     if item.get("error") or (kind == "amazon" and not item.get("asin")) or (
         kind == "coupon" and not item.get("store_key")
-    ):
+    ) or (kind == "aliexpress" and not item.get("product_id")):
         return {"ok": False, "kind": kind, "error": item.get("error") or "no item", "item": item}
     if kind == "coupon" and not item.get("image_path"):
         return {"ok": False, "kind": kind, "error": "coupon missing image_path", "item": item}
     item["text"] = utm.tag_promore_links(item.get("text") or "", coupon_page_only=(kind == "coupon"))
-    if kind == "amazon":
+    if kind in ("amazon", "aliexpress"):
         text = item.get("text") or ""
         if len(text) <= CAPTION_LIMIT and item.get("image_url"):
             try:
-                item["image_path"] = amazon_photo(item)
+                item["image_path"] = amazon_photo(item) if kind == "amazon" else download_photo(
+                    item.get("image_url") or "", STATE_DIR / "aliexpress_tmp.jpg"
+                )
             except Exception as exc:
-                log(f"amazon image download failed, posting text only: {exc}")
+                log(f"{kind} image download failed, posting text only: {exc}")
                 item["image_path"] = None
         else:
             item["image_path"] = None
@@ -338,34 +688,60 @@ def try_kind(kind: str) -> dict:
 
 
 def publish(kind: str, item: dict) -> dict:
-    photo = item.get("image_path") if kind in ("coupon", "event", "amazon") else None
-    if kind == "amazon" and photo and len(item.get("text") or "") > CAPTION_LIMIT:
+    photo = item.get("image_path") if kind in ("coupon", "event", "amazon", "aliexpress") else None
+    if kind in ("amazon", "aliexpress") and photo and len(item.get("text") or "") > CAPTION_LIMIT:
         photo = None
     if photo and not Path(photo).is_file():
-        if kind in ("event", "amazon"):
-            photo = None  # event/amazon can still go out as text
+        if kind in ("event", "amazon", "aliexpress"):
+            photo = None  # event/product posts can still go out as text
         else:
             return {"ok": False, "error": f"image not found: {photo}"}
     result = post_telegram(item["text"], photo)
-    if not result.get("ok") and photo and kind == "amazon":
-        log(f"amazon sendPhoto failed, posting text only: {result.get('error')}")
+    if not result.get("ok") and photo and kind in ("amazon", "aliexpress"):
+        log(f"{kind} sendPhoto failed, posting text only: {result.get('error')}")
         result = post_telegram(item["text"], None)
     if not result.get("ok"):
         return {"ok": False, "error": result.get("error") or result}
     if kind == "amazon":
         mark_amazon(item["asin"])
-    elif kind == "event":
-        mark_event_posted(item.get("event") or item, result.get("message_id"))
-    else:
+    elif kind == "aliexpress":
+        mark_aliexpress(item["product_id"])
+    elif kind == "coupon":
         mark_coupon(item["store_key"])
+    elif kind == "event" and item.get("role") != "reminder":
+        # Reminders live in the slot ledger. event_posted.json stays the
+        # announcement record so the same event_id is not announced again.
+        mark_event_posted(item.get("event") or item, result.get("message_id"))
     return {"ok": True, "message_id": result.get("message_id")}
 
 
+def _slot_for(decision: dict, scheduled, now: datetime, cfg: dict, slots: dict) -> tuple[datetime, int, str]:
+    """Ledger key for this post. A cut-in announcement uses the open slot, or its own key."""
+    campaign = decision.get("campaign") or {}
+    if decision["action"] == "announce":
+        if scheduled is not None and not slot_already_posted(slots, slot_key(scheduled[0])):
+            slot, every = scheduled
+            return slot, every, slot_key(slot)
+        stamp = now.replace(second=0, microsecond=0)
+        every = int(cfg.get("min_gap_minutes", 15))
+        return stamp, every, f"{slot_key(stamp)}#event:{campaign.get('event_id')}"
+    if scheduled is None:
+        stamp = now.replace(second=0, microsecond=0)
+        every = int(cfg.get("min_gap_minutes", 15))
+        return stamp, every, slot_key(stamp)
+    slot, every = scheduled
+    return slot, every, slot_key(slot)
+
+
 def main(argv=None) -> int:
-    parser = argparse.ArgumentParser(description="Peak-aware Telegram Amazon/coupon poster")
+    parser = argparse.ArgumentParser(description="Peak-aware Telegram poster")
     parser.add_argument("--dry-run", action="store_true")
     parser.add_argument("--ignore-schedule", action="store_true", help="Post even if this slot was already filled")
-    parser.add_argument("--kind", choices=("amazon", "coupon", "event"), help="Force kind (still uses the due slot key unless --ignore-schedule)")
+    parser.add_argument(
+        "--kind",
+        choices=("amazon", "coupon", "aliexpress", "event"),
+        help="Force kind (no fallback). Still uses the due slot unless --ignore-schedule, except a new event.",
+    )
     args = parser.parse_args(argv)
 
     load_dotenv()
@@ -377,44 +753,77 @@ def main(argv=None) -> int:
     try:
         now = now_riyadh()
         cfg = sched.load_config()
-        due = sched.due_slot(cfg, now)
-        if due is None:
-            if not args.ignore_schedule:
-                log("skip: no slot due (stop window or between slots)")
-                return 0
-            due = (now.replace(second=0, microsecond=0), cfg.get("min_gap_minutes", 5))
-        slot, every = due
-        key = slot_key(slot)
+        scheduled = sched.due_slot(cfg, now)
         slots = load_slots()
-        if slot_already_posted(slots, key) and not args.ignore_schedule:
-            log(f"skip: slot {key} already posted")
+        posted_doc = load_json(EVENT_POSTED, {"posted": []})
+        posted_rows = posted_doc.get("posted") if isinstance(posted_doc, dict) else []
+        posted_ids, last_event_ts = campaign_history(slots, posted_rows)
+        pending = normalize_campaign(load_event_pending())
+        active = merged_campaigns(slots)
+        last_ts, _last_kind = last_post(slots)
+        # event_posted.json is the announcement record. Count it toward the gap so a
+        # campaign that landed between slots still holds the next deal 15 minutes back.
+        for row in posted_rows or []:
+            if not isinstance(row, dict):
+                continue
+            announced = parse_dt(row.get("ts"))
+            if announced and (last_ts is None or announced > last_ts):
+                last_ts = announced
+        slot_posted = bool(scheduled) and slot_already_posted(slots, slot_key(scheduled[0]))
+        decision = plan_post(
+            now=now,
+            cfg=cfg,
+            due=scheduled is not None,
+            slot_posted=slot_posted,
+            last_post_ts=last_ts,
+            ignore_schedule=args.ignore_schedule,
+            forced_kind=args.kind,
+            pending=pending,
+            active=active,
+            posted_ids=posted_ids,
+            last_event_ts=last_event_ts,
+            slots=slots,
+        )
+        if decision["action"] == "skip":
+            reason = decision["reason"]
+            if reason == "no slot due":
+                log("skip: no slot due (stop window or between slots)")
+            elif reason == "slot already posted" and scheduled is not None:
+                log(f"skip: slot {slot_key(scheduled[0])} already posted")
+            elif reason == "under the min gap" and last_ts is not None:
+                key = slot_key(scheduled[0]) if scheduled is not None else slot_key(now)
+                log(f"skip: slot {key} last post {last_ts.isoformat(timespec='seconds')} is under the min gap")
+            else:
+                log(f"skip: {reason}")
             return 0
-        last_ts, last_kind = last_post(slots)
-        min_gap = timedelta(minutes=int(cfg.get("min_gap_minutes", 5))) - timedelta(seconds=30)
-        if last_ts is not None and now - last_ts < min_gap and not args.ignore_schedule:
-            log(f"skip: slot {key} last post {last_ts.isoformat(timespec='seconds')} is under the min gap")
-            return 0
+
+        slot, every, key = _slot_for(decision, scheduled, now, cfg, slots)
         if not args.dry_run and not os.environ.get("TG_BOT_TOKEN"):
             log("error: TG_BOT_TOKEN is missing (env and .env)")
             return 1
 
         result = None
-        kind = args.kind or ""
-        if kind not in ("amazon", "coupon"):
-            ev = try_event()
-            if ev:
-                kind, result = "event", ev
-                log(f"slot {key}: using pending sale-event {ev['item'].get('event_id')}")
-        if result is None:
-            kind = kind if kind in ("amazon", "coupon") else ("coupon" if last_kind == "amazon" else "amazon")
-            result = try_kind(kind)
-            if not result["ok"] and not args.kind:
-                other = "amazon" if kind == "coupon" else "coupon"
-                log(f"{kind} has nothing fresh for {key} ({result['error']}); trying {other}")
-                result = try_kind(other)
-                kind = other
-            if not result["ok"]:
-                log(f"skip: nothing fresh for {key} ({result['error']})")
+        kind = ""
+        if decision["action"] in ("announce", "reminder"):
+            role = "announcement" if decision["action"] == "announce" else "reminder"
+            result = campaign_item(decision["campaign"], role)
+            kind = "event"
+            if not result:
+                log(f"skip: campaign {decision['campaign'].get('event_id')} has no caption")
+                return 0
+            log(f"slot {key}: {role} {result['item'].get('source')} event {result['item'].get('event_id')}")
+        else:
+            kinds = decision["kinds"]
+            for index, candidate in enumerate(kinds):
+                result = try_kind(candidate)
+                kind = candidate
+                if result["ok"]:
+                    break
+                nxt = kinds[index + 1] if index + 1 < len(kinds) else ""
+                if nxt:
+                    log(f"{candidate} has nothing fresh for {key} ({result['error']}); trying {nxt}")
+            if not result or not result["ok"]:
+                log(f"skip: nothing fresh for {key} ({(result or {}).get('error')})")
                 return 0
 
         item = result["item"]
@@ -425,12 +834,15 @@ def main(argv=None) -> int:
                 "kind": kind,
                 "slot": key,
                 "every_min": every,
+                "role": item.get("role"),
                 "text": item.get("text"),
                 "asin": item.get("asin"),
+                "product_id": item.get("product_id"),
                 "discount_percent": item.get("discount_percent"),
                 "store_key": item.get("store_key"),
                 "image_path": item.get("image_path"),
                 "event_id": item.get("event_id"),
+                "source": item.get("source"),
             }
             print(json.dumps(payload, ensure_ascii=False, indent=2))
             log(f"dry-run would post {summary} slot={key}")
@@ -441,9 +853,14 @@ def main(argv=None) -> int:
             log(f"error posting {summary} slot={key}: {posted.get('error')}")
             return 1
 
+        if decision["action"] == "announce":
+            remember_campaign(slots, decision["campaign"], now)
         record_slot(slots, key, {
             "kind": kind,
+            "role": item.get("role"),
+            "source": item.get("source"),
             "asin": item.get("asin"),
+            "product_id": item.get("product_id"),
             "store_key": item.get("store_key"),
             "code": item.get("code"),
             "message_id": posted.get("message_id"),
