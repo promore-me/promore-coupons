@@ -319,3 +319,4 @@
 2026-12-11 | telegram | كوبون+yola | https://t.me/promoredotme/2582
 2026-12-11 | telegram | كوبون+ubuy | https://t.me/promoredotme/2583
 2026-12-11 | telegram | كوبون+fashion-sa | https://t.me/promoredotme/2584
+2026-12-11 | telegram | كوبون+kanaa | https://t.me/promoredotme/2585
