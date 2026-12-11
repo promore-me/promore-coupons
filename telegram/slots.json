@@ -6630,6 +6630,15 @@
       "message_id": 2540,
       "event_id": null,
       "ts": "2026-12-11T14:36:31+03:00"
+    },
+    "2026-12-11T14:45": {
+      "kind": "amazon",
+      "asin": "B0H9LSMHWC",
+      "store_key": null,
+      "code": null,
+      "message_id": 2541,
+      "event_id": null,
+      "ts": "2026-12-11T14:45:06+03:00"
     }
   }
 }

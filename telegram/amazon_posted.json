@@ -5683,30 +5683,48 @@
       "url": "https://www.amazon.sa/dp/B0CVVSP918?tag=pmme06-21",
       "price": 575.99,
       "was_price": 704.99
+    },
+    {
+      "asin": "B0H9LSMHWC",
+      "ts": "2026-12-11T11:45:08+00:00",
+      "discount_percent": 20,
+      "name": "لابتوب ACEMAGIC 15.6\" من جيجابايت",
+      "title": "لابتوب ACEMAGIC 15.6\"، معالج رباعي النواة N95 (يصل إلى 3.4 جيجاهرتز)، رام DDR4 سعة 16 جيجابايت، SSD سعة 256 جيجابايت، أجهزة كمبيوتر محمولة بنظام ويندوز 11 برو",
+      "product_key": [
+        "لابتوب",
+        "acemagic",
+        "15",
+        "6",
+        "من",
+        "جيجابايت"
+      ],
+      "url": "https://www.amazon.sa/dp/B0H9LSMHWC?tag=pmme06-21",
+      "price": 1599.98,
+      "was_price": 1999.99
     }
   ],
   "last_draft": {
-    "asin": "B0CVVSP918",
-    "template": 0,
+    "asin": "B0H9LSMHWC",
+    "template": 6,
     "cta": null,
-    "product_type": "DESK",
-    "discount_percent": 18,
-    "name": "مكتب وقوف كهربائي قابل لتعديل الارتفاع من فاساجيل",
-    "title": "مكتب وقوف كهربائي قابل لتعديل الارتفاع مع 4 إعدادات ذاكرة للارتفاع وجيب تخزين للمكتب المنزلي والدراسة LSD136W02 من فاساجيل، 70 سم × 1.6 م × (72 سم - 1.2 م)، أبيض (Cloud White)",
-    "url": "https://www.amazon.sa/dp/B0CVVSP918?tag=pmme06-21",
-    "fee_bucket": "furniture_music_office_tools",
-    "fee_rate": 0.05,
-    "estimated_commission": 28.7995,
-    "ts": "2026-12-11T11:36:52+00:00",
+    "product_type": "NOTEBOOK_COMPUTER",
+    "discount_percent": 20,
+    "name": "لابتوب ACEMAGIC 15.6\" من جيجابايت",
+    "title": "لابتوب ACEMAGIC 15.6\"، معالج رباعي النواة N95 (يصل إلى 3.4 جيجاهرتز)، رام DDR4 سعة 16 جيجابايت، SSD سعة 256 جيجابايت، أجهزة كمبيوتر محمولة بنظام ويندوز 11 برو",
+    "url": "https://www.amazon.sa/dp/B0H9LSMHWC?tag=pmme06-21",
+    "fee_bucket": "electronics_pc_wireless_camera_video_games_giftcard",
+    "fee_rate": 0.02,
+    "estimated_commission": 31.9996,
+    "ts": "2026-12-11T11:45:07+00:00",
     "promo_codes": [
-      "NEW20",
-      "APPX30"
+      "APPX30",
+      "NEW20"
     ],
-    "promo_line": "🎟️ كود إضافي: <b>NEW20</b> (للعملاء الجدد، 20% حتى 30 ريال) و<b>APPX30</b> (التطبيق، 10% حتى 30 ريال)",
-    "price": 575.99,
-    "was_price": 704.99
+    "promo_line": "🎟️ كود إضافي: <b>APPX30</b> (التطبيق، 10% حتى 30 ريال) و<b>NEW20</b> (للعملاء الجدد، 20% حتى 30 ريال)",
+    "price": 1599.98,
+    "was_price": 1999.99
   },
-  "last_template": 0,
-  "last_type": "DESK",
-  "last_fee_bucket": "furniture_music_office_tools"
+  "last_template": 6,
+  "last_type": "NOTEBOOK_COMPUTER",
+  "last_fee_bucket": "electronics_pc_wireless_camera_video_games_giftcard"
 }
