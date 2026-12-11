@@ -5780,30 +5780,50 @@
       "url": "https://www.amazon.sa/dp/B0C3HCD34R?tag=pmme06-21",
       "price": 129.0,
       "was_price": 199.0
+    },
+    {
+      "asin": "B0CZ9JLN3N",
+      "ts": "2026-12-11T14:00:08+00:00",
+      "discount_percent": 30,
+      "name": "باور بانك من أنكر 20000 مللي أمبير 5",
+      "title": "باور بانك من أنكر 20000 مللي أمبير 5 ساعات شحن بمنفذ USB-C شحن سريع و كابل مدمج للهاتف الذكي أزرق",
+      "product_key": [
+        "باور",
+        "بانك",
+        "من",
+        "انكر",
+        "20000",
+        "مللي",
+        "امبير",
+        "5"
+      ],
+      "url": "https://www.amazon.sa/dp/B0CZ9JLN3N?tag=pmme06-21",
+      "price": 138.99,
+      "was_price": 199.0
     }
   ],
   "last_draft": {
-    "asin": "B0C3HCD34R",
-    "template": 2,
+    "asin": "B0CZ9JLN3N",
+    "template": 3,
     "cta": null,
-    "product_type": "HEADPHONES",
-    "discount_percent": 35,
-    "name": "سماعات رأس انكر Q20i هايبرد من ساوند كور",
-    "title": "سماعات رأس انكر Q20i هايبرد اكتيف بخاصية إلغاء الضوضاء قابلة للطي من ساوند كور، بلوتوث لاسلكي فوق الأذن، وقت تشغيل طويل 40 ساعة، صوت عالي الدقة، صوت جهير كبير، تخصيص عبر تطبيق، وضع الشفافية، أسود",
-    "url": "https://www.amazon.sa/dp/B0C3HCD34R?tag=pmme06-21",
-    "fee_bucket": "baby_beauty_health_sports_auto",
-    "fee_rate": 0.07,
-    "estimated_commission": 9.03,
-    "ts": "2026-12-11T13:45:07+00:00",
+    "product_type": "POWER_BANK",
+    "discount_percent": 30,
+    "name": "باور بانك من أنكر 20000 مللي أمبير 5",
+    "title": "باور بانك من أنكر 20000 مللي أمبير 5 ساعات شحن بمنفذ USB-C شحن سريع و كابل مدمج للهاتف الذكي أزرق",
+    "url": "https://www.amazon.sa/dp/B0CZ9JLN3N?tag=pmme06-21",
+    "fee_bucket": "electronics_pc_wireless_camera_video_games_giftcard",
+    "fee_rate": 0.02,
+    "estimated_commission": 2.7798,
+    "ts": "2026-12-11T14:00:07+00:00",
     "promo_codes": [
-      "NEW20",
-      "APPX30"
+      "APPX30",
+      "NEW20"
     ],
-    "promo_line": "🎟️ كود إضافي: <b>NEW20</b> (للعملاء الجدد، 20% حتى 30 ريال) و<b>APPX30</b> (التطبيق، 10% حتى 30 ريال)",
-    "price": 129.0,
+    "promo_line": "🎟️ كود إضافي: <b>APPX30</b> (التطبيق، 10% حتى 30 ريال) و<b>NEW20</b> (للعملاء الجدد، 20% حتى 30 ريال)",
+    "price": 138.99,
     "was_price": 199.0
   },
-  "last_template": 2,
-  "last_type": "HEADPHONES",
-  "last_fee_bucket": "baby_beauty_health_sports_auto"
+  "last_template": 3,
+  "last_type": "POWER_BANK",
+  "last_fee_bucket": "electronics_pc_wireless_camera_video_games_giftcard"
 }
