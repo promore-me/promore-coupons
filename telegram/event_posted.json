@@ -9,6 +9,12 @@
       "event_id": "whitefriday-2026-whitefriday",
       "ts": "2026-12-02T08:30:09+03:00",
       "message_id": 1951
+    },
+    {
+      "event_id": "aliexpress-gift-season-2026-12-07",
+      "source": "aliexpress",
+      "ts": "2026-12-12T01:42:42+03:00",
+      "message_id": 2591
     }
   ]
 }
