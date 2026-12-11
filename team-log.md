@@ -288,3 +288,4 @@
 2026-12-11 | telegram | أمازون | https://t.me/promoredotme/2551
 2026-12-11 | telegram | كوبون+victorias-secret | https://t.me/promoredotme/2552
 2026-12-11 | telegram | أمازون | https://t.me/promoredotme/2553
+2026-12-11 | telegram | كوبون+new-balance | https://t.me/promoredotme/2554

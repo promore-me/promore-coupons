@@ -2766,6 +2766,12 @@
       "posted_at": "2026-12-11T20:00:09+0300",
       "template_id": 3,
       "code": "DTCJ"
+    },
+    {
+      "store_key": "new-balance",
+      "posted_at": "2026-12-11T20:10:08+0300",
+      "template_id": 3,
+      "code": "D1NV"
     }
   ]
 }
