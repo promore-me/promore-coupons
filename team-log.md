@@ -291,3 +291,4 @@
 2026-12-11 | telegram | كوبون+new-balance | https://t.me/promoredotme/2554
 2026-12-11 | telegram | أمازون | https://t.me/promoredotme/2555
 2026-12-11 | telegram | كوبون+hm | https://t.me/promoredotme/2556
+2026-12-11 | telegram | كوبون+namshi | https://t.me/promoredotme/2557
