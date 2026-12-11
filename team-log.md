@@ -286,3 +286,4 @@
 2026-12-11 | telegram | أمازون | https://t.me/promoredotme/2549
 2026-12-11 | telegram | كوبون+jeeny | https://t.me/promoredotme/2550
 2026-12-11 | telegram | أمازون | https://t.me/promoredotme/2551
+2026-12-11 | telegram | كوبون+victorias-secret | https://t.me/promoredotme/2552
