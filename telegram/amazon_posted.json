@@ -5721,30 +5721,50 @@
       "url": "https://www.amazon.sa/dp/B0CZ9M6X8Q?tag=pmme06-21",
       "price": 108.78,
       "was_price": 168.0
+    },
+    {
+      "asin": "B0D7H14S58",
+      "ts": "2026-12-11T13:15:29+00:00",
+      "discount_percent": 15,
+      "name": "شنطة توت هانا من جيه دبليو بي اي",
+      "title": "شنطة توت هانا متوسطة الحجم للنساء من جيه دبليو بي اي اي",
+      "product_key": [
+        "شنطه",
+        "توت",
+        "هانا",
+        "من",
+        "جيه",
+        "دبليو",
+        "بي",
+        "اي"
+      ],
+      "url": "https://www.amazon.sa/dp/B0D7H14S58?tag=pmme06-21",
+      "price": 467.5,
+      "was_price": 550.0
     }
   ],
   "last_draft": {
-    "asin": "B0CZ9M6X8Q",
-    "template": 3,
+    "asin": "B0D7H14S58",
+    "template": 2,
     "cta": null,
-    "product_type": "POWER_BANK",
-    "discount_percent": 35,
-    "name": "شاحن باور بانك زولو 10000 مللي من انكر",
-    "title": "شاحن باور بانك زولو 10000 مللي امبير في الساعة بقدرة 30 واط من انكر، شاحن محمول فائق السرعة بكيبل USB-C مدمج متوافق مع سلسلة آيفون 15/16/17 وجالكسي والمزيد - أسود",
-    "url": "https://www.amazon.sa/dp/B0CZ9M6X8Q?tag=pmme06-21",
-    "fee_bucket": "electronics_pc_wireless_camera_video_games_giftcard",
-    "fee_rate": 0.02,
-    "estimated_commission": 2.1756,
-    "ts": "2026-12-11T12:00:07+00:00",
+    "product_type": "HANDBAG",
+    "discount_percent": 15,
+    "name": "شنطة توت هانا من جيه دبليو بي اي",
+    "title": "شنطة توت هانا متوسطة الحجم للنساء من جيه دبليو بي اي اي",
+    "url": "https://www.amazon.sa/dp/B0D7H14S58?tag=pmme06-21",
+    "fee_bucket": "luggage_apparel_shoes",
+    "fee_rate": 0.09,
+    "estimated_commission": 42.075,
+    "ts": "2026-12-11T13:15:28+00:00",
     "promo_codes": [
-      "APPX30",
-      "NEW20"
+      "NEW20",
+      "APPX30"
     ],
-    "promo_line": "🎟️ كود إضافي: <b>APPX30</b> (التطبيق، 10% حتى 30 ريال) و<b>NEW20</b> (للعملاء الجدد، 20% حتى 30 ريال)",
-    "price": 108.78,
-    "was_price": 168.0
+    "promo_line": "🎟️ كود إضافي: <b>NEW20</b> (للعملاء الجدد، 20% حتى 30 ريال) و<b>APPX30</b> (التطبيق، 10% حتى 30 ريال)",
+    "price": 467.5,
+    "was_price": 550.0
   },
-  "last_template": 3,
-  "last_type": "POWER_BANK",
-  "last_fee_bucket": "electronics_pc_wireless_camera_video_games_giftcard"
+  "last_template": 2,
+  "last_type": "HANDBAG",
+  "last_fee_bucket": "luggage_apparel_shoes"
 }
