@@ -6657,6 +6657,15 @@
       "message_id": 2543,
       "event_id": null,
       "ts": "2026-12-11T16:15:06+03:00"
+    },
+    "2026-12-11T16:30": {
+      "kind": "amazon",
+      "asin": "B0GWMHSDY4",
+      "store_key": null,
+      "code": null,
+      "message_id": 2544,
+      "event_id": null,
+      "ts": "2026-12-11T16:30:06+03:00"
     }
   }
 }
