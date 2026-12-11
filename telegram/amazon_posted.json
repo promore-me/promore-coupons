@@ -5584,30 +5584,49 @@
       "url": "https://www.amazon.sa/dp/B0GTQZW3VG?tag=pmme06-21",
       "price": 2151.94,
       "was_price": 2539.0
+    },
+    {
+      "asin": "B0F1CS4VC2",
+      "ts": "2026-12-11T07:20:08+00:00",
+      "discount_percent": 21,
+      "name": "مصابيح ارضية ثلاثية المناطق مستقلة من جوفي",
+      "title": "مصابيح ارضية ثلاثية المناطق مستقلة من جوفي، مصباح اضاءة متموج RGBIC | إضاءة بيضاء دافئة وباردة RGBIC 1000 لومن، تعمل مع ماتر واليكسا، أكثر من 80 وضع مشهد، 2700-6500 كلفن، مثالية لغرفة المعيشة",
+      "product_key": [
+        "مصابيح",
+        "ارضيه",
+        "ثلاثيه",
+        "المناطق",
+        "مستقله",
+        "من",
+        "جوفي"
+      ],
+      "url": "https://www.amazon.sa/dp/B0F1CS4VC2?tag=pmme06-21",
+      "price": 699.99,
+      "was_price": 889.99
     }
   ],
   "last_draft": {
-    "asin": "B0GTQZW3VG",
-    "template": 1,
+    "asin": "B0F1CS4VC2",
+    "template": 6,
     "cta": null,
-    "product_type": "TOOLS",
-    "discount_percent": 15,
-    "name": "ماكينة نقش وقطع بالليزر M2 بقدرة 10 واط من xTool",
-    "title": "ماكينة نقش وقطع بالليزر M2 بقدرة 10 واط، كاميرتين مدمجتين، تصميم مغلق آمن من الفئة الأولى للأعمال اليدوية والمشروعات المنزلية، تدعم النقش بالليزر على الخشب والجلد واللباد والأقمشة والورق من xTool",
-    "url": "https://www.amazon.sa/dp/B0GTQZW3VG?tag=pmme06-21",
-    "fee_bucket": "furniture_music_office_tools",
-    "fee_rate": 0.05,
-    "estimated_commission": 107.597,
-    "ts": "2026-12-11T07:00:43+00:00",
+    "product_type": "LAMP",
+    "discount_percent": 21,
+    "name": "مصابيح ارضية ثلاثية المناطق مستقلة من جوفي",
+    "title": "مصابيح ارضية ثلاثية المناطق مستقلة من جوفي، مصباح اضاءة متموج RGBIC | إضاءة بيضاء دافئة وباردة RGBIC 1000 لومن، تعمل مع ماتر واليكسا، أكثر من 80 وضع مشهد، 2700-6500 كلفن، مثالية لغرفة المعيشة",
+    "url": "https://www.amazon.sa/dp/B0F1CS4VC2?tag=pmme06-21",
+    "fee_bucket": "home_grocery_outdoor_appliances_pets_toys",
+    "fee_rate": 0.04,
+    "estimated_commission": 27.9996,
+    "ts": "2026-12-11T07:20:07+00:00",
     "promo_codes": [
-      "APPX30",
-      "NEW20"
+      "NEW20",
+      "APPX30"
     ],
-    "promo_line": "🎟️ كود إضافي: <b>APPX30</b> (التطبيق، 10% حتى 30 ريال) و<b>NEW20</b> (للعملاء الجدد، 20% حتى 30 ريال)",
-    "price": 2151.94,
-    "was_price": 2539.0
+    "promo_line": "🎟️ كود إضافي: <b>NEW20</b> (للعملاء الجدد، 20% حتى 30 ريال) و<b>APPX30</b> (التطبيق، 10% حتى 30 ريال)",
+    "price": 699.99,
+    "was_price": 889.99
   },
-  "last_template": 1,
-  "last_type": "TOOLS",
-  "last_fee_bucket": "furniture_music_office_tools"
+  "last_template": 6,
+  "last_type": "LAMP",
+  "last_fee_bucket": "home_grocery_outdoor_appliances_pets_toys"
 }
