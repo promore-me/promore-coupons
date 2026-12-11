@@ -110,6 +110,11 @@ def next_slot(cfg: dict, now: datetime) -> tuple[datetime, int] | None:
     return future[0] if future else None
 
 
+def in_active_hours(cfg: dict, now: datetime) -> bool:
+    """True when now is inside a posting window. False during sleeping hours."""
+    return window_at(cfg, now) is not None
+
+
 def window_at(cfg: dict, now: datetime) -> int | None:
     """every_minutes of the window containing now, or None in a stop window."""
     now = now.astimezone(tz(cfg))

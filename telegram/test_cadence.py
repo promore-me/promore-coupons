@@ -8,12 +8,13 @@ from __future__ import annotations
 import copy
 import sys
 import unittest
-from datetime import datetime, timedelta, timezone
+from datetime import date, datetime, timedelta, timezone
 from pathlib import Path
 
 sys.path.insert(0, str(Path(__file__).resolve().parent))
 import hourly  # noqa: E402
 import merge_state  # noqa: E402
+import runner  # noqa: E402
 import schedule as sched  # noqa: E402
 
 RIYADH = timezone(timedelta(hours=3))
@@ -86,21 +87,77 @@ class ScheduleTests(unittest.TestCase):
 
     def test_known_windows(self):
         cfg = sched.load_config()
+        self.assertEqual(cfg["days"]["thu"], "weekday")
+        self.assertNotIn("thursday", cfg["profiles"])
         self.assertEqual(
             cfg["profiles"]["weekday"],
             [
-                ["07:00", "09:00", 30],
+                ["08:00", "09:00", 30],
                 ["09:00", "12:00", 20],
                 ["12:00", "14:00", 15],
                 ["14:00", "17:00", 20],
                 ["17:00", "20:00", 15],
-                ["20:00", "23:30", 15],
-                ["23:30", "24:30", 15],
-                ["24:30", "25:30", 20],
+                ["20:00", "24:00", 15],
             ],
         )
         self.assertEqual(cfg["profiles"]["friday"][0], ["10:00", "11:30", 20])
-        self.assertEqual(cfg["profiles"]["saturday"][-1], ["25:00", "25:30", 20])
+        self.assertEqual(cfg["profiles"]["friday"][-1], ["20:00", "25:00", 15])
+        self.assertEqual(cfg["profiles"]["saturday"][0], ["10:00", "13:00", 20])
+        self.assertEqual(cfg["profiles"]["saturday"][-1], ["20:00", "25:00", 15])
+
+    def test_slots_stay_inside_waking_hours(self):
+        """Sun–Thu 08:00–24:00, Fri–Sat 10:00–25:00. No slot outside that."""
+        cfg = sched.load_config()
+        # 2026-12-11 is a Friday, so the 6th is Sunday and the 10th is Thursday.
+        bounds = {
+            date(2026, 12, 6): (8 * 60, 24 * 60),
+            date(2026, 12, 7): (8 * 60, 24 * 60),
+            date(2026, 12, 8): (8 * 60, 24 * 60),
+            date(2026, 12, 9): (8 * 60, 24 * 60),
+            date(2026, 12, 10): (8 * 60, 24 * 60),
+            date(2026, 12, 11): (10 * 60, 25 * 60),
+            date(2026, 12, 12): (10 * 60, 25 * 60),
+        }
+        self.assertEqual(date(2026, 12, 6).strftime("%a"), "Sun")
+        self.assertEqual(date(2026, 12, 10).strftime("%a"), "Thu")
+        self.assertEqual(date(2026, 12, 11).strftime("%a"), "Fri")
+        for day, (start, end) in bounds.items():
+            slots = sched.day_slots(cfg, day)
+            self.assertGreater(len(slots), 0, day.isoformat())
+            base = datetime(day.year, day.month, day.day, tzinfo=RIYADH)
+            minutes = []
+            for slot, every in slots:
+                mins = (slot - base).total_seconds() / 60
+                minutes.append(mins)
+                self.assertGreaterEqual(mins, start, slot.isoformat())
+                self.assertLess(mins, end, slot.isoformat())
+                self.assertGreaterEqual(every, 15)
+            self.assertEqual(minutes[0], start)
+            self.assertLess(minutes[-1], end)
+            self.assertGreater(end - minutes[-1], 0)
+            opened = base + timedelta(minutes=start)
+            closed = base + timedelta(minutes=end)
+            self.assertTrue(sched.in_active_hours(cfg, opened), opened.isoformat())
+            self.assertIsNotNone(sched.due_slot(cfg, opened))
+            self.assertFalse(sched.in_active_hours(cfg, opened - timedelta(minutes=1)))
+            self.assertIsNone(sched.due_slot(cfg, opened - timedelta(minutes=1)))
+            self.assertFalse(sched.in_active_hours(cfg, closed))
+            self.assertIsNone(sched.due_slot(cfg, closed))
+            asleep = base + timedelta(hours=3)
+            self.assertFalse(sched.in_active_hours(cfg, asleep), asleep.isoformat())
+            self.assertIsNone(sched.window_at(cfg, asleep))
+            self.assertIsNone(sched.due_slot(cfg, asleep))
+            self.assertEqual(minutes[-1], end - 15)
+
+        # Weekend evenings continue until 01:00. Thursday night stops at midnight.
+        self.assertTrue(sched.in_active_hours(cfg, datetime(2026, 12, 12, 0, 45, tzinfo=RIYADH)))
+        self.assertFalse(sched.in_active_hours(cfg, datetime(2026, 12, 12, 1, 0, tzinfo=RIYADH)))
+        self.assertTrue(sched.in_active_hours(cfg, datetime(2026, 12, 13, 0, 45, tzinfo=RIYADH)))
+        self.assertFalse(sched.in_active_hours(cfg, datetime(2026, 12, 13, 1, 0, tzinfo=RIYADH)))
+        self.assertFalse(sched.in_active_hours(cfg, datetime(2026, 12, 11, 0, 30, tzinfo=RIYADH)))
+        self.assertFalse(sched.in_active_hours(cfg, datetime(2026, 12, 10, 7, 59, tzinfo=RIYADH)))
+        self.assertIsNone(sched.due_slot(cfg, datetime(2026, 12, 10, 3, 0, tzinfo=RIYADH)))
+        self.assertIsNone(sched.due_slot(cfg, datetime(2026, 12, 11, 9, 59, tzinfo=RIYADH)))
 
     def test_counts_cover_every_slot(self):
         cfg = sched.load_config()
@@ -190,6 +247,71 @@ class CampaignTests(unittest.TestCase):
         self.assertEqual(decision["action"], "announce")
         self.assertTrue(decision["bypass_gap"])
         self.assertEqual(decision["campaign"]["event_id"], "amazon-wf")
+
+    def test_announcement_waits_out_sleeping_hours(self):
+        cfg = sched.load_config()
+        pending = self.campaign("night-sale")
+        asleep = datetime(2026, 12, 10, 3, 0, tzinfo=RIYADH)  # Thursday 03:00
+        sleeping = plan(
+            now=asleep,
+            cfg=cfg,
+            due=False,
+            pending=pending,
+            last_post_ts=asleep - timedelta(minutes=2),
+            ignore_schedule=True,
+        )
+        self.assertEqual(sleeping["action"], "skip")
+        self.assertEqual(sleeping["reason"], "outside active hours")
+        self.assertFalse(sleeping["bypass_gap"])
+
+        early_friday = datetime(2026, 12, 11, 9, 30, tzinfo=RIYADH)
+        early = plan(now=early_friday, cfg=cfg, due=False, pending=pending, ignore_schedule=True)
+        self.assertEqual(early["reason"], "outside active hours")
+
+        after_close = datetime(2026, 12, 12, 1, 30, tzinfo=RIYADH)  # Saturday 01:30, past 25:00
+        closed = plan(now=after_close, cfg=cfg, due=False, pending=pending)
+        self.assertEqual(closed["reason"], "outside active hours")
+
+        morning = datetime(2026, 12, 10, 8, 0, tzinfo=RIYADH)
+        awake = plan(
+            now=morning,
+            cfg=cfg,
+            due=True,
+            pending=pending,
+            last_post_ts=morning - timedelta(minutes=2),
+        )
+        self.assertEqual(awake["action"], "announce")
+        self.assertTrue(awake["bypass_gap"])
+        self.assertEqual(awake["campaign"]["event_id"], "night-sale")
+
+        weekend_open = datetime(2026, 12, 11, 10, 0, tzinfo=RIYADH)
+        opened = plan(
+            now=weekend_open,
+            cfg=cfg,
+            due=True,
+            pending=pending,
+            last_post_ts=weekend_open - timedelta(minutes=1),
+        )
+        self.assertEqual(opened["action"], "announce")
+
+    def test_runner_does_not_poll_campaigns_during_sleep(self):
+        asleep = datetime(2026, 12, 10, 3, 0, tzinfo=RIYADH)
+        secs, label = runner.seconds_until_next_wake(asleep)
+        self.assertEqual(secs, float(runner.MAX_IDLE_SLEEP_SEC))
+        self.assertNotIn("campaign", label)
+
+        # Friday 18:05 is inside the window; the next slot is 18:15, so the
+        # daytime campaign poll is what wakes the runner.
+        awake = datetime(2026, 12, 11, 18, 5, tzinfo=RIYADH)
+        secs, label = runner.seconds_until_next_wake(awake)
+        self.assertEqual(secs, float(runner.CAMPAIGN_POLL_SEC))
+        self.assertIn("campaign check", label)
+
+        # Friday 08:00 is still asleep. Wake for the silent 09:02 pin, not a campaign.
+        before_weekend = datetime(2026, 12, 11, 8, 0, tzinfo=RIYADH)
+        secs, label = runner.seconds_until_next_wake(before_weekend)
+        self.assertGreater(secs, runner.CAMPAIGN_POLL_SEC)
+        self.assertNotIn("campaign", label)
 
     def test_same_event_id_is_not_announced_twice(self):
         pending = self.campaign("amazon-wf")
