@@ -300,3 +300,4 @@
 2026-12-11 | telegram | أمازون | https://t.me/promoredotme/2563
 2026-12-11 | telegram | أمازون | https://t.me/promoredotme/2564
 2026-12-11 | telegram | أمازون | https://t.me/promoredotme/2565
+2026-12-11 | telegram | كوبون+right-bite-ksa | https://t.me/promoredotme/2566
