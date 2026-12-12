@@ -3,11 +3,13 @@
 
 Wakes at each scheduled slot from schedule.json (peak-aware, 15-30 minute
 gaps, no slots in stop windows) and posts it via hourly.py (slots.json
-ledger). It also wakes at least every couple of minutes so a newly synced
-sale campaign can be announced without waiting for the next slot. In stop
-windows it otherwise just sleeps, and still re-dispatches its successor on
-time. Pushes tg-state after every change, and also runs the daily digest
-and Friday pin at their times. After about 5h40m it exits so the workflow can
+ledger). During active hours it also wakes at least every couple of minutes
+so a newly synced sale campaign can be announced without waiting for the
+next slot. In stop windows (sleeping hours) that poll is off and hourly.py
+posts nothing, including a pending campaign announcement. The runner still
+re-dispatches its successor on time. Pushes tg-state after every change,
+and also runs the daily digest and Friday pin at their times. After about
+5h40m it exits so the workflow can
 stay under the 6h job limit; a successor is dispatched ~15 minutes
 before the deadline.
 
@@ -346,7 +348,9 @@ def maybe_digest_or_pin(now: datetime) -> str | None:
             if rc == 0:
                 record_slot(slot, "share", now)
             return "share"
-    # Friday pin: 09:02 Riyadh (weekday() == 4).
+    # Friday pin: 09:02 Riyadh, before the 10:00 window. This edits the existing
+    # welcome and re-pins it with disable_notification, so it does not ping
+    # subscribers. It is not a channel post.
     if now.weekday() == 4 and (now.hour > 9 or (now.hour == 9 and now.minute >= 2)):
         pin = ops.setdefault("pin", {})
         if day not in pin:
@@ -361,12 +365,17 @@ def maybe_digest_or_pin(now: datetime) -> str | None:
 def seconds_until_next_wake(now: datetime) -> tuple[float, str]:
     """Seconds to the next schedule slot (or Friday 09:02 pin).
 
-    Capped at 30 minutes, and also at CAMPAIGN_POLL_SEC so a campaign file
-    synced mid-slot is announced without waiting for the next grid time.
+    Capped at 30 minutes. During active hours, also capped at CAMPAIGN_POLL_SEC
+    so a campaign file synced mid-slot is announced without waiting for the
+    next grid time. During sleeping hours that poll stays off: a pending
+    announcement waits for the next active slot instead of pinging overnight.
     """
     targets: list[tuple[datetime, str]] = []
+    in_hours = False
     try:
-        nxt = sched.next_slot(sched.load_config(), now)
+        cfg = sched.load_config()
+        in_hours = sched.in_active_hours(cfg, now)
+        nxt = sched.next_slot(cfg, now)
         if nxt:
             targets.append((nxt[0] + timedelta(seconds=WAKE_GRACE_SEC), f"slot {nxt[0].strftime('%a %H:%M')} (every {nxt[1]}m)"))
     except Exception as exc:
@@ -379,12 +388,13 @@ def seconds_until_next_wake(now: datetime) -> tuple[float, str]:
         if now < pin_at:
             targets.append((pin_at, "Friday pin"))
     if not targets:
-        return float(min(MAX_IDLE_SLEEP_SEC, CAMPAIGN_POLL_SEC)), "idle"
+        cap = CAMPAIGN_POLL_SEC if in_hours else MAX_IDLE_SLEEP_SEC
+        return float(min(MAX_IDLE_SLEEP_SEC, cap)), "idle"
     when, label = min(targets)
     secs = (when - now).total_seconds()
     if secs > MAX_IDLE_SLEEP_SEC:
         secs, label = float(MAX_IDLE_SLEEP_SEC), f"idle check (next {label})"
-    if secs > CAMPAIGN_POLL_SEC:
+    if in_hours and secs > CAMPAIGN_POLL_SEC:
         return float(CAMPAIGN_POLL_SEC), f"campaign check (next {label})"
     return max(1.0, secs), label
 

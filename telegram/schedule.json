@@ -5,13 +5,17 @@
     "that profile's own midnight; times past 24:00 (e.g. 25:30 = 01:30 next day) belong",
     "to the previous evening's profile. Gaps between windows = no posting (stop).",
     "Slots fall at start + k*every inside each window. No window is faster than",
-    "min_gap_minutes (15). Quieter 20- and 30-minute windows stay as they are.",
+    "min_gap_minutes (15). Quieter 20- and 30-minute windows stay inside the",
+    "active hours. Active hours (Asia/Riyadh): Sun-Thu 08:00-24:00, Fri-Sat",
+    "10:00-25:00 (25:00 = 01:00 the next day). Thursday uses the weekday window.",
+    "Nothing posts outside those hours, including a brand-new campaign announcement.",
     "What fills a slot is decided in hourly.py, not by this grid:",
     "coupon_cooldown_minutes (90) — a coupon at most this often, else Amazon.",
     "aliexpress_min_gap_minutes (45) — an AliExpress product at most this often.",
     "campaign_reminder_gap_minutes (180) — a reminder for one live campaign at most this often.",
     "A brand-new campaign announcement is not a grid slot; hourly.py may post it",
-    "as soon as it is pending. Every other post still waits out min_gap_minutes."
+    "as soon as it is pending, but only while the clock is inside the active window.",
+    "Every other post still waits out min_gap_minutes."
   ],
   "timezone": "Asia/Riyadh",
   "utc_offset_hours": 3,
@@ -24,47 +28,31 @@
     "mon": "weekday",
     "tue": "weekday",
     "wed": "weekday",
-    "thu": "thursday",
+    "thu": "weekday",
     "fri": "friday",
     "sat": "saturday"
   },
   "profiles": {
     "weekday": [
-      ["07:00", "09:00", 30],
+      ["08:00", "09:00", 30],
       ["09:00", "12:00", 20],
       ["12:00", "14:00", 15],
       ["14:00", "17:00", 20],
       ["17:00", "20:00", 15],
-      ["20:00", "23:30", 15],
-      ["23:30", "24:30", 15],
-      ["24:30", "25:30", 20]
-    ],
-    "thursday": [
-      ["07:00", "09:00", 30],
-      ["09:00", "12:00", 20],
-      ["12:00", "14:00", 15],
-      ["14:00", "17:00", 20],
-      ["17:00", "20:00", 15],
-      ["20:00", "25:00", 15],
-      ["25:00", "26:00", 15],
-      ["26:00", "27:00", 20]
+      ["20:00", "24:00", 15]
     ],
     "friday": [
       ["10:00", "11:30", 20],
       ["11:30", "13:30", 30],
       ["13:30", "17:00", 15],
       ["17:00", "20:00", 15],
-      ["20:00", "24:30", 15],
-      ["24:30", "25:30", 15],
-      ["25:30", "26:30", 20]
+      ["20:00", "25:00", 15]
     ],
     "saturday": [
       ["10:00", "13:00", 20],
       ["13:00", "17:00", 15],
       ["17:00", "20:00", 15],
-      ["20:00", "24:00", 15],
-      ["24:00", "25:00", 15],
-      ["25:00", "25:30", 20]
+      ["20:00", "25:00", 15]
     ]
   },
   "health": {

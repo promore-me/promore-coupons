@@ -3,7 +3,7 @@ ProMore coupon images
 
 ## Telegram posting
 
-Scheduled posts to [@promoredotme](https://t.me/promoredotme) run from `.github/workflows/telegram.yml` (a long-lived runner; the cron is only a watchdog). Slot gaps are 15 minutes at the busiest, and 20 or 30 minutes in quieter windows (`telegram/schedule.json`). Coupons are at most every 90 minutes, AliExpress products at most every 45, and Amazon fills the other slots. Mutable state (posted marks, pool cache, slot ledger) lives on the `tg-state` branch.
+Scheduled posts to [@promoredotme](https://t.me/promoredotme) run from `.github/workflows/telegram.yml` (a long-lived runner; the cron is only a watchdog). The channel posts Sun–Thu 08:00–24:00 and Fri–Sat 10:00–25:00 Asia/Riyadh (25:00 is 01:00 the next day) and stays silent outside those hours, including campaign announcements. Slot gaps are 15 minutes at the busiest, and 20 or 30 minutes in quieter windows (`telegram/schedule.json`). Coupons are at most every 90 minutes, AliExpress products at most every 45, and Amazon fills the other slots. Mutable state (posted marks, pool cache, slot ledger) lives on the `tg-state` branch.
 
 AliExpress keys stay on the Linux PC. The runner only reads secret-free `aliexpress/pool_cache.json` and `telegram/active_campaigns.json` / `telegram/event_pending.json` from that branch. Schemas are in `aliexpress/make_product_post.py` and `telegram/hourly.py`.
 

@@ -2,16 +2,20 @@
 """Telegram posts to @promoredotme on a peak-aware schedule (Asia/Riyadh).
 
 Slot times come from schedule.json (see schedule.py). No window is faster than
-every 15 minutes (min_gap_minutes). Quieter stretches stay at 20 or 30 minutes
-and stop off-peak, with separate weekday, Thursday, Friday and Saturday profiles.
+every 15 minutes (min_gap_minutes). Quieter stretches stay at 20 or 30 minutes.
+Sun-Thu post 08:00-24:00 and Fri-Sat post 10:00-25:00 (Asia/Riyadh). Thursday
+uses the weekday window. Nothing is sent outside those hours.
 
 One post per due slot, and never within min_gap_minutes of the previous post.
 What fills the slot, unless --kind forces it:
 
   1. A new sale-campaign announcement (event_pending.json, or a live campaign in
-     active_campaigns.json whose event_id has never been posted). This one may
-     cut in without waiting for the slot or the 15-minute gap. The same
-     event_id is never announced twice (event_posted.json).
+     active_campaigns.json whose event_id has never been posted). During active
+     hours this may cut in without waiting for the slot or the 15-minute gap.
+     During sleeping hours it waits until the next active window, so a campaign
+     synced at midnight or 03:00 does not ping subscribers. The same event_id
+     is never announced twice (event_posted.json). --ignore-schedule does not
+     override the sleeping-hours stop.
   2. A periodic reminder for a campaign that is still inside its start/end,
      once campaign_reminder_gap_minutes (default 180) have passed since that
      campaign's last announcement or reminder.
@@ -385,9 +389,21 @@ def plan_post(
     """Decide the single post for this run.
 
     Returns action announce | reminder | content | skip.
-    A new announcement bypasses the slot and the 15-minute gap. Everything else
+    Outside the active window every action is skip, including a brand-new
+    campaign announcement and a run with --ignore-schedule. Inside the window,
+    a new announcement bypasses the slot and the 15-minute gap. Everything else
     (reminder, coupon, AliExpress, Amazon) waits for a free slot and the gap.
+    A config with no day grid (cadence unit tests) is not clock-checked.
     """
+    if cfg.get("profiles") and cfg.get("days") and not sched.in_active_hours(cfg, now):
+        return {
+            "action": "skip",
+            "reason": "outside active hours",
+            "campaign": None,
+            "kinds": [],
+            "bypass_gap": False,
+        }
+
     forced = forced_kind or ""
     explicit_content = forced in ("amazon", "coupon", "aliexpress")
 
@@ -736,7 +752,11 @@ def _slot_for(decision: dict, scheduled, now: datetime, cfg: dict, slots: dict) 
 def main(argv=None) -> int:
     parser = argparse.ArgumentParser(description="Peak-aware Telegram poster")
     parser.add_argument("--dry-run", action="store_true")
-    parser.add_argument("--ignore-schedule", action="store_true", help="Post even if this slot was already filled")
+    parser.add_argument(
+        "--ignore-schedule",
+        action="store_true",
+        help="Post even if this slot was already filled. Does not post during sleeping hours.",
+    )
     parser.add_argument(
         "--kind",
         choices=("amazon", "coupon", "aliexpress", "event"),
@@ -786,7 +806,9 @@ def main(argv=None) -> int:
         )
         if decision["action"] == "skip":
             reason = decision["reason"]
-            if reason == "no slot due":
+            if reason == "outside active hours":
+                log("skip: outside active hours (sleeping); no post, including campaign announcements")
+            elif reason == "no slot due":
                 log("skip: no slot due (stop window or between slots)")
             elif reason == "slot already posted" and scheduled is not None:
                 log(f"skip: slot {slot_key(scheduled[0])} already posted")
