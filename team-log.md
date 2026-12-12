@@ -344,3 +344,4 @@
 2026-12-12 | telegram | أمازون | https://t.me/promoredotme/2608
 2026-12-12 | telegram | تذكير+علي | https://t.me/promoredotme/2610
 2026-12-12 | telegram | كوبون+ezhire | https://t.me/promoredotme/2611
+2026-12-12 | telegram | تذكير+أمازون | https://t.me/promoredotme/2612

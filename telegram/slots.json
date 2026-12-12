@@ -7302,6 +7302,18 @@
       "message_id": 2611,
       "event_id": null,
       "ts": "2026-12-12T19:30:06+03:00"
+    },
+    "2026-12-12T19:45": {
+      "kind": "event",
+      "role": "reminder",
+      "source": "amazon",
+      "asin": null,
+      "product_id": null,
+      "store_key": null,
+      "code": null,
+      "message_id": 2612,
+      "event_id": "meem-2026-meem20",
+      "ts": "2026-12-12T19:45:06+03:00"
     }
   },
   "campaigns": {
