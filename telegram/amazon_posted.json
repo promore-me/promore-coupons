@@ -6187,30 +6187,50 @@
       "url": "https://www.amazon.sa/dp/B0HB41XNYM?tag=pmme06-21",
       "price": 3299.0,
       "was_price": 4399.0
+    },
+    {
+      "asin": "B0B87W6L9X",
+      "ts": "2026-12-12T20:23:13+00:00",
+      "discount_percent": 32,
+      "name": "كاميرا مراقبة لاسلكية خارجية يوفي كام 3 بـ4",
+      "title": "كاميرا مراقبة لاسلكية خارجية يوفي كام 3 بـ4 كاميرات من يوفي سيكوريتي، كاميرا 4K مع لوح شمسي مدمج، طاقة دائمة، التعرف على الوجه بالذكاء الاصطناعي، تخزين داخلي قابلة للتمديد، سبوتلايت، بدون رسوم شهرية | Wireless Security Camera for Home, Integrated Solar Panel, Face Recognition AI, Spotlight, No Monthly Fee",
+      "product_key": [
+        "كاميرا",
+        "مراقبه",
+        "لاسلكيه",
+        "خارجيه",
+        "يوفي",
+        "كام",
+        "3",
+        "ب4"
+      ],
+      "url": "https://www.amazon.sa/dp/B0B87W6L9X?tag=pmme06-21",
+      "price": 1299.0,
+      "was_price": 1899.0
     }
   ],
   "last_draft": {
-    "asin": "B0HB41XNYM",
-    "template": 1,
+    "asin": "B0B87W6L9X",
+    "template": 0,
     "cta": null,
-    "product_type": "ROBOTIC_VACUUM_CLEANER",
-    "discount_percent": 25,
-    "name": "مكنسة روبوتية 6 برو بشفط 30000Pa من شاومي",
-    "title": "مكنسة روبوتية 6 برو بشفط 30000Pa مع ممسحة من شاومي/ذكاء اصطناعي بثلاث كاميرات/غسل بماء ساخن 85°C/خزان مضاد للبكتيريا/تجاوز عوائق 4 سم/محطة تفريغ ذاتي بالهواء الساخن لشعر الحيوانات والسجاد والأرضيات",
-    "url": "https://www.amazon.sa/dp/B0HB41XNYM?tag=pmme06-21",
-    "fee_bucket": "home_grocery_outdoor_appliances_pets_toys",
-    "fee_rate": 0.04,
-    "estimated_commission": 131.96,
-    "ts": "2026-12-12T19:05:04+00:00",
+    "product_type": "SECURITY_CAMERA",
+    "discount_percent": 32,
+    "name": "كاميرا مراقبة لاسلكية خارجية يوفي كام 3 بـ4",
+    "title": "كاميرا مراقبة لاسلكية خارجية يوفي كام 3 بـ4 كاميرات من يوفي سيكوريتي، كاميرا 4K مع لوح شمسي مدمج، طاقة دائمة، التعرف على الوجه بالذكاء الاصطناعي، تخزين داخلي قابلة للتمديد، سبوتلايت، بدون رسوم شهرية | Wireless Security Camera for Home, Integrated Solar Panel, Face Recognition AI, Spotlight, No Monthly Fee",
+    "url": "https://www.amazon.sa/dp/B0B87W6L9X?tag=pmme06-21",
+    "fee_bucket": "electronics_pc_wireless_camera_video_games_giftcard",
+    "fee_rate": 0.02,
+    "estimated_commission": 25.98,
+    "ts": "2026-12-12T20:23:12+00:00",
     "promo_codes": [
-      "NEW20",
-      "APPX30"
+      "APPX30",
+      "NEW20"
     ],
-    "promo_line": "🎟️ كود إضافي: <b>NEW20</b> (للعملاء الجدد، 20% حتى 30 ريال) و<b>APPX30</b> (التطبيق، 10% حتى 30 ريال)",
-    "price": 3299.0,
-    "was_price": 4399.0
+    "promo_line": "🎟️ كود إضافي: <b>APPX30</b> (التطبيق، 10% حتى 30 ريال) و<b>NEW20</b> (للعملاء الجدد، 20% حتى 30 ريال)",
+    "price": 1299.0,
+    "was_price": 1899.0
   },
-  "last_template": 1,
-  "last_type": "ROBOTIC_VACUUM_CLEANER",
-  "last_fee_bucket": "home_grocery_outdoor_appliances_pets_toys"
+  "last_template": 0,
+  "last_type": "SECURITY_CAMERA",
+  "last_fee_bucket": "electronics_pc_wireless_camera_video_games_giftcard"
 }
