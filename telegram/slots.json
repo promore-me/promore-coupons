@@ -7314,6 +7314,18 @@
       "message_id": 2612,
       "event_id": "meem-2026-meem20",
       "ts": "2026-12-12T19:45:06+03:00"
+    },
+    "2026-12-12T20:00": {
+      "kind": "aliexpress",
+      "role": null,
+      "source": null,
+      "asin": null,
+      "product_id": "1005011903187351",
+      "store_key": null,
+      "code": null,
+      "message_id": 2613,
+      "event_id": null,
+      "ts": "2026-12-12T20:00:06+03:00"
     }
   },
   "campaigns": {
