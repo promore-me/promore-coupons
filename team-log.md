@@ -333,3 +333,4 @@
 2026-12-12 | telegram | تذكير+أمازون | https://t.me/promoredotme/2597
 2026-12-12 | telegram | تذكير+علي | https://t.me/promoredotme/2598
 2026-12-12 | telegram | تذكير+أمازون | https://t.me/promoredotme/2599
+2026-12-12 | telegram | علي+منتج | https://t.me/promoredotme/2600
