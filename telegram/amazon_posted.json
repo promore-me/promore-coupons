@@ -6227,30 +6227,50 @@
       "url": "https://www.amazon.sa/dp/B0BTYCRJSS?tag=pmme06-21",
       "price": 49.0,
       "was_price": 69.0
+    },
+    {
+      "asin": "B0FD8NP2DC",
+      "ts": "2026-12-12T21:25:15+00:00",
+      "discount_percent": 27,
+      "name": "نظارة لوما برو اكس ار/ ايه من فيتشر",
+      "title": "نظارة لوما برو اكس ار/ ايه ار من فيتشر، شاشة حادة 152 انش 1200 بكسل 1000 | حجم عادي، 120 هرتز، ثنائي الأبعاد إلى ثلاثي الأبعاد، صوت هارمان، تعديل قصر النظر -4.0D، لأجهزة ايفون، اندرويد، PS5، سويتش",
+      "product_key": [
+        "نظاره",
+        "لوما",
+        "برو",
+        "اكس",
+        "ار",
+        "ايه",
+        "من",
+        "فيتشر"
+      ],
+      "url": "https://www.amazon.sa/dp/B0FD8NP2DC?tag=pmme06-21",
+      "price": 1099.0,
+      "was_price": 1499.0
     }
   ],
   "last_draft": {
-    "asin": "B0BTYCRJSS",
-    "template": 4,
+    "asin": "B0FD8NP2DC",
+    "template": 5,
     "cta": null,
-    "product_type": "HEADPHONES",
-    "discount_percent": 29,
-    "name": "سماعات اذن بلوتوث ساوند كور P20i من انكر",
-    "title": "سماعات اذن بلوتوث ساوند كور P20i من انكر، مشغلات 10 ملم مع سماعات اذن | صوت باس أعلى، صوت جهوري قوي، مشغلات 10 ملم، 30 ساعة، مقاومة للماء تي دبليو اس، تخصيص صوت تطبيق صالة الألعاب الرياضية، IPX5",
-    "url": "https://www.amazon.sa/dp/B0BTYCRJSS?tag=pmme06-21",
-    "fee_bucket": "baby_beauty_health_sports_auto",
-    "fee_rate": 0.07,
-    "estimated_commission": 3.43,
-    "ts": "2026-12-12T20:38:33+00:00",
+    "product_type": "CONSUMER_ELECTRONICS",
+    "discount_percent": 27,
+    "name": "نظارة لوما برو اكس ار/ ايه من فيتشر",
+    "title": "نظارة لوما برو اكس ار/ ايه ار من فيتشر، شاشة حادة 152 انش 1200 بكسل 1000 | حجم عادي، 120 هرتز، ثنائي الأبعاد إلى ثلاثي الأبعاد، صوت هارمان، تعديل قصر النظر -4.0D، لأجهزة ايفون، اندرويد، PS5، سويتش",
+    "url": "https://www.amazon.sa/dp/B0FD8NP2DC?tag=pmme06-21",
+    "fee_bucket": "electronics_pc_wireless_camera_video_games_giftcard",
+    "fee_rate": 0.02,
+    "estimated_commission": 21.98,
+    "ts": "2026-12-12T21:25:14+00:00",
     "promo_codes": [
-      "NEW20",
-      "APPX30"
+      "APPX30",
+      "NEW20"
     ],
-    "promo_line": "🎟️ كود إضافي: <b>NEW20</b> (للعملاء الجدد، 20% حتى 30 ريال) و<b>APPX30</b> (التطبيق، 10% حتى 30 ريال)",
-    "price": 49.0,
-    "was_price": 69.0
+    "promo_line": "🎟️ كود إضافي: <b>APPX30</b> (التطبيق، 10% حتى 30 ريال) و<b>NEW20</b> (للعملاء الجدد، 20% حتى 30 ريال)",
+    "price": 1099.0,
+    "was_price": 1499.0
   },
-  "last_template": 4,
-  "last_type": "HEADPHONES",
-  "last_fee_bucket": "baby_beauty_health_sports_auto"
+  "last_template": 5,
+  "last_type": "CONSUMER_ELECTRONICS",
+  "last_fee_bucket": "electronics_pc_wireless_camera_video_games_giftcard"
 }
