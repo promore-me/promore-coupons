@@ -6135,30 +6135,50 @@
       "url": "https://www.amazon.sa/dp/B0F4QW53ZQ?tag=pmme06-21",
       "price": 914.0,
       "was_price": 1499.0
+    },
+    {
+      "asin": "B0DZ1YYJM7",
+      "ts": "2026-12-12T17:15:07+00:00",
+      "discount_percent": 17,
+      "name": "كاميرا داش من دي دي بي ايه اي",
+      "title": "كاميرا داش أمامية وخلفية 4K+1080 بكسل، 2 مستشعر ستارفيس مزدوج، واي فاي 5G GPS، ببطاقة اي ام ام سي 32 جيجا، رؤية ليلية، IPS 3 بوصة، HDR، ADAS، وضع وقوف 24 ساعة، مقياس تسارع، Z60 برو من دي دي بي ايه اي | Dual HDR, 5G WiFi, GPS, 32GB eMMC, Night Vision, 3\" IPS, ADAS, 24 Hours Parking Mode, Loop Recording, G-Sensor",
+      "product_key": [
+        "كاميرا",
+        "داش",
+        "من",
+        "دي",
+        "دي",
+        "بي",
+        "ايه",
+        "اي"
+      ],
+      "url": "https://www.amazon.sa/dp/B0DZ1YYJM7?tag=pmme06-21",
+      "price": 574.99,
+      "was_price": 689.94
     }
   ],
   "last_draft": {
-    "asin": "B0F4QW53ZQ",
-    "template": 0,
+    "asin": "B0DZ1YYJM7",
+    "template": 3,
     "cta": null,
-    "product_type": "CHAIR",
-    "discount_percent": 39,
-    "name": "كرسي ألعاب من إيفوماو للمكتب والألعاب والعمل إرجونومي",
-    "title": "كرسي ألعاب من إيفوماو للمكتب والألعاب والعمل إرجونومي قابل للاستلقاء مع مسند قدم، مصنوع من القماش، باللون الأسود | Pocket spring office chair, 14.5 cm seat, 400 lb capacity, 90°–135° recline, footrest, 3.5-inch adjustable arms.",
-    "url": "https://www.amazon.sa/dp/B0F4QW53ZQ?tag=pmme06-21",
-    "fee_bucket": "furniture_music_office_tools",
-    "fee_rate": 0.05,
-    "estimated_commission": 45.7,
-    "ts": "2026-12-12T15:55:35+00:00",
+    "product_type": "ONBOARD_CAMERA",
+    "discount_percent": 17,
+    "name": "كاميرا داش من دي دي بي ايه اي",
+    "title": "كاميرا داش أمامية وخلفية 4K+1080 بكسل، 2 مستشعر ستارفيس مزدوج، واي فاي 5G GPS، ببطاقة اي ام ام سي 32 جيجا، رؤية ليلية، IPS 3 بوصة، HDR، ADAS، وضع وقوف 24 ساعة، مقياس تسارع، Z60 برو من دي دي بي ايه اي | Dual HDR, 5G WiFi, GPS, 32GB eMMC, Night Vision, 3\" IPS, ADAS, 24 Hours Parking Mode, Loop Recording, G-Sensor",
+    "url": "https://www.amazon.sa/dp/B0DZ1YYJM7?tag=pmme06-21",
+    "fee_bucket": "electronics_pc_wireless_camera_video_games_giftcard",
+    "fee_rate": 0.02,
+    "estimated_commission": 11.4998,
+    "ts": "2026-12-12T17:15:06+00:00",
     "promo_codes": [
-      "NEW20",
-      "APPX30"
+      "APPX30",
+      "NEW20"
     ],
-    "promo_line": "🎟️ كود إضافي: <b>NEW20</b> (للعملاء الجدد، 20% حتى 30 ريال) و<b>APPX30</b> (التطبيق، 10% حتى 30 ريال)",
-    "price": 914.0,
-    "was_price": 1499.0
+    "promo_line": "🎟️ كود إضافي: <b>APPX30</b> (التطبيق، 10% حتى 30 ريال) و<b>NEW20</b> (للعملاء الجدد، 20% حتى 30 ريال)",
+    "price": 574.99,
+    "was_price": 689.94
   },
-  "last_template": 0,
-  "last_type": "CHAIR",
-  "last_fee_bucket": "furniture_music_office_tools"
+  "last_template": 3,
+  "last_type": "ONBOARD_CAMERA",
+  "last_fee_bucket": "electronics_pc_wireless_camera_video_games_giftcard"
 }
