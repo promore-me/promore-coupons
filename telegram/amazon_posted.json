@@ -6082,30 +6082,46 @@
       "url": "https://www.amazon.sa/dp/B0CRM8CCFN?tag=pmme06-21",
       "price": 79.0,
       "was_price": 149.0
+    },
+    {
+      "asin": "B07PN2PW1S",
+      "ts": "2026-12-12T15:10:15+00:00",
+      "discount_percent": 43,
+      "name": "هلا عبوة مناديل وجه",
+      "title": "هلا عبوة مناديل وجه من 50 قطعة من طبقتين × 160 منديل، مناديل هلا ذات ملمس ناعم، جيدة لجميع أنواع البشرة ومعقمة للحماية من الجراثيم",
+      "product_key": [
+        "هلا",
+        "عبوه",
+        "مناديل",
+        "وجه"
+      ],
+      "url": "https://www.amazon.sa/dp/B07PN2PW1S?tag=pmme06-21",
+      "price": 67.25,
+      "was_price": 117.99
     }
   ],
   "last_draft": {
-    "asin": "B0CRM8CCFN",
-    "template": 2,
+    "asin": "B07PN2PW1S",
+    "template": 6,
     "cta": null,
-    "product_type": "VDO_DEVICES",
-    "discount_percent": 47,
-    "name": "كاميرا Ring الداخلية من أمازون",
-    "title": "كاميرا Ring الداخلية (الجيل الثاني) من أمازون | فيديو بجودة 1080p HD، محادثة باتجاهين، غطاء للخصوصية، تركيب ذاتي | بديل لنظام كاميرات المراقبة CCTV | تجربة مجانية لمدة 30 يومًا من إشتراك Ring",
-    "url": "https://www.amazon.sa/dp/B0CRM8CCFN?tag=pmme06-21",
-    "fee_bucket": "electronics_pc_wireless_camera_video_games_giftcard",
-    "fee_rate": 0.02,
-    "estimated_commission": 1.58,
-    "ts": "2026-12-12T14:55:14+00:00",
+    "product_type": "FACIAL_TISSUE",
+    "discount_percent": 43,
+    "name": "هلا عبوة مناديل وجه",
+    "title": "هلا عبوة مناديل وجه من 50 قطعة من طبقتين × 160 منديل، مناديل هلا ذات ملمس ناعم، جيدة لجميع أنواع البشرة ومعقمة للحماية من الجراثيم",
+    "url": "https://www.amazon.sa/dp/B07PN2PW1S?tag=pmme06-21",
+    "fee_bucket": "baby_beauty_health_sports_auto",
+    "fee_rate": 0.07,
+    "estimated_commission": 4.7075,
+    "ts": "2026-12-12T15:10:14+00:00",
     "promo_codes": [
-      "APPX30",
-      "NEW20"
+      "NEW20",
+      "APPX30"
     ],
-    "promo_line": "🎟️ كود إضافي: <b>APPX30</b> (التطبيق، 10% حتى 30 ريال) و<b>NEW20</b> (للعملاء الجدد، 20% حتى 30 ريال)",
-    "price": 79.0,
-    "was_price": 149.0
+    "promo_line": "🎟️ كود إضافي: <b>NEW20</b> (للعملاء الجدد، 20% حتى 30 ريال) و<b>APPX30</b> (التطبيق، 10% حتى 30 ريال)",
+    "price": 67.25,
+    "was_price": 117.99
   },
-  "last_template": 2,
-  "last_type": "VDO_DEVICES",
-  "last_fee_bucket": "electronics_pc_wireless_camera_video_games_giftcard"
+  "last_template": 6,
+  "last_type": "FACIAL_TISSUE",
+  "last_fee_bucket": "baby_beauty_health_sports_auto"
 }
