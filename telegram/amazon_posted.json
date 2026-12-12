@@ -6167,30 +6167,50 @@
     {
       "asin": "B0BDCQP6ZZ",
       "ts": "2026-12-12T18:45:07+00:00"
+    },
+    {
+      "asin": "B0HB41XNYM",
+      "ts": "2026-12-12T19:05:06+00:00",
+      "discount_percent": 25,
+      "name": "مكنسة روبوتية 6 برو بشفط 30000Pa من شاومي",
+      "title": "مكنسة روبوتية 6 برو بشفط 30000Pa مع ممسحة من شاومي/ذكاء اصطناعي بثلاث كاميرات/غسل بماء ساخن 85°C/خزان مضاد للبكتيريا/تجاوز عوائق 4 سم/محطة تفريغ ذاتي بالهواء الساخن لشعر الحيوانات والسجاد والأرضيات",
+      "product_key": [
+        "مكنسه",
+        "روبوتيه",
+        "6",
+        "برو",
+        "بشفط",
+        "30000pa",
+        "من",
+        "شاومي"
+      ],
+      "url": "https://www.amazon.sa/dp/B0HB41XNYM?tag=pmme06-21",
+      "price": 3299.0,
+      "was_price": 4399.0
     }
   ],
   "last_draft": {
-    "asin": "B0DZ1YYJM7",
-    "template": 3,
+    "asin": "B0HB41XNYM",
+    "template": 1,
     "cta": null,
-    "product_type": "ONBOARD_CAMERA",
-    "discount_percent": 17,
-    "name": "كاميرا داش من دي دي بي ايه اي",
-    "title": "كاميرا داش أمامية وخلفية 4K+1080 بكسل، 2 مستشعر ستارفيس مزدوج، واي فاي 5G GPS، ببطاقة اي ام ام سي 32 جيجا، رؤية ليلية، IPS 3 بوصة، HDR، ADAS، وضع وقوف 24 ساعة، مقياس تسارع، Z60 برو من دي دي بي ايه اي | Dual HDR, 5G WiFi, GPS, 32GB eMMC, Night Vision, 3\" IPS, ADAS, 24 Hours Parking Mode, Loop Recording, G-Sensor",
-    "url": "https://www.amazon.sa/dp/B0DZ1YYJM7?tag=pmme06-21",
-    "fee_bucket": "electronics_pc_wireless_camera_video_games_giftcard",
-    "fee_rate": 0.02,
-    "estimated_commission": 11.4998,
-    "ts": "2026-12-12T17:15:06+00:00",
+    "product_type": "ROBOTIC_VACUUM_CLEANER",
+    "discount_percent": 25,
+    "name": "مكنسة روبوتية 6 برو بشفط 30000Pa من شاومي",
+    "title": "مكنسة روبوتية 6 برو بشفط 30000Pa مع ممسحة من شاومي/ذكاء اصطناعي بثلاث كاميرات/غسل بماء ساخن 85°C/خزان مضاد للبكتيريا/تجاوز عوائق 4 سم/محطة تفريغ ذاتي بالهواء الساخن لشعر الحيوانات والسجاد والأرضيات",
+    "url": "https://www.amazon.sa/dp/B0HB41XNYM?tag=pmme06-21",
+    "fee_bucket": "home_grocery_outdoor_appliances_pets_toys",
+    "fee_rate": 0.04,
+    "estimated_commission": 131.96,
+    "ts": "2026-12-12T19:05:04+00:00",
     "promo_codes": [
-      "APPX30",
-      "NEW20"
+      "NEW20",
+      "APPX30"
     ],
-    "promo_line": "🎟️ كود إضافي: <b>APPX30</b> (التطبيق، 10% حتى 30 ريال) و<b>NEW20</b> (للعملاء الجدد، 20% حتى 30 ريال)",
-    "price": 574.99,
-    "was_price": 689.94
+    "promo_line": "🎟️ كود إضافي: <b>NEW20</b> (للعملاء الجدد، 20% حتى 30 ريال) و<b>APPX30</b> (التطبيق، 10% حتى 30 ريال)",
+    "price": 3299.0,
+    "was_price": 4399.0
   },
-  "last_template": 3,
-  "last_type": "ONBOARD_CAMERA",
-  "last_fee_bucket": "electronics_pc_wireless_camera_video_games_giftcard"
+  "last_template": 1,
+  "last_type": "ROBOTIC_VACUUM_CLEANER",
+  "last_fee_bucket": "home_grocery_outdoor_appliances_pets_toys"
 }
