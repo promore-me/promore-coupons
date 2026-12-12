@@ -7402,6 +7402,18 @@
       "message_id": 2622,
       "event_id": "aliexpress-gift-season-2026-12-07",
       "ts": "2026-12-12T22:21:07+03:00"
+    },
+    "2026-12-12T22:30": {
+      "kind": "coupon",
+      "role": null,
+      "source": null,
+      "asin": null,
+      "product_id": null,
+      "store_key": "hm",
+      "code": null,
+      "message_id": 2623,
+      "event_id": null,
+      "ts": "2026-12-12T22:36:12+03:00"
     }
   },
   "campaigns": {
