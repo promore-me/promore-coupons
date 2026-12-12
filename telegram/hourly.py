@@ -18,7 +18,11 @@ What fills the slot, unless --kind forces it:
      override the sleeping-hours stop.
   2. A periodic reminder for a campaign that is still inside its start/end,
      once campaign_reminder_gap_minutes (default 180) have passed since that
-     campaign's last announcement or reminder.
+     campaign's last announcement or reminder AND at least
+     min_posts_between_campaign_reminders (default 4) non-campaign posts
+     (kind != "event") are in slots.json since that post. A reminder is also
+     skipped when the latest slot is already a campaign post, so two campaigns
+     never go out back to back. A brand-new announcement is unchanged.
   3. A coupon, when coupon_cooldown_minutes (default 90) have passed since the
      last coupon row in slots.json. If nothing is fresh, fall through.
   4. An AliExpress product, when aliexpress_min_gap_minutes (default 45) have
@@ -26,8 +30,8 @@ What fills the slot, unless --kind forces it:
      secret-free pool at aliexpress/pool_cache.json. If the pool is missing or
      used up, fall through.
   5. An Amazon deal. This fills every remaining slot. A failed coupon or
-     AliExpress draft falls back here only. A cooldown that has not elapsed
-     is never used as a fallback.
+     AliExpress draft, or a failed send of one, falls through to the next
+     kind. A cooldown that has not elapsed is never used as a fallback.
 
 --kind amazon|coupon|aliexpress|event posts only that kind (no fallback).
 A late run posts only the most recently due slot, and never the same slot twice.
@@ -229,6 +233,22 @@ def reminder_gap_minutes(cfg: dict) -> int:
     return int(cfg.get("campaign_reminder_gap_minutes", 180))
 
 
+def min_posts_between_reminders(cfg: dict) -> int:
+    return int(cfg.get("min_posts_between_campaign_reminders", 4))
+
+
+def non_campaign_posts_since(slots: dict, since: datetime) -> int:
+    """Posts in slots.json after `since` whose kind is not a campaign event."""
+    n = 0
+    for entry in (slots.get("posted_slots") or {}).values():
+        if not isinstance(entry, dict) or entry.get("kind") == "event":
+            continue
+        ts = parse_dt(entry.get("ts"))
+        if ts is not None and ts > since:
+            n += 1
+    return n
+
+
 def min_gap_delta(cfg: dict) -> timedelta:
     """Minimum time between two channel posts. No slack: the gap is always at least this long."""
     return timedelta(minutes=int(cfg.get("min_gap_minutes", 15)))
@@ -351,10 +371,30 @@ def pick_announcement(pending, active, posted_ids: set[str], now: datetime) -> d
     return None
 
 
-def pick_reminder(campaigns, posted_ids: set[str], last_ts: dict, now: datetime, gap_minutes: int) -> dict | None:
-    """The live campaign whose last post is the oldest, once its reminder gap has elapsed."""
+def pick_reminder(
+    campaigns,
+    posted_ids: set[str],
+    last_ts: dict,
+    now: datetime,
+    gap_minutes: int,
+    slots: dict | None = None,
+    min_between: int = 4,
+) -> dict | None:
+    """The live campaign whose last post is the oldest, once it is due.
+
+    Due means the reminder gap has elapsed and at least min_between posts with
+    kind != "event" are in slots.json since that campaign's last post. If the
+    latest slot is already a campaign post, nothing is due: two campaigns must
+    not post back to back (including right after sleeping hours, when the clock
+    gap has elapsed but no deals have gone out in between).
+    """
+    slots = slots or {}
+    _prev_ts, prev_kind = last_post(slots)
+    if prev_kind == "event":
+        return None
     due = []
     gap = timedelta(minutes=int(gap_minutes))
+    need = int(min_between)
     for campaign in campaigns or []:
         eid = str(campaign.get("event_id") or "")
         if not eid or not campaign.get("caption") or not in_reminder_window(campaign, now):
@@ -363,6 +403,8 @@ def pick_reminder(campaigns, posted_ids: set[str], last_ts: dict, now: datetime,
             continue  # the announcement path owns the first post
         last = last_ts.get(eid)
         if last is None or now - last < gap:
+            continue
+        if non_campaign_posts_since(slots, last) < need:
             continue
         due.append((last, campaign))
     if not due:
@@ -432,7 +474,15 @@ def plan_post(
         return {"action": "skip", "reason": "under the min gap", "campaign": None, "kinds": [], "bypass_gap": False}
 
     if not explicit_content:
-        reminder = pick_reminder(active, posted_ids, last_event_ts, now, reminder_gap_minutes(cfg))
+        reminder = pick_reminder(
+            active,
+            posted_ids,
+            last_event_ts,
+            now,
+            reminder_gap_minutes(cfg),
+            slots,
+            min_posts_between_reminders(cfg),
+        )
         if reminder:
             return {
                 "action": "reminder",
@@ -731,6 +781,43 @@ def publish(kind: str, item: dict) -> dict:
     return {"ok": True, "message_id": result.get("message_id")}
 
 
+def attempt_content(kinds, draft_fn, publish_fn, *, key: str = "", dry_run: bool = False) -> dict:
+    """Fill one slot from kinds, in order.
+
+    A draft miss and a failed send both move on to the next kind. Amazon is
+    the last kind, so a coupon cooldown miss or an AliExpress message Telegram
+    rejects cannot leave the slot empty. dry_run stops at the first drafted
+    kind and does not call publish_fn.
+
+    Returns action post | dry_run | skip | error, plus notes to log.
+    """
+    notes: list[str] = []
+    saw_publish_error = False
+    last_draft_error = "no item"
+    for index, kind in enumerate(kinds):
+        drafted = draft_fn(kind)
+        nxt = kinds[index + 1] if index + 1 < len(kinds) else ""
+        if not drafted.get("ok"):
+            last_draft_error = drafted.get("error") or "no item"
+            if nxt:
+                notes.append(f"{kind} has nothing fresh for {key} ({last_draft_error}); trying {nxt}")
+            continue
+        item = drafted["item"]
+        if dry_run:
+            return {"action": "dry_run", "kind": kind, "item": item, "notes": notes}
+        sent = publish_fn(kind, item)
+        if sent.get("ok"):
+            return {"action": "post", "kind": kind, "item": item, "posted": sent, "notes": notes}
+        saw_publish_error = True
+        err = sent.get("error") or sent
+        label = item.get("product_id") or item.get("asin") or item.get("store_key") or ""
+        tail = f"; trying {nxt}" if nxt else ""
+        notes.append(f"error posting {kind} {label} slot={key}: {err}{tail}")
+    if saw_publish_error:
+        return {"action": "error", "error": "publish failed", "notes": notes}
+    return {"action": "skip", "error": last_draft_error, "notes": notes}
+
+
 def _slot_for(decision: dict, scheduled, now: datetime, cfg: dict, slots: dict) -> tuple[datetime, int, str]:
     """Ledger key for this post. A cut-in announcement uses the open slot, or its own key."""
     campaign = decision.get("campaign") or {}
@@ -826,6 +913,7 @@ def main(argv=None) -> int:
 
         result = None
         kind = ""
+        posted = None
         if decision["action"] in ("announce", "reminder"):
             role = "announcement" if decision["action"] == "announce" else "reminder"
             result = campaign_item(decision["campaign"], role)
@@ -835,18 +923,19 @@ def main(argv=None) -> int:
                 return 0
             log(f"slot {key}: {role} {result['item'].get('source')} event {result['item'].get('event_id')}")
         else:
-            kinds = decision["kinds"]
-            for index, candidate in enumerate(kinds):
-                result = try_kind(candidate)
-                kind = candidate
-                if result["ok"]:
-                    break
-                nxt = kinds[index + 1] if index + 1 < len(kinds) else ""
-                if nxt:
-                    log(f"{candidate} has nothing fresh for {key} ({result['error']}); trying {nxt}")
-            if not result or not result["ok"]:
-                log(f"skip: nothing fresh for {key} ({(result or {}).get('error')})")
+            outcome = attempt_content(
+                decision["kinds"], try_kind, publish, key=key, dry_run=args.dry_run,
+            )
+            for note in outcome["notes"]:
+                log(note)
+            if outcome["action"] == "skip":
+                log(f"skip: nothing fresh for {key} ({outcome.get('error')})")
                 return 0
+            if outcome["action"] == "error":
+                return 1
+            result = {"item": outcome["item"]}
+            kind = outcome["kind"]
+            posted = outcome.get("posted")
 
         item = result["item"]
         summary = summarize(kind, item)
@@ -870,10 +959,11 @@ def main(argv=None) -> int:
             log(f"dry-run would post {summary} slot={key}")
             return 0
 
-        posted = publish(kind, item)
-        if not posted.get("ok"):
-            log(f"error posting {summary} slot={key}: {posted.get('error')}")
-            return 1
+        if posted is None:
+            posted = publish(kind, item)
+            if not posted.get("ok"):
+                log(f"error posting {summary} slot={key}: {posted.get('error')}")
+                return 1
 
         if decision["action"] == "announce":
             remember_campaign(slots, decision["campaign"], now)

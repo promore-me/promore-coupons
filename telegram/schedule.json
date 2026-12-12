@@ -13,6 +13,7 @@
     "coupon_cooldown_minutes (90) — a coupon at most this often, else Amazon.",
     "aliexpress_min_gap_minutes (45) — an AliExpress product at most this often.",
     "campaign_reminder_gap_minutes (180) — a reminder for one live campaign at most this often.",
+    "min_posts_between_campaign_reminders (4) — that many non-campaign posts must also be in slots.json since that campaign's last post. A reminder never follows another campaign post.",
     "A brand-new campaign announcement is not a grid slot; hourly.py may post it",
     "as soon as it is pending, but only while the clock is inside the active window.",
     "Every other post still waits out min_gap_minutes."
@@ -23,6 +24,7 @@
   "coupon_cooldown_minutes": 90,
   "aliexpress_min_gap_minutes": 45,
   "campaign_reminder_gap_minutes": 180,
+  "min_posts_between_campaign_reminders": 4,
   "days": {
     "sun": "weekday",
     "mon": "weekday",

@@ -240,8 +240,10 @@ def build_text(product: dict) -> str:
     discount = int(product.get("discount_percent") or 0)
     if discount > 0:
         parts.append(f"🔥 خصم {discount}%")
-    parts.extend(["", f'<b><a href="{html.escape(product["url"], quote=True)}>👈 اضغط هنا لمشاهدة العرض</a></b>'])
-    parts.extend(["", f'<b><a href="{html.escape(COUPON_PAGE, quote=True)}>🎟️ اضغط هنا لأكواد الخصم لمتاجر أكثر</a></b>'])
+    # The href quote must close. A missing " makes Telegram reject the message
+    # ("Empty attribute name in the tag a") and the slot never falls through.
+    parts.extend(["", f'<b><a href="{html.escape(product["url"], quote=True)}">👈 اضغط هنا لمشاهدة العرض</a></b>'])
+    parts.extend(["", f'<b><a href="{html.escape(COUPON_PAGE, quote=True)}">🎟️ اضغط هنا لأكواد الخصم لمتاجر أكثر</a></b>'])
     parts.extend(["", "التصنيف: #علي_اكسبرس@promoredotme", "#عروض_السعودية #علي_اكسبرس"])
     return "\n".join(parts)
 

@@ -6,6 +6,7 @@ Run: python3 aliexpress/test_product_post.py
 from __future__ import annotations
 
 import json
+import re
 import sys
 import tempfile
 import unittest
@@ -62,6 +63,22 @@ class SelectTests(unittest.TestCase):
         self.assertIn("ر.س", ali.build_text(chosen))
         self.assertIn("https://s.click.aliexpress.com/e/example", ali.build_text(chosen))
         self.assertIn("سماعة لاسلكية", ali.build_text(chosen))
+
+    def test_long_affiliate_href_is_a_closed_attribute(self):
+        """Telegram rejects <a href="url> (no closing quote) as an empty attribute name.
+
+        Pool rows use s.click.aliexpress.com/s/<long token>. The slash must stay
+        inside the quoted href, or every product post fails and the slot is lost.
+        """
+        url = "https://s.click.aliexpress.com/s/" + ("Ab3Org" * 40) + "/extra"
+        quoted = 'https://s.click.aliexpress.com/s/a"b&c'
+        text = ali.build_text(row(url=url, product_id="1005010758608738", orders=21779))
+        hrefs = re.findall(r'<a href="([^"]*)">', text)
+        self.assertEqual(len(hrefs), 2, text)
+        self.assertEqual(hrefs[0], url)
+        self.assertTrue(hrefs[1].startswith("https://www.promore.me/"))
+        escaped = ali.build_text(row(url=quoted))
+        self.assertIn('href="https://s.click.aliexpress.com/s/a&quot;b&amp;c"', escaped)
 
     def test_missing_pool_and_exhausted_pool(self):
         with tempfile.TemporaryDirectory() as tmp:
