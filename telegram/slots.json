@@ -7142,6 +7142,18 @@
       "message_id": 2597,
       "event_id": "meem-2026-meem20",
       "ts": "2026-12-12T13:21:18+03:00"
+    },
+    "2026-12-12T16:00": {
+      "kind": "event",
+      "role": "reminder",
+      "source": "aliexpress",
+      "asin": null,
+      "product_id": null,
+      "store_key": null,
+      "code": null,
+      "message_id": 2598,
+      "event_id": "aliexpress-gift-season-2026-12-07",
+      "ts": "2026-12-12T16:00:06+03:00"
     }
   },
   "campaigns": {
