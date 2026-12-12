@@ -24,6 +24,7 @@ CFG = {
     "coupon_cooldown_minutes": 90,
     "aliexpress_min_gap_minutes": 45,
     "campaign_reminder_gap_minutes": 180,
+    "min_posts_between_campaign_reminders": 4,
 }
 
 
@@ -72,6 +73,7 @@ class ScheduleTests(unittest.TestCase):
         self.assertEqual(cfg["coupon_cooldown_minutes"], 90)
         self.assertEqual(cfg["aliexpress_min_gap_minutes"], 45)
         self.assertEqual(cfg["campaign_reminder_gap_minutes"], 180)
+        self.assertEqual(cfg["min_posts_between_campaign_reminders"], 4)
 
     def test_no_window_faster_than_15_and_quiet_windows_remain(self):
         cfg = sched.load_config()
@@ -349,15 +351,98 @@ class CampaignTests(unittest.TestCase):
     def test_reminder_beats_coupon_when_its_gap_has_elapsed(self):
         live = self.campaign("sale-1")
         announced = NOW - timedelta(minutes=180)
+        slots = ledger(
+            {"kind": "event", "event_id": "sale-1", "ts": announced.isoformat()},
+            {"kind": "amazon", "ts": at(150)},
+            {"kind": "coupon", "ts": at(120)},
+            {"kind": "aliexpress", "ts": at(70)},
+            {"kind": "amazon", "ts": at(30)},
+        )
         decision = plan(
             active=[live],
             posted_ids={"sale-1"},
             last_event_ts={"sale-1": announced},
-            last_post_ts=announced,
-            slots=ledger({"kind": "coupon", "ts": at(200)}),
+            last_post_ts=NOW - timedelta(minutes=30),
+            slots=slots,
         )
         self.assertEqual(decision["action"], "reminder")
         self.assertEqual(decision["campaign"]["event_id"], "sale-1")
+
+    def test_reminder_waits_for_four_non_campaign_posts_after_sleep(self):
+        """Clock gap overnight is not enough, and a reminder cannot follow a campaign post."""
+        ali = self.campaign("aliexpress-gift-season-2026-12-07", source="aliexpress")
+        meem = self.campaign("meem-2026-meem20")
+        slots = ledger(
+            {"kind": "event", "event_id": "aliexpress-gift-season-2026-12-07", "ts": at(8 * 60)},
+            {"kind": "event", "event_id": "meem-2026-meem20", "ts": at(20)},
+        )
+        waking = plan(
+            active=[ali, meem],
+            posted_ids={ali["event_id"], meem["event_id"]},
+            last_event_ts={
+                ali["event_id"]: NOW - timedelta(hours=8),
+                meem["event_id"]: NOW - timedelta(minutes=20),
+            },
+            last_post_ts=NOW - timedelta(minutes=20),
+            slots=slots,
+        )
+        self.assertEqual(waking["action"], "content")
+        self.assertNotEqual(waking["kinds"][0], "event")
+
+    def test_two_campaigns_do_not_remind_back_to_back(self):
+        older = self.campaign("older")
+        newer = self.campaign("newer")
+        slots = ledger(
+            {"kind": "event", "event_id": "older", "ts": at(400)},
+            {"kind": "amazon", "ts": at(300)},
+            {"kind": "coupon", "ts": at(240)},
+            {"kind": "aliexpress", "ts": at(180)},
+            {"kind": "amazon", "ts": at(100)},
+            {"kind": "event", "event_id": "newer", "ts": at(20)},
+        )
+        decision = plan(
+            active=[older, newer],
+            posted_ids={"older", "newer"},
+            last_event_ts={
+                "older": NOW - timedelta(minutes=400),
+                "newer": NOW - timedelta(minutes=20),
+            },
+            last_post_ts=NOW - timedelta(minutes=20),
+            slots=slots,
+        )
+        self.assertEqual(decision["action"], "content")
+
+    def test_three_deals_since_the_campaign_are_not_enough(self):
+        live = self.campaign("sale-1")
+        announced = NOW - timedelta(hours=6)
+        slots = ledger(
+            {"kind": "event", "event_id": "sale-1", "ts": announced.isoformat()},
+            {"kind": "amazon", "ts": at(120)},
+            {"kind": "coupon", "ts": at(80)},
+            {"kind": "aliexpress", "ts": at(30)},
+        )
+        decision = plan(
+            active=[live],
+            posted_ids={"sale-1"},
+            last_event_ts={"sale-1": announced},
+            last_post_ts=NOW - timedelta(minutes=30),
+            slots=slots,
+        )
+        self.assertEqual(decision["action"], "content")
+
+    def test_new_announcement_still_cuts_in_after_a_campaign_post(self):
+        decision = plan(
+            pending=self.campaign("brand-new"),
+            slots=ledger({"kind": "event", "event_id": "old", "ts": at(2)}),
+            posted_ids={"old"},
+            last_event_ts={"old": NOW - timedelta(minutes=2)},
+            last_post_ts=NOW - timedelta(minutes=2),
+            due=False,
+            slot_posted=True,
+        )
+        self.assertEqual(decision["action"], "announce")
+        self.assertEqual(decision["campaign"]["event_id"], "brand-new")
+        self.assertTrue(decision["bypass_gap"])
 
     def test_reminder_waits_out_179_minutes_and_the_15_minute_gap(self):
         live = self.campaign("sale-1")
@@ -391,6 +476,12 @@ class CampaignTests(unittest.TestCase):
     def test_oldest_due_campaign_is_the_one_reminded(self):
         older = self.campaign("older")
         newer = self.campaign("newer")
+        slots = ledger(
+            {"kind": "amazon", "ts": at(50)},
+            {"kind": "coupon", "ts": at(40)},
+            {"kind": "aliexpress", "ts": at(30)},
+            {"kind": "amazon", "ts": at(20)},
+        )
         chosen = hourly.pick_reminder(
             [newer, older],
             {"older", "newer"},
@@ -400,6 +491,8 @@ class CampaignTests(unittest.TestCase):
             },
             NOW,
             180,
+            slots,
+            4,
         )
         self.assertEqual(chosen["event_id"], "older")
 
@@ -427,6 +520,52 @@ class CampaignTests(unittest.TestCase):
             [{"product_id": "100", "ts": "2026-12-11T10:00:00+03:00"}, {"product_id": "200", "ts": "2026-12-11T11:00:00+03:00"}],
         )
         self.assertEqual([row["product_id"] for row in posted], ["100", "200"])
+
+
+class PublishFallbackTests(unittest.TestCase):
+    def test_failed_aliexpress_send_falls_through_to_amazon(self):
+        def draft(kind):
+            if kind == "coupon":
+                return {"ok": False, "error": "all coupon stores are within the cooldown"}
+            if kind == "aliexpress":
+                return {"ok": True, "kind": kind, "item": {"product_id": "1005010758608738", "text": "<b>x</b>"}}
+            return {"ok": True, "kind": kind, "item": {"asin": "B012345678", "text": "deal"}}
+
+        def send(kind, item):
+            if kind == "aliexpress":
+                return {"ok": False, "error": "HTTP 400: can't parse entities: Empty attribute name in the tag \"a\""}
+            return {"ok": True, "message_id": 2595}
+
+        out = hourly.attempt_content(["coupon", "aliexpress", "amazon"], draft, send, key="2026-12-12T10:40")
+        self.assertEqual(out["action"], "post")
+        self.assertEqual(out["kind"], "amazon")
+        self.assertEqual(out["posted"]["message_id"], 2595)
+        self.assertTrue(any("nothing fresh" in note and "coupon" in note for note in out["notes"]))
+        self.assertTrue(any("error posting aliexpress" in note and "trying amazon" in note for note in out["notes"]))
+
+    def test_every_draft_missing_skips_without_a_send(self):
+        sent = []
+        out = hourly.attempt_content(
+            ["coupon", "aliexpress", "amazon"],
+            lambda kind: {"ok": False, "error": "nothing fresh"},
+            lambda kind, item: sent.append(kind) or {"ok": True},
+            key="2026-12-12T11:00",
+        )
+        self.assertEqual(out["action"], "skip")
+        self.assertEqual(sent, [])
+
+    def test_dry_run_stops_at_the_first_draft_and_does_not_send(self):
+        sent = []
+        out = hourly.attempt_content(
+            ["aliexpress", "amazon"],
+            lambda kind: {"ok": True, "item": {"product_id": "1", "text": "t", "asin": "B0"}},
+            lambda kind, item: sent.append(kind) or {"ok": True},
+            key="2026-12-12T10:40",
+            dry_run=True,
+        )
+        self.assertEqual(out["action"], "dry_run")
+        self.assertEqual(out["kind"], "aliexpress")
+        self.assertEqual(sent, [])
 
 
 if __name__ == "__main__":
