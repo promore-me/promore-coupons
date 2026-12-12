@@ -355,3 +355,4 @@
 2026-12-12 | telegram | تذكير+علي | https://t.me/promoredotme/2622
 2026-12-12 | telegram | كوبون+hm | https://t.me/promoredotme/2623
 2026-12-12 | telegram | تذكير+أمازون | https://t.me/promoredotme/2624
+2026-12-12 | telegram | علي+منتج | https://t.me/promoredotme/2625
