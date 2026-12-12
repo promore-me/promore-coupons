@@ -6046,30 +6046,49 @@
       "url": "https://www.amazon.sa/dp/B0CT3SGHXL?tag=pmme06-21",
       "price": 970.83,
       "was_price": 1299.01
+    },
+    {
+      "asin": "B0FPXFJKPN",
+      "ts": "2026-12-12T14:25:15+00:00",
+      "discount_percent": 26,
+      "name": "ليغو آرت مناظر أزهار الكرز اليابانية 31218",
+      "title": "ليغو آرت مناظر أزهار الكرز اليابانية 31218 | لوحة جدارية ثلاثية الأبعاد، مجموعة بناء للبالغين، ديكور فني ياباني، نشاط يبعث على الاسترخاء، هدية لهواة الفن، ١٨٩٢ قطعة",
+      "product_key": [
+        "ليغو",
+        "ارت",
+        "مناظر",
+        "ازهار",
+        "الكرز",
+        "اليابانيه",
+        "31218"
+      ],
+      "url": "https://www.amazon.sa/dp/B0FPXFJKPN?tag=pmme06-21",
+      "price": 409.0,
+      "was_price": 549.0
     }
   ],
   "last_draft": {
-    "asin": "B0CT3SGHXL",
-    "template": 1,
+    "asin": "B0FPXFJKPN",
+    "template": 5,
     "cta": null,
-    "product_type": "WEARABLE_COMPUTER",
-    "discount_percent": 25,
-    "name": "جارمين ساعة ذكية للجري من فوررنر 165",
-    "title": "جارمين ساعة ذكية للجري من فوررنر 165، 43 ملم، شاشة لمس اموليد ملونة، نظام تحديد المواقع، مقاييس التدريب ورؤى الاسترداد، عمر بطارية يصل الى 11 يوم، اسود/رمادي داكن",
-    "url": "https://www.amazon.sa/dp/B0CT3SGHXL?tag=pmme06-21",
-    "fee_bucket": "baby_beauty_health_sports_auto",
-    "fee_rate": 0.07,
-    "estimated_commission": 67.9581,
-    "ts": "2026-12-12T14:10:50+00:00",
+    "product_type": "TOY_BUILDING_BLOCK",
+    "discount_percent": 26,
+    "name": "ليغو آرت مناظر أزهار الكرز اليابانية 31218",
+    "title": "ليغو آرت مناظر أزهار الكرز اليابانية 31218 | لوحة جدارية ثلاثية الأبعاد، مجموعة بناء للبالغين، ديكور فني ياباني، نشاط يبعث على الاسترخاء، هدية لهواة الفن، ١٨٩٢ قطعة",
+    "url": "https://www.amazon.sa/dp/B0FPXFJKPN?tag=pmme06-21",
+    "fee_bucket": "home_grocery_outdoor_appliances_pets_toys",
+    "fee_rate": 0.04,
+    "estimated_commission": 16.36,
+    "ts": "2026-12-12T14:25:14+00:00",
     "promo_codes": [
-      "APPX30",
-      "NEW20"
+      "NEW20",
+      "APPX30"
     ],
-    "promo_line": "🎟️ كود إضافي: <b>APPX30</b> (التطبيق، 10% حتى 30 ريال) و<b>NEW20</b> (للعملاء الجدد، 20% حتى 30 ريال)",
-    "price": 970.83,
-    "was_price": 1299.01
+    "promo_line": "🎟️ كود إضافي: <b>NEW20</b> (للعملاء الجدد، 20% حتى 30 ريال) و<b>APPX30</b> (التطبيق، 10% حتى 30 ريال)",
+    "price": 409.0,
+    "was_price": 549.0
   },
-  "last_template": 1,
-  "last_type": "WEARABLE_COMPUTER",
-  "last_fee_bucket": "baby_beauty_health_sports_auto"
+  "last_template": 5,
+  "last_type": "TOY_BUILDING_BLOCK",
+  "last_fee_bucket": "home_grocery_outdoor_appliances_pets_toys"
 }
