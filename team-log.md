@@ -350,3 +350,4 @@
 2026-12-12 | telegram | علي+منتج | https://t.me/promoredotme/2616
 2026-12-12 | telegram | كوبون+namshi | https://t.me/promoredotme/2617
 2026-12-12 | telegram | علي+منتج | https://t.me/promoredotme/2619
+2026-12-12 | telegram | أمازون | https://t.me/promoredotme/2620
