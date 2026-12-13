@@ -564,19 +564,31 @@ def load_active_campaigns(path: Path | None = None) -> list[dict]:
     return []
 
 
+def _cut_words(text: str, limit: int = 80) -> str:
+    """Trim to limit chars on a word boundary (never mid-word), adding … when cut."""
+    text = (text or "").strip()
+    if len(text) <= limit:
+        return text
+    cut = text[:limit]
+    space = cut.rfind(" ")
+    if space > limit // 2:
+        cut = cut[:space]
+    return cut.rstrip(" ،,:—-–") + "…"
+
+
 def campaign_label(row: dict) -> str:
     title = str(row.get("title") or row.get("name") or "").strip()
     if not title:
         plain = re.sub(r"<[^>]+>", " ", str(row.get("caption") or ""))
         plain = re.sub(r"https?://\S+", " ", html.unescape(plain))
         plain = re.sub(r"\s+", " ", plain).strip()
-        title = plain[:80].strip()
+        title = plain
     translated = arabize_conditions(title) if title else ""
     translated = re.sub(r"\s+", " ", translated).strip(" :")
     if translated and not has_english_leak(translated):
-        return translated[:80]
+        return _cut_words(translated)
     if title and re.search(r"[\u0600-\u06FF]", title) and not has_english_leak(title):
-        return replace_currency(title)[:80]
+        return _cut_words(replace_currency(title))
     return ""
 
 
@@ -589,7 +601,7 @@ def sale_mention(source: str, campaigns: list[dict] | None = None, now: datetime
     for row in rows:
         if campaign_source(row) != source or not campaign_live(row, now):
             continue
-        title = campaign_label(row)
+        title = campaign_label(row).lstrip("🔥 ").strip()
         if title and store not in title:
             return f"🔥 عروض {store} مستمرة: {title}"
         if title:
