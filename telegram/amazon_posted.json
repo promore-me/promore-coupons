@@ -6489,30 +6489,47 @@
       "url": "https://www.amazon.sa/dp/B0DWF31VLV?tag=pmme06-21",
       "price": 467.5,
       "was_price": 550.0
+    },
+    {
+      "asin": "B0F4WL1YKB",
+      "ts": "2026-12-13T17:51:47+00:00",
+      "discount_percent": 61,
+      "name": "مكنسة كهربائية روبوتية من إيكوفاكس",
+      "title": "مكنسة كهربائية روبوتية من إيكوفاكس بشفط 15000 باسكال و زيرو تانجل 2.0 و كاميرا فيديو مباشر للسجاد تعمل بالبطارية",
+      "product_key": [
+        "مكنسه",
+        "كهرباييه",
+        "روبوتيه",
+        "من",
+        "ايكوفاكس"
+      ],
+      "url": "https://www.amazon.sa/dp/B0F4WL1YKB?tag=pmme06-21",
+      "price": 1849.0,
+      "was_price": 4799.0
     }
   ],
   "last_draft": {
-    "asin": "B0DWF31VLV",
-    "template": 5,
+    "asin": "B0F4WL1YKB",
+    "template": 6,
     "cta": null,
-    "product_type": "HANDBAG",
-    "discount_percent": 15,
-    "name": "شنطة يد لوشيا من جيه دبليو بي اي",
-    "title": "شنطة يد لوشيا كلاسيكية للنساء من جيه دبليو بي اي اي",
-    "url": "https://www.amazon.sa/dp/B0DWF31VLV?tag=pmme06-21",
-    "fee_bucket": "luggage_apparel_shoes",
-    "fee_rate": 0.09,
-    "estimated_commission": 42.075,
-    "ts": "2026-12-13T16:47:09+00:00",
+    "product_type": "ROBOTIC_VACUUM_CLEANER",
+    "discount_percent": 61,
+    "name": "مكنسة كهربائية روبوتية من إيكوفاكس",
+    "title": "مكنسة كهربائية روبوتية من إيكوفاكس بشفط 15000 باسكال و زيرو تانجل 2.0 و كاميرا فيديو مباشر للسجاد تعمل بالبطارية",
+    "url": "https://www.amazon.sa/dp/B0F4WL1YKB?tag=pmme06-21",
+    "fee_bucket": "home_grocery_outdoor_appliances_pets_toys",
+    "fee_rate": 0.04,
+    "estimated_commission": 73.96,
+    "ts": "2026-12-13T17:51:46+00:00",
     "promo_codes": [
       "APPX30",
       "NEW20"
     ],
     "promo_line": "🎟️ كود إضافي: <b>APPX30</b> (التطبيق، 10% حتى 30 ريال) و<b>NEW20</b> (للعملاء الجدد، 20% حتى 30 ريال)",
-    "price": 467.5,
-    "was_price": 550.0
+    "price": 1849.0,
+    "was_price": 4799.0
   },
-  "last_template": 5,
-  "last_type": "HANDBAG",
-  "last_fee_bucket": "luggage_apparel_shoes"
+  "last_template": 6,
+  "last_type": "ROBOTIC_VACUUM_CLEANER",
+  "last_fee_bucket": "home_grocery_outdoor_appliances_pets_toys"
 }
