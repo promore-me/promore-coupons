@@ -7822,6 +7822,18 @@
       "message_id": 2658,
       "event_id": null,
       "ts": "2026-12-13T16:00:10+03:00"
+    },
+    "2026-12-13T16:20": {
+      "kind": "amazon",
+      "role": null,
+      "source": null,
+      "asin": "B0DDZC1KP7",
+      "product_id": null,
+      "store_key": null,
+      "code": null,
+      "message_id": 2659,
+      "event_id": null,
+      "ts": "2026-12-13T16:20:06+03:00"
     }
   },
   "campaigns": {

@@ -6371,30 +6371,49 @@
       "url": "https://www.amazon.sa/dp/B0C5RKH5M4?tag=pmme06-21",
       "price": 969.99,
       "was_price": 1599.99
+    },
+    {
+      "asin": "B0DDZC1KP7",
+      "ts": "2026-12-13T13:20:27+00:00",
+      "discount_percent": 20,
+      "name": "مكبر صوت ارك الترا مقوس من سونوس",
+      "title": "مكبر صوت ارك الترا مقوس بصوت عالي الوضوح من سونوس، أسود، HDMI",
+      "product_key": [
+        "مكبر",
+        "صوت",
+        "ارك",
+        "الترا",
+        "مقوس",
+        "من",
+        "سونوس"
+      ],
+      "url": "https://www.amazon.sa/dp/B0DDZC1KP7?tag=pmme06-21",
+      "price": 4699.0,
+      "was_price": 5899.0
     }
   ],
   "last_draft": {
-    "asin": "B0C5RKH5M4",
-    "template": 0,
+    "asin": "B0DDZC1KP7",
+    "template": 5,
     "cta": null,
-    "product_type": "CHAIR",
-    "discount_percent": 39,
-    "name": "كرسي مكتب مريح من سيهو",
-    "title": "كرسي مكتب مريح مع دعم قطني قابل للتعديل ومساند ذراع ثلاثية الابعاد من سيهو، كرسي شبكي كامل بظهر مرتفع، جيد التهوية ومريح في المنزل او المكتب (لون اسود)..، خشب",
-    "url": "https://www.amazon.sa/dp/B0C5RKH5M4?tag=pmme06-21",
-    "fee_bucket": "furniture_music_office_tools",
-    "fee_rate": 0.05,
-    "estimated_commission": 48.4995,
-    "ts": "2026-12-13T13:00:45+00:00",
+    "product_type": "SPEAKERS",
+    "discount_percent": 20,
+    "name": "مكبر صوت ارك الترا مقوس من سونوس",
+    "title": "مكبر صوت ارك الترا مقوس بصوت عالي الوضوح من سونوس، أسود، HDMI",
+    "url": "https://www.amazon.sa/dp/B0DDZC1KP7?tag=pmme06-21",
+    "fee_bucket": "electronics_pc_wireless_camera_video_games_giftcard",
+    "fee_rate": 0.02,
+    "estimated_commission": 93.98,
+    "ts": "2026-12-13T13:20:26+00:00",
     "promo_codes": [
-      "APPX30",
-      "NEW20"
+      "NEW20",
+      "APPX30"
     ],
-    "promo_line": "🎟️ كود إضافي: <b>APPX30</b> (التطبيق، 10% حتى 30 ريال) و<b>NEW20</b> (للعملاء الجدد، 20% حتى 30 ريال)",
-    "price": 969.99,
-    "was_price": 1599.99
+    "promo_line": "🎟️ كود إضافي: <b>NEW20</b> (للعملاء الجدد، 20% حتى 30 ريال) و<b>APPX30</b> (التطبيق، 10% حتى 30 ريال)",
+    "price": 4699.0,
+    "was_price": 5899.0
   },
-  "last_template": 0,
-  "last_type": "CHAIR",
-  "last_fee_bucket": "furniture_music_office_tools"
+  "last_template": 5,
+  "last_type": "SPEAKERS",
+  "last_fee_bucket": "electronics_pc_wireless_camera_video_games_giftcard"
 }
