@@ -6469,30 +6469,50 @@
       "url": "https://www.amazon.sa/dp/B0BVM5HF3L?tag=pmme06-21",
       "price": 1899.99,
       "was_price": 2699.99
+    },
+    {
+      "asin": "B0DWF31VLV",
+      "ts": "2026-12-13T16:47:10+00:00",
+      "discount_percent": 15,
+      "name": "شنطة يد لوشيا من جيه دبليو بي اي",
+      "title": "شنطة يد لوشيا كلاسيكية للنساء من جيه دبليو بي اي اي",
+      "product_key": [
+        "شنطه",
+        "يد",
+        "لوشيا",
+        "من",
+        "جيه",
+        "دبليو",
+        "بي",
+        "اي"
+      ],
+      "url": "https://www.amazon.sa/dp/B0DWF31VLV?tag=pmme06-21",
+      "price": 467.5,
+      "was_price": 550.0
     }
   ],
   "last_draft": {
-    "asin": "B0BVM5HF3L",
-    "template": 1,
+    "asin": "B0DWF31VLV",
+    "template": 5,
     "cta": null,
-    "product_type": "CHAIR",
-    "discount_percent": 30,
-    "name": "كرسي من سيهو للألعاب والمكتب المنزلي وغرفة المعيشة",
-    "title": "كرسي من سيهو للألعاب والمكتب المنزلي وغرفة المعيشة والمذاكرة، مع نظام تتبع ديناميكي ودعم قطني ذاتي التكيف ومساند أذرع ثلاثية الأبعاد، مصنوع من المعدن، باللون الأبيض",
-    "url": "https://www.amazon.sa/dp/B0BVM5HF3L?tag=pmme06-21",
-    "fee_bucket": "furniture_music_office_tools",
-    "fee_rate": 0.05,
-    "estimated_commission": 94.9995,
-    "ts": "2026-12-13T16:32:07+00:00",
+    "product_type": "HANDBAG",
+    "discount_percent": 15,
+    "name": "شنطة يد لوشيا من جيه دبليو بي اي",
+    "title": "شنطة يد لوشيا كلاسيكية للنساء من جيه دبليو بي اي اي",
+    "url": "https://www.amazon.sa/dp/B0DWF31VLV?tag=pmme06-21",
+    "fee_bucket": "luggage_apparel_shoes",
+    "fee_rate": 0.09,
+    "estimated_commission": 42.075,
+    "ts": "2026-12-13T16:47:09+00:00",
     "promo_codes": [
-      "NEW20",
-      "APPX30"
+      "APPX30",
+      "NEW20"
     ],
-    "promo_line": "🎟️ كود إضافي: <b>NEW20</b> (للعملاء الجدد، 20% حتى 30 ريال) و<b>APPX30</b> (التطبيق، 10% حتى 30 ريال)",
-    "price": 1899.99,
-    "was_price": 2699.99
+    "promo_line": "🎟️ كود إضافي: <b>APPX30</b> (التطبيق، 10% حتى 30 ريال) و<b>NEW20</b> (للعملاء الجدد، 20% حتى 30 ريال)",
+    "price": 467.5,
+    "was_price": 550.0
   },
-  "last_template": 1,
-  "last_type": "CHAIR",
-  "last_fee_bucket": "furniture_music_office_tools"
+  "last_template": 5,
+  "last_type": "HANDBAG",
+  "last_fee_bucket": "luggage_apparel_shoes"
 }
