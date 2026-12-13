@@ -7510,6 +7510,18 @@
       "message_id": 2631,
       "event_id": null,
       "ts": "2026-12-13T00:40:13+03:00"
+    },
+    "2026-12-13T08:00": {
+      "kind": "event",
+      "role": "reminder",
+      "source": "aliexpress",
+      "asin": null,
+      "product_id": null,
+      "store_key": null,
+      "code": null,
+      "message_id": 2632,
+      "event_id": "aliexpress-gift-season-2026-12-07",
+      "ts": "2026-12-13T08:00:06+03:00"
     }
   },
   "campaigns": {
