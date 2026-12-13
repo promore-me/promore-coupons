@@ -402,3 +402,4 @@
 2026-12-13 | telegram | أمازون | https://t.me/promoredotme/2671
 2026-12-13 | telegram | أمازون | https://t.me/promoredotme/2672
 2026-12-13 | telegram | تذكير+علي | https://t.me/promoredotme/2673
+2026-12-13 | telegram | كوبون+squatwolf | https://t.me/promoredotme/2674

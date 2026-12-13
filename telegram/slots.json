@@ -7994,6 +7994,18 @@
       "message_id": 2673,
       "event_id": "aliexpress-gift-season-2026-12-07",
       "ts": "2026-12-13T20:05:04+03:00"
+    },
+    "2026-12-13T20:15": {
+      "kind": "coupon",
+      "role": null,
+      "source": null,
+      "asin": null,
+      "product_id": null,
+      "store_key": "squatwolf",
+      "code": null,
+      "message_id": 2674,
+      "event_id": null,
+      "ts": "2026-12-13T20:20:13+03:00"
     }
   },
   "campaigns": {
