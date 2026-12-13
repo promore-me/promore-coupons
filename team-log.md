@@ -370,3 +370,4 @@
 2026-12-13 | telegram | كوبون+under-armour | https://t.me/promoredotme/2637
 2026-12-13 | telegram | علي+منتج | https://t.me/promoredotme/2638
 2026-12-13 | telegram | أمازون | https://t.me/promoredotme/2639
+2026-12-13 | telegram | تذكير+علي | https://t.me/promoredotme/2640
