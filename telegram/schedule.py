@@ -167,7 +167,7 @@ def _mix(minutes: list[int], coupon_cd: int, ali_cd: int) -> tuple[int, int, int
 
 def counts(cfg: dict) -> dict:
     gap = int(cfg.get("min_gap_minutes", 15))
-    coupon_cd = int(cfg.get("coupon_cooldown_minutes", 90))
+    coupon_cd = int(cfg.get("coupon_cooldown_minutes", 60))
     ali_cd = int(cfg.get("aliexpress_min_gap_minutes", 45))
     out = {}
     for name in cfg["profiles"]:

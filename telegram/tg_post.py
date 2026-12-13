@@ -112,8 +112,14 @@ def main() -> int:
     base = f"https://api.telegram.org/bot{tok}/"
 
     try:
-        # Captions are capped at 1024; a longer body goes out as sendMessage so nothing is cut.
-        if a.photo and len(text) <= 1024:
+        # sendPhoto captions are capped at 1024. Fit the HTML instead of dropping the photo.
+        if a.photo and len(text) > 1024:
+            root = os.path.abspath(os.path.join(os.path.dirname(os.path.abspath(__file__)), ".."))
+            if root not in sys.path:
+                sys.path.insert(0, root)
+            import promo_ar
+            text = promo_ar.fit_html_caption(text, 1024)
+        if a.photo:
             b = uuid.uuid4().hex
             fname, ctype = _photo_filename_type(a.photo)
             parts = []

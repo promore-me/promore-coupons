@@ -16,14 +16,13 @@ What fills the slot, unless --kind forces it:
      synced at midnight or 03:00 does not ping subscribers. The same event_id
      is never announced twice (event_posted.json). --ignore-schedule does not
      override the sleeping-hours stop.
-  2. A periodic reminder for a campaign that is still inside its start/end,
-     once campaign_reminder_gap_minutes (default 180) have passed since that
-     campaign's last announcement or reminder AND at least
-     min_posts_between_campaign_reminders (default 4) non-campaign posts
-     (kind != "event") are in slots.json since that post. A reminder is also
-     skipped when the latest slot is already a campaign post, so two campaigns
-     never go out back to back. A brand-new announcement is unchanged.
-  3. A coupon, when coupon_cooldown_minutes (default 90) have passed since the
+  2. One midday reminder per live campaign. The window is
+     campaign_reminder_window (default 12:00–15:00 Asia/Riyadh). Each campaign
+     gets at most campaign_reminders_per_day (default 1) reminder after its
+     announcement, and a reminder is skipped when the latest slot is already a
+     campaign post, so two campaigns never go out back to back. A brand-new
+     announcement is unchanged and is not limited to midday.
+  3. A coupon, when coupon_cooldown_minutes (default 60) have passed since the
      last coupon row in slots.json. If nothing is fresh, fall through.
   4. An AliExpress product, when aliexpress_min_gap_minutes (default 45) have
      passed since the last aliexpress row. The product is chosen from the
@@ -90,6 +89,12 @@ sys.path.insert(0, str(CODE_DIR))
 import schedule as sched  # noqa: E402
 import team_log  # noqa: E402
 import utm  # noqa: E402
+import campaign_banner  # noqa: E402
+
+_ROOT = CODE_DIR.parent
+if str(_ROOT) not in sys.path:
+    sys.path.insert(0, str(_ROOT))
+import promo_ar  # noqa: E402
 PYTHON = sys.executable or "/usr/bin/python3"
 
 
@@ -222,31 +227,11 @@ def cooldown_elapsed(slots: dict, kind: str, now: datetime, minutes: int) -> boo
 
 
 def coupon_cooldown_minutes(cfg: dict) -> int:
-    return int(cfg.get("coupon_cooldown_minutes", 90))
+    return int(cfg.get("coupon_cooldown_minutes", 60))
 
 
 def aliexpress_gap_minutes(cfg: dict) -> int:
     return int(cfg.get("aliexpress_min_gap_minutes", 45))
-
-
-def reminder_gap_minutes(cfg: dict) -> int:
-    return int(cfg.get("campaign_reminder_gap_minutes", 180))
-
-
-def min_posts_between_reminders(cfg: dict) -> int:
-    return int(cfg.get("min_posts_between_campaign_reminders", 4))
-
-
-def non_campaign_posts_since(slots: dict, since: datetime) -> int:
-    """Posts in slots.json after `since` whose kind is not a campaign event."""
-    n = 0
-    for entry in (slots.get("posted_slots") or {}).values():
-        if not isinstance(entry, dict) or entry.get("kind") == "event":
-            continue
-        ts = parse_dt(entry.get("ts"))
-        if ts is not None and ts > since:
-            n += 1
-    return n
 
 
 def min_gap_delta(cfg: dict) -> timedelta:
@@ -291,6 +276,8 @@ def normalize_campaign(raw) -> dict | None:
         "source": source,
         "starts_at": raw.get("starts_at") or raw.get("start") or "",
         "ends_at": raw.get("ends_at") or raw.get("end") or "",
+        "title": str(raw.get("title") or raw.get("name") or "").strip(),
+        "url": str(raw.get("url") or raw.get("link") or "").strip(),
     }
 
 
@@ -371,30 +358,67 @@ def pick_announcement(pending, active, posted_ids: set[str], now: datetime) -> d
     return None
 
 
+def reminder_window_minutes(cfg: dict | None) -> tuple[int, int]:
+    """Inclusive midday window in minutes from midnight. Default 12:00–15:00."""
+    raw = (cfg or {}).get("campaign_reminder_window") or ["12:00", "15:00"]
+    try:
+        start, end = str(raw[0]), str(raw[1])
+        sh, sm = (int(x) for x in start.split(":"))
+        eh, em = (int(x) for x in end.split(":"))
+        return sh * 60 + sm, eh * 60 + em
+    except (ValueError, IndexError, TypeError):
+        return 12 * 60, 15 * 60
+
+
+def in_campaign_reminder_window(now: datetime, cfg: dict | None = None) -> bool:
+    minutes = now.hour * 60 + now.minute
+    start, end = reminder_window_minutes(cfg)
+    return start <= minutes <= end
+
+
+def reminders_sent_on(slots: dict, event_id: str, now: datetime) -> int:
+    """Reminder posts (not the announcement) for this campaign on `now`'s local date."""
+    day = now.date()
+    n = 0
+    for entry in (slots.get("posted_slots") or {}).values():
+        if not isinstance(entry, dict) or entry.get("kind") != "event":
+            continue
+        if str(entry.get("event_id") or "") != str(event_id):
+            continue
+        if entry.get("role") != "reminder":
+            continue
+        ts = parse_dt(entry.get("ts"))
+        if ts is None:
+            continue
+        if ts.astimezone(now.tzinfo or RIYADH).date() == day:
+            n += 1
+    return n
+
+
 def pick_reminder(
     campaigns,
     posted_ids: set[str],
     last_ts: dict,
     now: datetime,
-    gap_minutes: int,
     slots: dict | None = None,
-    min_between: int = 4,
+    cfg: dict | None = None,
 ) -> dict | None:
-    """The live campaign whose last post is the oldest, once it is due.
+    """The live campaign whose last post is the oldest, once a midday reminder is due.
 
-    Due means the reminder gap has elapsed and at least min_between posts with
-    kind != "event" are in slots.json since that campaign's last post. If the
-    latest slot is already a campaign post, nothing is due: two campaigns must
-    not post back to back (including right after sleeping hours, when the clock
-    gap has elapsed but no deals have gone out in between).
+    Due only inside campaign_reminder_window (default 12:00–15:00 Asia/Riyadh),
+    at most campaign_reminders_per_day (default 1) after the announcement.
+    If the latest slot is already a campaign post, nothing is due: two campaigns
+    must not post back to back.
     """
     slots = slots or {}
+    cfg = cfg or {}
+    if not in_campaign_reminder_window(now, cfg):
+        return None
     _prev_ts, prev_kind = last_post(slots)
     if prev_kind == "event":
         return None
+    cap = int(cfg.get("campaign_reminders_per_day", 1))
     due = []
-    gap = timedelta(minutes=int(gap_minutes))
-    need = int(min_between)
     for campaign in campaigns or []:
         eid = str(campaign.get("event_id") or "")
         if not eid or not campaign.get("caption") or not in_reminder_window(campaign, now):
@@ -402,9 +426,9 @@ def pick_reminder(
         if eid not in posted_ids and eid not in last_ts:
             continue  # the announcement path owns the first post
         last = last_ts.get(eid)
-        if last is None or now - last < gap:
+        if last is None:
             continue
-        if non_campaign_posts_since(slots, last) < need:
+        if reminders_sent_on(slots, eid, now) >= cap:
             continue
         due.append((last, campaign))
     if not due:
@@ -479,9 +503,8 @@ def plan_post(
             posted_ids,
             last_event_ts,
             now,
-            reminder_gap_minutes(cfg),
             slots,
-            min_posts_between_reminders(cfg),
+            cfg,
         )
         if reminder:
             return {
@@ -709,8 +732,12 @@ def _arabic_amazon_links(text: str) -> str:
 def campaign_item(data: dict, role: str) -> dict | None:
     if not data or not data.get("caption") or not data.get("event_id"):
         return None
+    text = campaign_banner.build_caption(data, role)
+    text = utm.tag_promore_links(_arabic_amazon_links(text))
+    text = promo_ar.fit_html_caption(text, CAPTION_LIMIT)
+    safe_id = re.sub(r"[^A-Za-z0-9._-]+", "-", str(data.get("event_id") or "campaign"))[:80]
     item = {
-        "text": utm.tag_promore_links(_arabic_amazon_links(data["caption"])),
+        "text": text,
         "image_path": None,
         "event_id": data["event_id"],
         "source": data.get("source") or "amazon",
@@ -718,9 +745,9 @@ def campaign_item(data: dict, role: str) -> dict | None:
         "event": data,
     }
     try:
-        item["image_path"] = event_photo(data)
+        item["image_path"] = campaign_banner.render(data, STATE_DIR / f"campaign_{safe_id}.jpg")
     except Exception as exc:
-        log(f"event image download failed, posting text only: {exc}")
+        log(f"campaign banner failed, posting text only: {exc}")
     return {"ok": True, "kind": "event", "item": item}
 
 
@@ -738,13 +765,16 @@ def try_kind(kind: str) -> dict:
     if kind == "coupon" and not item.get("image_path"):
         return {"ok": False, "kind": kind, "error": "coupon missing image_path", "item": item}
     item["text"] = utm.tag_promore_links(item.get("text") or "", coupon_page_only=(kind == "coupon"))
-    if kind in ("amazon", "aliexpress"):
+    if kind == "aliexpress":
+        prepared = prepare_aliexpress_photo(item)
+        if not prepared:
+            return {"ok": False, "kind": kind, "error": "aliexpress product image unavailable", "item": item}
+        return {"ok": True, "kind": kind, "item": item}
+    if kind == "amazon":
         text = item.get("text") or ""
         if len(text) <= CAPTION_LIMIT and item.get("image_url"):
             try:
-                item["image_path"] = amazon_photo(item) if kind == "amazon" else download_photo(
-                    item.get("image_url") or "", STATE_DIR / "aliexpress_tmp.jpg"
-                )
+                item["image_path"] = amazon_photo(item)
             except Exception as exc:
                 log(f"{kind} image download failed, posting text only: {exc}")
                 item["image_path"] = None
@@ -753,25 +783,55 @@ def try_kind(kind: str) -> dict:
     return {"ok": True, "kind": kind, "item": item}
 
 
+def prepare_aliexpress_photo(item: dict) -> str | None:
+    """Download a product image to a Telegram JPEG. Never swaps in a campaign banner."""
+    item["text"] = promo_ar.fit_html_caption(item.get("text") or "", CAPTION_LIMIT)
+    existing = item.get("image_path")
+    if existing and Path(existing).is_file():
+        try:
+            with open(existing, "rb") as handle:
+                jpeg = handle.read(3) == b"\xff\xd8\xff"
+        except OSError:
+            jpeg = False
+        if jpeg and Path(existing).stat().st_size > 0:
+            item["image_path"] = str(existing)
+            return str(existing)
+    urls: list[str] = []
+    for url in [item.get("image_url"), *(item.get("image_urls") or [])]:
+        if url and url not in urls:
+            urls.append(url)
+    path = promo_ar.save_telegram_jpeg(urls, STATE_DIR / "aliexpress_tmp.jpg")
+    item["image_path"] = path
+    return path
+
+
 def publish(kind: str, item: dict) -> dict:
-    photo = item.get("image_path") if kind in ("coupon", "event", "amazon", "aliexpress") else None
-    if kind in ("amazon", "aliexpress") and photo and len(item.get("text") or "") > CAPTION_LIMIT:
-        photo = None
+    if kind == "aliexpress":
+        item["text"] = promo_ar.fit_html_caption(item.get("text") or "", CAPTION_LIMIT)
+        photo = item.get("image_path")
+        if not photo or not Path(photo).is_file():
+            return {"ok": False, "error": "aliexpress product image missing"}
+        result = post_telegram(item["text"], photo)
+        if not result.get("ok"):
+            return {"ok": False, "error": result.get("error") or result}
+        mark_aliexpress(item["product_id"])
+        return {"ok": True, "message_id": result.get("message_id")}
+    photo = item.get("image_path") if kind in ("coupon", "event", "amazon") else None
+    if kind == "amazon" and photo and len(item.get("text") or "") > CAPTION_LIMIT:
+        item["text"] = promo_ar.fit_html_caption(item.get("text") or "", CAPTION_LIMIT)
     if photo and not Path(photo).is_file():
-        if kind in ("event", "amazon", "aliexpress"):
-            photo = None  # event/product posts can still go out as text
+        if kind in ("event", "amazon"):
+            photo = None  # event/amazon posts can still go out as text
         else:
             return {"ok": False, "error": f"image not found: {photo}"}
     result = post_telegram(item["text"], photo)
-    if not result.get("ok") and photo and kind in ("amazon", "aliexpress"):
+    if not result.get("ok") and photo and kind == "amazon":
         log(f"{kind} sendPhoto failed, posting text only: {result.get('error')}")
         result = post_telegram(item["text"], None)
     if not result.get("ok"):
         return {"ok": False, "error": result.get("error") or result}
     if kind == "amazon":
         mark_amazon(item["asin"])
-    elif kind == "aliexpress":
-        mark_aliexpress(item["product_id"])
     elif kind == "coupon":
         mark_coupon(item["store_key"])
     elif kind == "event" and item.get("role") != "reminder":

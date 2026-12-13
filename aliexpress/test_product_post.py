@@ -60,7 +60,11 @@ class SelectTests(unittest.TestCase):
         self.assertEqual(ali.select_product([row(product_id="edge", rating=4.5, orders=500)], set())["product_id"], "edge")
         self.assertIsNone(ali.select_product([row(product_id="edge", rating=4.49, orders=500)], set()))
         self.assertIsNone(ali.select_product([row(product_id="edge", rating=4.5, orders=499)], set()))
-        self.assertIn("ر.س", ali.build_text(chosen))
+        posted = ali.build_text(chosen)
+        self.assertIn("\u20c1", posted)
+        self.assertNotIn("ر.س", posted)
+        self.assertNotIn("ريال", posted)
+        self.assertLessEqual(len(posted), 1024)
         self.assertIn("https://s.click.aliexpress.com/e/example", ali.build_text(chosen))
         self.assertIn("سماعة لاسلكية", ali.build_text(chosen))
 
