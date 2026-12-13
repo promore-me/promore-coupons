@@ -8042,6 +8042,18 @@
       "message_id": 2678,
       "event_id": "meem-2026-meem20",
       "ts": "2026-12-13T21:06:27+03:00"
+    },
+    "2026-12-13T21:15": {
+      "kind": "coupon",
+      "role": null,
+      "source": null,
+      "asin": null,
+      "product_id": null,
+      "store_key": "namshi",
+      "code": null,
+      "message_id": 2679,
+      "event_id": null,
+      "ts": "2026-12-13T21:25:25+03:00"
     }
   },
   "campaigns": {
