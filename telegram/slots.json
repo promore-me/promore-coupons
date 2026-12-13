@@ -7630,6 +7630,18 @@
       "message_id": 2641,
       "event_id": null,
       "ts": "2026-12-13T11:20:06+03:00"
+    },
+    "2026-12-13T11:40": {
+      "kind": "coupon",
+      "role": null,
+      "source": null,
+      "asin": null,
+      "product_id": null,
+      "store_key": "metro-brazil",
+      "code": null,
+      "message_id": 2642,
+      "event_id": null,
+      "ts": "2026-12-13T11:40:06+03:00"
     }
   },
   "campaigns": {
