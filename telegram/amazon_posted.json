@@ -6334,30 +6334,50 @@
       "url": "https://www.amazon.sa/dp/B0B1249JDF?tag=pmme06-21",
       "price": 899.99,
       "was_price": 1399.0
+    },
+    {
+      "asin": "B0FKSV2GW2",
+      "ts": "2026-12-13T11:20:43+00:00",
+      "discount_percent": 50,
+      "name": "ساوند كور سماعات اذن مفتوحة C50i من انكر",
+      "title": "ساوند كور سماعات اذن مفتوحة C50i من انكر، سماعات اذن مشبك، مريحة للغاية | راحة فائقة أثناء التمرين، مشغلات 12 ملم للحصول على صوت جهوري قوي، وقت تشغيل 28 ساعة، ملاءمة آمنة، عالية الدقة، تصنيف اي بي 55",
+      "product_key": [
+        "ساوند",
+        "كور",
+        "سماعات",
+        "اذن",
+        "مفتوحه",
+        "c50i",
+        "من",
+        "انكر"
+      ],
+      "url": "https://www.amazon.sa/dp/B0FKSV2GW2?tag=pmme06-21",
+      "price": 149.0,
+      "was_price": 299.0
     }
   ],
   "last_draft": {
-    "asin": "B0B1249JDF",
-    "template": 6,
+    "asin": "B0FKSV2GW2",
+    "template": 5,
     "cta": null,
-    "product_type": "CHAIR",
-    "discount_percent": 36,
-    "name": "كرسي من إيفوماو للمكتب المنزلي",
-    "title": "كرسي من إيفوماو للمكتب المنزلي والألعاب والدراسة والعمل على الكمبيوتر، يدور 360 درجة ويستلقي 135 درجة مع دعم لومبار ومسند للقدم وقاعدة قوية، مصنوع من الجلد الصناعي، باللون البني | Comfortable 60cm wide dual layer cushion 135 recline PU leather desk chair with footrest and lumbar pillow",
-    "url": "https://www.amazon.sa/dp/B0B1249JDF?tag=pmme06-21",
-    "fee_bucket": "furniture_music_office_tools",
-    "fee_rate": 0.05,
-    "estimated_commission": 44.9995,
-    "ts": "2026-12-13T10:30:06+00:00",
+    "product_type": "HEADPHONES",
+    "discount_percent": 50,
+    "name": "ساوند كور سماعات اذن مفتوحة C50i من انكر",
+    "title": "ساوند كور سماعات اذن مفتوحة C50i من انكر، سماعات اذن مشبك، مريحة للغاية | راحة فائقة أثناء التمرين، مشغلات 12 ملم للحصول على صوت جهوري قوي، وقت تشغيل 28 ساعة، ملاءمة آمنة، عالية الدقة، تصنيف اي بي 55",
+    "url": "https://www.amazon.sa/dp/B0FKSV2GW2?tag=pmme06-21",
+    "fee_bucket": "electronics_pc_wireless_camera_video_games_giftcard",
+    "fee_rate": 0.02,
+    "estimated_commission": 2.98,
+    "ts": "2026-12-13T11:20:41+00:00",
     "promo_codes": [
-      "APPX30",
-      "NEW20"
+      "NEW20",
+      "APPX30"
     ],
-    "promo_line": "🎟️ كود إضافي: <b>APPX30</b> (التطبيق، 10% حتى 30 ريال) و<b>NEW20</b> (للعملاء الجدد، 20% حتى 30 ريال)",
-    "price": 899.99,
-    "was_price": 1399.0
+    "promo_line": "🎟️ كود إضافي: <b>NEW20</b> (للعملاء الجدد، 20% حتى 30 ريال) و<b>APPX30</b> (التطبيق، 10% حتى 30 ريال)",
+    "price": 149.0,
+    "was_price": 299.0
   },
-  "last_template": 6,
-  "last_type": "CHAIR",
-  "last_fee_bucket": "furniture_music_office_tools"
+  "last_template": 5,
+  "last_type": "HEADPHONES",
+  "last_fee_bucket": "electronics_pc_wireless_camera_video_games_giftcard"
 }

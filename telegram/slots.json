@@ -7750,6 +7750,18 @@
       "message_id": 2652,
       "event_id": "aliexpress-gift-season-2026-12-07",
       "ts": "2026-12-13T14:00:06+03:00"
+    },
+    "2026-12-13T14:20": {
+      "kind": "amazon",
+      "role": null,
+      "source": null,
+      "asin": "B0FKSV2GW2",
+      "product_id": null,
+      "store_key": null,
+      "code": null,
+      "message_id": 2653,
+      "event_id": null,
+      "ts": "2026-12-13T14:20:06+03:00"
     }
   },
   "campaigns": {
