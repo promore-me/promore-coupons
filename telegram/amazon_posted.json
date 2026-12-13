@@ -6506,30 +6506,46 @@
       "url": "https://www.amazon.sa/dp/B0F4WL1YKB?tag=pmme06-21",
       "price": 1849.0,
       "was_price": 4799.0
+    },
+    {
+      "asin": "B0D63KDK3G",
+      "ts": "2026-12-13T19:10:10+00:00",
+      "discount_percent": 29,
+      "name": "مسحوق غسيل من تايد",
+      "title": "مسحوق غسيل من تايد، مسحوق برائحة اللافندر، حجم 10 كيلوجرام، وزن 10 كيلوجرامات، مخصص للغسيل بالغسالة، أوتوماتيك",
+      "product_key": [
+        "مسحوق",
+        "غسيل",
+        "من",
+        "تايد"
+      ],
+      "url": "https://www.amazon.sa/dp/B0D63KDK3G?tag=pmme06-21",
+      "price": 69.95,
+      "was_price": 98.98
     }
   ],
   "last_draft": {
-    "asin": "B0F4WL1YKB",
-    "template": 6,
+    "asin": "B0D63KDK3G",
+    "template": 1,
     "cta": null,
-    "product_type": "ROBOTIC_VACUUM_CLEANER",
-    "discount_percent": 61,
-    "name": "مكنسة كهربائية روبوتية من إيكوفاكس",
-    "title": "مكنسة كهربائية روبوتية من إيكوفاكس بشفط 15000 باسكال و زيرو تانجل 2.0 و كاميرا فيديو مباشر للسجاد تعمل بالبطارية",
-    "url": "https://www.amazon.sa/dp/B0F4WL1YKB?tag=pmme06-21",
-    "fee_bucket": "home_grocery_outdoor_appliances_pets_toys",
-    "fee_rate": 0.04,
-    "estimated_commission": 73.96,
-    "ts": "2026-12-13T17:51:46+00:00",
+    "product_type": "LAUNDRY_DETERGENT",
+    "discount_percent": 29,
+    "name": "مسحوق غسيل من تايد",
+    "title": "مسحوق غسيل من تايد، مسحوق برائحة اللافندر، حجم 10 كيلوجرام، وزن 10 كيلوجرامات، مخصص للغسيل بالغسالة، أوتوماتيك",
+    "url": "https://www.amazon.sa/dp/B0D63KDK3G?tag=pmme06-21",
+    "fee_bucket": "baby_beauty_health_sports_auto",
+    "fee_rate": 0.07,
+    "estimated_commission": 4.8965,
+    "ts": "2026-12-13T19:10:08+00:00",
     "promo_codes": [
       "APPX30",
       "NEW20"
     ],
-    "promo_line": "🎟️ كود إضافي: <b>APPX30</b> (التطبيق، 10% حتى 30 ريال) و<b>NEW20</b> (للعملاء الجدد، 20% حتى 30 ريال)",
-    "price": 1849.0,
-    "was_price": 4799.0
+    "promo_line": "🎟️ كود إضافي: <b>APPX30</b> (التطبيق، 10% حتى 30 ⃁) و<b>NEW20</b> (للعملاء الجدد، 20% حتى 30 ⃁)",
+    "price": 69.95,
+    "was_price": 98.98
   },
-  "last_template": 6,
-  "last_type": "ROBOTIC_VACUUM_CLEANER",
-  "last_fee_bucket": "home_grocery_outdoor_appliances_pets_toys"
+  "last_template": 1,
+  "last_type": "LAUNDRY_DETERGENT",
+  "last_fee_bucket": "baby_beauty_health_sports_auto"
 }

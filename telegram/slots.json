@@ -8070,6 +8070,18 @@
       "message_id": 2681,
       "event_id": null,
       "ts": "2026-12-13T21:50:25+03:00"
+    },
+    "2026-12-13T22:00": {
+      "kind": "amazon",
+      "role": null,
+      "source": null,
+      "asin": "B0D63KDK3G",
+      "product_id": null,
+      "store_key": null,
+      "code": null,
+      "message_id": 2682,
+      "event_id": null,
+      "ts": "2026-12-13T22:10:08+03:00"
     }
   },
   "campaigns": {
