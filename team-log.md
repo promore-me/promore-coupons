@@ -376,3 +376,4 @@
 2026-12-13 | telegram | تذكير+أمازون | https://t.me/promoredotme/2643
 2026-12-13 | telegram | علي+منتج | https://t.me/promoredotme/2644
 2026-12-13 | telegram | أمازون | https://t.me/promoredotme/2646
+2026-12-13 | telegram | أمازون | https://t.me/promoredotme/2647

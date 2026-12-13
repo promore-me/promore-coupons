@@ -6300,30 +6300,47 @@
       "url": "https://www.amazon.sa/dp/B0DZD7HCLZ?tag=pmme06-21",
       "price": 384.99,
       "was_price": 549.99
+    },
+    {
+      "asin": "B08WYRXFKT",
+      "ts": "2026-12-13T09:45:28+00:00",
+      "discount_percent": 38,
+      "name": "ساعة من كاسيو EFR-S572GS",
+      "title": "ساعة من كاسيو EFR-S572GS",
+      "product_key": [
+        "ساعه",
+        "من",
+        "كاسيو",
+        "efr",
+        "s572gs"
+      ],
+      "url": "https://www.amazon.sa/dp/B08WYRXFKT?tag=pmme06-21",
+      "price": 779.0,
+      "was_price": 1255.0
     }
   ],
   "last_draft": {
-    "asin": "B0DZD7HCLZ",
-    "template": 0,
+    "asin": "B08WYRXFKT",
+    "template": 1,
     "cta": null,
-    "product_type": "LIGHT_FIXTURE",
-    "discount_percent": 30,
-    "name": "وحدة إنارة من جوفي",
-    "title": "وحدة إنارة من جوفي بلون RGBICWW لغرفة المعيشة مقاومة للحريق قابلة للتعتيم مع تحكم صوتي ومتوافقة مع ماتر 38 سم",
-    "url": "https://www.amazon.sa/dp/B0DZD7HCLZ?tag=pmme06-21",
-    "fee_bucket": "home_grocery_outdoor_appliances_pets_toys",
-    "fee_rate": 0.04,
-    "estimated_commission": 15.3996,
-    "ts": "2026-12-13T09:30:41+00:00",
+    "product_type": "WATCH",
+    "discount_percent": 38,
+    "name": "ساعة من كاسيو EFR-S572GS",
+    "title": "ساعة من كاسيو EFR-S572GS",
+    "url": "https://www.amazon.sa/dp/B08WYRXFKT?tag=pmme06-21",
+    "fee_bucket": "book_jewelry_watch",
+    "fee_rate": 0.08,
+    "estimated_commission": 62.32,
+    "ts": "2026-12-13T09:45:27+00:00",
     "promo_codes": [
-      "APPX30",
-      "NEW20"
+      "NEW20",
+      "APPX30"
     ],
-    "promo_line": "🎟️ كود إضافي: <b>APPX30</b> (التطبيق، 10% حتى 30 ريال) و<b>NEW20</b> (للعملاء الجدد، 20% حتى 30 ريال)",
-    "price": 384.99,
-    "was_price": 549.99
+    "promo_line": "🎟️ كود إضافي: <b>NEW20</b> (للعملاء الجدد، 20% حتى 30 ريال) و<b>APPX30</b> (التطبيق، 10% حتى 30 ريال)",
+    "price": 779.0,
+    "was_price": 1255.0
   },
-  "last_template": 0,
-  "last_type": "LIGHT_FIXTURE",
-  "last_fee_bucket": "home_grocery_outdoor_appliances_pets_toys"
+  "last_template": 1,
+  "last_type": "WATCH",
+  "last_fee_bucket": "book_jewelry_watch"
 }
