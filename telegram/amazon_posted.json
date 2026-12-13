@@ -6267,30 +6267,47 @@
       "url": "https://www.amazon.sa/dp/B0CRR1HFZF?tag=pmme06-21",
       "price": 799.0,
       "was_price": 999.0
+    },
+    {
+      "asin": "B0GK9RFVKX",
+      "ts": "2026-12-13T07:40:07+00:00",
+      "discount_percent": 18,
+      "name": "مكبر صوت بلاي من سونوس",
+      "title": "مكبر صوت بلاي من سونوس (لون أبيض)",
+      "product_key": [
+        "مكبر",
+        "صوت",
+        "بلاي",
+        "من",
+        "سونوس"
+      ],
+      "url": "https://www.amazon.sa/dp/B0GK9RFVKX?tag=pmme06-21",
+      "price": 1359.0,
+      "was_price": 1649.0
     }
   ],
   "last_draft": {
-    "asin": "B0CRR1HFZF",
-    "template": 4,
+    "asin": "B0GK9RFVKX",
+    "template": 1,
     "cta": null,
-    "product_type": "3D_PRINTER",
-    "discount_percent": 20,
-    "name": "طابعة كرياليتي اندر 3 في 3 اس اي",
-    "title": "طابعة كرياليتي اندر 3 في 3 اس اي ثلاثية الابعاد بسرعة طباعة 250 ملم/ ثانية، طابعات ثلاثية الابعاد اف دي ام ذات مستوى تلقائي، باثق سبرايت مباشر مع تحميل تلقائي للفتيل",
-    "url": "https://www.amazon.sa/dp/B0CRR1HFZF?tag=pmme06-21",
-    "fee_bucket": "all_other",
-    "fee_rate": 0.08,
-    "estimated_commission": 63.92,
-    "ts": "2026-12-13T06:40:41+00:00",
+    "product_type": "SPEAKERS",
+    "discount_percent": 18,
+    "name": "مكبر صوت بلاي من سونوس",
+    "title": "مكبر صوت بلاي من سونوس (لون أبيض)",
+    "url": "https://www.amazon.sa/dp/B0GK9RFVKX?tag=pmme06-21",
+    "fee_bucket": "electronics_pc_wireless_camera_video_games_giftcard",
+    "fee_rate": 0.02,
+    "estimated_commission": 27.18,
+    "ts": "2026-12-13T07:40:06+00:00",
     "promo_codes": [
-      "APPX30",
-      "NEW20"
+      "NEW20",
+      "APPX30"
     ],
-    "promo_line": "🎟️ كود إضافي: <b>APPX30</b> (التطبيق، 10% حتى 30 ريال) و<b>NEW20</b> (للعملاء الجدد، 20% حتى 30 ريال)",
-    "price": 799.0,
-    "was_price": 999.0
+    "promo_line": "🎟️ كود إضافي: <b>NEW20</b> (للعملاء الجدد، 20% حتى 30 ريال) و<b>APPX30</b> (التطبيق، 10% حتى 30 ريال)",
+    "price": 1359.0,
+    "was_price": 1649.0
   },
-  "last_template": 4,
-  "last_type": "3D_PRINTER",
-  "last_fee_bucket": "all_other"
+  "last_template": 1,
+  "last_type": "SPEAKERS",
+  "last_fee_bucket": "electronics_pc_wireless_camera_video_games_giftcard"
 }
