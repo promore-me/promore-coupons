@@ -390,3 +390,4 @@
 2026-12-13 | telegram | أمازون | https://t.me/promoredotme/2658
 2026-12-13 | telegram | أمازون | https://t.me/promoredotme/2659
 2026-12-13 | telegram | أمازون | https://t.me/promoredotme/2660
+2026-12-13 | telegram | تذكير+علي | https://t.me/promoredotme/2661
