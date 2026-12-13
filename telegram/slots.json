@@ -8058,6 +8058,18 @@
     "2026-12-13T21:30": {
       "kind": "digest",
       "ts": "2026-12-13T21:35:25+03:00"
+    },
+    "2026-12-13T21:45": {
+      "kind": "aliexpress",
+      "role": null,
+      "source": null,
+      "asin": null,
+      "product_id": "1005004698856770",
+      "store_key": null,
+      "code": null,
+      "message_id": 2681,
+      "event_id": null,
+      "ts": "2026-12-13T21:50:25+03:00"
     }
   },
   "campaigns": {

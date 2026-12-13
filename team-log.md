@@ -408,3 +408,4 @@
 2026-12-13 | telegram | تذكير+أمازون | https://t.me/promoredotme/2678
 2026-12-13 | telegram | كوبون+namshi | https://t.me/promoredotme/2679
 2026-12-13 | telegram | أمازون | https://t.me/promoredotme/2680
+2026-12-13 | telegram | علي+منتج | https://t.me/promoredotme/2681
