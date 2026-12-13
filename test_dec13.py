@@ -274,8 +274,9 @@ class AliExpressPhotoTests(unittest.TestCase):
             "promo_note": "On order over SAR 100, get SAR 15 off",
         }
         text = ali.build_text(product, campaigns=[])
-        self.assertLessEqual(len(text), 1024)
+        self.assertLessEqual(promo_ar.visible_len(text), 1024)
         self.assertIn(url, text)
+
         self.assertIn(SAR, text)
         self.assertIn(PAGE, text)
         self.assertIn("خصم 15", text)
@@ -283,10 +284,21 @@ class AliExpressPhotoTests(unittest.TestCase):
         self.assertEqual(promo_ar._html_stack(text), [])
         broken = "<b>عنوان طويل " + ("س" * 2000)
         fitted = promo_ar.fit_html_caption(broken + f'</b>\n<b>{SAR} 10</b>\n<a href="{url}">اضغط هنا</a>', 1024)
-        self.assertLessEqual(len(fitted), 1024)
+        self.assertLessEqual(promo_ar.visible_len(fitted), 1024)
         self.assertIn(url, fitted)
         self.assertIn(SAR, fitted)
         self.assertEqual(promo_ar._html_stack(fitted), [])
+
+    def test_long_affiliate_link_keeps_full_caption(self):
+        # Telegram does not count hidden href URLs; a 1.4k-char link must not strip the post.
+        url = "https://s.click.aliexpress.com/s/" + ("A" * 1400)
+        product = {"title": "وحدة تحكم ألعاب GameSir", "price": 173.32, "original_price": 1923.64,
+                   "discount_percent": 91, "rating": 4.8, "orders": 9944, "url": url}
+        text = ali.build_text(product, campaigns=[])
+        self.assertIn("GameSir", text)
+        self.assertIn("التقييم", text)
+        self.assertIn(url, text)
+        self.assertIn("discount-codes.html", text)
 
     def test_image_fallbacks_convert_to_jpeg(self):
         png = _png_bytes()

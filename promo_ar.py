@@ -415,6 +415,12 @@ def _safe_prefix(text: str, n: int) -> str:
     return piece.rstrip()
 
 
+def visible_len(text: str) -> int:
+    """Length Telegram counts for a caption: tags and hidden href URLs excluded."""
+    import html as _html
+    return len(_html.unescape(re.sub(r"<[^>]+>", "", text or "")))
+
+
 def fit_html_caption(text: str, limit: int = CAPTION_LIMIT) -> str:
     """Fit an HTML caption under ``limit`` without dropping price or link lines.
 
@@ -425,13 +431,13 @@ def fit_html_caption(text: str, limit: int = CAPTION_LIMIT) -> str:
     if not raw:
         return ""
     closed = close_html(raw)
-    if len(closed) <= limit:
+    if visible_len(closed) <= limit:
         return closed
 
     lines = raw.split("\n")
     while True:
         closed = close_html("\n".join(lines).strip())
-        if len(closed) <= limit:
+        if visible_len(closed) <= limit:
             return closed
         idx = None
         for i in range(len(lines) - 1, 0, -1):
@@ -465,12 +471,12 @@ def fit_html_caption(text: str, limit: int = CAPTION_LIMIT) -> str:
         if piece and mid < len(inner):
             piece += "…"
         candidate = assemble(f"{open_t}{piece}{close_t}" if piece else "")
-        if len(candidate) <= limit:
+        if visible_len(candidate) <= limit:
             best = candidate
             lo = mid + 1
         else:
             hi = mid - 1
-    if len(best) <= limit and (_has_href(raw) is False or _has_href(best)):
+    if visible_len(best) <= limit and (_has_href(raw) is False or _has_href(best)):
         return best
     # Protected block itself is the whole caption (a very long link). Hard-cut
     # only after the price/link lines we could not shrink any other way.
@@ -483,12 +489,12 @@ def _has_href(text: str) -> bool:
 
 def _hard_fit(text: str, limit: int) -> str:
     raw = text or ""
-    for budget in range(min(len(raw), limit), -1, -1):
+    for budget in range(len(raw), -1, -1):
         cut = _safe_prefix(raw, budget)
         if "<" in cut and cut.rfind("<") > cut.rfind(">"):
             cut = cut[: cut.rfind("<")].rstrip()
         closed = close_html(cut)
-        if len(closed) <= limit:
+        if visible_len(closed) <= limit:
             return closed
     return ""
 

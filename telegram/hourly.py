@@ -772,7 +772,7 @@ def try_kind(kind: str) -> dict:
         return {"ok": True, "kind": kind, "item": item}
     if kind == "amazon":
         text = item.get("text") or ""
-        if len(text) <= CAPTION_LIMIT and item.get("image_url"):
+        if promo_ar.visible_len(text) <= CAPTION_LIMIT and item.get("image_url"):
             try:
                 item["image_path"] = amazon_photo(item)
             except Exception as exc:
@@ -817,7 +817,7 @@ def publish(kind: str, item: dict) -> dict:
         mark_aliexpress(item["product_id"])
         return {"ok": True, "message_id": result.get("message_id")}
     photo = item.get("image_path") if kind in ("coupon", "event", "amazon") else None
-    if kind == "amazon" and photo and len(item.get("text") or "") > CAPTION_LIMIT:
+    if kind == "amazon" and photo and promo_ar.visible_len(item.get("text") or "") > CAPTION_LIMIT:
         item["text"] = promo_ar.fit_html_caption(item.get("text") or "", CAPTION_LIMIT)
     if photo and not Path(photo).is_file():
         if kind in ("event", "amazon"):

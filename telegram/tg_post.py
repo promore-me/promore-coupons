@@ -113,12 +113,13 @@ def main() -> int:
 
     try:
         # sendPhoto captions are capped at 1024. Fit the HTML instead of dropping the photo.
-        if a.photo and len(text) > 1024:
+        if a.photo:
             root = os.path.abspath(os.path.join(os.path.dirname(os.path.abspath(__file__)), ".."))
             if root not in sys.path:
                 sys.path.insert(0, root)
             import promo_ar
-            text = promo_ar.fit_html_caption(text, 1024)
+            if promo_ar.visible_len(text) > 1024:
+                text = promo_ar.fit_html_caption(text, 1024)
         if a.photo:
             b = uuid.uuid4().hex
             fname, ctype = _photo_filename_type(a.photo)
