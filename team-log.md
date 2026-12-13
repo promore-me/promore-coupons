@@ -380,3 +380,4 @@
 2026-12-13 | telegram | علي+منتج | https://t.me/promoredotme/2648
 2026-12-13 | telegram | كوبون+new-balance | https://t.me/promoredotme/2649
 2026-12-13 | telegram | أمازون | https://t.me/promoredotme/2650
+2026-12-13 | telegram | علي+منتج | https://t.me/promoredotme/2651
