@@ -396,9 +396,12 @@ if __name__ == "__main__":
 
 class SaleMentionCutTest(unittest.TestCase):
     def test_never_cuts_mid_word(self):
-        row = {"title": "🔥 بدأت عروض بطاقات ميم على أمازون خصم 20٪ حتى 150 ريال الكود Meem20 حتى 14 ديسمبر والمزيد من العروض"}
+        full = {"title": "بدأت عروض بطاقات ميم على أمازون خصم 20٪ حتى 150 ريال — الكود Meem20 — حتى 14 ديسمبر"}
+        self.assertIn("14 ديسمبر", promo_ar.campaign_label(full))
+        self.assertNotIn("…", promo_ar.campaign_label(full))
+        row = {"title": "🔥 بدأت عروض بطاقات ميم على أمازون خصم 20٪ حتى 150 ريال الكود Meem20 حتى 14 ديسمبر والمزيد من العروض " * 3}
         label = promo_ar.campaign_label(row)
-        self.assertLessEqual(len(label), 81)
+        self.assertLessEqual(len(label), 201)
         self.assertTrue(label.endswith("…"))
         self.assertTrue(row["title"].startswith(label[:-1]) or promo_ar.replace_currency(row["title"]).startswith(label[:-1]))
         nxt = promo_ar.replace_currency(row["title"])[len(label) - 1:]
