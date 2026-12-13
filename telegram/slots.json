@@ -7894,6 +7894,18 @@
       "message_id": 2664,
       "event_id": null,
       "ts": "2026-12-13T17:45:06+03:00"
+    },
+    "2026-12-13T18:00": {
+      "kind": "event",
+      "role": "reminder",
+      "source": "amazon",
+      "asin": null,
+      "product_id": null,
+      "store_key": null,
+      "code": null,
+      "message_id": 2665,
+      "event_id": "meem-2026-meem20",
+      "ts": "2026-12-13T18:00:09+03:00"
     }
   },
   "campaigns": {
