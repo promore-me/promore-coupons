@@ -8082,6 +8082,18 @@
       "message_id": 2682,
       "event_id": null,
       "ts": "2026-12-13T22:10:08+03:00"
+    },
+    "2026-12-13T22:15": {
+      "kind": "coupon",
+      "role": null,
+      "source": null,
+      "asin": null,
+      "product_id": null,
+      "store_key": "noon",
+      "code": null,
+      "message_id": 2683,
+      "event_id": null,
+      "ts": "2026-12-13T22:25:25+03:00"
     }
   },
   "campaigns": {
