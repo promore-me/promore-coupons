@@ -385,3 +385,4 @@
 2026-12-13 | telegram | أمازون | https://t.me/promoredotme/2653
 2026-12-13 | telegram | علي+منتج | https://t.me/promoredotme/2654
 2026-12-13 | telegram | تذكير+أمازون | https://t.me/promoredotme/2655
+2026-12-13 | telegram | كوبون+jeeny | https://t.me/promoredotme/2656

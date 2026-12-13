@@ -7786,6 +7786,18 @@
       "message_id": 2655,
       "event_id": "meem-2026-meem20",
       "ts": "2026-12-13T15:00:06+03:00"
+    },
+    "2026-12-13T15:20": {
+      "kind": "coupon",
+      "role": null,
+      "source": null,
+      "asin": null,
+      "product_id": null,
+      "store_key": "jeeny",
+      "code": null,
+      "message_id": 2656,
+      "event_id": null,
+      "ts": "2026-12-13T15:20:09+03:00"
     }
   },
   "campaigns": {
