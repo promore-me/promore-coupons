@@ -405,3 +405,4 @@
 2026-12-13 | telegram | كوبون+squatwolf | https://t.me/promoredotme/2674
 2026-12-13 | telegram | علي+منتج | https://t.me/promoredotme/2675
 2026-12-13 | telegram | أمازون | https://t.me/promoredotme/2676
+2026-12-13 | telegram | تذكير+أمازون | https://t.me/promoredotme/2678
