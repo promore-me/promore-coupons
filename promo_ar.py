@@ -564,7 +564,7 @@ def load_active_campaigns(path: Path | None = None) -> list[dict]:
     return []
 
 
-def _cut_words(text: str, limit: int = 80) -> str:
+def _cut_words(text: str, limit: int = 200) -> str:
     """Trim to limit chars on a word boundary (never mid-word), adding … when cut."""
     text = (text or "").strip()
     if len(text) <= limit:
@@ -579,7 +579,7 @@ def _cut_words(text: str, limit: int = 80) -> str:
 def campaign_label(row: dict) -> str:
     title = str(row.get("title") or row.get("name") or "").strip()
     if not title:
-        plain = re.sub(r"<[^>]+>", " ", str(row.get("caption") or ""))
+        plain = re.sub(r"<[^>]+>", " ", str(row.get("caption") or "").split("\n")[0])
         plain = re.sub(r"https?://\S+", " ", html.unescape(plain))
         plain = re.sub(r"\s+", " ", plain).strip()
         title = plain
