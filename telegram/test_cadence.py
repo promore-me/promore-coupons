@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Cadence rules: 15-minute slots, 90-minute coupons, 45-minute AliExpress, campaign priority.
+"""Cadence rules: 15-minute slots, 60-minute coupons, 45-minute AliExpress, midday campaign reminders.
 
 Run: python3 telegram/test_cadence.py
 """
@@ -23,8 +23,8 @@ CFG = {
     "min_gap_minutes": 15,
     "coupon_cooldown_minutes": 90,
     "aliexpress_min_gap_minutes": 45,
-    "campaign_reminder_gap_minutes": 180,
-    "min_posts_between_campaign_reminders": 4,
+    "campaign_reminder_window": ["12:00", "15:00"],
+    "campaign_reminders_per_day": 1,
 }
 
 
@@ -70,10 +70,10 @@ class ScheduleTests(unittest.TestCase):
     def test_real_schedule_validates(self):
         cfg = sched.load_config()
         self.assertEqual(cfg["min_gap_minutes"], 15)
-        self.assertEqual(cfg["coupon_cooldown_minutes"], 90)
+        self.assertEqual(cfg["coupon_cooldown_minutes"], 60)
         self.assertEqual(cfg["aliexpress_min_gap_minutes"], 45)
-        self.assertEqual(cfg["campaign_reminder_gap_minutes"], 180)
-        self.assertEqual(cfg["min_posts_between_campaign_reminders"], 4)
+        self.assertEqual(cfg["campaign_reminder_window"], ["12:00", "15:00"])
+        self.assertEqual(cfg["campaign_reminders_per_day"], 1)
 
     def test_no_window_faster_than_15_and_quiet_windows_remain(self):
         cfg = sched.load_config()
@@ -348,25 +348,33 @@ class CampaignTests(unittest.TestCase):
         forced = plan(pending=future, last_post_ts=NOW - timedelta(minutes=1))
         self.assertEqual(forced["action"], "announce")
 
-    def test_reminder_beats_coupon_when_its_gap_has_elapsed(self):
+    def test_reminder_beats_coupon_inside_the_midday_window(self):
         live = self.campaign("sale-1")
-        announced = NOW - timedelta(minutes=180)
-        slots = ledger(
-            {"kind": "event", "event_id": "sale-1", "ts": announced.isoformat()},
-            {"kind": "amazon", "ts": at(150)},
-            {"kind": "coupon", "ts": at(120)},
-            {"kind": "aliexpress", "ts": at(70)},
-            {"kind": "amazon", "ts": at(30)},
-        )
+        now = datetime(2026, 12, 11, 13, 0, tzinfo=RIYADH)
+        announced = datetime(2026, 12, 11, 9, 0, tzinfo=RIYADH)
+        slots = {"posted_slots": {
+            "ann": {"kind": "event", "event_id": "sale-1", "role": "announcement", "ts": announced.isoformat()},
+            "deal": {"kind": "amazon", "ts": datetime(2026, 12, 11, 12, 30, tzinfo=RIYADH).isoformat()},
+        }}
         decision = plan(
+            now=now,
+            active=[live],
+            posted_ids={"sale-1"},
+            last_event_ts={"sale-1": announced},
+            last_post_ts=datetime(2026, 12, 11, 12, 30, tzinfo=RIYADH),
+            slots=slots,
+        )
+        self.assertEqual(decision["action"], "reminder")
+        self.assertEqual(decision["campaign"]["event_id"], "sale-1")
+        evening = plan(
+            now=NOW,
             active=[live],
             posted_ids={"sale-1"},
             last_event_ts={"sale-1": announced},
             last_post_ts=NOW - timedelta(minutes=30),
             slots=slots,
         )
-        self.assertEqual(decision["action"], "reminder")
-        self.assertEqual(decision["campaign"]["event_id"], "sale-1")
+        self.assertEqual(evening["action"], "content")
 
     def test_reminder_waits_for_four_non_campaign_posts_after_sleep(self):
         """Clock gap overnight is not enough, and a reminder cannot follow a campaign post."""
@@ -412,23 +420,24 @@ class CampaignTests(unittest.TestCase):
         )
         self.assertEqual(decision["action"], "content")
 
-    def test_three_deals_since_the_campaign_are_not_enough(self):
+    def test_one_deal_is_enough_for_the_midday_reminder(self):
+        """The old 180-minute / 4-post gap is gone. One non-campaign post is enough at midday."""
         live = self.campaign("sale-1")
-        announced = NOW - timedelta(hours=6)
-        slots = ledger(
-            {"kind": "event", "event_id": "sale-1", "ts": announced.isoformat()},
-            {"kind": "amazon", "ts": at(120)},
-            {"kind": "coupon", "ts": at(80)},
-            {"kind": "aliexpress", "ts": at(30)},
-        )
+        now = datetime(2026, 12, 11, 12, 15, tzinfo=RIYADH)
+        announced = datetime(2026, 12, 11, 9, 30, tzinfo=RIYADH)
+        slots = {"posted_slots": {
+            "ann": {"kind": "event", "event_id": "sale-1", "role": "announcement", "ts": announced.isoformat()},
+            "deal": {"kind": "amazon", "ts": datetime(2026, 12, 11, 11, 0, tzinfo=RIYADH).isoformat()},
+        }}
         decision = plan(
+            now=now,
             active=[live],
             posted_ids={"sale-1"},
             last_event_ts={"sale-1": announced},
-            last_post_ts=NOW - timedelta(minutes=30),
+            last_post_ts=datetime(2026, 12, 11, 11, 0, tzinfo=RIYADH),
             slots=slots,
         )
-        self.assertEqual(decision["action"], "content")
+        self.assertEqual(decision["action"], "reminder")
 
     def test_new_announcement_still_cuts_in_after_a_campaign_post(self):
         decision = plan(
@@ -482,17 +491,17 @@ class CampaignTests(unittest.TestCase):
             {"kind": "aliexpress", "ts": at(30)},
             {"kind": "amazon", "ts": at(20)},
         )
+        midday = datetime(2026, 12, 11, 13, 0, tzinfo=RIYADH)
         chosen = hourly.pick_reminder(
             [newer, older],
             {"older", "newer"},
             {
-                "older": NOW - timedelta(minutes=300),
-                "newer": NOW - timedelta(minutes=200),
+                "older": midday - timedelta(minutes=300),
+                "newer": midday - timedelta(minutes=200),
             },
-            NOW,
-            180,
+            midday,
             slots,
-            4,
+            CFG,
         )
         self.assertEqual(chosen["event_id"], "older")
 

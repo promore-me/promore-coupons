@@ -47,10 +47,16 @@ import argparse
 import html
 import json
 import os
+import re
 import sys
 from datetime import datetime, timedelta, timezone
 from pathlib import Path
 from urllib.parse import urlparse
+
+_ROOT = Path(__file__).resolve().parent.parent
+if str(_ROOT) not in sys.path:
+    sys.path.insert(0, str(_ROOT))
+import promo_ar  # noqa: E402
 
 RIYADH = timezone(timedelta(hours=3))
 MIN_STAR_RATING = 4.5
@@ -155,8 +161,13 @@ def normalize_product(raw: dict) -> dict | None:
         "rating": rating,
         "orders": orders,
         "image_url": (raw.get("image_url") or raw.get("product_main_image_url") or "").strip(),
+        "image_urls": promo_ar.collect_image_urls(raw),
         "url": url,
         "ship_to": ship.upper() if ship.isascii() else ship,
+        "promo_code": str(raw.get("promo_code") or raw.get("coupon_code") or "").strip(),
+        "promo_note": str(raw.get("promo_note") or raw.get("coupon_desc") or raw.get("promotion") or "").strip(),
+        "promo_until": str(raw.get("promo_until") or raw.get("coupon_expires") or "").strip(),
+        "category": str(raw.get("category") or raw.get("product_type") or "").strip(),
     }
 
 
@@ -212,12 +223,26 @@ def select_product(products: list[dict], already: set[str]) -> dict | None:
 
 
 def _sar(amount: float) -> str:
-    return f"{amount:.2f} ر.س"
+    shown = promo_ar.format_amount(amount, isolate=True)
+    return shown or ""
 
 
-def build_text(product: dict) -> str:
-    """Arabic HTML in the same shape as Amazon deal posts. Prices are the pool's SAR figures."""
-    parts = [f"<b>{html.escape(product['title'])}</b>"]
+def _short_title(title: str, limit: int = 180) -> str:
+    text = re.sub(r"\s+", " ", (title or "").strip())
+    if len(text) <= limit:
+        return text
+    return text[: limit - 1].rstrip() + "…"
+
+
+def build_text(product: dict, campaigns: list | None = None) -> str:
+    """Arabic HTML in the same shape as Amazon deal posts. Prices use ⃁.
+
+    The caption stays under Telegram's 1024-character sendPhoto limit, keeping
+    the price and the product link. An active AliExpress campaign adds one
+    text line and does not replace the product image.
+    """
+    title = _short_title(product["title"])
+    parts = [f"<b>{html.escape(title)}</b>"]
     kind, score = rating_kind(product.get("rating"))
     orders = int(product.get("orders") or 0)
     if kind == "stars":
@@ -244,8 +269,34 @@ def build_text(product: dict) -> str:
     # ("Empty attribute name in the tag a") and the slot never falls through.
     parts.extend(["", f'<b><a href="{html.escape(product["url"], quote=True)}">👈 اضغط هنا لمشاهدة العرض</a></b>'])
     parts.extend(["", f'<b><a href="{html.escape(COUPON_PAGE, quote=True)}">🎟️ اضغط هنا لأكواد الخصم لمتاجر أكثر</a></b>'])
+    note = product.get("promo_note") or ""
+    if note:
+        note_ar = promo_ar.arabize_conditions(note)
+        if note_ar and not promo_ar.has_english_leak(note_ar):
+            parts.extend(["", html.escape(note_ar)])
+    mention = promo_ar.sale_mention("aliexpress", campaigns=campaigns)
+    if mention:
+        parts.extend(["", html.escape(mention)])
     parts.extend(["", "التصنيف: #علي_اكسبرس@promoredotme", "#عروض_السعودية #علي_اكسبرس"])
-    return "\n".join(parts)
+    return promo_ar.fit_html_caption("\n".join(parts), promo_ar.CAPTION_LIMIT)
+
+
+def build_social(product: dict, destination: str = "x", seed=None) -> str:
+    """X or Threads copy: one affiliate link, ⃁ prices, no t.me URL."""
+    return promo_ar.build_social_product(
+        store="aliexpress",
+        title=product.get("title") or "",
+        url=product.get("url") or "",
+        price=product.get("price"),
+        was_price=product.get("original_price"),
+        promo_code=product.get("promo_code") or "",
+        promo_note=product.get("promo_note") or "",
+        promo_until=product.get("promo_until") or "",
+        category=product.get("category") or "",
+        specs=product.get("title") or "",
+        destination=destination,
+        seed=seed if seed is not None else product.get("product_id"),
+    )
 
 
 def mark(state_path: Path, product_id: str) -> dict:
@@ -271,13 +322,19 @@ def draft(state_path: Path, pool_path: Path | None) -> dict:
     chosen = select_product(product_rows(data), posted_ids(state))
     if not chosen:
         return {"error": "nothing fresh", "detail": "no unseen high-rating AliExpress product in the pool"}
+    urls = [u for u in (chosen.get("image_urls") or []) if str(u).startswith("https://")]
     image = chosen.get("image_url") or ""
     if image and not image.startswith("https://"):
         image = ""
+    if image and image not in urls:
+        urls.insert(0, image)
     return {
         "product_id": chosen["product_id"],
         "text": build_text(chosen),
-        "image_url": image or None,
+        "x_text": build_social(chosen, "x"),
+        "threads_text": build_social(chosen, "threads"),
+        "image_url": image or (urls[0] if urls else None),
+        "image_urls": urls,
         "url": chosen["url"],
         "title": chosen["title"],
         "price": chosen["price"],

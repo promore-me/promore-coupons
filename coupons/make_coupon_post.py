@@ -21,8 +21,9 @@ Prints one JSON object to stdout:
 --mark records a successful post in posted.json (3-day same-store cooldown).
 It does not generate a new post. The JSON from the last run is in last_run.json.
 
-Picking blends coupon_intent_7d from demand.json (main signal) with the
-priority list. If demand.json is missing, weights fall back to priority only.
+Store choice follows the keyword priority tiers (namshi, then the tier-2
+stores, then tier 3, then any other live store). coupon_intent_7d from
+demand.json only breaks ties inside the winning tier.
 """
 
 from __future__ import annotations
@@ -38,6 +39,11 @@ import urllib.parse
 import urllib.request
 from datetime import datetime, timedelta, timezone
 from pathlib import Path
+
+_ROOT = Path(__file__).resolve().parent.parent
+if str(_ROOT) not in sys.path:
+    sys.path.insert(0, str(_ROOT))
+import promo_ar  # noqa: E402
 
 CODE_DIR = Path(__file__).resolve().parent
 DIR = Path(os.environ.get("COUPONS_STATE_DIR", str(CODE_DIR))).resolve()
@@ -90,19 +96,102 @@ RIYADH = timezone(timedelta(hours=3))
 COOLDOWN = timedelta(days=3)
 API_TIMEOUT = 20
 
-# Higher in this list = more likely to be picked (weighted random).
-PRIORITY = [
-    "vogacloset",
-    "hm",
-    "under-armour",
-    "noon",
-    "raising-canes",
-    "sun-and-sand-sports",
-    "foot-locker",
-    "jeeny",
-]
-PRIORITY_WEIGHTS = [20, 16, 14, 12, 10, 8, 8, 8]
+# Keyword tiers (keywords.md when present, else coupons/keyword_priority.json).
+# Tier 1 is always preferred to tier 2, then tier 3, then any other live store.
+PRIORITY_JSON = CODE_DIR / "keyword_priority.json"
 OTHER_WEIGHT = 2
+_TIER_WEIGHT = {1: 300, 2: 200, 3: 100}
+
+
+def parse_keywords_md(text: str) -> dict[int, list[str]]:
+    """Read Priority 1/2/3 store lists from a keywords.md file."""
+    tiers: dict[int, list[str]] = {1: [], 2: [], 3: []}
+    current = None
+    for raw_line in (text or "").splitlines():
+        line = raw_line.strip()
+        if not line or line.startswith("<!--"):
+            continue
+        header = re.match(r"^(?:#+\s*)?Priority\s*(\d+)\b[:\s\-]*(.*)$", line, re.I)
+        if header:
+            current = int(header.group(1))
+            tiers.setdefault(current, [])
+            rest = header.group(2).strip()
+            if rest:
+                for part in re.split(r"[,،]", rest):
+                    key = store_key(part.strip(" `\"'"))
+                    if key and key not in tiers[current]:
+                        tiers[current].append(key)
+            continue
+        if current is None:
+            continue
+        bullet = re.match(r"^[-*]\s+(.+)$", line)
+        if not bullet:
+            continue
+        item = bullet.group(1).split("—")[0].split(" - ")[0].strip(" `\"'")
+        key = store_key(item)
+        if key and key not in tiers[current]:
+            tiers[current].append(key)
+    return tiers
+
+
+def _read_keywords_md() -> str:
+    candidates = []
+    env = os.environ.get("KEYWORDS_MD")
+    if env:
+        candidates.append(Path(env))
+    candidates.extend([
+        CODE_DIR / "keywords.md",
+        _ROOT / "keywords.md",
+        Path("/workspace/keywords.md"),
+    ])
+    for path in candidates:
+        try:
+            if path.is_file():
+                return path.read_text(encoding="utf-8")
+        except OSError:
+            continue
+    return ""
+
+
+def load_priority_json(path: Path | None = None) -> dict[int, list[str]]:
+    data = load_json(path or PRIORITY_JSON, {})
+    raw = data.get("tiers") if isinstance(data, dict) else {}
+    tiers: dict[int, list[str]] = {1: [], 2: [], 3: []}
+    if isinstance(raw, dict):
+        for key, stores in raw.items():
+            try:
+                n = int(key)
+            except (TypeError, ValueError):
+                continue
+            if isinstance(stores, list):
+                tiers[n] = [store_key(str(s)) for s in stores if str(s).strip()]
+    return tiers
+
+
+def load_priority_tiers() -> dict[int, list[str]]:
+    """keywords.md wins when it names at least one store; otherwise the JSON map."""
+    parsed = parse_keywords_md(_read_keywords_md())
+    if any(parsed.values()):
+        return parsed
+    return load_priority_json()
+
+
+def priority_stores() -> list[str]:
+    tiers = load_priority_tiers()
+    out = []
+    for n in sorted(tiers):
+        for store in tiers.get(n) or []:
+            if store not in out:
+                out.append(store)
+    return out
+
+
+def priority_tier(store: str, tiers: dict | None = None) -> int:
+    tiers = tiers if tiers is not None else load_priority_tiers()
+    for n in (1, 2, 3):
+        if store in (tiers.get(n) or []):
+            return n
+    return 99
 
 # Always skipped, even if the API still lists them.
 SKIP_STORE_KEYS = {"avantcha", "right-bite-uae", "ticketstodo", "charlotte-tilbury"}
@@ -121,6 +210,13 @@ STORE_KEY_ALIASES = {
     "victoria's secret": "victorias-secret",
     "victorias secret": "victorias-secret",
     "fashion.sa": "fashion-sa",
+    "styli": "styli",
+    "candy more": "candy-more",
+    "candymore": "candy-more",
+    "shein": "shein",
+    "trendyol": "trendyol",
+    "lee more": "lee-more",
+    "leemore": "lee-more",
     "right bite ksa": "right-bite-ksa",
     "right bite uae": "right-bite-uae",
     "avantcha tea & bar": "avantcha",
@@ -163,6 +259,11 @@ STORE_AR = {
     "ezhire": "إيزاي هير",
     "under-500": "أندر 500",
     "columbia": "كولومبيا",
+    "styli": "ستايلي",
+    "candy-more": "كاندي مور",
+    "shein": "شي إن",
+    "trendyol": "ترينديول",
+    "lee-more": "لي مور",
 }
 
 # Clean Arabic hashtags only (no & or dots). Used as at most one of the 1–2 tags.
@@ -548,15 +649,21 @@ def load_demand() -> dict:
 
 
 def priority_weight(store: str) -> int:
-    if store in PRIORITY:
-        return PRIORITY_WEIGHTS[PRIORITY.index(store)]
-    return OTHER_WEIGHT
+    return _TIER_WEIGHT.get(priority_tier(store), OTHER_WEIGHT)
+
+
+def narrow_to_priority_tier(candidates: list[dict]) -> list[dict]:
+    """Keep only the best keyword tier present in this eligible set."""
+    if not candidates:
+        return candidates
+    best = min(priority_tier(c["store_key"]) for c in candidates)
+    return [c for c in candidates if priority_tier(c["store_key"]) == best]
 
 
 def pick_weight(store: str, demand: dict) -> float:
-    """Main signal is coupon_intent_7d; priority list is a modest blend.
+    """Within one keyword tier, coupon_intent_7d breaks the tie.
 
-    If demand.json is missing or the store has no row, fall back to priority only.
+    If demand.json is missing or the store has no row, fall back to the tier weight.
     """
     pri = priority_weight(store)
     row = demand.get(store) if isinstance(demand.get(store), dict) else None
@@ -566,7 +673,7 @@ def pick_weight(store: str, demand: dict) -> float:
         intent = max(0, int(row.get("coupon_intent_7d") or 0))
     except (TypeError, ValueError):
         intent = 0
-    # Demand leads; priority is a small additive blend / tie-breaker.
+    # Inside the winning keyword tier, demand leads and the tier weight breaks ties.
     return (intent + 1) * 10 + pri
 
 
@@ -630,6 +737,9 @@ def pick_coupon(
     def weight(c: dict) -> float:
         return pick_weight(c["store_key"], demand)
 
+    if not relaxed:
+        eligible = narrow_to_priority_tier(eligible)
+
     if relaxed:
         # Least recently posted (or never posted) first, still weighted among ties
         posted = posted if posted is not None else load_posted()
@@ -654,6 +764,11 @@ def pick_coupon(
 def discount_ar(coupon: dict) -> str:
     desc = coupon.get("desc") or ""
     terms = coupon.get("terms") or ""
+    translated = promo_ar.arabize_conditions(desc)
+    if promo_ar.looks_like_offer(translated):
+        line = re.sub(r"\s+", " ", translated).strip()
+        if 0 < len(line) <= 180:
+            return line
     blob = f"{desc} {terms}"
     desc_l = desc.lower()
 
@@ -668,7 +783,7 @@ def discount_ar(coupon: dict) -> str:
     delivery = bool(re.search(r"delivery", desc, re.I))
 
     if pct is None and sar_m:
-        return f"خصم {sar_m.group(1)} ريال"
+        return f"خصم {sar_m.group(1)} {promo_ar.SAR_SIGN}"
     if pct is None:
         return "خصم خاص"
 
@@ -686,7 +801,7 @@ def discount_ar(coupon: dict) -> str:
         core += " على الموقع"
     elif delivery and not cashback:
         core += " مع توصيل مجاني" if "free" in desc_l else " على التوصيل"
-    return core
+    return promo_ar.replace_currency(core)
 
 
 WEIGHT2 = [
@@ -827,7 +942,10 @@ def build_telegram_coupon(coupon: dict, last_template_id) -> tuple[str, int]:
     if random.random() < 0.33:
         parts.extend(["", X_FOLLOW_CTA_VARIANTS[0]])
     parts.extend(["", f"التصنيف: #{coupon_category_tag(coupon)}@promoredotme", "#كوبون_خصم #عروض_السعودية"])
-    return "\n".join(parts), 3
+    text = "\n".join(parts)
+    if "discount-codes.html" not in text:
+        text += f'\n<b><a href="{PAGE_LINK}">🎟️ اضغط هنا لأكواد الخصم لمتاجر أكثر</a></b>'
+    return text, 3
 
 
 def build_tweet(coupon: dict, last_template_id, destination: str = "x") -> tuple[str, int]:
@@ -886,6 +1004,8 @@ def build_tweet(coupon: dict, last_template_id, destination: str = "x") -> tuple
     text = candidate
     if x_weighted_len(text) > 280:
         raise RuntimeError("generated tweet exceeds 280 weighted characters")
+    if "discount-codes.html" not in text:
+        text = text.rstrip() + "\n" + PAGE_LINK
     return text, tid
 
 
@@ -1010,7 +1130,7 @@ def _sync_github_best_effort() -> None:
 def cmd_mark(store: str, state_path: Path | None = None) -> int:
     key = store_key(store) if " " in store or store.lower() != store else store.strip()
     # If the user passed a display name, slug it; if they passed a key, keep it.
-    if store.strip() in STORE_AR or store.strip() in PRIORITY or re.fullmatch(r"[a-z0-9-]+", store.strip()):
+    if store.strip() in STORE_AR or store.strip() in priority_stores() or re.fullmatch(r"[a-z0-9-]+", store.strip()):
         key = store.strip()
     else:
         key = store_key(store)

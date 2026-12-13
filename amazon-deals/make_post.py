@@ -6,14 +6,19 @@ Mark:    python3 /workspace/amazon-deals/make_post.py --mark <ASIN>   (run only 
 Options: --state <file> (default posted.json next to this script)
 Output:  JSON {"asin","text","discount_percent","image_url"} or {"error": "..."}
 
-X posts (default state) always append a short Telegram CTA, then the Amazon
-affiliate link last so X previews the product image. Telegram-only posts
-(--state /workspace/telegram/amazon_posted.json) never get a Telegram CTA.
+X and Threads product posts (default state) use one Amazon link, a before/after
+price with ⃁, and a Telegram-in-bio line with no t.me URL. Telegram-only posts
+(--state /workspace/telegram/amazon_posted.json) keep the HTML layout and never
+get that bio line.
 """
 import argparse, datetime, itertools, json, os, random, re, sys, unicodedata
 
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
+_ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
+if _ROOT not in sys.path:
+    sys.path.insert(0, _ROOT)
 import amazon_links
+import promo_ar
 import commission
 import fetch_deals
 
@@ -961,7 +966,8 @@ def format_promo_line(codes, html=False):
     bits = []
     for c in codes:
         code = (c.get("code") or "").strip()
-        desc = (c.get("short_ar") or "").strip()
+        desc = promo_ar.arabize_conditions((c.get("short_ar") or c.get("conditions") or "").strip())
+        desc = promo_ar._URL_RE.sub("", desc).strip()
         if html:
             label = f"<b>{html_escape(code)}</b>"
             if desc:
@@ -1345,7 +1351,7 @@ def telegram_rating_line(rating, reviews=None):
     return line
 
 
-def build_telegram_text(name, pct, url, follow=False, price=None, was_price=None, promo_line=None, deal=None, category_tag=None):
+def build_telegram_text(name, pct, url, follow=False, price=None, was_price=None, promo_line=None, deal=None, category_tag=None, campaigns=None):
     """Tidy Telegram layout (HTML): bold product+brand, before/after prices, saving %,
     bold linked «👈 اضغط هنا لمشاهدة العرض», optional promo code, coupon-page CTA, hashtags.
 
@@ -1372,8 +1378,11 @@ def build_telegram_text(name, pct, url, follow=False, price=None, was_price=None
     parts.extend(["", telegram_coupon_cta()])
     if follow:
         parts.extend(["", random.choice(X_FOLLOW_CTA_VARIANTS)])
+    mention = promo_ar.sale_mention("amazon", campaigns=campaigns)
+    if mention:
+        parts.extend(["", html_escape(mention)])
     parts.extend(["", tg_hashtag_line(category_tag)])
-    return "\n".join(parts)
+    return promo_ar.fit_html_caption("\n".join(parts), promo_ar.CAPTION_LIMIT)
 
 
 def riyadh_hour():
@@ -1504,6 +1513,7 @@ def draft(state_path):
     cta_i = None
     used_promo = []
     promo_line = ""
+    threads_text = ""
     if using_telegram:
         used_promo = pick_promo_codes(2)
         promo_line = format_promo_line(used_promo, html=True)
@@ -1514,19 +1524,32 @@ def draft(state_path):
             promo_line=promo_line or None, deal=pick,
         )
     else:
+        # Bio CTA is chosen inside the social builder (no t.me URL). Keep an index
+        # only so mark() can rotate away from the last hook seed.
         avoid_cta = {s.get("last_cta"), (s.get("last_draft") or {}).get("cta")}
         cta_choices = [i for i in range(len(TG_CTA_VARIANTS)) if i not in avoid_cta] or list(range(len(TG_CTA_VARIANTS)))
         cta_i = random.choice(cta_choices)
-        extra = [TG_CTA_VARIANTS[cta_i]]
-        # Prefer 1 code on X so the 280-char budget usually still fits.
         used_promo = pick_promo_codes(1)
-        promo_line = format_promo_line(used_promo)
-        text = build_text(
-            TEMPLATES[ti], name, pick["discount_percent"], url,
-            extra_lines=extra, mid_lines=[promo_line] if promo_line else None,
+        code = used_promo[0] if used_promo else {}
+        social_kw = dict(
+            store="amazon",
+            title=name,
+            url=url,
+            price=pick.get("price"),
+            was_price=pick.get("was_price"),
+            promo_code=(code or {}).get("code") or "",
+            promo_note=(code or {}).get("short_ar") or (code or {}).get("conditions") or "",
+            promo_until=(code or {}).get("expires") or "",
+            category=pick.get("product_type") or pick.get("category") or "",
+            specs=pick.get("title") or "",
+            seed=f"{pick['asin']}:{cta_i}",
         )
-        if promo_line and x_len(text) > MAX_LEN:
-            text = build_text(TEMPLATES[ti], name, pick["discount_percent"], url, extra_lines=extra)
+        text = promo_ar.build_social_product(destination="x", **social_kw)
+        threads_text = promo_ar.build_social_product(destination="threads", **social_kw)
+        promo_line = promo_ar.promo_code_line(
+            social_kw["promo_code"], social_kw["promo_note"], social_kw["promo_until"] or "",
+        ) if social_kw["promo_code"] else ""
+        if promo_line and promo_line not in text:
             used_promo, promo_line = [], ""
 
     s["last_draft"] = {
@@ -1559,6 +1582,7 @@ def draft(state_path):
         "discount_percent": pick["discount_percent"],
         "image_url": pick.get("image"),
         "x_len": x_len(text),
+        "threads_text": threads_text,
         "promo_line": promo_line,
         "promo_codes": [c.get("code") for c in used_promo if c.get("code")],
     }

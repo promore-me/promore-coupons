@@ -1,0 +1,8 @@
+{
+  "_doc": "Coupon store priority from ProMore keywords.md. Tier 1 is picked before tier 2, then tier 3, then any other active store. If keywords.md is present (repo root, coupons/, or KEYWORDS_MD) it overrides this file.",
+  "tiers": {
+    "1": ["namshi"],
+    "2": ["noon", "foot-locker", "crocs", "hm", "styli", "candy-more"],
+    "3": ["under-armour", "vogacloset", "sun-and-sand-sports", "shein", "trendyol", "lee-more"]
+  }
+}
