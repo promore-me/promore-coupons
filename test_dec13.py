@@ -392,3 +392,15 @@ class CouponPriorityTests(unittest.TestCase):
 
 if __name__ == "__main__":
     unittest.main()
+
+
+class SaleMentionCutTest(unittest.TestCase):
+    def test_never_cuts_mid_word(self):
+        row = {"title": "🔥 بدأت عروض بطاقات ميم على أمازون خصم 20٪ حتى 150 ريال الكود Meem20 حتى 14 ديسمبر والمزيد من العروض"}
+        label = promo_ar.campaign_label(row)
+        self.assertLessEqual(len(label), 81)
+        self.assertTrue(label.endswith("…"))
+        self.assertTrue(row["title"].startswith(label[:-1]) or promo_ar.replace_currency(row["title"]).startswith(label[:-1]))
+        nxt = promo_ar.replace_currency(row["title"])[len(label) - 1:]
+        self.assertTrue(nxt.startswith(" ") or nxt == "", nxt[:10])
+
