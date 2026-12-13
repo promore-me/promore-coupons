@@ -7522,6 +7522,18 @@
       "message_id": 2632,
       "event_id": "aliexpress-gift-season-2026-12-07",
       "ts": "2026-12-13T08:00:06+03:00"
+    },
+    "2026-12-13T08:30": {
+      "kind": "coupon",
+      "role": null,
+      "source": null,
+      "asin": null,
+      "product_id": null,
+      "store_key": "sun-and-sand-sports",
+      "code": null,
+      "message_id": 2633,
+      "event_id": null,
+      "ts": "2026-12-13T08:30:06+03:00"
     }
   },
   "campaigns": {
