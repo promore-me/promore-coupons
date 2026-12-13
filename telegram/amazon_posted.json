@@ -6390,30 +6390,51 @@
       "url": "https://www.amazon.sa/dp/B0DDZC1KP7?tag=pmme06-21",
       "price": 4699.0,
       "was_price": 5899.0
+    },
+    {
+      "asin": "B0G6ZSSFYY",
+      "ts": "2026-12-13T13:40:08+00:00",
+      "discount_percent": 37,
+      "name": "كرسي مكتب كبير وطويل من القماش للمكتب المنزلي من ايفوماو",
+      "title": "كرسي مكتب كبير وطويل من القماش للمكتب المنزلي من ايفوماو، ازرق/رمادي | وسادة زنبركية مريحة للجيب، مقعد بسمك 5.7 انش، مسند قدم قابل للإمالة لإعداد ألعاب الكمبيوتر",
+      "product_key": [
+        "كرسي",
+        "مكتب",
+        "طويل",
+        "من",
+        "القماش",
+        "للمكتب",
+        "المنزلي",
+        "من",
+        "ايفوماو"
+      ],
+      "url": "https://www.amazon.sa/dp/B0G6ZSSFYY?tag=pmme06-21",
+      "price": 949.0,
+      "was_price": 1499.0
     }
   ],
   "last_draft": {
-    "asin": "B0DDZC1KP7",
-    "template": 5,
+    "asin": "B0G6ZSSFYY",
+    "template": 4,
     "cta": null,
-    "product_type": "SPEAKERS",
-    "discount_percent": 20,
-    "name": "مكبر صوت ارك الترا مقوس من سونوس",
-    "title": "مكبر صوت ارك الترا مقوس بصوت عالي الوضوح من سونوس، أسود، HDMI",
-    "url": "https://www.amazon.sa/dp/B0DDZC1KP7?tag=pmme06-21",
-    "fee_bucket": "electronics_pc_wireless_camera_video_games_giftcard",
-    "fee_rate": 0.02,
-    "estimated_commission": 93.98,
-    "ts": "2026-12-13T13:20:26+00:00",
+    "product_type": "CHAIR",
+    "discount_percent": 37,
+    "name": "كرسي مكتب كبير وطويل من القماش للمكتب المنزلي من ايفوماو",
+    "title": "كرسي مكتب كبير وطويل من القماش للمكتب المنزلي من ايفوماو، ازرق/رمادي | وسادة زنبركية مريحة للجيب، مقعد بسمك 5.7 انش، مسند قدم قابل للإمالة لإعداد ألعاب الكمبيوتر",
+    "url": "https://www.amazon.sa/dp/B0G6ZSSFYY?tag=pmme06-21",
+    "fee_bucket": "furniture_music_office_tools",
+    "fee_rate": 0.05,
+    "estimated_commission": 47.45,
+    "ts": "2026-12-13T13:40:07+00:00",
     "promo_codes": [
-      "NEW20",
-      "APPX30"
+      "APPX30",
+      "NEW20"
     ],
-    "promo_line": "🎟️ كود إضافي: <b>NEW20</b> (للعملاء الجدد، 20% حتى 30 ريال) و<b>APPX30</b> (التطبيق، 10% حتى 30 ريال)",
-    "price": 4699.0,
-    "was_price": 5899.0
+    "promo_line": "🎟️ كود إضافي: <b>APPX30</b> (التطبيق، 10% حتى 30 ريال) و<b>NEW20</b> (للعملاء الجدد، 20% حتى 30 ريال)",
+    "price": 949.0,
+    "was_price": 1499.0
   },
-  "last_template": 5,
-  "last_type": "SPEAKERS",
-  "last_fee_bucket": "electronics_pc_wireless_camera_video_games_giftcard"
+  "last_template": 4,
+  "last_type": "CHAIR",
+  "last_fee_bucket": "furniture_music_office_tools"
 }
