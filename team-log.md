@@ -383,3 +383,4 @@
 2026-12-13 | telegram | علي+منتج | https://t.me/promoredotme/2651
 2026-12-13 | telegram | تذكير+علي | https://t.me/promoredotme/2652
 2026-12-13 | telegram | أمازون | https://t.me/promoredotme/2653
+2026-12-13 | telegram | علي+منتج | https://t.me/promoredotme/2654
