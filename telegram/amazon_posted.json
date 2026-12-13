@@ -6317,30 +6317,47 @@
       "url": "https://www.amazon.sa/dp/B08WYRXFKT?tag=pmme06-21",
       "price": 779.0,
       "was_price": 1255.0
+    },
+    {
+      "asin": "B0B1249JDF",
+      "ts": "2026-12-13T10:30:07+00:00",
+      "discount_percent": 36,
+      "name": "كرسي من إيفوماو للمكتب المنزلي",
+      "title": "كرسي من إيفوماو للمكتب المنزلي والألعاب والدراسة والعمل على الكمبيوتر، يدور 360 درجة ويستلقي 135 درجة مع دعم لومبار ومسند للقدم وقاعدة قوية، مصنوع من الجلد الصناعي، باللون البني | Comfortable 60cm wide dual layer cushion 135 recline PU leather desk chair with footrest and lumbar pillow",
+      "product_key": [
+        "كرسي",
+        "من",
+        "ايفوماو",
+        "للمكتب",
+        "المنزلي"
+      ],
+      "url": "https://www.amazon.sa/dp/B0B1249JDF?tag=pmme06-21",
+      "price": 899.99,
+      "was_price": 1399.0
     }
   ],
   "last_draft": {
-    "asin": "B08WYRXFKT",
-    "template": 1,
+    "asin": "B0B1249JDF",
+    "template": 6,
     "cta": null,
-    "product_type": "WATCH",
-    "discount_percent": 38,
-    "name": "ساعة من كاسيو EFR-S572GS",
-    "title": "ساعة من كاسيو EFR-S572GS",
-    "url": "https://www.amazon.sa/dp/B08WYRXFKT?tag=pmme06-21",
-    "fee_bucket": "book_jewelry_watch",
-    "fee_rate": 0.08,
-    "estimated_commission": 62.32,
-    "ts": "2026-12-13T09:45:27+00:00",
+    "product_type": "CHAIR",
+    "discount_percent": 36,
+    "name": "كرسي من إيفوماو للمكتب المنزلي",
+    "title": "كرسي من إيفوماو للمكتب المنزلي والألعاب والدراسة والعمل على الكمبيوتر، يدور 360 درجة ويستلقي 135 درجة مع دعم لومبار ومسند للقدم وقاعدة قوية، مصنوع من الجلد الصناعي، باللون البني | Comfortable 60cm wide dual layer cushion 135 recline PU leather desk chair with footrest and lumbar pillow",
+    "url": "https://www.amazon.sa/dp/B0B1249JDF?tag=pmme06-21",
+    "fee_bucket": "furniture_music_office_tools",
+    "fee_rate": 0.05,
+    "estimated_commission": 44.9995,
+    "ts": "2026-12-13T10:30:06+00:00",
     "promo_codes": [
-      "NEW20",
-      "APPX30"
+      "APPX30",
+      "NEW20"
     ],
-    "promo_line": "🎟️ كود إضافي: <b>NEW20</b> (للعملاء الجدد، 20% حتى 30 ريال) و<b>APPX30</b> (التطبيق، 10% حتى 30 ريال)",
-    "price": 779.0,
-    "was_price": 1255.0
+    "promo_line": "🎟️ كود إضافي: <b>APPX30</b> (التطبيق، 10% حتى 30 ريال) و<b>NEW20</b> (للعملاء الجدد، 20% حتى 30 ريال)",
+    "price": 899.99,
+    "was_price": 1399.0
   },
-  "last_template": 1,
-  "last_type": "WATCH",
-  "last_fee_bucket": "book_jewelry_watch"
+  "last_template": 6,
+  "last_type": "CHAIR",
+  "last_fee_bucket": "furniture_music_office_tools"
 }
