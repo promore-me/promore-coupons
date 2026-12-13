@@ -6247,30 +6247,50 @@
       "url": "https://www.amazon.sa/dp/B0FD8NP2DC?tag=pmme06-21",
       "price": 1099.0,
       "was_price": 1499.0
+    },
+    {
+      "asin": "B0CRR1HFZF",
+      "ts": "2026-12-13T06:40:43+00:00",
+      "discount_percent": 20,
+      "name": "طابعة كرياليتي اندر 3 في 3 اس اي",
+      "title": "طابعة كرياليتي اندر 3 في 3 اس اي ثلاثية الابعاد بسرعة طباعة 250 ملم/ ثانية، طابعات ثلاثية الابعاد اف دي ام ذات مستوى تلقائي، باثق سبرايت مباشر مع تحميل تلقائي للفتيل",
+      "product_key": [
+        "طابعه",
+        "كرياليتي",
+        "اندر",
+        "3",
+        "في",
+        "3",
+        "اس",
+        "اي"
+      ],
+      "url": "https://www.amazon.sa/dp/B0CRR1HFZF?tag=pmme06-21",
+      "price": 799.0,
+      "was_price": 999.0
     }
   ],
   "last_draft": {
-    "asin": "B0FD8NP2DC",
-    "template": 5,
+    "asin": "B0CRR1HFZF",
+    "template": 4,
     "cta": null,
-    "product_type": "CONSUMER_ELECTRONICS",
-    "discount_percent": 27,
-    "name": "نظارة لوما برو اكس ار/ ايه من فيتشر",
-    "title": "نظارة لوما برو اكس ار/ ايه ار من فيتشر، شاشة حادة 152 انش 1200 بكسل 1000 | حجم عادي، 120 هرتز، ثنائي الأبعاد إلى ثلاثي الأبعاد، صوت هارمان، تعديل قصر النظر -4.0D، لأجهزة ايفون، اندرويد، PS5، سويتش",
-    "url": "https://www.amazon.sa/dp/B0FD8NP2DC?tag=pmme06-21",
-    "fee_bucket": "electronics_pc_wireless_camera_video_games_giftcard",
-    "fee_rate": 0.02,
-    "estimated_commission": 21.98,
-    "ts": "2026-12-12T21:25:14+00:00",
+    "product_type": "3D_PRINTER",
+    "discount_percent": 20,
+    "name": "طابعة كرياليتي اندر 3 في 3 اس اي",
+    "title": "طابعة كرياليتي اندر 3 في 3 اس اي ثلاثية الابعاد بسرعة طباعة 250 ملم/ ثانية، طابعات ثلاثية الابعاد اف دي ام ذات مستوى تلقائي، باثق سبرايت مباشر مع تحميل تلقائي للفتيل",
+    "url": "https://www.amazon.sa/dp/B0CRR1HFZF?tag=pmme06-21",
+    "fee_bucket": "all_other",
+    "fee_rate": 0.08,
+    "estimated_commission": 63.92,
+    "ts": "2026-12-13T06:40:41+00:00",
     "promo_codes": [
       "APPX30",
       "NEW20"
     ],
     "promo_line": "🎟️ كود إضافي: <b>APPX30</b> (التطبيق، 10% حتى 30 ريال) و<b>NEW20</b> (للعملاء الجدد، 20% حتى 30 ريال)",
-    "price": 1099.0,
-    "was_price": 1499.0
+    "price": 799.0,
+    "was_price": 999.0
   },
-  "last_template": 5,
-  "last_type": "CONSUMER_ELECTRONICS",
-  "last_fee_bucket": "electronics_pc_wireless_camera_video_games_giftcard"
+  "last_template": 4,
+  "last_type": "3D_PRINTER",
+  "last_fee_bucket": "all_other"
 }
