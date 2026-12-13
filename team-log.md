@@ -365,3 +365,4 @@
 2026-12-13 | telegram | تذكير+علي | https://t.me/promoredotme/2632
 2026-12-13 | telegram | كوبون+sun-and-sand-sports | https://t.me/promoredotme/2633
 2026-12-13 | telegram | تذكير+أمازون | https://t.me/promoredotme/2634
+2026-12-13 | telegram | علي+منتج | https://t.me/promoredotme/2635
