@@ -374,3 +374,4 @@
 2026-12-13 | telegram | علي+منتج | https://t.me/promoredotme/2641
 2026-12-13 | telegram | كوبون+metro-brazil | https://t.me/promoredotme/2642
 2026-12-13 | telegram | تذكير+أمازون | https://t.me/promoredotme/2643
+2026-12-13 | telegram | علي+منتج | https://t.me/promoredotme/2644
