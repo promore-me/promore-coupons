@@ -2970,6 +2970,12 @@
       "posted_at": "2026-12-13T11:40:09+0300",
       "template_id": 3,
       "code": "DCM43"
+    },
+    {
+      "store_key": "new-balance",
+      "posted_at": "2026-12-13T13:15:08+0300",
+      "template_id": 3,
+      "code": "D1NV"
     }
   ]
 }
