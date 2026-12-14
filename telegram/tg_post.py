@@ -97,6 +97,20 @@ def main() -> int:
         print(json.dumps({"ok": False, "error": "missing --text or --text-json"}))
         return 1
     text = a.text if a.text else json.load(open(a.text_json, encoding="utf-8"))["text"]
+    # Owner rule 2026-12-14: banned suggestive phrases (e.g. «كبير وطويل») -> «بحجم ممتاز للاستخدام».
+    # List lives in ProMore_Project/social; if unavailable, use the built-in list. Never blocks sending.
+    try:
+        _social = "/home/talal/ProMore_Project/social"
+        if _social not in sys.path:
+            sys.path.insert(0, _social)
+        try:
+            import phrase_filter
+            text = phrase_filter.clean(text)
+        except ImportError:
+            for _p in ("كبير وطويل", "كبير و طويل", "طويل وكبير", "طويل وعريض", "طويل و عريض", "XXL طويل"):
+                text = re.sub(r"\s+".join(re.escape(w) for w in _p.split()), "بحجم ممتاز للاستخدام", text, flags=re.IGNORECASE)
+    except Exception:
+        pass
     import utm
     text = utm.tag_promore_links(text)
     bad_links = _amazon_link_problems(text)
