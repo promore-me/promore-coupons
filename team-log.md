@@ -432,3 +432,4 @@
 2026-12-14 | telegram | كوبون+metro-brazil | https://t.me/promoredotme/2702
 2026-12-14 | telegram | علي+منتج | https://t.me/promoredotme/2704
 2026-12-14 | telegram | أمازون | https://t.me/promoredotme/2705
+2026-12-14 | telegram | كوبون+osma | https://t.me/promoredotme/2706
