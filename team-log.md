@@ -439,3 +439,4 @@
 2026-12-14 | telegram | كوبون+new-balance | https://t.me/promoredotme/2710
 2026-12-14 | telegram | علي+منتج | https://t.me/promoredotme/2711
 2026-12-14 | telegram | أمازون | https://t.me/promoredotme/2712
+2026-12-14 | telegram | كوبون+victorias-secret | https://t.me/promoredotme/2713
