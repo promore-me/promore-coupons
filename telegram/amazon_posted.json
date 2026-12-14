@@ -6618,30 +6618,49 @@
       "url": "https://www.amazon.sa/dp/B0H8WHV89F?tag=pmme06-21",
       "price": 1699.15,
       "was_price": 2499.0
+    },
+    {
+      "asin": "B0FPXDRZYV",
+      "ts": "2026-12-14T08:41:03+00:00",
+      "discount_percent": 30,
+      "name": "ليغو تكنيك سيارة McLaren MCL39 F1 42228",
+      "title": "ليغو تكنيك سيارة McLaren MCL39 F1 42228 | نموذج سيارة فورمولا ١، نظام تعليق وتوجيه ومحرك V6، مجموعة بناء للبالغين، هدية سيارات للبالغين، ١٦٧٥ قطعة",
+      "product_key": [
+        "ليغو",
+        "تكنيك",
+        "سياره",
+        "mclaren",
+        "mcl39",
+        "f1",
+        "42228"
+      ],
+      "url": "https://www.amazon.sa/dp/B0FPXDRZYV?tag=pmme06-21",
+      "price": 736.0,
+      "was_price": 1049.0
     }
   ],
   "last_draft": {
-    "asin": "B0H8WHV89F",
-    "template": 1,
+    "asin": "B0FPXDRZYV",
+    "template": 4,
     "cta": null,
-    "product_type": "VIRTUAL_REALITY_HEADSET",
-    "discount_percent": 32,
-    "name": "نظارات راينيو جي تي ماكس للواقع المعزز من B&O",
-    "title": "نظارات راينيو جي تي ماكس للواقع المعزز/الافتراضي، شاشة مايكرو أو إل إي دي | دولبي فيجن، 1200 نيت، شريحة مزدوجة، صوت من B&O، لآيفون 17/16/15، أندرويد، ماك/الكمبيوتر وأجهزة الألعاب، M(IPD 64-67 ملم)",
-    "url": "https://www.amazon.sa/dp/B0H8WHV89F?tag=pmme06-21",
-    "fee_bucket": "electronics_pc_wireless_camera_video_games_giftcard",
-    "fee_rate": 0.02,
-    "estimated_commission": 33.983,
-    "ts": "2026-12-14T07:40:25+00:00",
+    "product_type": "TOY_BUILDING_BLOCK",
+    "discount_percent": 30,
+    "name": "ليغو تكنيك سيارة McLaren MCL39 F1 42228",
+    "title": "ليغو تكنيك سيارة McLaren MCL39 F1 42228 | نموذج سيارة فورمولا ١، نظام تعليق وتوجيه ومحرك V6، مجموعة بناء للبالغين، هدية سيارات للبالغين، ١٦٧٥ قطعة",
+    "url": "https://www.amazon.sa/dp/B0FPXDRZYV?tag=pmme06-21",
+    "fee_bucket": "home_grocery_outdoor_appliances_pets_toys",
+    "fee_rate": 0.04,
+    "estimated_commission": 29.44,
+    "ts": "2026-12-14T08:41:02+00:00",
     "promo_codes": [
-      "NEW20",
-      "APPX30"
+      "APPX30",
+      "NEW20"
     ],
-    "promo_line": "🎟️ كود إضافي: <b>NEW20</b> (للعملاء الجدد، 20% حتى 30 ⃁) و<b>APPX30</b> (التطبيق، 10% حتى 30 ⃁)",
-    "price": 1699.15,
-    "was_price": 2499.0
+    "promo_line": "🎟️ كود إضافي: <b>APPX30</b> (التطبيق، 10% حتى 30 ⃁) و<b>NEW20</b> (للعملاء الجدد، 20% حتى 30 ⃁)",
+    "price": 736.0,
+    "was_price": 1049.0
   },
-  "last_template": 1,
-  "last_type": "VIRTUAL_REALITY_HEADSET",
-  "last_fee_bucket": "electronics_pc_wireless_camera_video_games_giftcard"
+  "last_template": 4,
+  "last_type": "TOY_BUILDING_BLOCK",
+  "last_fee_bucket": "home_grocery_outdoor_appliances_pets_toys"
 }
