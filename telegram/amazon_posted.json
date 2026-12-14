@@ -6947,30 +6947,46 @@
       "url": "https://www.amazon.sa/dp/B0H6TW1B74?tag=pmme06-21",
       "price": 719.99,
       "was_price": 999.99
+    },
+    {
+      "asin": "B0CFPL6CFY",
+      "ts": "2026-12-14T20:30:27+00:00",
+      "discount_percent": 45,
+      "name": "جهاز Amazon Kindle Paperwhite",
+      "title": "جهاز Amazon Kindle Paperwhite بسعة 16 جيجابايت (إصدار 2024) – شاشة مقاس 7 بوصات مضادة للوهج وبطارية تدوم لأسابيع – لون أسود",
+      "product_key": [
+        "جهاز",
+        "amazon",
+        "kindle",
+        "paperwhite"
+      ],
+      "url": "https://www.amazon.sa/dp/B0CFPL6CFY?tag=pmme06-21",
+      "price": 519.0,
+      "was_price": 949.0
     }
   ],
   "last_draft": {
-    "asin": "B0H6TW1B74",
-    "template": 0,
+    "asin": "B0CFPL6CFY",
+    "template": 1,
     "cta": null,
-    "product_type": "TREADMILL",
-    "discount_percent": 28,
-    "name": "جهاز مشي كهربي 4 في 1 للاستخدام المنزلي من فوساي",
-    "title": "جهاز مشي كهربي 4 في 1 للاستخدام المنزلي بسرعة تصل إلى 10 كم/ساعة، يدعم ضبط الميل حتى 9% مع شاشة ليد كاملة و12 برنامج تدريب متقطع عالي الكثافة من فوساي - محرك عديم المسفرات 2.5 حصان، يتحمل حتى 150 كجم.",
-    "url": "https://www.amazon.sa/dp/B0H6TW1B74?tag=pmme06-21",
-    "fee_bucket": "baby_beauty_health_sports_auto",
-    "fee_rate": 0.07,
-    "estimated_commission": 50.3993,
-    "ts": "2026-12-14T19:41:04+00:00",
+    "product_type": "AMAZON_BOOK_READER",
+    "discount_percent": 45,
+    "name": "جهاز Amazon Kindle Paperwhite",
+    "title": "جهاز Amazon Kindle Paperwhite بسعة 16 جيجابايت (إصدار 2024) – شاشة مقاس 7 بوصات مضادة للوهج وبطارية تدوم لأسابيع – لون أسود",
+    "url": "https://www.amazon.sa/dp/B0CFPL6CFY?tag=pmme06-21",
+    "fee_bucket": "electronics_pc_wireless_camera_video_games_giftcard",
+    "fee_rate": 0.02,
+    "estimated_commission": 10.38,
+    "ts": "2026-12-14T20:30:25+00:00",
     "promo_codes": [
-      "NEW20",
-      "APPX30"
+      "APPX30",
+      "NEW20"
     ],
-    "promo_line": "🎟️ كود إضافي: <b>NEW20</b> (للعملاء الجدد، 20% حتى 30 ⃁) و<b>APPX30</b> (التطبيق، 10% حتى 30 ⃁)",
-    "price": 719.99,
-    "was_price": 999.99
+    "promo_line": "🎟️ كود إضافي: <b>APPX30</b> (التطبيق، 10% حتى 30 ⃁) و<b>NEW20</b> (للعملاء الجدد، 20% حتى 30 ⃁)",
+    "price": 519.0,
+    "was_price": 949.0
   },
-  "last_template": 0,
-  "last_type": "TREADMILL",
-  "last_fee_bucket": "baby_beauty_health_sports_auto"
+  "last_template": 1,
+  "last_type": "AMAZON_BOOK_READER",
+  "last_fee_bucket": "electronics_pc_wireless_camera_video_games_giftcard"
 }
