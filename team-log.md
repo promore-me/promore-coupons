@@ -417,3 +417,4 @@
 2026-12-13 | telegram | كوبون+hm | https://t.me/promoredotme/2687
 2026-12-13 | telegram | علي+منتج | https://t.me/promoredotme/2688
 2026-12-13 | telegram | أمازون | https://t.me/promoredotme/2689
+2026-12-14 | telegram | كوبون+foot-locker | https://t.me/promoredotme/2690
