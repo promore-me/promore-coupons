@@ -6757,30 +6757,45 @@
       "url": "https://www.amazon.sa/dp/B0FYCVC2Q2?tag=pmme06-21",
       "price": 1059.99,
       "was_price": 1399.99
+    },
+    {
+      "asin": "B0FZDBDS69",
+      "ts": "2026-12-14T14:15:26+00:00",
+      "discount_percent": 24,
+      "name": "جهاز Amazon Kindle",
+      "title": "جهاز Amazon Kindle بسعة 32 جيجابايت (أحدث طراز)، أنحف، بتصميم ألومنيوم جديد، شاشة 6 إنش، بدون إعلانات، ألومنيوم أخضر",
+      "product_key": [
+        "جهاز",
+        "amazon",
+        "kindle"
+      ],
+      "url": "https://www.amazon.sa/dp/B0FZDBDS69?tag=pmme06-21",
+      "price": 619.0,
+      "was_price": 819.0
     }
   ],
   "last_draft": {
-    "asin": "B0FYCVC2Q2",
-    "template": 2,
+    "asin": "B0FZDBDS69",
+    "template": 4,
     "cta": null,
-    "product_type": "CHAIR",
+    "product_type": "AMAZON_BOOK_READER",
     "discount_percent": 24,
-    "name": "كرسي حديث من سيهو للمكتب و الألعاب",
-    "title": "كرسي حديث من سيهو للمكتب و الألعاب و القيلولة إرجونومي بدعم قطني و مسند رأس قابل للتعديل، شبكي و جلد، أبيض",
-    "url": "https://www.amazon.sa/dp/B0FYCVC2Q2?tag=pmme06-21",
-    "fee_bucket": "furniture_music_office_tools",
-    "fee_rate": 0.05,
-    "estimated_commission": 52.9995,
-    "ts": "2026-12-14T14:00:48+00:00",
+    "name": "جهاز Amazon Kindle",
+    "title": "جهاز Amazon Kindle بسعة 32 جيجابايت (أحدث طراز)، أنحف، بتصميم ألومنيوم جديد، شاشة 6 إنش، بدون إعلانات، ألومنيوم أخضر",
+    "url": "https://www.amazon.sa/dp/B0FZDBDS69?tag=pmme06-21",
+    "fee_bucket": "electronics_pc_wireless_camera_video_games_giftcard",
+    "fee_rate": 0.02,
+    "estimated_commission": 12.38,
+    "ts": "2026-12-14T14:15:25+00:00",
     "promo_codes": [
-      "APPX30",
-      "NEW20"
+      "NEW20",
+      "APPX30"
     ],
-    "promo_line": "🎟️ كود إضافي: <b>APPX30</b> (التطبيق، 10% حتى 30 ⃁) و<b>NEW20</b> (للعملاء الجدد، 20% حتى 30 ⃁)",
-    "price": 1059.99,
-    "was_price": 1399.99
+    "promo_line": "🎟️ كود إضافي: <b>NEW20</b> (للعملاء الجدد، 20% حتى 30 ⃁) و<b>APPX30</b> (التطبيق، 10% حتى 30 ⃁)",
+    "price": 619.0,
+    "was_price": 819.0
   },
-  "last_template": 2,
-  "last_type": "CHAIR",
-  "last_fee_bucket": "furniture_music_office_tools"
+  "last_template": 4,
+  "last_type": "AMAZON_BOOK_READER",
+  "last_fee_bucket": "electronics_pc_wireless_camera_video_games_giftcard"
 }
