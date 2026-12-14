@@ -6718,30 +6718,50 @@
       "asin": "B0CFLJG4Y9",
       "ts": "2026-12-14T12:30:01+03:00",
       "message_id": 2703
+    },
+    {
+      "asin": "B0CPDVV72T",
+      "ts": "2026-12-14T13:00:27+00:00",
+      "discount_percent": 20,
+      "name": "مكنسة وممسحة روبوتية X10 برو اومني من يوفي",
+      "title": "مكنسة وممسحة روبوتية X10 برو اومني مع شفط 8000 باسكال من يوفي، ممسحة مزدوجة مع رفع تلقائي 12 ملم وكشف عن السجاد، تجنب العوائق بالذكاء الصناعي/غسيل تلقائي/تجفيف وتفريغ وإعادة تعبئة ذاتية، أسود | Dual Mops with 12 mm Auto-Lift and Carpet Detection, AI Obstacle Avoidance, Auto Mop Washing&Drying, Self-Emptying&Refilling",
+      "product_key": [
+        "مكنسه",
+        "ممسحه",
+        "روبوتيه",
+        "x10",
+        "برو",
+        "اومني",
+        "من",
+        "يوفي"
+      ],
+      "url": "https://www.amazon.sa/dp/B0CPDVV72T?tag=pmme06-21",
+      "price": 1598.9,
+      "was_price": 1999.0
     }
   ],
   "last_draft": {
-    "asin": "B0F1CS4VC2",
-    "template": 4,
+    "asin": "B0CPDVV72T",
+    "template": 0,
     "cta": null,
-    "product_type": "LAMP",
-    "discount_percent": 25,
-    "name": "مصابيح ارضية ثلاثية المناطق مستقلة من جوفي",
-    "title": "مصابيح ارضية ثلاثية المناطق مستقلة من جوفي، مصباح اضاءة متموج RGBIC | إضاءة بيضاء دافئة وباردة RGBIC 1000 لومن، تعمل مع ماتر واليكسا، أكثر من 80 وضع مشهد، 2700-6500 كلفن، مثالية لغرفة المعيشة",
-    "url": "https://www.amazon.sa/dp/B0F1CS4VC2?tag=pmme06-21",
+    "product_type": "ROBOTIC_VACUUM_CLEANER",
+    "discount_percent": 20,
+    "name": "مكنسة وممسحة روبوتية X10 برو اومني من يوفي",
+    "title": "مكنسة وممسحة روبوتية X10 برو اومني مع شفط 8000 باسكال من يوفي، ممسحة مزدوجة مع رفع تلقائي 12 ملم وكشف عن السجاد، تجنب العوائق بالذكاء الصناعي/غسيل تلقائي/تجفيف وتفريغ وإعادة تعبئة ذاتية، أسود | Dual Mops with 12 mm Auto-Lift and Carpet Detection, AI Obstacle Avoidance, Auto Mop Washing&Drying, Self-Emptying&Refilling",
+    "url": "https://www.amazon.sa/dp/B0CPDVV72T?tag=pmme06-21",
     "fee_bucket": "home_grocery_outdoor_appliances_pets_toys",
     "fee_rate": 0.04,
-    "estimated_commission": 26.6,
-    "ts": "2026-12-14T12:00:47+00:00",
+    "estimated_commission": 63.956,
+    "ts": "2026-12-14T13:00:26+00:00",
     "promo_codes": [
-      "APPX30",
-      "NEW20"
+      "NEW20",
+      "APPX30"
     ],
-    "promo_line": "🎟️ كود إضافي: <b>APPX30</b> (التطبيق، 10% حتى 30 ⃁) و<b>NEW20</b> (للعملاء الجدد، 20% حتى 30 ⃁)",
-    "price": 665.0,
-    "was_price": 889.99
+    "promo_line": "🎟️ كود إضافي: <b>NEW20</b> (للعملاء الجدد، 20% حتى 30 ⃁) و<b>APPX30</b> (التطبيق، 10% حتى 30 ⃁)",
+    "price": 1598.9,
+    "was_price": 1999.0
   },
-  "last_template": 4,
-  "last_type": "LAMP",
+  "last_template": 0,
+  "last_type": "ROBOTIC_VACUUM_CLEANER",
   "last_fee_bucket": "home_grocery_outdoor_appliances_pets_toys"
 }
