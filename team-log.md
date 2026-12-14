@@ -442,3 +442,4 @@
 2026-12-14 | telegram | كوبون+victorias-secret | https://t.me/promoredotme/2713
 2026-12-14 | telegram | علي+منتج | https://t.me/promoredotme/2714
 2026-12-14 | telegram | أمازون | https://t.me/promoredotme/2715
+2026-12-14 | telegram | كوبون+jeeny | https://t.me/promoredotme/2716
