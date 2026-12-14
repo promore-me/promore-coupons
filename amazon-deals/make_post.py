@@ -1483,6 +1483,11 @@ def draft(state_path):
         sc += (d.get("discount_percent") or 0) / 1e6
         return sc
 
+    if using_telegram:
+        cands = [d for d in cands if _tg_demand_ok("tg-amazon", d.get("asin"), d.get("title"), d.get("category"), d.get("product_type"), "amazon")]
+        if not cands:
+            return {"error": f"no qualifying deal after Saudi demand gate ({len(deals)} fetched)"}
+
     cands.sort(key=score, reverse=True)
     def _bucket(d):
         return commission.fee_bucket_for(d)[0]
@@ -1666,6 +1671,23 @@ def main():
                          ensure_ascii=False, indent=2))
         return
     print(json.dumps(draft(a.state), ensure_ascii=False))
+
+
+
+def _tg_demand_ok(src, pid, title, category=None, product_type=None, store="amazon"):
+    """Saudi demand gate for Telegram product picks (2026-12-14). Kill switch DEMAND_GATE_TG_OFF=1. Fail-open."""
+    import os as _os
+    if _os.environ.get("DEMAND_GATE_TG_OFF"):
+        return True
+    try:
+        import sys as _sys
+        _p = "/home/talal/ProMore_Project/social"
+        if _p not in _sys.path:
+            _sys.path.insert(0, _p)
+        import demand_gate
+        return demand_gate.gate_tg(src, pid, title, category, product_type, store)
+    except Exception:
+        return True
 
 if __name__ == "__main__":
     main()

@@ -216,6 +216,7 @@ def select_product(products: list[dict], already: set[str]) -> dict | None:
         if not item or item["product_id"] in already or not is_qualified(item):
             continue
         fresh.append(item)
+    fresh = [p for p in fresh if _tg_demand_ok("tg-aliexpress", p["product_id"], p.get("title"), p.get("category"), None, "ali")]
     if not fresh:
         return None
     fresh.sort(key=lambda p: (p["orders"], rating_kind(p.get("rating"))[1], p["product_id"]), reverse=True)
@@ -377,6 +378,23 @@ def main(argv=None) -> int:
         print(str(exc.__class__.__name__), file=sys.stderr)
         return 0
 
+
+
+
+def _tg_demand_ok(src, pid, title, category=None, product_type=None, store="amazon"):
+    """Saudi demand gate for Telegram product picks (2026-12-14). Kill switch DEMAND_GATE_TG_OFF=1. Fail-open."""
+    import os as _os
+    if _os.environ.get("DEMAND_GATE_TG_OFF"):
+        return True
+    try:
+        import sys as _sys
+        _p = "/home/talal/ProMore_Project/social"
+        if _p not in _sys.path:
+            _sys.path.insert(0, _p)
+        import demand_gate
+        return demand_gate.gate_tg(src, pid, title, category, product_type, store)
+    except Exception:
+        return True
 
 if __name__ == "__main__":
     raise SystemExit(main())
