@@ -67,17 +67,23 @@ SANS_REG = _find_font(
     "/usr/share/fonts/truetype/liberation/LiberationSans-Regular.ttf",
 )
 
-# Palette
-BG = (18, 42, 38)          # deep teal backdrop
-TICKET = (255, 248, 240)   # warm paper
-TICKET_EDGE = (232, 220, 204)
-INK = (22, 22, 22)
-INK_SOFT = (90, 80, 70)
-GOLD = (166, 124, 58)
-GOLD_LINE = (184, 146, 78)
-DASH = (166, 124, 58)
-CODE_BOX_BG = (255, 252, 247)
-FOOTER = (120, 110, 98)
+# Palette — ProMore brand guide (social/brand/DESIGN_SPEC.md, email «ما يتعلق بالتصميم»)
+CHARCOAL = (56, 56, 56)        # #383838
+BRAND_RED = (193, 39, 45)      # #C1272D
+YELLOW = (255, 206, 0)         # #FFCE00
+GREY = (77, 80, 85)            # #4D5055
+GREY_LIGHT = (215, 215, 213)   # #D7D7D5
+BG = CHARCOAL
+TICKET = (255, 255, 255)
+TICKET_EDGE = GREY_LIGHT
+INK = CHARCOAL
+INK_SOFT = GREY
+GOLD = BRAND_RED               # accent (legacy name)
+GOLD_LINE = BRAND_RED
+DASH = BRAND_RED
+CODE_BOX_BG = (247, 247, 245)
+FOOTER = GREY
+ICON_PERCENT = Path("/home/talal/ProMore_Project/social/brand/assets/icon_percent.png")
 
 HAS_RAQM = bool(features.check("raqm"))
 
@@ -518,6 +524,19 @@ def make_coupon_image(store: str, logo_source: str, discount: str, code: str, ou
 
     img = Image.new("RGB", (width, height), BG)
     draw = ImageDraw.Draw(img)
+
+    # Faint brand % on the charcoal field (DESIGN_SPEC design element)
+    if ICON_PERCENT.is_file():
+        icon = Image.open(ICON_PERCENT).convert("RGBA")
+        th = int(height * 0.9)
+        sc = th / icon.height
+        icon = icon.resize((max(1, int(icon.width * sc)), th), Image.Resampling.LANCZOS)
+        a = icon.split()[-1].point(lambda p: int(p * 0.16))
+        icon.putalpha(a)
+        layer = Image.new("RGBA", (width, height), (0, 0, 0, 0))
+        layer.paste(icon, (-int(icon.width * 0.12), int(height * 0.08)), icon)
+        img = Image.alpha_composite(img.convert("RGBA"), layer).convert("RGB")
+        draw = ImageDraw.Draw(img)
 
     # Subtle vignette-like corners
     overlay = Image.new("RGB", (width, height), BG)
