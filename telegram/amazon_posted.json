@@ -6772,30 +6772,49 @@
       "url": "https://www.amazon.sa/dp/B0FZDBDS69?tag=pmme06-21",
       "price": 619.0,
       "was_price": 819.0
+    },
+    {
+      "asin": "B0FNWCYLZN",
+      "ts": "2026-12-14T15:00:27+00:00",
+      "discount_percent": 40,
+      "name": "ساوند كور سماعات اذن P31i من انكر",
+      "title": "ساوند كور سماعات اذن P31i من انكر بخاصية الغاء الضوضاء التكيفية في الوقت | خاصية إلغاء الضوضاء التكيفية في الوقت الفعلي، صوت عالي الدقة، سماعات أذن للترجمة، وقت تشغيل 50 ساعة، صوت مكاني، شحن سريع",
+      "product_key": [
+        "ساوند",
+        "كور",
+        "سماعات",
+        "اذن",
+        "p31i",
+        "من",
+        "انكر"
+      ],
+      "url": "https://www.amazon.sa/dp/B0FNWCYLZN?tag=pmme06-21",
+      "price": 118.95,
+      "was_price": 199.0
     }
   ],
   "last_draft": {
-    "asin": "B0FZDBDS69",
-    "template": 4,
+    "asin": "B0FNWCYLZN",
+    "template": 0,
     "cta": null,
-    "product_type": "AMAZON_BOOK_READER",
-    "discount_percent": 24,
-    "name": "جهاز Amazon Kindle",
-    "title": "جهاز Amazon Kindle بسعة 32 جيجابايت (أحدث طراز)، أنحف، بتصميم ألومنيوم جديد، شاشة 6 إنش، بدون إعلانات، ألومنيوم أخضر",
-    "url": "https://www.amazon.sa/dp/B0FZDBDS69?tag=pmme06-21",
-    "fee_bucket": "electronics_pc_wireless_camera_video_games_giftcard",
-    "fee_rate": 0.02,
-    "estimated_commission": 12.38,
-    "ts": "2026-12-14T14:15:25+00:00",
+    "product_type": "HEADPHONES",
+    "discount_percent": 40,
+    "name": "ساوند كور سماعات اذن P31i من انكر",
+    "title": "ساوند كور سماعات اذن P31i من انكر بخاصية الغاء الضوضاء التكيفية في الوقت | خاصية إلغاء الضوضاء التكيفية في الوقت الفعلي، صوت عالي الدقة، سماعات أذن للترجمة، وقت تشغيل 50 ساعة، صوت مكاني، شحن سريع",
+    "url": "https://www.amazon.sa/dp/B0FNWCYLZN?tag=pmme06-21",
+    "fee_bucket": "baby_beauty_health_sports_auto",
+    "fee_rate": 0.07,
+    "estimated_commission": 8.3265,
+    "ts": "2026-12-14T15:00:26+00:00",
     "promo_codes": [
-      "NEW20",
-      "APPX30"
+      "APPX30",
+      "NEW20"
     ],
-    "promo_line": "🎟️ كود إضافي: <b>NEW20</b> (للعملاء الجدد، 20% حتى 30 ⃁) و<b>APPX30</b> (التطبيق، 10% حتى 30 ⃁)",
-    "price": 619.0,
-    "was_price": 819.0
+    "promo_line": "🎟️ كود إضافي: <b>APPX30</b> (التطبيق، 10% حتى 30 ⃁) و<b>NEW20</b> (للعملاء الجدد، 20% حتى 30 ⃁)",
+    "price": 118.95,
+    "was_price": 199.0
   },
-  "last_template": 4,
-  "last_type": "AMAZON_BOOK_READER",
-  "last_fee_bucket": "electronics_pc_wireless_camera_video_games_giftcard"
+  "last_template": 0,
+  "last_type": "HEADPHONES",
+  "last_fee_bucket": "baby_beauty_health_sports_auto"
 }
