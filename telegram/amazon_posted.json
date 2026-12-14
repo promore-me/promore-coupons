@@ -6657,33 +6657,53 @@
       "was_price": 1249.0
     },
     {
+      "asin": "B0DWK4R5TP",
+      "ts": "2026-12-14T10:45:26+00:00",
+      "discount_percent": 20,
+      "name": "خاتم ذكي رفيع للغاية الجيل الثاني من رينجكون",
+      "title": "خاتم ذكي رفيع للغاية الجيل الثاني اير من رينجكون، ذهبي ديون، مقاس 6 | بدون اشتراك؛ بطارية تصل إلى 10 أيام؛ جهاز تتبع اللياقة البدنية/النوم/الإجهاد/الموارد البشرية للنساء والرجال؛ يعمل مع اندرويد",
+      "product_key": [
+        "خاتم",
+        "ذكي",
+        "رفيع",
+        "للغايه",
+        "الجيل",
+        "الثاني",
+        "من",
+        "رينجكون"
+      ],
+      "url": "https://www.amazon.sa/dp/B0DWK4R5TP?tag=pmme06-21",
+      "price": 671.2,
+      "was_price": 838.35
+    },
+    {
       "asin": "B0CFLJG4Y9",
       "ts": "2026-12-14T12:30:01+03:00",
       "message_id": 2703
     }
   ],
   "last_draft": {
-    "asin": "B0CX8MT2M2",
-    "template": 6,
+    "asin": "B0DWK4R5TP",
+    "template": 3,
     "cta": null,
-    "product_type": "AMAZON_BOOK_READER",
-    "discount_percent": 52,
-    "name": "قارئ كتب إلكترونية Amazon Kindle Colorsoft",
-    "title": "Amazon Kindle Colorsoft (16 جيجا بايت) - مزود بشاشة ملونة ولون ضوء دافئ قابل للتعديل - أسود",
-    "url": "https://www.amazon.sa/dp/B0CX8MT2M2?tag=pmme06-21",
-    "fee_bucket": "electronics_pc_wireless_camera_video_games_giftcard",
-    "fee_rate": 0.02,
-    "estimated_commission": 11.98,
-    "ts": "2026-12-14T10:01:04+00:00",
+    "product_type": "WEARABLE_COMPUTER",
+    "discount_percent": 20,
+    "name": "خاتم ذكي رفيع للغاية الجيل الثاني من رينجكون",
+    "title": "خاتم ذكي رفيع للغاية الجيل الثاني اير من رينجكون، ذهبي ديون، مقاس 6 | بدون اشتراك؛ بطارية تصل إلى 10 أيام؛ جهاز تتبع اللياقة البدنية/النوم/الإجهاد/الموارد البشرية للنساء والرجال؛ يعمل مع اندرويد",
+    "url": "https://www.amazon.sa/dp/B0DWK4R5TP?tag=pmme06-21",
+    "fee_bucket": "baby_beauty_health_sports_auto",
+    "fee_rate": 0.07,
+    "estimated_commission": 46.984,
+    "ts": "2026-12-14T10:45:25+00:00",
     "promo_codes": [
-      "NEW20",
-      "APPX30"
+      "APPX30",
+      "NEW20"
     ],
-    "promo_line": "🎟️ كود إضافي: <b>NEW20</b> (للعملاء الجدد، 20% حتى 30 ⃁) و<b>APPX30</b> (التطبيق، 10% حتى 30 ⃁)",
-    "price": 599.0,
-    "was_price": 1249.0
+    "promo_line": "🎟️ كود إضافي: <b>APPX30</b> (التطبيق، 10% حتى 30 ⃁) و<b>NEW20</b> (للعملاء الجدد، 20% حتى 30 ⃁)",
+    "price": 671.2,
+    "was_price": 838.35
   },
-  "last_template": 6,
-  "last_type": "AMAZON_BOOK_READER",
-  "last_fee_bucket": "electronics_pc_wireless_camera_video_games_giftcard"
+  "last_template": 3,
+  "last_type": "WEARABLE_COMPUTER",
+  "last_fee_bucket": "baby_beauty_health_sports_auto"
 }
