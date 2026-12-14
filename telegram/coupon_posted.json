@@ -3042,6 +3042,12 @@
       "posted_at": "2026-12-14T11:00:30+0300",
       "template_id": 3,
       "code": "BH54"
+    },
+    {
+      "store_key": "metro-brazil",
+      "posted_at": "2026-12-14T12:15:29+0300",
+      "template_id": 3,
+      "code": "DCM43"
     }
   ]
 }
