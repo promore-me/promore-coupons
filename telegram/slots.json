@@ -8710,6 +8710,18 @@
     "2026-12-14T21:30": {
       "kind": "digest",
       "ts": "2026-12-14T21:35:25+03:00"
+    },
+    "2026-12-14T21:45": {
+      "kind": "coupon",
+      "role": null,
+      "source": null,
+      "asin": null,
+      "product_id": null,
+      "store_key": "namshi",
+      "code": null,
+      "message_id": 2739,
+      "event_id": null,
+      "ts": "2026-12-14T21:50:25+03:00"
     }
   },
   "campaigns": {
