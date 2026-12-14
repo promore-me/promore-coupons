@@ -6677,33 +6677,52 @@
       "was_price": 838.35
     },
     {
+      "asin": "B0CW1XYVYT",
+      "ts": "2026-12-14T11:00:27+00:00",
+      "discount_percent": 39,
+      "name": "ماكينة تحضير القهوة اديسون باريستا من اديسون",
+      "title": "ماكينة تحضير القهوة اديسون باريستا من اديسون، فضي، 1.5 لتر، 3000 واط - اديسون",
+      "product_key": [
+        "ماكينه",
+        "تحضير",
+        "القهوه",
+        "اديسون",
+        "باريستا",
+        "من",
+        "اديسون"
+      ],
+      "url": "https://www.amazon.sa/dp/B0CW1XYVYT?tag=pmme06-21",
+      "price": 1449.0,
+      "was_price": 2359.0
+    },
+    {
       "asin": "B0CFLJG4Y9",
       "ts": "2026-12-14T12:30:01+03:00",
       "message_id": 2703
     }
   ],
   "last_draft": {
-    "asin": "B0DWK4R5TP",
-    "template": 3,
+    "asin": "B0CW1XYVYT",
+    "template": 1,
     "cta": null,
-    "product_type": "WEARABLE_COMPUTER",
-    "discount_percent": 20,
-    "name": "خاتم ذكي رفيع للغاية الجيل الثاني من رينجكون",
-    "title": "خاتم ذكي رفيع للغاية الجيل الثاني اير من رينجكون، ذهبي ديون، مقاس 6 | بدون اشتراك؛ بطارية تصل إلى 10 أيام؛ جهاز تتبع اللياقة البدنية/النوم/الإجهاد/الموارد البشرية للنساء والرجال؛ يعمل مع اندرويد",
-    "url": "https://www.amazon.sa/dp/B0DWK4R5TP?tag=pmme06-21",
-    "fee_bucket": "baby_beauty_health_sports_auto",
-    "fee_rate": 0.07,
-    "estimated_commission": 46.984,
-    "ts": "2026-12-14T10:45:25+00:00",
+    "product_type": "COFFEE_MAKER",
+    "discount_percent": 39,
+    "name": "ماكينة تحضير القهوة اديسون باريستا من اديسون",
+    "title": "ماكينة تحضير القهوة اديسون باريستا من اديسون، فضي، 1.5 لتر، 3000 واط - اديسون",
+    "url": "https://www.amazon.sa/dp/B0CW1XYVYT?tag=pmme06-21",
+    "fee_bucket": "home_grocery_outdoor_appliances_pets_toys",
+    "fee_rate": 0.04,
+    "estimated_commission": 57.96,
+    "ts": "2026-12-14T11:00:25+00:00",
     "promo_codes": [
-      "APPX30",
-      "NEW20"
+      "NEW20",
+      "APPX30"
     ],
-    "promo_line": "🎟️ كود إضافي: <b>APPX30</b> (التطبيق، 10% حتى 30 ⃁) و<b>NEW20</b> (للعملاء الجدد، 20% حتى 30 ⃁)",
-    "price": 671.2,
-    "was_price": 838.35
+    "promo_line": "🎟️ كود إضافي: <b>NEW20</b> (للعملاء الجدد، 20% حتى 30 ⃁) و<b>APPX30</b> (التطبيق، 10% حتى 30 ⃁)",
+    "price": 1449.0,
+    "was_price": 2359.0
   },
-  "last_template": 3,
-  "last_type": "WEARABLE_COMPUTER",
-  "last_fee_bucket": "baby_beauty_health_sports_auto"
+  "last_template": 1,
+  "last_type": "COFFEE_MAKER",
+  "last_fee_bucket": "home_grocery_outdoor_appliances_pets_toys"
 }
