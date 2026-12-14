@@ -420,3 +420,4 @@
 2026-12-14 | telegram | كوبون+foot-locker | https://t.me/promoredotme/2690
 2026-12-14 | telegram | علي+منتج | https://t.me/promoredotme/2691
 2026-12-14 | telegram | كوبون+vogacloset | https://t.me/promoredotme/2692
+2026-12-14 | telegram | علي+منتج | https://t.me/promoredotme/2693
