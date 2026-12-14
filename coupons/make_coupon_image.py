@@ -554,94 +554,177 @@ def make_coupon_image(store: str, logo_source: str, discount: str, code: str, ou
         width=2,
     )
 
-    # Load and place logo at the top of the ticket
-    logo = _fit_logo(_load_logo(logo_source), max_w=780, max_h=190)
-    logo_x = (width - logo.width) // 2
-    logo_y = ty0 + 58
-    img = img.convert("RGBA")
-    img.paste(logo, (logo_x, logo_y), logo)
-    draw = ImageDraw.Draw(img)
-
-    # Decorative gold rule under the logo
-    rule_y = logo_y + logo.height + 28
-    rule_w = 280
-    draw.line((width // 2 - rule_w // 2, rule_y, width // 2 + rule_w // 2, rule_y), fill=GOLD_LINE, width=2)
-    # tiny diamonds at rule ends
-    for cx in (width // 2 - rule_w // 2, width // 2 + rule_w // 2):
-        draw.polygon([(cx, rule_y - 5), (cx + 5, rule_y), (cx, rule_y + 5), (cx - 5, rule_y)], fill=GOLD)
-
-    # Large Arabic discount. Isolate digits+% so they stay "80%" not "%80".
-    # Validate/strip against the bundled Cairo face before drawing anything.
-    discount = _strip_unrenderable(CAIRO_VAR, discount, "discount")
-    discount_draw = _isolate_ltr_runs(discount)
-    discount_font_size = 110
-    dfont = _headline_font(discount_font_size)
-    max_text_w = (tx1 - tx0) - 200
-    while discount_font_size > 64:
-        tw, th = _text_size(draw, discount_draw, dfont)
-        if tw <= max_text_w:
-            break
-        discount_font_size -= 4
-        dfont = _headline_font(discount_font_size)
-    d_w, d_h = _text_size(draw, discount_draw, dfont)
-    discount_y = rule_y + 36 + d_h // 2
-    _draw_centered_text(draw, (width // 2, discount_y), discount_draw, dfont, INK)
-
-    # Code box — leave a clear gap under the headline for the "الكود" label
-    code_text = _strip_unrenderable(CAIRO_VAR, (code or "").strip(), "code")
-    code_font = _cairo_font(64, "Bold")
-    cbbox = ImageDraw.Draw(Image.new("RGB", (1, 1))).textbbox((0, 0), code_text, font=code_font)
-    cw, ch = cbbox[2] - cbbox[0], cbbox[3] - cbbox[1]
-    box_w = max(440, cw + 140)
-    box_h = max(118, ch + 60)
-    box_cx = width // 2
-    # ProMore mark sits in a bottom corner, beside the code box (not under it),
-    # so we keep a modest footer band and do not push the box up by the logo height.
-    promo = None
-    promo_max = max(80, int(round(width * PROMORE_LOGO_FRACTION)))
-    if PROMORE_LOGO.is_file():
-        promo = _fit_logo(_load_logo(str(PROMORE_LOGO)), max_w=promo_max, max_h=promo_max)
-    footer_top = ty1 - 72
-
-    label_gap = 64  # space reserved above the box for the Arabic label
-    # Preferred: sit the box in the lower half of the ticket, below the headline
-    min_box_top = discount_y + d_h // 2 + label_gap + 8
-    box_top = min_box_top
-    box_bot = box_top + box_h
-    if box_bot > footer_top - 8:
-        box_bot = footer_top - 8
-        box_top = box_bot - box_h
-    box_cy = (box_top + box_bot) // 2
-    box = (
-        box_cx - box_w // 2,
-        box_top,
-        box_cx + box_w // 2,
-        box_bot,
-    )
-    _dashed_rounded_rect(draw, box, radius=16, fill=CODE_BOX_BG, outline=DASH, width=4, dash=16, gap=10)
-
-    # Small Arabic label "الكود" clearly above the dashed box (no overlap)
-    label = _strip_unrenderable(CAIRO_VAR, "الكود", "label")
-    label_font = _headline_font(28)
-    _draw_centered_text(draw, (box_cx, box[1] - 28), label, label_font, GOLD)
-
-    # Code itself (LTR, centered)
-    draw.text((box_cx, box_cy + 2), code_text, font=code_font, fill=INK, anchor="mm")
-
-    # Footer: the user's ProMore logo in the bottom-right corner (~13% of width).
-    # It stays secondary to the store logo at the top. The text 'promore.me' is
-    # omitted when the mark is present, since the logo already carries the name.
-    if promo is not None:
+    if os.environ.get("COUPON_IMG_V1") == "1":
+        # Load and place logo at the top of the ticket
+        logo = _fit_logo(_load_logo(logo_source), max_w=780, max_h=190)
+        logo_x = (width - logo.width) // 2
+        logo_y = ty0 + 58
         img = img.convert("RGBA")
-        pad_x, pad_y = 28, 22
-        px = tx1 - inset - pad_x - promo.width
-        py = ty1 - inset - pad_y - promo.height
-        img.paste(promo, (px, py), promo)
+        img.paste(logo, (logo_x, logo_y), logo)
         draw = ImageDraw.Draw(img)
+
+        # Decorative gold rule under the logo
+        rule_y = logo_y + logo.height + 28
+        rule_w = 280
+        draw.line((width // 2 - rule_w // 2, rule_y, width // 2 + rule_w // 2, rule_y), fill=GOLD_LINE, width=2)
+        # tiny diamonds at rule ends
+        for cx in (width // 2 - rule_w // 2, width // 2 + rule_w // 2):
+            draw.polygon([(cx, rule_y - 5), (cx + 5, rule_y), (cx, rule_y + 5), (cx - 5, rule_y)], fill=GOLD)
+
+        # Large Arabic discount. Isolate digits+% so they stay "80%" not "%80".
+        # Validate/strip against the bundled Cairo face before drawing anything.
+        discount = _strip_unrenderable(CAIRO_VAR, discount, "discount")
+        discount_draw = _isolate_ltr_runs(discount)
+        discount_font_size = 110
+        dfont = _headline_font(discount_font_size)
+        max_text_w = (tx1 - tx0) - 200
+        while discount_font_size > 64:
+            tw, th = _text_size(draw, discount_draw, dfont)
+            if tw <= max_text_w:
+                break
+            discount_font_size -= 4
+            dfont = _headline_font(discount_font_size)
+        d_w, d_h = _text_size(draw, discount_draw, dfont)
+        discount_y = rule_y + 36 + d_h // 2
+        _draw_centered_text(draw, (width // 2, discount_y), discount_draw, dfont, INK)
+
+        # Code box — leave a clear gap under the headline for the "الكود" label
+        code_text = _strip_unrenderable(CAIRO_VAR, (code or "").strip(), "code")
+        code_font = _cairo_font(64, "Bold")
+        cbbox = ImageDraw.Draw(Image.new("RGB", (1, 1))).textbbox((0, 0), code_text, font=code_font)
+        cw, ch = cbbox[2] - cbbox[0], cbbox[3] - cbbox[1]
+        box_w = max(440, cw + 140)
+        box_h = max(118, ch + 60)
+        box_cx = width // 2
+        # ProMore mark sits in a bottom corner, beside the code box (not under it),
+        # so we keep a modest footer band and do not push the box up by the logo height.
+        promo = None
+        promo_max = max(80, int(round(width * PROMORE_LOGO_FRACTION)))
+        if PROMORE_LOGO.is_file():
+            promo = _fit_logo(_load_logo(str(PROMORE_LOGO)), max_w=promo_max, max_h=promo_max)
+        footer_top = ty1 - 72
+
+        label_gap = 64  # space reserved above the box for the Arabic label
+        # Preferred: sit the box in the lower half of the ticket, below the headline
+        min_box_top = discount_y + d_h // 2 + label_gap + 8
+        box_top = min_box_top
+        box_bot = box_top + box_h
+        if box_bot > footer_top - 8:
+            box_bot = footer_top - 8
+            box_top = box_bot - box_h
+        box_cy = (box_top + box_bot) // 2
+        box = (
+            box_cx - box_w // 2,
+            box_top,
+            box_cx + box_w // 2,
+            box_bot,
+        )
+        _dashed_rounded_rect(draw, box, radius=16, fill=CODE_BOX_BG, outline=DASH, width=4, dash=16, gap=10)
+
+        # Small Arabic label "الكود" clearly above the dashed box (no overlap)
+        label = _strip_unrenderable(CAIRO_VAR, "الكود", "label")
+        label_font = _headline_font(28)
+        _draw_centered_text(draw, (box_cx, box[1] - 28), label, label_font, GOLD)
+
+        # Code itself (LTR, centered)
+        draw.text((box_cx, box_cy + 2), code_text, font=code_font, fill=INK, anchor="mm")
+
+        # Footer: the user's ProMore logo in the bottom-right corner (~13% of width).
+        # It stays secondary to the store logo at the top. The text 'promore.me' is
+        # omitted when the mark is present, since the logo already carries the name.
+        if promo is not None:
+            img = img.convert("RGBA")
+            pad_x, pad_y = 28, 22
+            px = tx1 - inset - pad_x - promo.width
+            py = ty1 - inset - pad_y - promo.height
+            img.paste(promo, (px, py), promo)
+            draw = ImageDraw.Draw(img)
+        else:
+            footer = _strip_unrenderable(CAIRO_VAR, "promore.me", "footer")
+            footer_font = _cairo_font(26, "Regular")
+            draw.text((width // 2, ty1 - 38), footer, font=footer_font, fill=FOOTER, anchor="mm")
+
     else:
-        footer = _strip_unrenderable(CAIRO_VAR, "promore.me", "footer")
-        footer_font = _cairo_font(26, "Regular")
-        draw.text((width // 2, ty1 - 38), footer, font=footer_font, fill=FOOTER, anchor="mm")
+        # ---- V2 layout (default since 2026-12-14; COUPON_IMG_V1=1 restores the old layout): the coupon CODE is the dominant element ----
+        # Store logo: kept clear, slightly smaller to free room for the code
+        logo = _fit_logo(_load_logo(logo_source), max_w=620, max_h=140)
+        logo_x = (width - logo.width) // 2
+        logo_y = ty0 + 44
+        img = img.convert("RGBA")
+        img.paste(logo, (logo_x, logo_y), logo)
+        draw = ImageDraw.Draw(img)
+
+        # Details (discount): ~35% smaller and lighter
+        discount = _strip_unrenderable(CAIRO_VAR, discount, "discount")
+        discount_draw = _isolate_ltr_runs(discount)
+        dfs = 72
+        dfont = _cairo_font(dfs, "Bold")
+        max_text_w = (tx1 - tx0) - 200
+        while dfs > 44 and _text_size(draw, discount_draw, dfont)[0] > max_text_w:
+            dfs -= 4
+            dfont = _cairo_font(dfs, "Bold")
+        d_w, d_h = _text_size(draw, discount_draw, dfont)
+        discount_y = logo_y + logo.height + 22 + d_h // 2
+        _draw_centered_text(draw, (width // 2, discount_y), discount_draw, dfont, INK_SOFT)
+
+        # ProMore mark, bottom-right, secondary
+        promo = None
+        promo_max = max(80, int(round(width * PROMORE_LOGO_FRACTION)))
+        if PROMORE_LOGO.is_file():
+            promo = _fit_logo(_load_logo(str(PROMORE_LOGO)), max_w=promo_max, max_h=promo_max)
+
+        # Code: ~2x size, bold high-contrast box (deep teal fill, cream code, gold frame)
+        code_text = _strip_unrenderable(CAIRO_VAR, (code or "").strip(), "code")
+        cfs = 136
+        code_font = _cairo_font(cfs, "ExtraBold")
+        meas = ImageDraw.Draw(Image.new("RGB", (1, 1)))
+        max_box_w = 900
+        while cfs > 80:
+            bb = meas.textbbox((0, 0), code_text, font=code_font)
+            if bb[2] - bb[0] + 200 <= max_box_w:
+                break
+            cfs -= 4
+            code_font = _cairo_font(cfs, "ExtraBold")
+        bb = meas.textbbox((0, 0), code_text, font=code_font)
+        cw, ch = bb[2] - bb[0], bb[3] - bb[1]
+        box_w = min(max(820, cw + 220), 940)
+        box_h = max(250, ch + 120)
+        box_cx = width // 2
+        top_limit = discount_y + d_h // 2 + 62   # room for the small "الكود" label
+        bot_limit = ty1 - inset - 30
+        box_cy = (top_limit + bot_limit) // 2
+        box_top = box_cy - box_h // 2
+        box_bot = box_cy + box_h // 2
+        box = (box_cx - box_w // 2, box_top, box_cx + box_w // 2, box_bot)
+        # soft shadow under the code box
+        sh2 = Image.new("RGBA", (width, height), (0, 0, 0, 0))
+        ImageDraw.Draw(sh2).rounded_rectangle((box[0] + 6, box[1] + 12, box[2] + 6, box[3] + 12),
+                                              radius=34, fill=(0, 0, 0, 80))
+        sh2 = sh2.filter(ImageFilter.GaussianBlur(12))
+        img = Image.alpha_composite(img.convert("RGBA"), sh2).convert("RGB")
+        draw = ImageDraw.Draw(img)
+        draw.rounded_rectangle(box, radius=34, fill=BG, outline=GOLD, width=8)
+        draw.rounded_rectangle((box[0] + 16, box[1] + 16, box[2] - 16, box[3] - 16),
+                               radius=24, outline=GOLD_LINE, width=2)
+
+        label = _strip_unrenderable(CAIRO_VAR, "الكود", "label")
+        _draw_centered_text(draw, (box_cx, box_top - 26), label, _cairo_font(22, "Regular"), GOLD)
+
+        draw.text((box_cx, box_cy), code_text, font=code_font, fill=TICKET, anchor="mm",
+                  **({"direction": "ltr"} if HAS_RAQM else {}))
+
+        if promo is not None:
+            img = img.convert("RGBA")
+            px = tx1 - inset - 28 - promo.width
+            py = ty1 - inset - 22 - promo.height
+            # keep the mark clear of the code box: if they overlap horizontally, it stays in the corner below/right
+            img.paste(promo, (px, py), promo)
+            draw = ImageDraw.Draw(img)
+
+        else:
+            footer = _strip_unrenderable(CAIRO_VAR, "promore.me", "footer")
+            footer_font = _cairo_font(26, "Regular")
+            draw.text((width // 2, ty1 - 38), footer, font=footer_font, fill=FOOTER, anchor="mm")
 
     out_path = Path(output)
     out_path.parent.mkdir(parents=True, exist_ok=True)
