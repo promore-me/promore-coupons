@@ -449,3 +449,4 @@
 2026-12-14 | telegram | كوبون+crocs | https://t.me/promoredotme/2720
 2026-12-14 | telegram | علي+منتج | https://t.me/promoredotme/2721
 2026-12-14 | telegram | أمازون | https://t.me/promoredotme/2722
+2026-12-14 | telegram | أمازون | https://t.me/promoredotme/2723
