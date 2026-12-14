@@ -464,3 +464,4 @@
 2026-12-14 | telegram | أمازون | https://t.me/promoredotme/2738
 2026-12-14 | telegram | كوبون+namshi | https://t.me/promoredotme/2739
 2026-12-14 | telegram | علي+منتج | https://t.me/promoredotme/2740
+2026-12-14 | telegram | أمازون | https://t.me/promoredotme/2741
