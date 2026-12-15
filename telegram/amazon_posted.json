@@ -7018,30 +7018,47 @@
       "url": "https://www.amazon.sa/dp/B0D93F69X7?tag=pmme06-21",
       "price": 667.0,
       "was_price": 890.0
+    },
+    {
+      "asin": "B0DHRQ7JP9",
+      "ts": "2026-12-15T08:41:05+00:00",
+      "discount_percent": 22,
+      "name": "مكنسة لاسلكية Z30 من دريم",
+      "title": "مكنسة لاسلكية Z30 بقوة شفط عالية 30000 باسكال، محرك سريع بقدرة 855 واط، وقت تنظيف حتى 90 دقيقة تشغيل، بتقنية كشف الغبار أداة إزالة شعر الحيوانات الأليفة وتنظيف متعدد الأسطح وكشف تلقائي للأوساخ من دريم",
+      "product_key": [
+        "مكنسه",
+        "لاسلكيه",
+        "z30",
+        "من",
+        "دريم"
+      ],
+      "url": "https://www.amazon.sa/dp/B0DHRQ7JP9?tag=pmme06-21",
+      "price": 1488.0,
+      "was_price": 1899.0
     }
   ],
   "last_draft": {
-    "asin": "B0D93F69X7",
-    "template": 1,
+    "asin": "B0DHRQ7JP9",
+    "template": 2,
     "cta": null,
-    "product_type": "PAPER_SHREDDER",
-    "discount_percent": 25,
-    "name": "ماكينة تمزيق ورق شديدة التحمل من فيداتيكو",
-    "title": "ماكينة تمزيق ورق شديدة التحمل من فيداتيكو من 18 ورقة، P-4، سعة 30 لتر | وقت تشغيل 60 دقيقة، تمزيق الورق، البطاقات، الدبابيس والمشابك، مقاومة للتكدس، المكتب المنزلي مع صندوق قابل للسحب 30 لتر وعجلات",
-    "url": "https://www.amazon.sa/dp/B0D93F69X7?tag=pmme06-21",
-    "fee_bucket": "electronics_pc_wireless_camera_video_games_giftcard",
-    "fee_rate": 0.02,
-    "estimated_commission": 13.34,
-    "ts": "2026-12-15T07:40:25+00:00",
+    "product_type": "VACUUM_CLEANER",
+    "discount_percent": 22,
+    "name": "مكنسة لاسلكية Z30 من دريم",
+    "title": "مكنسة لاسلكية Z30 بقوة شفط عالية 30000 باسكال، محرك سريع بقدرة 855 واط، وقت تنظيف حتى 90 دقيقة تشغيل، بتقنية كشف الغبار أداة إزالة شعر الحيوانات الأليفة وتنظيف متعدد الأسطح وكشف تلقائي للأوساخ من دريم",
+    "url": "https://www.amazon.sa/dp/B0DHRQ7JP9?tag=pmme06-21",
+    "fee_bucket": "home_grocery_outdoor_appliances_pets_toys",
+    "fee_rate": 0.04,
+    "estimated_commission": 59.52,
+    "ts": "2026-12-15T08:41:03+00:00",
     "promo_codes": [
-      "NEW20",
-      "APPX30"
+      "APPX30",
+      "NEW20"
     ],
-    "promo_line": "🎟️ كود إضافي: <b>NEW20</b> (للعملاء الجدد، 20% حتى 30 ⃁) و<b>APPX30</b> (التطبيق، 10% حتى 30 ⃁)",
-    "price": 667.0,
-    "was_price": 890.0
+    "promo_line": "🎟️ كود إضافي: <b>APPX30</b> (التطبيق، 10% حتى 30 ⃁) و<b>NEW20</b> (للعملاء الجدد، 20% حتى 30 ⃁)",
+    "price": 1488.0,
+    "was_price": 1899.0
   },
-  "last_template": 1,
-  "last_type": "PAPER_SHREDDER",
-  "last_fee_bucket": "electronics_pc_wireless_camera_video_games_giftcard"
+  "last_template": 2,
+  "last_type": "VACUUM_CLEANER",
+  "last_fee_bucket": "home_grocery_outdoor_appliances_pets_toys"
 }
