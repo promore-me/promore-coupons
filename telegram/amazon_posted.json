@@ -7195,30 +7195,50 @@
       "url": "https://www.amazon.sa/dp/B0FSS3JPH9?tag=pmme06-21",
       "price": 1699.98,
       "was_price": 1999.99
+    },
+    {
+      "asin": "B0CQLQ3ZPW",
+      "ts": "2026-12-15T14:15:27+00:00",
+      "discount_percent": 30,
+      "name": "كرسي جيمنج من سيهو للألعاب والمكتب بدعم قطني",
+      "title": "كرسي جيمنج من سيهو للألعاب والمكتب بدعم قطني ومساند ذراع قابلة للتعديل، مصنوع من الشبك، باللون الأسود",
+      "product_key": [
+        "كرسي",
+        "جيمنج",
+        "من",
+        "سيهو",
+        "للالعاب",
+        "المكتب",
+        "بدعم",
+        "قطني"
+      ],
+      "url": "https://www.amazon.sa/dp/B0CQLQ3ZPW?tag=pmme06-21",
+      "price": 1899.99,
+      "was_price": 2699.99
     }
   ],
   "last_draft": {
-    "asin": "B0FSS3JPH9",
-    "template": 6,
+    "asin": "B0CQLQ3ZPW",
+    "template": 3,
     "cta": null,
-    "product_type": "ROWING_MACHINE",
-    "discount_percent": 15,
-    "name": "جهاز تجديف منزلي احترافي بمقاومة هوائية قابلة للتعديل من ميراش",
-    "title": "جهاز تجديف منزلي احترافي بمقاومة هوائية قابلة للتعديل ومعدات كارديو للأماكن الداخلية، مقعد مريح بتصميم هندسي وشاشة مراقبة الأداء وحامل للأجهزة وسهل التخزين من ميراش",
-    "url": "https://www.amazon.sa/dp/B0FSS3JPH9?tag=pmme06-21",
-    "fee_bucket": "baby_beauty_health_sports_auto",
-    "fee_rate": 0.07,
-    "estimated_commission": 118.9986,
-    "ts": "2026-12-15T14:00:25+00:00",
+    "product_type": "CHAIR",
+    "discount_percent": 30,
+    "name": "كرسي جيمنج من سيهو للألعاب والمكتب بدعم قطني",
+    "title": "كرسي جيمنج من سيهو للألعاب والمكتب بدعم قطني ومساند ذراع قابلة للتعديل، مصنوع من الشبك، باللون الأسود",
+    "url": "https://www.amazon.sa/dp/B0CQLQ3ZPW?tag=pmme06-21",
+    "fee_bucket": "furniture_music_office_tools",
+    "fee_rate": 0.05,
+    "estimated_commission": 94.9995,
+    "ts": "2026-12-15T14:15:25+00:00",
     "promo_codes": [
-      "APPX30",
-      "NEW20"
+      "NEW20",
+      "APPX30"
     ],
-    "promo_line": "🎟️ كود إضافي: <b>APPX30</b> (التطبيق، 10% حتى 30 ⃁) و<b>NEW20</b> (للعملاء الجدد، 20% حتى 30 ⃁)",
-    "price": 1699.98,
-    "was_price": 1999.99
+    "promo_line": "🎟️ كود إضافي: <b>NEW20</b> (للعملاء الجدد، 20% حتى 30 ⃁) و<b>APPX30</b> (التطبيق، 10% حتى 30 ⃁)",
+    "price": 1899.99,
+    "was_price": 2699.99
   },
-  "last_template": 6,
-  "last_type": "ROWING_MACHINE",
-  "last_fee_bucket": "baby_beauty_health_sports_auto"
+  "last_template": 3,
+  "last_type": "CHAIR",
+  "last_fee_bucket": "furniture_music_office_tools"
 }
