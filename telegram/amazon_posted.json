@@ -6982,30 +6982,47 @@
       "url": "https://www.amazon.sa/dp/B0C5RHJRQS?tag=pmme06-21",
       "price": 699.99,
       "was_price": 1209.99
+    },
+    {
+      "asin": "B0DWM6NM4Y",
+      "ts": "2026-12-15T06:40:49+00:00",
+      "discount_percent": 22,
+      "name": "ليغو Super Mario Mario Kart",
+      "title": "ليغو Super Mario Mario Kart: Mario وStandard Kart 72037 | نموذج عرض مركبة شهيرة، شخصية قابلة للبناء، مجموعة بناء للبالغين، هدية سوبر ماريو للبالغين، ١٩٧٢ قطعة",
+      "product_key": [
+        "ليغو",
+        "super",
+        "mario",
+        "mario",
+        "kart"
+      ],
+      "url": "https://www.amazon.sa/dp/B0DWM6NM4Y?tag=pmme06-21",
+      "price": 619.0,
+      "was_price": 789.0
     }
   ],
   "last_draft": {
-    "asin": "B0C5RHJRQS",
-    "template": 6,
+    "asin": "B0DWM6NM4Y",
+    "template": 0,
     "cta": null,
-    "product_type": "CHAIR",
-    "discount_percent": 42,
-    "name": "كرسي جيمنج من سيهو للمكتب و الألعاب",
-    "title": "كرسي جيمنج من سيهو للمكتب و الألعاب و الدراسة بمسند رأس قابل للتعديل و دعم قطني، مصنوع من الشبكي، باللون الأسود",
-    "url": "https://www.amazon.sa/dp/B0C5RHJRQS?tag=pmme06-21",
-    "fee_bucket": "furniture_music_office_tools",
-    "fee_rate": 0.05,
-    "estimated_commission": 34.9995,
-    "ts": "2026-12-14T20:45:26+00:00",
+    "product_type": "TOY_BUILDING_BLOCK",
+    "discount_percent": 22,
+    "name": "ليغو Super Mario Mario Kart",
+    "title": "ليغو Super Mario Mario Kart: Mario وStandard Kart 72037 | نموذج عرض مركبة شهيرة، شخصية قابلة للبناء، مجموعة بناء للبالغين، هدية سوبر ماريو للبالغين، ١٩٧٢ قطعة",
+    "url": "https://www.amazon.sa/dp/B0DWM6NM4Y?tag=pmme06-21",
+    "fee_bucket": "home_grocery_outdoor_appliances_pets_toys",
+    "fee_rate": 0.04,
+    "estimated_commission": 24.76,
+    "ts": "2026-12-15T06:40:48+00:00",
     "promo_codes": [
-      "NEW20",
-      "APPX30"
+      "APPX30",
+      "NEW20"
     ],
-    "promo_line": "🎟️ كود إضافي: <b>NEW20</b> (للعملاء الجدد، 20% حتى 30 ⃁) و<b>APPX30</b> (التطبيق، 10% حتى 30 ⃁)",
-    "price": 699.99,
-    "was_price": 1209.99
+    "promo_line": "🎟️ كود إضافي: <b>APPX30</b> (التطبيق، 10% حتى 30 ⃁) و<b>NEW20</b> (للعملاء الجدد، 20% حتى 30 ⃁)",
+    "price": 619.0,
+    "was_price": 789.0
   },
-  "last_template": 6,
-  "last_type": "CHAIR",
-  "last_fee_bucket": "furniture_music_office_tools"
+  "last_template": 0,
+  "last_type": "TOY_BUILDING_BLOCK",
+  "last_fee_bucket": "home_grocery_outdoor_appliances_pets_toys"
 }

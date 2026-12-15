@@ -473,3 +473,4 @@
 2026-12-15 | telegram | علي+منتج | https://t.me/promoredotme/2747
 2026-12-15 | telegram | كوبون+foot-locker | https://t.me/promoredotme/2748
 2026-12-15 | telegram | علي+منتج | https://t.me/promoredotme/2749
+2026-12-15 | telegram | أمازون | https://t.me/promoredotme/2750
