@@ -9022,6 +9022,18 @@
       "message_id": 2765,
       "event_id": null,
       "ts": "2026-12-15T13:45:26+03:00"
+    },
+    "2026-12-15T14:00": {
+      "kind": "coupon",
+      "role": null,
+      "source": null,
+      "asin": null,
+      "product_id": null,
+      "store_key": "osma",
+      "code": null,
+      "message_id": 2767,
+      "event_id": null,
+      "ts": "2026-12-15T14:05:25+03:00"
     }
   },
   "campaigns": {

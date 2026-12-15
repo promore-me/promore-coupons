@@ -3144,6 +3144,12 @@
       "posted_at": "2026-12-15T13:00:29+0300",
       "template_id": 3,
       "code": "DCM43"
+    },
+    {
+      "store_key": "osma",
+      "posted_at": "2026-12-15T14:05:29+0300",
+      "template_id": 3,
+      "code": "GRR2"
     }
   ]
 }
