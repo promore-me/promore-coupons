@@ -506,3 +506,4 @@
 2026-12-15 | telegram | كوبون+jeeny | https://t.me/promoredotme/2783
 2026-12-15 | telegram | علي+منتج | https://t.me/promoredotme/2785
 2026-12-15 | telegram | أمازون | https://t.me/promoredotme/2786
+2026-12-15 | telegram | كوبون+muji | https://t.me/promoredotme/2787
