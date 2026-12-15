@@ -8794,6 +8794,18 @@
       "message_id": 2745,
       "event_id": null,
       "ts": "2026-12-14T23:45:25+03:00"
+    },
+    "2026-12-15T08:00": {
+      "kind": "coupon",
+      "role": null,
+      "source": null,
+      "asin": null,
+      "product_id": null,
+      "store_key": "hm",
+      "code": null,
+      "message_id": 2746,
+      "event_id": null,
+      "ts": "2026-12-15T08:00:25+03:00"
     }
   },
   "campaigns": {
