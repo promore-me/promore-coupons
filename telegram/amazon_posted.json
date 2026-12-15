@@ -7173,30 +7173,52 @@
       "url": "https://www.amazon.sa/dp/B0FKN7KHJH?tag=pmme06-21",
       "price": 430.95,
       "was_price": 507.0
+    },
+    {
+      "asin": "B0FSS3JPH9",
+      "ts": "2026-12-15T14:00:28+00:00",
+      "discount_percent": 15,
+      "name": "جهاز تجديف منزلي احترافي بمقاومة هوائية قابلة للتعديل من ميراش",
+      "title": "جهاز تجديف منزلي احترافي بمقاومة هوائية قابلة للتعديل ومعدات كارديو للأماكن الداخلية، مقعد مريح بتصميم هندسي وشاشة مراقبة الأداء وحامل للأجهزة وسهل التخزين من ميراش",
+      "product_key": [
+        "جهاز",
+        "تجديف",
+        "منزلي",
+        "احترافي",
+        "بمقاومه",
+        "هواييه",
+        "قابله",
+        "للتعديل",
+        "من",
+        "ميراش"
+      ],
+      "url": "https://www.amazon.sa/dp/B0FSS3JPH9?tag=pmme06-21",
+      "price": 1699.98,
+      "was_price": 1999.99
     }
   ],
   "last_draft": {
-    "asin": "B0FKN7KHJH",
-    "template": 1,
+    "asin": "B0FSS3JPH9",
+    "template": 6,
     "cta": null,
-    "product_type": "HANDBAG",
+    "product_type": "ROWING_MACHINE",
     "discount_percent": 15,
-    "name": "شنطة كارمين بيد علوية من جيه دبليو باي",
-    "title": "شنطة كارمين بيد علوية للنساء من جيه دبليو باي",
-    "url": "https://www.amazon.sa/dp/B0FKN7KHJH?tag=pmme06-21",
-    "fee_bucket": "luggage_apparel_shoes",
-    "fee_rate": 0.09,
-    "estimated_commission": 38.7855,
-    "ts": "2026-12-15T13:00:50+00:00",
+    "name": "جهاز تجديف منزلي احترافي بمقاومة هوائية قابلة للتعديل من ميراش",
+    "title": "جهاز تجديف منزلي احترافي بمقاومة هوائية قابلة للتعديل ومعدات كارديو للأماكن الداخلية، مقعد مريح بتصميم هندسي وشاشة مراقبة الأداء وحامل للأجهزة وسهل التخزين من ميراش",
+    "url": "https://www.amazon.sa/dp/B0FSS3JPH9?tag=pmme06-21",
+    "fee_bucket": "baby_beauty_health_sports_auto",
+    "fee_rate": 0.07,
+    "estimated_commission": 118.9986,
+    "ts": "2026-12-15T14:00:25+00:00",
     "promo_codes": [
-      "NEW20",
-      "APPX30"
+      "APPX30",
+      "NEW20"
     ],
-    "promo_line": "🎟️ كود إضافي: <b>NEW20</b> (للعملاء الجدد، 20% حتى 30 ⃁) و<b>APPX30</b> (التطبيق، 10% حتى 30 ⃁)",
-    "price": 430.95,
-    "was_price": 507.0
+    "promo_line": "🎟️ كود إضافي: <b>APPX30</b> (التطبيق، 10% حتى 30 ⃁) و<b>NEW20</b> (للعملاء الجدد، 20% حتى 30 ⃁)",
+    "price": 1699.98,
+    "was_price": 1999.99
   },
-  "last_template": 1,
-  "last_type": "HANDBAG",
-  "last_fee_bucket": "luggage_apparel_shoes"
+  "last_template": 6,
+  "last_type": "ROWING_MACHINE",
+  "last_fee_bucket": "baby_beauty_health_sports_auto"
 }
