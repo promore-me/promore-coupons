@@ -500,3 +500,4 @@
 2026-12-15 | telegram | أمازون | https://t.me/promoredotme/2776
 2026-12-15 | telegram | أمازون | https://t.me/promoredotme/2777
 2026-12-15 | telegram | كوبون+crocs | https://t.me/promoredotme/2778
+2026-12-15 | telegram | علي+منتج | https://t.me/promoredotme/2779
