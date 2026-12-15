@@ -9190,6 +9190,18 @@
       "message_id": 2780,
       "event_id": null,
       "ts": "2026-12-15T18:05:25+03:00"
+    },
+    "2026-12-15T18:15": {
+      "kind": "amazon",
+      "role": null,
+      "source": null,
+      "asin": "B0FPXFJKPN",
+      "product_id": null,
+      "store_key": null,
+      "code": null,
+      "message_id": 2781,
+      "event_id": null,
+      "ts": "2026-12-15T18:25:25+03:00"
     }
   },
   "campaigns": {
