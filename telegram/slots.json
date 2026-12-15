@@ -8806,6 +8806,18 @@
       "message_id": 2746,
       "event_id": null,
       "ts": "2026-12-15T08:00:25+03:00"
+    },
+    "2026-12-15T08:30": {
+      "kind": "aliexpress",
+      "role": null,
+      "source": null,
+      "asin": null,
+      "product_id": "1005012014044901",
+      "store_key": null,
+      "code": null,
+      "message_id": 2747,
+      "event_id": null,
+      "ts": "2026-12-15T08:30:26+03:00"
     }
   },
   "campaigns": {
