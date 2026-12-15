@@ -6999,30 +6999,49 @@
       "url": "https://www.amazon.sa/dp/B0DWM6NM4Y?tag=pmme06-21",
       "price": 619.0,
       "was_price": 789.0
+    },
+    {
+      "asin": "B0D93F69X7",
+      "ts": "2026-12-15T07:40:26+00:00",
+      "discount_percent": 25,
+      "name": "ماكينة تمزيق ورق شديدة التحمل من فيداتيكو",
+      "title": "ماكينة تمزيق ورق شديدة التحمل من فيداتيكو من 18 ورقة، P-4، سعة 30 لتر | وقت تشغيل 60 دقيقة، تمزيق الورق، البطاقات، الدبابيس والمشابك، مقاومة للتكدس، المكتب المنزلي مع صندوق قابل للسحب 30 لتر وعجلات",
+      "product_key": [
+        "ماكينه",
+        "تمزيق",
+        "ورق",
+        "شديده",
+        "التحمل",
+        "من",
+        "فيداتيكو"
+      ],
+      "url": "https://www.amazon.sa/dp/B0D93F69X7?tag=pmme06-21",
+      "price": 667.0,
+      "was_price": 890.0
     }
   ],
   "last_draft": {
-    "asin": "B0DWM6NM4Y",
-    "template": 0,
+    "asin": "B0D93F69X7",
+    "template": 1,
     "cta": null,
-    "product_type": "TOY_BUILDING_BLOCK",
-    "discount_percent": 22,
-    "name": "ليغو Super Mario Mario Kart",
-    "title": "ليغو Super Mario Mario Kart: Mario وStandard Kart 72037 | نموذج عرض مركبة شهيرة، شخصية قابلة للبناء، مجموعة بناء للبالغين، هدية سوبر ماريو للبالغين، ١٩٧٢ قطعة",
-    "url": "https://www.amazon.sa/dp/B0DWM6NM4Y?tag=pmme06-21",
-    "fee_bucket": "home_grocery_outdoor_appliances_pets_toys",
-    "fee_rate": 0.04,
-    "estimated_commission": 24.76,
-    "ts": "2026-12-15T06:40:48+00:00",
+    "product_type": "PAPER_SHREDDER",
+    "discount_percent": 25,
+    "name": "ماكينة تمزيق ورق شديدة التحمل من فيداتيكو",
+    "title": "ماكينة تمزيق ورق شديدة التحمل من فيداتيكو من 18 ورقة، P-4، سعة 30 لتر | وقت تشغيل 60 دقيقة، تمزيق الورق، البطاقات، الدبابيس والمشابك، مقاومة للتكدس، المكتب المنزلي مع صندوق قابل للسحب 30 لتر وعجلات",
+    "url": "https://www.amazon.sa/dp/B0D93F69X7?tag=pmme06-21",
+    "fee_bucket": "electronics_pc_wireless_camera_video_games_giftcard",
+    "fee_rate": 0.02,
+    "estimated_commission": 13.34,
+    "ts": "2026-12-15T07:40:25+00:00",
     "promo_codes": [
-      "APPX30",
-      "NEW20"
+      "NEW20",
+      "APPX30"
     ],
-    "promo_line": "🎟️ كود إضافي: <b>APPX30</b> (التطبيق، 10% حتى 30 ⃁) و<b>NEW20</b> (للعملاء الجدد، 20% حتى 30 ⃁)",
-    "price": 619.0,
-    "was_price": 789.0
+    "promo_line": "🎟️ كود إضافي: <b>NEW20</b> (للعملاء الجدد، 20% حتى 30 ⃁) و<b>APPX30</b> (التطبيق، 10% حتى 30 ⃁)",
+    "price": 667.0,
+    "was_price": 890.0
   },
-  "last_template": 0,
-  "last_type": "TOY_BUILDING_BLOCK",
-  "last_fee_bucket": "home_grocery_outdoor_appliances_pets_toys"
+  "last_template": 1,
+  "last_type": "PAPER_SHREDDER",
+  "last_fee_bucket": "electronics_pc_wireless_camera_video_games_giftcard"
 }
