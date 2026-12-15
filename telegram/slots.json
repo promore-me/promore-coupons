@@ -9422,6 +9422,18 @@
       "message_id": 2802,
       "event_id": null,
       "ts": "2026-12-15T23:30:25+03:00"
+    },
+    "2026-12-15T23:45": {
+      "kind": "amazon",
+      "role": null,
+      "source": null,
+      "asin": "B07PN2PW1S",
+      "product_id": null,
+      "store_key": null,
+      "code": null,
+      "message_id": 2803,
+      "event_id": null,
+      "ts": "2026-12-15T23:45:25+03:00"
     }
   },
   "campaigns": {
