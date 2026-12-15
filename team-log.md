@@ -490,3 +490,4 @@
 2026-12-15 | telegram | أمازون | https://t.me/promoredotme/2765
 2026-12-15 | telegram | كوبون+osma | https://t.me/promoredotme/2767
 2026-12-15 | telegram | علي+منتج | https://t.me/promoredotme/2768
+2026-12-15 | telegram | أمازون | https://t.me/promoredotme/2769

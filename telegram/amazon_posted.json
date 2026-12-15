@@ -7113,33 +7113,53 @@
       "was_price": 635.0
     },
     {
+      "asin": "B0GBP49YTX",
+      "ts": "2026-12-15T11:40:27+00:00",
+      "discount_percent": 20,
+      "name": "مقعد بار عصري بارجل خشبية من ماريا هومز",
+      "title": "مقعد بار عصري بارجل خشبية ومسند للقدمين من ماريا هومز، كرسي عصري بارتفاع طاولة للمطبخ وبار الافطار ومنطقة تناول الطعام ومقاعد المقهى المنزلي",
+      "product_key": [
+        "مقعد",
+        "بار",
+        "عصري",
+        "بارجل",
+        "خشبيه",
+        "من",
+        "ماريا",
+        "هومز"
+      ],
+      "url": "https://www.amazon.sa/dp/B0GBP49YTX?tag=pmme06-21",
+      "price": 280.32,
+      "was_price": 350.4
+    },
+    {
       "asin": "B07MVV66DH",
       "ts": "2026-12-15T12:30:24+03:00",
       "message_id": 2760
     }
   ],
   "last_draft": {
-    "asin": "B0FCYC41TW",
-    "template": 0,
+    "asin": "B0GBP49YTX",
+    "template": 2,
     "cta": null,
-    "product_type": "HANDBAG",
-    "discount_percent": 15,
-    "name": "شنطة توت هانا من جيه دبليو بي اي",
-    "title": "شنطة توت هانا متوسطة الحجم للنساء من جيه دبليو بي اي اي",
-    "url": "https://www.amazon.sa/dp/B0FCYC41TW?tag=pmme06-21",
-    "fee_bucket": "luggage_apparel_shoes",
-    "fee_rate": 0.09,
-    "estimated_commission": 48.5775,
-    "ts": "2026-12-15T10:45:26+00:00",
+    "product_type": "STOOL_SEATING",
+    "discount_percent": 20,
+    "name": "مقعد بار عصري بارجل خشبية من ماريا هومز",
+    "title": "مقعد بار عصري بارجل خشبية ومسند للقدمين من ماريا هومز، كرسي عصري بارتفاع طاولة للمطبخ وبار الافطار ومنطقة تناول الطعام ومقاعد المقهى المنزلي",
+    "url": "https://www.amazon.sa/dp/B0GBP49YTX?tag=pmme06-21",
+    "fee_bucket": "furniture_music_office_tools",
+    "fee_rate": 0.05,
+    "estimated_commission": 14.016,
+    "ts": "2026-12-15T11:40:25+00:00",
     "promo_codes": [
-      "APPX30",
-      "NEW20"
+      "NEW20",
+      "APPX30"
     ],
-    "promo_line": "🎟️ كود إضافي: <b>APPX30</b> (التطبيق، 10% حتى 30 ⃁) و<b>NEW20</b> (للعملاء الجدد، 20% حتى 30 ⃁)",
-    "price": 539.75,
-    "was_price": 635.0
+    "promo_line": "🎟️ كود إضافي: <b>NEW20</b> (للعملاء الجدد، 20% حتى 30 ⃁) و<b>APPX30</b> (التطبيق، 10% حتى 30 ⃁)",
+    "price": 280.32,
+    "was_price": 350.4
   },
-  "last_template": 0,
-  "last_type": "HANDBAG",
-  "last_fee_bucket": "luggage_apparel_shoes"
+  "last_template": 2,
+  "last_type": "STOOL_SEATING",
+  "last_fee_bucket": "furniture_music_office_tools"
 }
