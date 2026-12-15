@@ -7035,30 +7035,49 @@
       "url": "https://www.amazon.sa/dp/B0DHRQ7JP9?tag=pmme06-21",
       "price": 1488.0,
       "was_price": 1899.0
+    },
+    {
+      "asin": "B0FNW8WD7C",
+      "ts": "2026-12-15T09:30:27+00:00",
+      "discount_percent": 38,
+      "name": "شاشة محمولة مزدوجة FHD IPS من انوفيو",
+      "title": "شاشة محمولة مزدوجة FHD IPS مقاس 15.6 انش من انوفيو - موسع عرض ثلاثي | تصميم قابل للدوران 315 درجة + قابل للطي، مكبرات صوت مدمجة، USB-C/HDMI - توصيل وتشغيل ويندوز، مشغل ماك",
+      "product_key": [
+        "شاشه",
+        "محموله",
+        "مزدوجه",
+        "fhd",
+        "ips",
+        "من",
+        "انوفيو"
+      ],
+      "url": "https://www.amazon.sa/dp/B0FNW8WD7C?tag=pmme06-21",
+      "price": 799.97,
+      "was_price": 1299.99
     }
   ],
   "last_draft": {
-    "asin": "B0DHRQ7JP9",
-    "template": 2,
+    "asin": "B0FNW8WD7C",
+    "template": 5,
     "cta": null,
-    "product_type": "VACUUM_CLEANER",
-    "discount_percent": 22,
-    "name": "مكنسة لاسلكية Z30 من دريم",
-    "title": "مكنسة لاسلكية Z30 بقوة شفط عالية 30000 باسكال، محرك سريع بقدرة 855 واط، وقت تنظيف حتى 90 دقيقة تشغيل، بتقنية كشف الغبار أداة إزالة شعر الحيوانات الأليفة وتنظيف متعدد الأسطح وكشف تلقائي للأوساخ من دريم",
-    "url": "https://www.amazon.sa/dp/B0DHRQ7JP9?tag=pmme06-21",
-    "fee_bucket": "home_grocery_outdoor_appliances_pets_toys",
-    "fee_rate": 0.04,
-    "estimated_commission": 59.52,
-    "ts": "2026-12-15T08:41:03+00:00",
+    "product_type": "MONITOR",
+    "discount_percent": 38,
+    "name": "شاشة محمولة مزدوجة FHD IPS من انوفيو",
+    "title": "شاشة محمولة مزدوجة FHD IPS مقاس 15.6 انش من انوفيو - موسع عرض ثلاثي | تصميم قابل للدوران 315 درجة + قابل للطي، مكبرات صوت مدمجة، USB-C/HDMI - توصيل وتشغيل ويندوز، مشغل ماك",
+    "url": "https://www.amazon.sa/dp/B0FNW8WD7C?tag=pmme06-21",
+    "fee_bucket": "electronics_pc_wireless_camera_video_games_giftcard",
+    "fee_rate": 0.02,
+    "estimated_commission": 15.9994,
+    "ts": "2026-12-15T09:30:26+00:00",
     "promo_codes": [
-      "APPX30",
-      "NEW20"
+      "NEW20",
+      "APPX30"
     ],
-    "promo_line": "🎟️ كود إضافي: <b>APPX30</b> (التطبيق، 10% حتى 30 ⃁) و<b>NEW20</b> (للعملاء الجدد، 20% حتى 30 ⃁)",
-    "price": 1488.0,
-    "was_price": 1899.0
+    "promo_line": "🎟️ كود إضافي: <b>NEW20</b> (للعملاء الجدد، 20% حتى 30 ⃁) و<b>APPX30</b> (التطبيق، 10% حتى 30 ⃁)",
+    "price": 799.97,
+    "was_price": 1299.99
   },
-  "last_template": 2,
-  "last_type": "VACUUM_CLEANER",
-  "last_fee_bucket": "home_grocery_outdoor_appliances_pets_toys"
+  "last_template": 5,
+  "last_type": "MONITOR",
+  "last_fee_bucket": "electronics_pc_wireless_camera_video_games_giftcard"
 }
