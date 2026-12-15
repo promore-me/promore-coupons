@@ -9154,6 +9154,18 @@
       "message_id": 2777,
       "event_id": null,
       "ts": "2026-12-15T17:15:25+03:00"
+    },
+    "2026-12-15T17:30": {
+      "kind": "coupon",
+      "role": null,
+      "source": null,
+      "asin": null,
+      "product_id": null,
+      "store_key": "crocs",
+      "code": null,
+      "message_id": 2778,
+      "event_id": null,
+      "ts": "2026-12-15T17:30:26+03:00"
     }
   },
   "campaigns": {
