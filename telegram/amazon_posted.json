@@ -7329,30 +7329,51 @@
       "url": "https://www.amazon.sa/dp/B0F4QW53ZQ?tag=pmme06-21",
       "price": 914.0,
       "was_price": 1499.0
+    },
+    {
+      "asin": "B0FNJN1634",
+      "ts": "2026-12-15T19:31:05+00:00",
+      "discount_percent": 20,
+      "name": "حذاء ثلج شتوي مبطن بالفرو مضاد للانزلاق من اريجو",
+      "title": "حذاء ثلج شتوي مبطن بالفرو مضاد للانزلاق، حذاء كاجوال خفيف الوزن للمشي لمسافات طويلة والرحلات في الهواء الطلق للرجال من اريجو بيلو، مقاس 41 - 46 EU",
+      "product_key": [
+        "حذاء",
+        "ثلج",
+        "شتوي",
+        "مبطن",
+        "بالفرو",
+        "مضاد",
+        "للانزلاق",
+        "من",
+        "اريجو"
+      ],
+      "url": "https://www.amazon.sa/dp/B0FNJN1634?tag=pmme06-21",
+      "price": 238.95,
+      "was_price": 298.99
     }
   ],
   "last_draft": {
-    "asin": "B0F4QW53ZQ",
-    "template": 1,
+    "asin": "B0FNJN1634",
+    "template": 4,
     "cta": null,
-    "product_type": "CHAIR",
-    "discount_percent": 39,
-    "name": "كرسي ألعاب من إيفوماو للمكتب والألعاب والعمل إرجونومي",
-    "title": "كرسي ألعاب من إيفوماو للمكتب والألعاب والعمل إرجونومي قابل للاستلقاء مع مسند قدم، مصنوع من القماش، باللون الأسود | Pocket spring office chair, 14.5 cm seat, 400 lb capacity, 90°–135° recline, footrest, 3.5-inch adjustable arms.",
-    "url": "https://www.amazon.sa/dp/B0F4QW53ZQ?tag=pmme06-21",
-    "fee_bucket": "furniture_music_office_tools",
-    "fee_rate": 0.05,
-    "estimated_commission": 45.7,
-    "ts": "2026-12-15T18:25:25+00:00",
+    "product_type": "BOOT",
+    "discount_percent": 20,
+    "name": "حذاء ثلج شتوي مبطن بالفرو مضاد للانزلاق من اريجو",
+    "title": "حذاء ثلج شتوي مبطن بالفرو مضاد للانزلاق، حذاء كاجوال خفيف الوزن للمشي لمسافات طويلة والرحلات في الهواء الطلق للرجال من اريجو بيلو، مقاس 41 - 46 EU",
+    "url": "https://www.amazon.sa/dp/B0FNJN1634?tag=pmme06-21",
+    "fee_bucket": "luggage_apparel_shoes",
+    "fee_rate": 0.09,
+    "estimated_commission": 21.5055,
+    "ts": "2026-12-15T19:31:03+00:00",
     "promo_codes": [
-      "NEW20",
-      "APPX30"
+      "APPX30",
+      "NEW20"
     ],
-    "promo_line": "🎟️ كود إضافي: <b>NEW20</b> (للعملاء الجدد، 20% حتى 30 ⃁) و<b>APPX30</b> (التطبيق، 10% حتى 30 ⃁)",
-    "price": 914.0,
-    "was_price": 1499.0
+    "promo_line": "🎟️ كود إضافي: <b>APPX30</b> (التطبيق، 10% حتى 30 ⃁) و<b>NEW20</b> (للعملاء الجدد، 20% حتى 30 ⃁)",
+    "price": 238.95,
+    "was_price": 298.99
   },
-  "last_template": 1,
-  "last_type": "CHAIR",
-  "last_fee_bucket": "furniture_music_office_tools"
+  "last_template": 4,
+  "last_type": "BOOT",
+  "last_fee_bucket": "luggage_apparel_shoes"
 }
