@@ -504,3 +504,4 @@
 2026-12-15 | telegram | أمازون | https://t.me/promoredotme/2780
 2026-12-15 | telegram | أمازون | https://t.me/promoredotme/2781
 2026-12-15 | telegram | كوبون+jeeny | https://t.me/promoredotme/2783
+2026-12-15 | telegram | علي+منتج | https://t.me/promoredotme/2785
