@@ -9070,6 +9070,18 @@
       "message_id": 2770,
       "event_id": null,
       "ts": "2026-12-15T15:00:25+03:00"
+    },
+    "2026-12-15T15:20": {
+      "kind": "coupon",
+      "role": null,
+      "source": null,
+      "asin": null,
+      "product_id": null,
+      "store_key": "new-balance",
+      "code": null,
+      "message_id": 2771,
+      "event_id": null,
+      "ts": "2026-12-15T15:20:10+03:00"
     }
   },
   "campaigns": {
