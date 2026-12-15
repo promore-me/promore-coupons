@@ -495,3 +495,4 @@
 2026-12-15 | telegram | كوبون+new-balance | https://t.me/promoredotme/2771
 2026-12-15 | telegram | علي+منتج | https://t.me/promoredotme/2772
 2026-12-15 | telegram | أمازون | https://t.me/promoredotme/2773
+2026-12-15 | telegram | كوبون+watsons | https://t.me/promoredotme/2774
