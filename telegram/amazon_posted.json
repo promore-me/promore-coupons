@@ -7600,30 +7600,50 @@
       "url": "https://www.amazon.sa/dp/B0F4QXKWZ9?tag=pmme06-21",
       "price": 914.0,
       "was_price": 1499.0
+    },
+    {
+      "asin": "B0D3F69XSP",
+      "ts": "2026-12-16T18:15:27+00:00",
+      "discount_percent": 38,
+      "name": "لوحة مفاتيح ميكانيكية اكس اولا F75 من ايبوميكر",
+      "title": "لوحة مفاتيح ميكانيكية اكس اولا F75 من ايبوميكر مع مقبض | لوحة مفاتيح ألعاب لاسلكية قابلة للتبديل السريع بنسبة 75% مع بطانة من خمس طبقات، بلوتوث/2.4GHz/USB-C، RGB (أسود متدرج، مفتاح",
+      "product_key": [
+        "لوحه",
+        "مفاتيح",
+        "ميكانيكيه",
+        "اكس",
+        "اولا",
+        "f75",
+        "من",
+        "ايبوميكر"
+      ],
+      "url": "https://www.amazon.sa/dp/B0D3F69XSP?tag=pmme06-21",
+      "price": 214.51,
+      "was_price": 345.99
     }
   ],
   "last_draft": {
-    "asin": "B0F4QXKWZ9",
-    "template": 4,
+    "asin": "B0D3F69XSP",
+    "template": 5,
     "cta": null,
-    "product_type": "CHAIR",
-    "discount_percent": 39,
-    "name": "كرسي ألعاب من إيفوماو للمكتب و الألعاب",
-    "title": "كرسي ألعاب من إيفوماو للمكتب و الألعاب و المكتب المنزلي، مريح و قابل للاستلقاء مع دعم قطني، مصنوع من القماش، رمادي | Pocket spring office chair, 14.5 cm seat, 400 lb capacity, 90°–135° recline, footrest, 3.5-inch adjustable arms.",
-    "url": "https://www.amazon.sa/dp/B0F4QXKWZ9?tag=pmme06-21",
-    "fee_bucket": "furniture_music_office_tools",
-    "fee_rate": 0.05,
-    "estimated_commission": 45.7,
-    "ts": "2026-12-16T17:45:25+00:00",
+    "product_type": "KEYBOARDS",
+    "discount_percent": 38,
+    "name": "لوحة مفاتيح ميكانيكية اكس اولا F75 من ايبوميكر",
+    "title": "لوحة مفاتيح ميكانيكية اكس اولا F75 من ايبوميكر مع مقبض | لوحة مفاتيح ألعاب لاسلكية قابلة للتبديل السريع بنسبة 75% مع بطانة من خمس طبقات، بلوتوث/2.4GHz/USB-C، RGB (أسود متدرج، مفتاح",
+    "url": "https://www.amazon.sa/dp/B0D3F69XSP?tag=pmme06-21",
+    "fee_bucket": "electronics_pc_wireless_camera_video_games_giftcard",
+    "fee_rate": 0.02,
+    "estimated_commission": 4.2902,
+    "ts": "2026-12-16T18:15:25+00:00",
     "promo_codes": [
-      "NEW20",
-      "APPX30"
+      "APPX30",
+      "NEW20"
     ],
-    "promo_line": "🎟️ كود إضافي: <b>NEW20</b> (للعملاء الجدد، 20% حتى 30 ⃁) و<b>APPX30</b> (التطبيق، 10% حتى 30 ⃁)",
-    "price": 914.0,
-    "was_price": 1499.0
+    "promo_line": "🎟️ كود إضافي: <b>APPX30</b> (التطبيق، 10% حتى 30 ⃁) و<b>NEW20</b> (للعملاء الجدد، 20% حتى 30 ⃁)",
+    "price": 214.51,
+    "was_price": 345.99
   },
-  "last_template": 4,
-  "last_type": "CHAIR",
-  "last_fee_bucket": "furniture_music_office_tools"
+  "last_template": 5,
+  "last_type": "KEYBOARDS",
+  "last_fee_bucket": "electronics_pc_wireless_camera_video_games_giftcard"
 }
