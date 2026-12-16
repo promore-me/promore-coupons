@@ -530,3 +530,4 @@
 2026-12-16 | telegram | كوبون+foot-locker | https://t.me/promoredotme/2810
 2026-12-16 | telegram | علي+منتج | https://t.me/promoredotme/2811
 2026-12-16 | telegram | أمازون | https://t.me/promoredotme/2812
+2026-12-16 | telegram | كوبون+vogacloset | https://t.me/promoredotme/2813
