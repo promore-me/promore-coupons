@@ -7447,30 +7447,47 @@
       "url": "https://www.amazon.sa/dp/B08BBYG117?tag=pmme06-21",
       "price": 899.99,
       "was_price": 1409.99
+    },
+    {
+      "asin": "B0CZ9LH53B",
+      "ts": "2026-12-16T08:40:49+00:00",
+      "discount_percent": 44,
+      "name": "انكر باور بانك من زولو",
+      "title": "انكر باور بانك من زولو، شاحن محمول عالي السرعة 20,000mAh 30 واط مع كيبل | ترقية 2025، شحن سريع، متوافق مع سلسلة ايفون 18/17/16/15 وسامسونج جالاكسي S26/S25 والمزيد",
+      "product_key": [
+        "انكر",
+        "باور",
+        "بانك",
+        "من",
+        "زولو"
+      ],
+      "url": "https://www.amazon.sa/dp/B0CZ9LH53B?tag=pmme06-21",
+      "price": 138.99,
+      "was_price": 249.0
     }
   ],
   "last_draft": {
-    "asin": "B08BBYG117",
-    "template": 0,
+    "asin": "B0CZ9LH53B",
+    "template": 3,
     "cta": null,
-    "product_type": "CHAIR",
-    "discount_percent": 36,
-    "name": "كرسي حديث من سيهو للمكتب والألعاب بمسند رأس",
-    "title": "كرسي حديث من سيهو للمكتب والألعاب بمسند رأس قابل للتعديل ودعم قطني، مصنوع من الشبك والألومنيوم، باللون الأسود المات",
-    "url": "https://www.amazon.sa/dp/B08BBYG117?tag=pmme06-21",
-    "fee_bucket": "furniture_music_office_tools",
-    "fee_rate": 0.05,
-    "estimated_commission": 44.9995,
-    "ts": "2026-12-16T07:40:25+00:00",
+    "product_type": "POWER_BANK",
+    "discount_percent": 44,
+    "name": "انكر باور بانك من زولو",
+    "title": "انكر باور بانك من زولو، شاحن محمول عالي السرعة 20,000mAh 30 واط مع كيبل | ترقية 2025، شحن سريع، متوافق مع سلسلة ايفون 18/17/16/15 وسامسونج جالاكسي S26/S25 والمزيد",
+    "url": "https://www.amazon.sa/dp/B0CZ9LH53B?tag=pmme06-21",
+    "fee_bucket": "electronics_pc_wireless_camera_video_games_giftcard",
+    "fee_rate": 0.02,
+    "estimated_commission": 2.7798,
+    "ts": "2026-12-16T08:40:48+00:00",
     "promo_codes": [
-      "NEW20",
-      "APPX30"
+      "APPX30",
+      "NEW20"
     ],
-    "promo_line": "🎟️ كود إضافي: <b>NEW20</b> (للعملاء الجدد، 20% حتى 30 ⃁) و<b>APPX30</b> (التطبيق، 10% حتى 30 ⃁)",
-    "price": 899.99,
-    "was_price": 1409.99
+    "promo_line": "🎟️ كود إضافي: <b>APPX30</b> (التطبيق، 10% حتى 30 ⃁) و<b>NEW20</b> (للعملاء الجدد، 20% حتى 30 ⃁)",
+    "price": 138.99,
+    "was_price": 249.0
   },
-  "last_template": 0,
-  "last_type": "CHAIR",
-  "last_fee_bucket": "furniture_music_office_tools"
+  "last_template": 3,
+  "last_type": "POWER_BANK",
+  "last_fee_bucket": "electronics_pc_wireless_camera_video_games_giftcard"
 }
