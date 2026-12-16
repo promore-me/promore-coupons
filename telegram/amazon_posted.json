@@ -7564,30 +7564,47 @@
       "url": "https://www.amazon.sa/dp/B0H3399P28?tag=pmme06-21",
       "price": 412.29,
       "was_price": 509.0
+    },
+    {
+      "asin": "B0B1249JDF",
+      "ts": "2026-12-16T17:00:27+00:00",
+      "discount_percent": 36,
+      "name": "كرسي من إيفوماو للمكتب المنزلي",
+      "title": "كرسي من إيفوماو للمكتب المنزلي والألعاب والدراسة والعمل على الكمبيوتر، يدور 360 درجة ويستلقي 135 درجة مع دعم لومبار ومسند للقدم وقاعدة قوية، مصنوع من الجلد الصناعي، باللون البني | Comfortable 60cm wide dual layer cushion 135 recline PU leather desk chair with footrest and lumbar pillow",
+      "product_key": [
+        "كرسي",
+        "من",
+        "ايفوماو",
+        "للمكتب",
+        "المنزلي"
+      ],
+      "url": "https://www.amazon.sa/dp/B0B1249JDF?tag=pmme06-21",
+      "price": 899.99,
+      "was_price": 1399.0
     }
   ],
   "last_draft": {
-    "asin": "B0H3399P28",
-    "template": 1,
+    "asin": "B0B1249JDF",
+    "template": 6,
     "cta": null,
-    "product_type": "ONBOARD_CAMERA",
-    "discount_percent": 19,
-    "name": "كاميرا سيارة M550 ماكس ثلاث قنوات من جيجابايت",
-    "title": "كاميرا سيارة M550 ماكس ثلاث قنوات، أمامية 4K 1080P+ خلفية وداخلية 2.5K، مقاومة للحرارة رؤية ليلية ستار فيز 2، تقنية واي فاي وأجهزة تحديد المواقع الجغرافية، مراقبة 24 ساعة وبطاقة 64 جيجابايت من AZDOME",
-    "url": "https://www.amazon.sa/dp/B0H3399P28?tag=pmme06-21",
-    "fee_bucket": "electronics_pc_wireless_camera_video_games_giftcard",
-    "fee_rate": 0.02,
-    "estimated_commission": 8.2458,
-    "ts": "2026-12-16T16:45:48+00:00",
+    "product_type": "CHAIR",
+    "discount_percent": 36,
+    "name": "كرسي من إيفوماو للمكتب المنزلي",
+    "title": "كرسي من إيفوماو للمكتب المنزلي والألعاب والدراسة والعمل على الكمبيوتر، يدور 360 درجة ويستلقي 135 درجة مع دعم لومبار ومسند للقدم وقاعدة قوية، مصنوع من الجلد الصناعي، باللون البني | Comfortable 60cm wide dual layer cushion 135 recline PU leather desk chair with footrest and lumbar pillow",
+    "url": "https://www.amazon.sa/dp/B0B1249JDF?tag=pmme06-21",
+    "fee_bucket": "furniture_music_office_tools",
+    "fee_rate": 0.05,
+    "estimated_commission": 44.9995,
+    "ts": "2026-12-16T17:00:25+00:00",
     "promo_codes": [
-      "NEW20",
-      "APPX30"
+      "APPX30",
+      "NEW20"
     ],
-    "promo_line": "🎟️ كود إضافي: <b>NEW20</b> (للعملاء الجدد، 20% حتى 30 ⃁) و<b>APPX30</b> (التطبيق، 10% حتى 30 ⃁)",
-    "price": 412.29,
-    "was_price": 509.0
+    "promo_line": "🎟️ كود إضافي: <b>APPX30</b> (التطبيق، 10% حتى 30 ⃁) و<b>NEW20</b> (للعملاء الجدد، 20% حتى 30 ⃁)",
+    "price": 899.99,
+    "was_price": 1399.0
   },
-  "last_template": 1,
-  "last_type": "ONBOARD_CAMERA",
-  "last_fee_bucket": "electronics_pc_wireless_camera_video_games_giftcard"
+  "last_template": 6,
+  "last_type": "CHAIR",
+  "last_fee_bucket": "furniture_music_office_tools"
 }
