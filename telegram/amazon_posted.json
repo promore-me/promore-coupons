@@ -7651,30 +7651,49 @@
       "url": "https://www.amazon.sa/dp/B0DWJCK9LZ?tag=pmme06-21",
       "price": 1344.0,
       "was_price": 1699.0
+    },
+    {
+      "asin": "B0CXHM5RY2",
+      "ts": "2026-12-16T19:15:28+00:00",
+      "discount_percent": 28,
+      "name": "باور بانك من يوجرين 25000 ميلي امبير",
+      "title": "باور بانك من يوجرين 25000 ميلي امبير بمنافذ USB تايب-C و USB تايب-A مع شحن سريع وشاشة ذكية للابتوب والهاتف 3 منافذ | Flight-Approved, smart digital display ultra-fast charging, charge 3 devices at once Compatible with MacBook/iPhone 18 Pro",
+      "product_key": [
+        "باور",
+        "بانك",
+        "من",
+        "يوجرين",
+        "25000",
+        "ميلي",
+        "امبير"
+      ],
+      "url": "https://www.amazon.sa/dp/B0CXHM5RY2?tag=pmme06-21",
+      "price": 259.0,
+      "was_price": 359.0
     }
   ],
   "last_draft": {
-    "asin": "B0DWJCK9LZ",
-    "template": 0,
+    "asin": "B0CXHM5RY2",
+    "template": 1,
     "cta": null,
-    "product_type": "HEADPHONES",
-    "discount_percent": 21,
-    "name": "سماعات اذن W4 برو من تايم كيتل",
-    "title": "سماعات اذن W4 برو بتقنية الذكاء الاصطناعي من تايم كيتل، ترجمة ثنائية الاتجاه في الوقت الحقيقي بـ 54 لغة و108 لهجة، مكالمات واجتماعات وترجمة فيديو، ملاحظات اجتماعات بالذكاء الاصطناعي، 25 زوج لغة",
-    "url": "https://www.amazon.sa/dp/B0DWJCK9LZ?tag=pmme06-21",
+    "product_type": "POWER_BANK",
+    "discount_percent": 28,
+    "name": "باور بانك من يوجرين 25000 ميلي امبير",
+    "title": "باور بانك من يوجرين 25000 ميلي امبير بمنافذ USB تايب-C و USB تايب-A مع شحن سريع وشاشة ذكية للابتوب والهاتف 3 منافذ | Flight-Approved, smart digital display ultra-fast charging, charge 3 devices at once Compatible with MacBook/iPhone 18 Pro",
+    "url": "https://www.amazon.sa/dp/B0CXHM5RY2?tag=pmme06-21",
     "fee_bucket": "electronics_pc_wireless_camera_video_games_giftcard",
     "fee_rate": 0.02,
-    "estimated_commission": 26.88,
-    "ts": "2026-12-16T19:00:27+00:00",
+    "estimated_commission": 5.18,
+    "ts": "2026-12-16T19:15:26+00:00",
     "promo_codes": [
-      "NEW20",
-      "APPX30"
+      "APPX30",
+      "NEW20"
     ],
-    "promo_line": "🎟️ كود إضافي: <b>NEW20</b> (للعملاء الجدد، 20% حتى 30 ⃁) و<b>APPX30</b> (التطبيق، 10% حتى 30 ⃁)",
-    "price": 1344.0,
-    "was_price": 1699.0
+    "promo_line": "🎟️ كود إضافي: <b>APPX30</b> (التطبيق، 10% حتى 30 ⃁) و<b>NEW20</b> (للعملاء الجدد، 20% حتى 30 ⃁)",
+    "price": 259.0,
+    "was_price": 359.0
   },
-  "last_template": 0,
-  "last_type": "HEADPHONES",
+  "last_template": 1,
+  "last_type": "POWER_BANK",
   "last_fee_bucket": "electronics_pc_wireless_camera_video_games_giftcard"
 }
