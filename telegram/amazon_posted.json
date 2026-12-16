@@ -7544,30 +7544,50 @@
       "url": "https://www.amazon.sa/dp/B0F37S39N6?tag=pmme06-21",
       "price": 219.98,
       "was_price": 259.99
+    },
+    {
+      "asin": "B0H3399P28",
+      "ts": "2026-12-16T16:45:49+00:00",
+      "discount_percent": 19,
+      "name": "كاميرا سيارة M550 ماكس ثلاث قنوات من جيجابايت",
+      "title": "كاميرا سيارة M550 ماكس ثلاث قنوات، أمامية 4K 1080P+ خلفية وداخلية 2.5K، مقاومة للحرارة رؤية ليلية ستار فيز 2، تقنية واي فاي وأجهزة تحديد المواقع الجغرافية، مراقبة 24 ساعة وبطاقة 64 جيجابايت من AZDOME",
+      "product_key": [
+        "كاميرا",
+        "سياره",
+        "m550",
+        "ماكس",
+        "ثلاث",
+        "قنوات",
+        "من",
+        "جيجابايت"
+      ],
+      "url": "https://www.amazon.sa/dp/B0H3399P28?tag=pmme06-21",
+      "price": 412.29,
+      "was_price": 509.0
     }
   ],
   "last_draft": {
-    "asin": "B0F37S39N6",
-    "template": 3,
+    "asin": "B0H3399P28",
+    "template": 1,
     "cta": null,
-    "product_type": "ANTI_FATIGUE_FLOOR_MAT",
-    "discount_percent": 15,
-    "name": "بساط أرضيات للصالة الرياضية من فوم ايفا",
-    "title": "بساط أرضيات للصالة الرياضية، بساط متداخل من فوم ايفا عالي الكثافة، قطع فوم متشابكة لتغطية أرضيات الصالات الرياضية المنزلية وغرف اللعب والمرائب والمطابخ من 12 قطعة من ايرهوب",
-    "url": "https://www.amazon.sa/dp/B0F37S39N6?tag=pmme06-21",
-    "fee_bucket": "baby_beauty_health_sports_auto",
-    "fee_rate": 0.07,
-    "estimated_commission": 15.3986,
-    "ts": "2026-12-16T14:40:53+00:00",
+    "product_type": "ONBOARD_CAMERA",
+    "discount_percent": 19,
+    "name": "كاميرا سيارة M550 ماكس ثلاث قنوات من جيجابايت",
+    "title": "كاميرا سيارة M550 ماكس ثلاث قنوات، أمامية 4K 1080P+ خلفية وداخلية 2.5K، مقاومة للحرارة رؤية ليلية ستار فيز 2، تقنية واي فاي وأجهزة تحديد المواقع الجغرافية، مراقبة 24 ساعة وبطاقة 64 جيجابايت من AZDOME",
+    "url": "https://www.amazon.sa/dp/B0H3399P28?tag=pmme06-21",
+    "fee_bucket": "electronics_pc_wireless_camera_video_games_giftcard",
+    "fee_rate": 0.02,
+    "estimated_commission": 8.2458,
+    "ts": "2026-12-16T16:45:48+00:00",
     "promo_codes": [
-      "APPX30",
-      "NEW20"
+      "NEW20",
+      "APPX30"
     ],
-    "promo_line": "🎟️ كود إضافي: <b>APPX30</b> (التطبيق، 10% حتى 30 ⃁) و<b>NEW20</b> (للعملاء الجدد، 20% حتى 30 ⃁)",
-    "price": 219.98,
-    "was_price": 259.99
+    "promo_line": "🎟️ كود إضافي: <b>NEW20</b> (للعملاء الجدد، 20% حتى 30 ⃁) و<b>APPX30</b> (التطبيق، 10% حتى 30 ⃁)",
+    "price": 412.29,
+    "was_price": 509.0
   },
-  "last_template": 3,
-  "last_type": "ANTI_FATIGUE_FLOOR_MAT",
-  "last_fee_bucket": "baby_beauty_health_sports_auto"
+  "last_template": 1,
+  "last_type": "ONBOARD_CAMERA",
+  "last_fee_bucket": "electronics_pc_wireless_camera_video_games_giftcard"
 }
