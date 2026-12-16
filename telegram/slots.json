@@ -9718,6 +9718,18 @@
       "message_id": 2829,
       "event_id": null,
       "ts": "2026-12-16T15:00:26+03:00"
+    },
+    "2026-12-16T15:20": {
+      "kind": "aliexpress",
+      "role": null,
+      "source": null,
+      "asin": null,
+      "product_id": "1005003081834694",
+      "store_key": null,
+      "code": null,
+      "message_id": 2830,
+      "event_id": null,
+      "ts": "2026-12-16T15:20:25+03:00"
     }
   },
   "campaigns": {
