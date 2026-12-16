@@ -15,6 +15,12 @@
       "source": "aliexpress",
       "ts": "2026-12-12T01:42:42+03:00",
       "message_id": 2591
+    },
+    {
+      "event_id": "aliexpress-snowfall-offers-2026-12-15",
+      "source": "aliexpress",
+      "ts": "2026-12-16T12:20:26+03:00",
+      "message_id": 2818
     }
   ]
 }
