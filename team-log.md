@@ -548,3 +548,4 @@
 2026-12-16 | telegram | علي+منتج | https://t.me/promoredotme/2830
 2026-12-16 | telegram | كوبون+right-bite-ksa | https://t.me/promoredotme/2831
 2026-12-16 | telegram | علي+منتج | https://t.me/promoredotme/2832
+2026-12-16 | telegram | كوبون+new-balance | https://t.me/promoredotme/2834
