@@ -9950,6 +9950,18 @@
     "2026-12-16T21:45": {
       "kind": "digest",
       "ts": "2026-12-16T21:45:25+03:00"
+    },
+    "2026-12-16T22:00": {
+      "kind": "amazon",
+      "role": null,
+      "source": null,
+      "asin": "B0DWJCK9LZ",
+      "product_id": null,
+      "store_key": null,
+      "code": null,
+      "message_id": 2853,
+      "event_id": null,
+      "ts": "2026-12-16T22:00:26+03:00"
     }
   },
   "campaigns": {
