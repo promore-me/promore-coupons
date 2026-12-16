@@ -9482,6 +9482,18 @@
       "message_id": 2808,
       "event_id": null,
       "ts": "2026-12-16T09:20:25+03:00"
+    },
+    "2026-12-16T09:40": {
+      "kind": "amazon",
+      "role": null,
+      "source": null,
+      "asin": "B0F82SDSLV",
+      "product_id": null,
+      "store_key": null,
+      "code": null,
+      "message_id": 2809,
+      "event_id": null,
+      "ts": "2026-12-16T09:40:25+03:00"
     }
   },
   "campaigns": {
