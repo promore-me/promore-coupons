@@ -9706,6 +9706,18 @@
       "message_id": 2828,
       "event_id": null,
       "ts": "2026-12-16T14:40:25+03:00"
+    },
+    "2026-12-16T15:00": {
+      "kind": "coupon",
+      "role": null,
+      "source": null,
+      "asin": null,
+      "product_id": null,
+      "store_key": "maje",
+      "code": null,
+      "message_id": 2829,
+      "event_id": null,
+      "ts": "2026-12-16T15:00:26+03:00"
     }
   },
   "campaigns": {
