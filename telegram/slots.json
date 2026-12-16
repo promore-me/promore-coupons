@@ -9826,6 +9826,18 @@
     "2026-12-16T19:00": {
       "kind": "share",
       "ts": "2026-12-16T19:00:25+03:00"
+    },
+    "2026-12-16T19:15": {
+      "kind": "coupon",
+      "role": null,
+      "source": null,
+      "asin": null,
+      "product_id": null,
+      "store_key": "jeeny",
+      "code": null,
+      "message_id": 2842,
+      "event_id": null,
+      "ts": "2026-12-16T19:15:25+03:00"
     }
   },
   "campaigns": {
