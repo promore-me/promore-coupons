@@ -7502,33 +7502,53 @@
       "was_price": 149.0
     },
     {
+      "asin": "B0FDJN876Z",
+      "ts": "2026-12-16T11:40:27+00:00",
+      "discount_percent": 27,
+      "name": "واقي شاشة من يوجرين لآيفون 17 برو مصنوع",
+      "title": "واقي شاشة من يوجرين لآيفون 17 برو مصنوع من الزجاج المقسى عبوة من قطعتين بصلابة 9H و مقاوم للخدش و مضاد للفقاعات | Auto-align Dust-free Install, Military Grade Drop Protection, Ultra HD Clear, Case Friendly, Anti-scratch 9H Tempered Glass",
+      "product_key": [
+        "اقي",
+        "شاشه",
+        "من",
+        "يوجرين",
+        "لايفون",
+        "17",
+        "برو",
+        "مصنوع"
+      ],
+      "url": "https://www.amazon.sa/dp/B0FDJN876Z?tag=pmme06-21",
+      "price": 37.0,
+      "was_price": 51.0
+    },
+    {
       "asin": "B01FN772MS",
       "ts": "2026-12-16T12:30:24+03:00",
       "message_id": 2819
     }
   ],
   "last_draft": {
-    "asin": "B0CRM8CCFN",
-    "template": 4,
+    "asin": "B0FDJN876Z",
+    "template": 2,
     "cta": null,
-    "product_type": "VDO_DEVICES",
-    "discount_percent": 47,
-    "name": "كاميرا Ring الداخلية من أمازون",
-    "title": "كاميرا Ring الداخلية (الجيل الثاني) من أمازون | فيديو بجودة 1080p HD، محادثة باتجاهين، غطاء للخصوصية، تركيب ذاتي | بديل لنظام كاميرات المراقبة CCTV | تجربة مجانية لمدة 30 يومًا من إشتراك Ring",
-    "url": "https://www.amazon.sa/dp/B0CRM8CCFN?tag=pmme06-21",
+    "product_type": "CELLULAR_PHONE_CASE",
+    "discount_percent": 27,
+    "name": "واقي شاشة من يوجرين لآيفون 17 برو مصنوع",
+    "title": "واقي شاشة من يوجرين لآيفون 17 برو مصنوع من الزجاج المقسى عبوة من قطعتين بصلابة 9H و مقاوم للخدش و مضاد للفقاعات | Auto-align Dust-free Install, Military Grade Drop Protection, Ultra HD Clear, Case Friendly, Anti-scratch 9H Tempered Glass",
+    "url": "https://www.amazon.sa/dp/B0FDJN876Z?tag=pmme06-21",
     "fee_bucket": "electronics_pc_wireless_camera_video_games_giftcard",
     "fee_rate": 0.02,
-    "estimated_commission": 1.58,
-    "ts": "2026-12-16T10:45:26+00:00",
+    "estimated_commission": 0.74,
+    "ts": "2026-12-16T11:40:25+00:00",
     "promo_codes": [
-      "APPX30",
-      "NEW20"
+      "NEW20",
+      "APPX30"
     ],
-    "promo_line": "🎟️ كود إضافي: <b>APPX30</b> (التطبيق، 10% حتى 30 ⃁) و<b>NEW20</b> (للعملاء الجدد، 20% حتى 30 ⃁)",
-    "price": 79.0,
-    "was_price": 149.0
+    "promo_line": "🎟️ كود إضافي: <b>NEW20</b> (للعملاء الجدد، 20% حتى 30 ⃁) و<b>APPX30</b> (التطبيق، 10% حتى 30 ⃁)",
+    "price": 37.0,
+    "was_price": 51.0
   },
-  "last_template": 4,
-  "last_type": "VDO_DEVICES",
+  "last_template": 2,
+  "last_type": "CELLULAR_PHONE_CASE",
   "last_fee_bucket": "electronics_pc_wireless_camera_video_games_giftcard"
 }
