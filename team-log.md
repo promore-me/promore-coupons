@@ -554,3 +554,4 @@
 2026-12-16 | telegram | كوبون+crocs | https://t.me/promoredotme/2837
 2026-12-16 | telegram | علي+منتج | https://t.me/promoredotme/2838
 2026-12-16 | telegram | كوبون+jeeny | https://t.me/promoredotme/2842
+2026-12-16 | telegram | علي+منتج | https://t.me/promoredotme/2843
