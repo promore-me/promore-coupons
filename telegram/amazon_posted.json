@@ -7427,30 +7427,50 @@
       "url": "https://www.amazon.sa/dp/B0F82SDSLV?tag=pmme06-21",
       "price": 599.26,
       "was_price": 799.0
+    },
+    {
+      "asin": "B08BBYG117",
+      "ts": "2026-12-16T07:40:27+00:00",
+      "discount_percent": 36,
+      "name": "كرسي حديث من سيهو للمكتب والألعاب بمسند رأس",
+      "title": "كرسي حديث من سيهو للمكتب والألعاب بمسند رأس قابل للتعديل ودعم قطني، مصنوع من الشبك والألومنيوم، باللون الأسود المات",
+      "product_key": [
+        "كرسي",
+        "حديث",
+        "من",
+        "سيهو",
+        "للمكتب",
+        "الالعاب",
+        "بمسند",
+        "راس"
+      ],
+      "url": "https://www.amazon.sa/dp/B08BBYG117?tag=pmme06-21",
+      "price": 899.99,
+      "was_price": 1409.99
     }
   ],
   "last_draft": {
-    "asin": "B0F82SDSLV",
-    "template": 5,
+    "asin": "B08BBYG117",
+    "template": 0,
     "cta": null,
-    "product_type": "SHOES",
-    "discount_percent": 25,
-    "name": "حذاء ركض بيرفورمانس اديزيرو ايفو اس ال للرجال من اديداس",
-    "title": "حذاء ركض بيرفورمانس اديزيرو ايفو اس ال للرجال، من اديداس | أحذية الجري على الطرق",
-    "url": "https://www.amazon.sa/dp/B0F82SDSLV?tag=pmme06-21",
-    "fee_bucket": "luggage_apparel_shoes",
-    "fee_rate": 0.09,
-    "estimated_commission": 53.9334,
-    "ts": "2026-12-16T06:40:47+00:00",
+    "product_type": "CHAIR",
+    "discount_percent": 36,
+    "name": "كرسي حديث من سيهو للمكتب والألعاب بمسند رأس",
+    "title": "كرسي حديث من سيهو للمكتب والألعاب بمسند رأس قابل للتعديل ودعم قطني، مصنوع من الشبك والألومنيوم، باللون الأسود المات",
+    "url": "https://www.amazon.sa/dp/B08BBYG117?tag=pmme06-21",
+    "fee_bucket": "furniture_music_office_tools",
+    "fee_rate": 0.05,
+    "estimated_commission": 44.9995,
+    "ts": "2026-12-16T07:40:25+00:00",
     "promo_codes": [
-      "APPX30",
-      "NEW20"
+      "NEW20",
+      "APPX30"
     ],
-    "promo_line": "🎟️ كود إضافي: <b>APPX30</b> (التطبيق، 10% حتى 30 ⃁) و<b>NEW20</b> (للعملاء الجدد، 20% حتى 30 ⃁)",
-    "price": 599.26,
-    "was_price": 799.0
+    "promo_line": "🎟️ كود إضافي: <b>NEW20</b> (للعملاء الجدد، 20% حتى 30 ⃁) و<b>APPX30</b> (التطبيق، 10% حتى 30 ⃁)",
+    "price": 899.99,
+    "was_price": 1409.99
   },
-  "last_template": 5,
-  "last_type": "SHOES",
-  "last_fee_bucket": "luggage_apparel_shoes"
+  "last_template": 0,
+  "last_type": "CHAIR",
+  "last_fee_bucket": "furniture_music_office_tools"
 }
