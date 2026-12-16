@@ -538,3 +538,4 @@
 2026-12-16 | telegram | حملة+علي | https://t.me/promoredotme/2818
 2026-12-16 | telegram | تذكير+علي | https://t.me/promoredotme/2821
 2026-12-16 | telegram | كوبون+under-armour | https://t.me/promoredotme/2822
+2026-12-16 | telegram | علي+منتج | https://t.me/promoredotme/2823
