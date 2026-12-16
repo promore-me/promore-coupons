@@ -525,3 +525,4 @@
 2026-12-16 | telegram | كوبون+hm | https://t.me/promoredotme/2805
 2026-12-16 | telegram | علي+منتج | https://t.me/promoredotme/2806
 2026-12-16 | telegram | كوبون+squatwolf | https://t.me/promoredotme/2807
+2026-12-16 | telegram | علي+منتج | https://t.me/promoredotme/2808
