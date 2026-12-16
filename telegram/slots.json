@@ -9790,6 +9790,18 @@
       "message_id": 2836,
       "event_id": null,
       "ts": "2026-12-16T17:40:25+03:00"
+    },
+    "2026-12-16T18:00": {
+      "kind": "coupon",
+      "role": null,
+      "source": null,
+      "asin": null,
+      "product_id": null,
+      "store_key": "crocs",
+      "code": null,
+      "message_id": 2837,
+      "event_id": null,
+      "ts": "2026-12-16T18:05:25+03:00"
     }
   },
   "campaigns": {
