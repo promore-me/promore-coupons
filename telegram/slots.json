@@ -9730,6 +9730,18 @@
       "message_id": 2830,
       "event_id": null,
       "ts": "2026-12-16T15:20:25+03:00"
+    },
+    "2026-12-16T16:00": {
+      "kind": "coupon",
+      "role": null,
+      "source": null,
+      "asin": null,
+      "product_id": null,
+      "store_key": "right-bite-ksa",
+      "code": null,
+      "message_id": 2831,
+      "event_id": null,
+      "ts": "2026-12-16T16:05:25+03:00"
     }
   },
   "campaigns": {
