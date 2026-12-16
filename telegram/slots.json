@@ -9658,6 +9658,18 @@
       "message_id": 2824,
       "event_id": null,
       "ts": "2026-12-16T13:30:25+03:00"
+    },
+    "2026-12-16T13:45": {
+      "kind": "amazon",
+      "role": null,
+      "source": null,
+      "asin": "B0CRM8CCFN",
+      "product_id": null,
+      "store_key": null,
+      "code": null,
+      "message_id": 2825,
+      "event_id": null,
+      "ts": "2026-12-16T13:45:25+03:00"
     }
   },
   "campaigns": {
