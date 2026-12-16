@@ -522,3 +522,4 @@
 2026-12-15 | telegram | علي+منتج | https://t.me/promoredotme/2801
 2026-12-15 | telegram | أمازون | https://t.me/promoredotme/2802
 2026-12-15 | telegram | أمازون | https://t.me/promoredotme/2803
+2026-12-16 | telegram | كوبون+hm | https://t.me/promoredotme/2805
