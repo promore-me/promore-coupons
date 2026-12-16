@@ -558,3 +558,4 @@
 2026-12-16 | telegram | أمازون | https://t.me/promoredotme/2844
 2026-12-16 | telegram | أمازون | https://t.me/promoredotme/2845
 2026-12-16 | telegram | علي+منتج | https://t.me/promoredotme/2846
+2026-12-16 | telegram | كوبون+muji | https://t.me/promoredotme/2847
