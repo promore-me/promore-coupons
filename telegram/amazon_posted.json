@@ -7939,30 +7939,52 @@
       "url": "https://www.amazon.sa/dp/B0F1CS4VC2?tag=pmme06-21",
       "price": 665.0,
       "was_price": 889.99
+    },
+    {
+      "asin": "B0FJLQ4GYW",
+      "ts": "2026-12-17T15:51:03+00:00",
+      "discount_percent": 27,
+      "name": "شاشة العاب 34 انش WFHD 120Hz فائقة الاتساع من جاوفولك",
+      "title": "شاشة العاب 34 انش WFHD 120Hz فائقة الاتساع 21:9 IPS من جاوفولك | شاشات كمبيوتر 2K (2560x1080P) 120% sRGB 350cd/m فري سينك HDR فيسا مناسبة للترفيه والمكتب والاستخدام المنزلي",
+      "product_key": [
+        "شاشه",
+        "العاب",
+        "34",
+        "انش",
+        "wfhd",
+        "120hz",
+        "فايقه",
+        "الاتساع",
+        "من",
+        "جاوفولك"
+      ],
+      "url": "https://www.amazon.sa/dp/B0FJLQ4GYW?tag=pmme06-21",
+      "price": 657.99,
+      "was_price": 899.99
     }
   ],
   "last_draft": {
-    "asin": "B0F1CS4VC2",
-    "template": 1,
+    "asin": "B0FJLQ4GYW",
+    "template": 4,
     "cta": null,
-    "product_type": "LAMP",
-    "discount_percent": 25,
-    "name": "مصابيح ارضية ثلاثية المناطق مستقلة من جوفي",
-    "title": "مصابيح ارضية ثلاثية المناطق مستقلة من جوفي، مصباح اضاءة متموج RGBIC | إضاءة بيضاء دافئة وباردة RGBIC 1000 لومن، تعمل مع ماتر واليكسا، أكثر من 80 وضع مشهد، 2700-6500 كلفن، مثالية لغرفة المعيشة",
-    "url": "https://www.amazon.sa/dp/B0F1CS4VC2?tag=pmme06-21",
-    "fee_bucket": "home_grocery_outdoor_appliances_pets_toys",
-    "fee_rate": 0.04,
-    "estimated_commission": 26.6,
-    "ts": "2026-12-17T15:25:26+00:00",
+    "product_type": "MONITOR",
+    "discount_percent": 27,
+    "name": "شاشة العاب 34 انش WFHD 120Hz فائقة الاتساع من جاوفولك",
+    "title": "شاشة العاب 34 انش WFHD 120Hz فائقة الاتساع 21:9 IPS من جاوفولك | شاشات كمبيوتر 2K (2560x1080P) 120% sRGB 350cd/m فري سينك HDR فيسا مناسبة للترفيه والمكتب والاستخدام المنزلي",
+    "url": "https://www.amazon.sa/dp/B0FJLQ4GYW?tag=pmme06-21",
+    "fee_bucket": "electronics_pc_wireless_camera_video_games_giftcard",
+    "fee_rate": 0.02,
+    "estimated_commission": 13.1598,
+    "ts": "2026-12-17T15:51:01+00:00",
     "promo_codes": [
-      "APPX30",
-      "NEW20"
+      "NEW20",
+      "APPX30"
     ],
-    "promo_line": "🎟️ كود إضافي: <b>APPX30</b> (التطبيق، 10% حتى 30 ⃁) و<b>NEW20</b> (للعملاء الجدد، 20% حتى 30 ⃁)",
-    "price": 665.0,
-    "was_price": 889.99
+    "promo_line": "🎟️ كود إضافي: <b>NEW20</b> (للعملاء الجدد، 20% حتى 30 ⃁) و<b>APPX30</b> (التطبيق، 10% حتى 30 ⃁)",
+    "price": 657.99,
+    "was_price": 899.99
   },
-  "last_template": 1,
-  "last_type": "LAMP",
-  "last_fee_bucket": "home_grocery_outdoor_appliances_pets_toys"
+  "last_template": 4,
+  "last_type": "MONITOR",
+  "last_fee_bucket": "electronics_pc_wireless_camera_video_games_giftcard"
 }
