@@ -8023,30 +8023,49 @@
       "url": "https://www.amazon.sa/dp/B0FNWCYLZN?tag=pmme06-21",
       "price": 118.95,
       "was_price": 199.0
+    },
+    {
+      "asin": "B09QG6Z8K9",
+      "ts": "2026-12-17T18:10:26+00:00",
+      "discount_percent": 32,
+      "name": "كاميرا أمان خارجية ملونة C3TN من ايزفيز",
+      "title": "كاميرا أمان خارجية ملونة C3TN من ايزفيز بدقة FHD 1080p وواي فاي مع التقاط الصوت ورؤية ليلية ملونة وكشف الحركة ومقاومة IP67 للعوامل الجوية وتدعم بطاقة microSD حتى 256 جيجابايت وتعمل مع أليكسا",
+      "product_key": [
+        "كاميرا",
+        "امان",
+        "خارجيه",
+        "ملونه",
+        "c3tn",
+        "من",
+        "ايزفيز"
+      ],
+      "url": "https://www.amazon.sa/dp/B09QG6Z8K9?tag=pmme06-21",
+      "price": 108.0,
+      "was_price": 159.0
     }
   ],
   "last_draft": {
-    "asin": "B0FNWCYLZN",
-    "template": 0,
+    "asin": "B09QG6Z8K9",
+    "template": 1,
     "cta": null,
-    "product_type": "HEADPHONES",
-    "discount_percent": 40,
-    "name": "ساوند كور سماعات اذن P31i من انكر",
-    "title": "ساوند كور سماعات اذن P31i من انكر بخاصية الغاء الضوضاء التكيفية في الوقت | خاصية إلغاء الضوضاء التكيفية في الوقت الفعلي، صوت عالي الدقة، سماعات أذن للترجمة، وقت تشغيل 50 ساعة، صوت مكاني، شحن سريع",
-    "url": "https://www.amazon.sa/dp/B0FNWCYLZN?tag=pmme06-21",
-    "fee_bucket": "baby_beauty_health_sports_auto",
-    "fee_rate": 0.07,
-    "estimated_commission": 8.3265,
-    "ts": "2026-12-17T17:55:25+00:00",
+    "product_type": "SECURITY_CAMERA",
+    "discount_percent": 32,
+    "name": "كاميرا أمان خارجية ملونة C3TN من ايزفيز",
+    "title": "كاميرا أمان خارجية ملونة C3TN من ايزفيز بدقة FHD 1080p وواي فاي مع التقاط الصوت ورؤية ليلية ملونة وكشف الحركة ومقاومة IP67 للعوامل الجوية وتدعم بطاقة microSD حتى 256 جيجابايت وتعمل مع أليكسا",
+    "url": "https://www.amazon.sa/dp/B09QG6Z8K9?tag=pmme06-21",
+    "fee_bucket": "electronics_pc_wireless_camera_video_games_giftcard",
+    "fee_rate": 0.02,
+    "estimated_commission": 2.16,
+    "ts": "2026-12-17T18:10:25+00:00",
     "promo_codes": [
-      "APPX30",
-      "NEW20"
+      "NEW20",
+      "APPX30"
     ],
-    "promo_line": "🎟️ كود إضافي: <b>APPX30</b> (التطبيق، 10% حتى 30 ⃁) و<b>NEW20</b> (للعملاء الجدد، 20% حتى 30 ⃁)",
-    "price": 118.95,
-    "was_price": 199.0
+    "promo_line": "🎟️ كود إضافي: <b>NEW20</b> (للعملاء الجدد، 20% حتى 30 ⃁) و<b>APPX30</b> (التطبيق، 10% حتى 30 ⃁)",
+    "price": 108.0,
+    "was_price": 159.0
   },
-  "last_template": 0,
-  "last_type": "HEADPHONES",
-  "last_fee_bucket": "baby_beauty_health_sports_auto"
+  "last_template": 1,
+  "last_type": "SECURITY_CAMERA",
+  "last_fee_bucket": "electronics_pc_wireless_camera_video_games_giftcard"
 }
