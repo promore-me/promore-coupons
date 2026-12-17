@@ -602,3 +602,4 @@
 2026-12-17 | telegram | أمازون | https://t.me/promoredotme/2893
 2026-12-17 | telegram | أمازون | https://t.me/promoredotme/2895
 2026-12-17 | telegram | كوبون+crocs | https://t.me/promoredotme/2897
+2026-12-17 | telegram | علي+منتج | https://t.me/promoredotme/2898
