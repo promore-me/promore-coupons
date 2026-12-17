@@ -610,3 +610,4 @@
 2026-12-17 | telegram | أمازون | https://t.me/promoredotme/2903
 2026-12-17 | telegram | أمازون | https://t.me/promoredotme/2904
 2026-12-17 | telegram | كوبون+osma | https://t.me/promoredotme/2905
+2026-12-17 | telegram | أمازون | https://t.me/promoredotme/2906
