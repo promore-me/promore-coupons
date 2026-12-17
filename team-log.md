@@ -591,3 +591,4 @@
 2026-12-17 | telegram | كوبون+metro-brazil | https://t.me/promoredotme/2881
 2026-12-17 | telegram | علي+منتج | https://t.me/promoredotme/2882
 2026-12-17 | telegram | أمازون | https://t.me/promoredotme/2883
+2026-12-17 | telegram | كوبون+squatwolf | https://t.me/promoredotme/2884
