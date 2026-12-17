@@ -10414,6 +10414,18 @@
     "2026-12-17T19:00": {
       "kind": "share",
       "ts": "2026-12-17T19:00:25+03:00"
+    },
+    "2026-12-17T19:15": {
+      "kind": "coupon",
+      "role": null,
+      "source": null,
+      "asin": null,
+      "product_id": null,
+      "store_key": "crocs",
+      "code": null,
+      "message_id": 2897,
+      "event_id": null,
+      "ts": "2026-12-17T19:15:25+03:00"
     }
   },
   "campaigns": {
