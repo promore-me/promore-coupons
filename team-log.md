@@ -569,3 +569,4 @@
 2026-12-16 | telegram | كوبون+namshi | https://t.me/promoredotme/2855
 2026-12-16 | telegram | كوبون+noon | https://t.me/promoredotme/2857
 2026-12-17 | telegram | كوبون+ubuy | https://t.me/promoredotme/2858
+2026-12-17 | telegram | علي+منتج | https://t.me/promoredotme/2859
