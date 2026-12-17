@@ -8066,30 +8066,50 @@
       "url": "https://www.amazon.sa/dp/B0H8YNVZSS?tag=pmme06-21",
       "price": 479.99,
       "was_price": 579.99
+    },
+    {
+      "asin": "B0DPHX93V1",
+      "ts": "2026-12-17T20:10:49+00:00",
+      "discount_percent": 15,
+      "name": "شنطة ثيا بمقبض علوي للنساء من JW PEI",
+      "title": "شنطة ثيا بمقبض علوي للنساء من JW PEI",
+      "product_key": [
+        "شنطه",
+        "ثيا",
+        "بمقبض",
+        "علوي",
+        "للنساء",
+        "من",
+        "jw",
+        "pei"
+      ],
+      "url": "https://www.amazon.sa/dp/B0DPHX93V1?tag=pmme06-21",
+      "price": 419.05,
+      "was_price": 493.0
     }
   ],
   "last_draft": {
-    "asin": "B0H8YNVZSS",
-    "template": 3,
+    "asin": "B0DPHX93V1",
+    "template": 4,
     "cta": null,
-    "product_type": "ONBOARD_CAMERA",
-    "discount_percent": 17,
-    "name": "كاميرا داش N4T برو ثلاثية القنوات بدقة 4K+1080+1080 من جيجابايت",
-    "title": "كاميرا داش N4T برو ثلاثية القنوات بدقة 4K+1080+1080 أمامية وداخلية وخلفية، كاميرا داش HDR وبطاقة ذاكرة 64 جيجابايت واي فاي 6 وGPS ومعالج صور ورؤية ليلية، وضع ركن السيارة 24 ساعة وشبكة 4G من DDPAI",
-    "url": "https://www.amazon.sa/dp/B0H8YNVZSS?tag=pmme06-21",
-    "fee_bucket": "electronics_pc_wireless_camera_video_games_giftcard",
-    "fee_rate": 0.02,
-    "estimated_commission": 9.5998,
-    "ts": "2026-12-17T19:05:25+00:00",
+    "product_type": "HANDBAG",
+    "discount_percent": 15,
+    "name": "شنطة ثيا بمقبض علوي للنساء من JW PEI",
+    "title": "شنطة ثيا بمقبض علوي للنساء من JW PEI",
+    "url": "https://www.amazon.sa/dp/B0DPHX93V1?tag=pmme06-21",
+    "fee_bucket": "luggage_apparel_shoes",
+    "fee_rate": 0.09,
+    "estimated_commission": 37.7145,
+    "ts": "2026-12-17T20:10:47+00:00",
     "promo_codes": [
-      "APPX30",
-      "NEW20"
+      "NEW20",
+      "APPX30"
     ],
-    "promo_line": "🎟️ كود إضافي: <b>APPX30</b> (التطبيق، 10% حتى 30 ⃁) و<b>NEW20</b> (للعملاء الجدد، 20% حتى 30 ⃁)",
-    "price": 479.99,
-    "was_price": 579.99
+    "promo_line": "🎟️ كود إضافي: <b>NEW20</b> (للعملاء الجدد، 20% حتى 30 ⃁) و<b>APPX30</b> (التطبيق، 10% حتى 30 ⃁)",
+    "price": 419.05,
+    "was_price": 493.0
   },
-  "last_template": 3,
-  "last_type": "ONBOARD_CAMERA",
-  "last_fee_bucket": "electronics_pc_wireless_camera_video_games_giftcard"
+  "last_template": 4,
+  "last_type": "HANDBAG",
+  "last_fee_bucket": "luggage_apparel_shoes"
 }

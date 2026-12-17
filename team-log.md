@@ -615,3 +615,4 @@
 2026-12-17 | telegram | أمازون | https://t.me/promoredotme/2908
 2026-12-17 | telegram | كوبون+victorias-secret | https://t.me/promoredotme/2909
 2026-12-17 | telegram | علي+منتج | https://t.me/promoredotme/2910
+2026-12-17 | telegram | أمازون | https://t.me/promoredotme/2911
