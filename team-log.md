@@ -584,3 +584,4 @@
 2026-12-17 | telegram | علي+منتج | https://t.me/promoredotme/2873
 2026-12-17 | telegram | أمازون | https://t.me/promoredotme/2874
 2026-12-17 | telegram | أمازون | https://t.me/promoredotme/2875
+2026-12-17 | telegram | كوبون+under-armour | https://t.me/promoredotme/2876
