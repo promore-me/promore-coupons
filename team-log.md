@@ -594,3 +594,4 @@
 2026-12-17 | telegram | كوبون+squatwolf | https://t.me/promoredotme/2884
 2026-12-17 | telegram | علي+منتج | https://t.me/promoredotme/2885
 2026-12-17 | telegram | كوبون+right-bite-ksa | https://t.me/promoredotme/2887
+2026-12-17 | telegram | علي+منتج | https://t.me/promoredotme/2888
