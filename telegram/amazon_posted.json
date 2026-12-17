@@ -7741,30 +7741,50 @@
       "url": "https://www.amazon.sa/dp/B0FYFRW3BX?tag=pmme06-21",
       "price": 649.0,
       "was_price": 899.0
+    },
+    {
+      "asin": "B0CBRM3YSV",
+      "ts": "2026-12-17T08:25:51+00:00",
+      "discount_percent": 38,
+      "name": "كرسي تنفيذي من إكسيبيت للمكتب والدراسة بدعم قطني",
+      "title": "كرسي تنفيذي من إكسيبيت للمكتب والدراسة بدعم قطني ومسند قدم ودوران 360 درجة، مصنوع من جلد PU، بيج",
+      "product_key": [
+        "كرسي",
+        "تنفيذي",
+        "من",
+        "اكسيبيت",
+        "للمكتب",
+        "الدراسه",
+        "بدعم",
+        "قطني"
+      ],
+      "url": "https://www.amazon.sa/dp/B0CBRM3YSV?tag=pmme06-21",
+      "price": 799.98,
+      "was_price": 1299.0
     }
   ],
   "last_draft": {
-    "asin": "B0FYFRW3BX",
-    "template": 1,
+    "asin": "B0CBRM3YSV",
+    "template": 0,
     "cta": null,
-    "product_type": "HEADPHONES",
-    "discount_percent": 28,
-    "name": "ساوند كور سماعات اذن سليب A30 من انكر",
-    "title": "ساوند كور سماعات اذن سليب A30 سبيشال من انكر، سماعات اذن للنوم، ايه ان سي، بي ان سي، اخفاء الشخير، هادئ، صوت نوم مكثف، راحة فائقة للنوم الجانبي، وقت تشغيل 10 ساعات",
-    "url": "https://www.amazon.sa/dp/B0FYFRW3BX?tag=pmme06-21",
-    "fee_bucket": "electronics_pc_wireless_camera_video_games_giftcard",
-    "fee_rate": 0.02,
-    "estimated_commission": 12.98,
-    "ts": "2026-12-17T07:40:25+00:00",
+    "product_type": "CHAIR",
+    "discount_percent": 38,
+    "name": "كرسي تنفيذي من إكسيبيت للمكتب والدراسة بدعم قطني",
+    "title": "كرسي تنفيذي من إكسيبيت للمكتب والدراسة بدعم قطني ومسند قدم ودوران 360 درجة، مصنوع من جلد PU، بيج",
+    "url": "https://www.amazon.sa/dp/B0CBRM3YSV?tag=pmme06-21",
+    "fee_bucket": "furniture_music_office_tools",
+    "fee_rate": 0.05,
+    "estimated_commission": 39.999,
+    "ts": "2026-12-17T08:25:50+00:00",
     "promo_codes": [
-      "APPX30",
-      "NEW20"
+      "NEW20",
+      "APPX30"
     ],
-    "promo_line": "🎟️ كود إضافي: <b>APPX30</b> (التطبيق، 10% حتى 30 ⃁) و<b>NEW20</b> (للعملاء الجدد، 20% حتى 30 ⃁)",
-    "price": 649.0,
-    "was_price": 899.0
+    "promo_line": "🎟️ كود إضافي: <b>NEW20</b> (للعملاء الجدد، 20% حتى 30 ⃁) و<b>APPX30</b> (التطبيق، 10% حتى 30 ⃁)",
+    "price": 799.98,
+    "was_price": 1299.0
   },
-  "last_template": 1,
-  "last_type": "HEADPHONES",
-  "last_fee_bucket": "electronics_pc_wireless_camera_video_games_giftcard"
+  "last_template": 0,
+  "last_type": "CHAIR",
+  "last_fee_bucket": "furniture_music_office_tools"
 }
