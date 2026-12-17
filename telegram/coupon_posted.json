@@ -3348,6 +3348,12 @@
       "posted_at": "2026-12-17T16:40:29+0300",
       "template_id": 3,
       "code": "RSA94"
+    },
+    {
+      "store_key": "new-balance",
+      "posted_at": "2026-12-17T17:55:30+0300",
+      "template_id": 3,
+      "code": "D1NV"
     }
   ]
 }
