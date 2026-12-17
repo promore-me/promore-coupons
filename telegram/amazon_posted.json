@@ -7690,30 +7690,45 @@
       "url": "https://www.amazon.sa/dp/B0DXFB6FZV?tag=pmme06-21",
       "price": 539.75,
       "was_price": 635.0
+    },
+    {
+      "asin": "B0G4SMGD8C",
+      "ts": "2026-12-17T06:40:27+00:00",
+      "discount_percent": 22,
+      "name": "جهاز Amazon Kindle",
+      "title": "جهاز Amazon Kindle بسعة 16 جيجابايت (أحدث طراز)، أصبح الآن أنحف وأخف وأسرع، شاشة مقاس 6 إنش - لون بنفسجي فاتح",
+      "product_key": [
+        "جهاز",
+        "amazon",
+        "kindle"
+      ],
+      "url": "https://www.amazon.sa/dp/B0G4SMGD8C?tag=pmme06-21",
+      "price": 569.0,
+      "was_price": 729.0
     }
   ],
   "last_draft": {
-    "asin": "B0DXFB6FZV",
-    "template": 2,
+    "asin": "B0G4SMGD8C",
+    "template": 0,
     "cta": null,
-    "product_type": "HANDBAG",
-    "discount_percent": 15,
-    "name": "حقيبة كتف هارلي للنساء من جيه دبليو باي",
-    "title": "حقيبة كتف هارلي للنساء من جيه دبليو باي",
-    "url": "https://www.amazon.sa/dp/B0DXFB6FZV?tag=pmme06-21",
-    "fee_bucket": "luggage_apparel_shoes",
-    "fee_rate": 0.09,
-    "estimated_commission": 48.5775,
-    "ts": "2026-12-17T06:21:03+00:00",
+    "product_type": "AMAZON_BOOK_READER",
+    "discount_percent": 22,
+    "name": "جهاز Amazon Kindle",
+    "title": "جهاز Amazon Kindle بسعة 16 جيجابايت (أحدث طراز)، أصبح الآن أنحف وأخف وأسرع، شاشة مقاس 6 إنش - لون بنفسجي فاتح",
+    "url": "https://www.amazon.sa/dp/B0G4SMGD8C?tag=pmme06-21",
+    "fee_bucket": "electronics_pc_wireless_camera_video_games_giftcard",
+    "fee_rate": 0.02,
+    "estimated_commission": 11.38,
+    "ts": "2026-12-17T06:40:26+00:00",
     "promo_codes": [
-      "NEW20",
-      "APPX30"
+      "APPX30",
+      "NEW20"
     ],
-    "promo_line": "🎟️ كود إضافي: <b>NEW20</b> (للعملاء الجدد، 20% حتى 30 ⃁) و<b>APPX30</b> (التطبيق، 10% حتى 30 ⃁)",
-    "price": 539.75,
-    "was_price": 635.0
+    "promo_line": "🎟️ كود إضافي: <b>APPX30</b> (التطبيق، 10% حتى 30 ⃁) و<b>NEW20</b> (للعملاء الجدد، 20% حتى 30 ⃁)",
+    "price": 569.0,
+    "was_price": 729.0
   },
-  "last_template": 2,
-  "last_type": "HANDBAG",
-  "last_fee_bucket": "luggage_apparel_shoes"
+  "last_template": 0,
+  "last_type": "AMAZON_BOOK_READER",
+  "last_fee_bucket": "electronics_pc_wireless_camera_video_games_giftcard"
 }
