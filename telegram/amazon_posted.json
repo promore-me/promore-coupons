@@ -7670,30 +7670,50 @@
       "url": "https://www.amazon.sa/dp/B0CXHM5RY2?tag=pmme06-21",
       "price": 259.0,
       "was_price": 359.0
+    },
+    {
+      "asin": "B0DXFB6FZV",
+      "ts": "2026-12-17T06:21:05+00:00",
+      "discount_percent": 15,
+      "name": "حقيبة كتف هارلي للنساء من جيه دبليو باي",
+      "title": "حقيبة كتف هارلي للنساء من جيه دبليو باي",
+      "product_key": [
+        "حقيبه",
+        "كتف",
+        "هارلي",
+        "للنساء",
+        "من",
+        "جيه",
+        "دبليو",
+        "باي"
+      ],
+      "url": "https://www.amazon.sa/dp/B0DXFB6FZV?tag=pmme06-21",
+      "price": 539.75,
+      "was_price": 635.0
     }
   ],
   "last_draft": {
-    "asin": "B0CXHM5RY2",
-    "template": 1,
+    "asin": "B0DXFB6FZV",
+    "template": 2,
     "cta": null,
-    "product_type": "POWER_BANK",
-    "discount_percent": 28,
-    "name": "باور بانك من يوجرين 25000 ميلي امبير",
-    "title": "باور بانك من يوجرين 25000 ميلي امبير بمنافذ USB تايب-C و USB تايب-A مع شحن سريع وشاشة ذكية للابتوب والهاتف 3 منافذ | Flight-Approved, smart digital display ultra-fast charging, charge 3 devices at once Compatible with MacBook/iPhone 18 Pro",
-    "url": "https://www.amazon.sa/dp/B0CXHM5RY2?tag=pmme06-21",
-    "fee_bucket": "electronics_pc_wireless_camera_video_games_giftcard",
-    "fee_rate": 0.02,
-    "estimated_commission": 5.18,
-    "ts": "2026-12-16T19:15:26+00:00",
+    "product_type": "HANDBAG",
+    "discount_percent": 15,
+    "name": "حقيبة كتف هارلي للنساء من جيه دبليو باي",
+    "title": "حقيبة كتف هارلي للنساء من جيه دبليو باي",
+    "url": "https://www.amazon.sa/dp/B0DXFB6FZV?tag=pmme06-21",
+    "fee_bucket": "luggage_apparel_shoes",
+    "fee_rate": 0.09,
+    "estimated_commission": 48.5775,
+    "ts": "2026-12-17T06:21:03+00:00",
     "promo_codes": [
-      "APPX30",
-      "NEW20"
+      "NEW20",
+      "APPX30"
     ],
-    "promo_line": "🎟️ كود إضافي: <b>APPX30</b> (التطبيق، 10% حتى 30 ⃁) و<b>NEW20</b> (للعملاء الجدد، 20% حتى 30 ⃁)",
-    "price": 259.0,
-    "was_price": 359.0
+    "promo_line": "🎟️ كود إضافي: <b>NEW20</b> (للعملاء الجدد، 20% حتى 30 ⃁) و<b>APPX30</b> (التطبيق، 10% حتى 30 ⃁)",
+    "price": 539.75,
+    "was_price": 635.0
   },
-  "last_template": 1,
-  "last_type": "POWER_BANK",
-  "last_fee_bucket": "electronics_pc_wireless_camera_video_games_giftcard"
+  "last_template": 2,
+  "last_type": "HANDBAG",
+  "last_fee_bucket": "luggage_apparel_shoes"
 }
