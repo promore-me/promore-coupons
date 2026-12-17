@@ -7923,25 +7923,25 @@
     }
   ],
   "last_draft": {
-    "asin": "B0DFYFYS4N",
-    "template": 2,
+    "asin": "B0F1CS4VC2",
+    "template": 3,
     "cta": null,
-    "product_type": "ROBOTIC_VACUUM_CLEANER",
-    "discount_percent": 65,
-    "name": "مكنسة وممسحة روبوتية ديبوت N20e بلس من إيكوفاكس",
-    "title": "مكنسة وممسحة روبوتية ديبوت N20e بلس، شفط قوي 10000 باسكال، محطة تفريغ تلقائي بدون كيس وفرشاة زيرو تانجل 2.0 مضادة للتشابك، سعة غبار 45 يوم، بطارية 5200 مللي امبير، لون أبيض من إيكوفاكس (N20-L)",
-    "url": "https://www.amazon.sa/dp/B0DFYFYS4N?tag=pmme06-21",
+    "product_type": "LAMP",
+    "discount_percent": 25,
+    "name": "مصابيح ارضية ثلاثية المناطق مستقلة من جوفي",
+    "title": "مصابيح ارضية ثلاثية المناطق مستقلة من جوفي، مصباح اضاءة متموج RGBIC | إضاءة بيضاء دافئة وباردة RGBIC 1000 لومن، تعمل مع ماتر واليكسا، أكثر من 80 وضع مشهد، 2700-6500 كلفن، مثالية لغرفة المعيشة",
+    "url": "https://www.amazon.sa/dp/B0F1CS4VC2?tag=pmme06-21",
     "fee_bucket": "home_grocery_outdoor_appliances_pets_toys",
     "fee_rate": 0.04,
-    "estimated_commission": 31.96,
-    "ts": "2026-12-17T14:30:26+00:00",
+    "estimated_commission": 26.6,
+    "ts": "2026-12-17T14:50:24+00:00",
     "promo_codes": [
-      "NEW20",
-      "APPX30"
+      "APPX30",
+      "NEW20"
     ],
-    "promo_line": "🎟️ كود إضافي: <b>NEW20</b> (للعملاء الجدد، 20% حتى 30 ⃁) و<b>APPX30</b> (التطبيق، 10% حتى 30 ⃁)",
-    "price": 799.0,
-    "was_price": 2299.0
+    "promo_line": "🎟️ كود إضافي: <b>APPX30</b> (التطبيق، 10% حتى 30 ⃁) و<b>NEW20</b> (للعملاء الجدد، 20% حتى 30 ⃁)",
+    "price": 665.0,
+    "was_price": 889.99
   },
   "last_template": 2,
   "last_type": "ROBOTIC_VACUUM_CLEANER",
