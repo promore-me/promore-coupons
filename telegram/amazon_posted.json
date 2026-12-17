@@ -7820,33 +7820,53 @@
       "was_price": 69.0
     },
     {
+      "asin": "B0DWF4J3B9",
+      "ts": "2026-12-17T11:05:27+00:00",
+      "discount_percent": 15,
+      "name": "شنطة يد لوشيا من جيه دبليو بي اي",
+      "title": "شنطة يد لوشيا كلاسيكية للنساء من جيه دبليو بي اي اي",
+      "product_key": [
+        "شنطه",
+        "يد",
+        "لوشيا",
+        "من",
+        "جيه",
+        "دبليو",
+        "بي",
+        "اي"
+      ],
+      "url": "https://www.amazon.sa/dp/B0DWF4J3B9?tag=pmme06-21",
+      "price": 358.7,
+      "was_price": 422.0
+    },
+    {
       "asin": "B0FG25KJLY",
       "ts": "2026-12-17T12:30:24+03:00",
       "message_id": 2872
     }
   ],
   "last_draft": {
-    "asin": "B0BTYCRJSS",
-    "template": 3,
+    "asin": "B0DWF4J3B9",
+    "template": 2,
     "cta": null,
-    "product_type": "HEADPHONES",
-    "discount_percent": 29,
-    "name": "سماعات اذن بلوتوث ساوند كور P20i من انكر",
-    "title": "سماعات اذن بلوتوث ساوند كور P20i من انكر، مشغلات 10 ملم مع سماعات اذن لاسلكية بصوت جهوري كبير، بلوتوث 5.3، وقت تشغيل 30 ساعة، IPX5، 2 ميكروفون لمكالمات واضحة بالذكاء الاصطناعي، 22 معادل صوت مضبوط",
-    "url": "https://www.amazon.sa/dp/B0BTYCRJSS?tag=pmme06-21",
-    "fee_bucket": "baby_beauty_health_sports_auto",
-    "fee_rate": 0.07,
-    "estimated_commission": 3.43,
-    "ts": "2026-12-17T10:15:47+00:00",
+    "product_type": "HANDBAG",
+    "discount_percent": 15,
+    "name": "شنطة يد لوشيا من جيه دبليو بي اي",
+    "title": "شنطة يد لوشيا كلاسيكية للنساء من جيه دبليو بي اي اي",
+    "url": "https://www.amazon.sa/dp/B0DWF4J3B9?tag=pmme06-21",
+    "fee_bucket": "luggage_apparel_shoes",
+    "fee_rate": 0.09,
+    "estimated_commission": 32.283,
+    "ts": "2026-12-17T11:05:26+00:00",
     "promo_codes": [
-      "APPX30",
-      "NEW20"
+      "NEW20",
+      "APPX30"
     ],
-    "promo_line": "🎟️ كود إضافي: <b>APPX30</b> (التطبيق، 10% حتى 30 ⃁) و<b>NEW20</b> (للعملاء الجدد، 20% حتى 30 ⃁)",
-    "price": 49.0,
-    "was_price": 69.0
+    "promo_line": "🎟️ كود إضافي: <b>NEW20</b> (للعملاء الجدد، 20% حتى 30 ⃁) و<b>APPX30</b> (التطبيق، 10% حتى 30 ⃁)",
+    "price": 358.7,
+    "was_price": 422.0
   },
-  "last_template": 3,
-  "last_type": "HEADPHONES",
-  "last_fee_bucket": "baby_beauty_health_sports_auto"
+  "last_template": 2,
+  "last_type": "HANDBAG",
+  "last_fee_bucket": "luggage_apparel_shoes"
 }
