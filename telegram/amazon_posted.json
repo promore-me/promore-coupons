@@ -7920,11 +7920,30 @@
       "url": "https://www.amazon.sa/dp/B0DFYFYS4N?tag=pmme06-21",
       "price": 799.0,
       "was_price": 2299.0
+    },
+    {
+      "asin": "B0F1CS4VC2",
+      "ts": "2026-12-17T15:25:27+00:00",
+      "discount_percent": 25,
+      "name": "مصابيح ارضية ثلاثية المناطق مستقلة من جوفي",
+      "title": "مصابيح ارضية ثلاثية المناطق مستقلة من جوفي، مصباح اضاءة متموج RGBIC | إضاءة بيضاء دافئة وباردة RGBIC 1000 لومن، تعمل مع ماتر واليكسا، أكثر من 80 وضع مشهد، 2700-6500 كلفن، مثالية لغرفة المعيشة",
+      "product_key": [
+        "مصابيح",
+        "ارضيه",
+        "ثلاثيه",
+        "المناطق",
+        "مستقله",
+        "من",
+        "جوفي"
+      ],
+      "url": "https://www.amazon.sa/dp/B0F1CS4VC2?tag=pmme06-21",
+      "price": 665.0,
+      "was_price": 889.99
     }
   ],
   "last_draft": {
     "asin": "B0F1CS4VC2",
-    "template": 3,
+    "template": 1,
     "cta": null,
     "product_type": "LAMP",
     "discount_percent": 25,
@@ -7934,7 +7953,7 @@
     "fee_bucket": "home_grocery_outdoor_appliances_pets_toys",
     "fee_rate": 0.04,
     "estimated_commission": 26.6,
-    "ts": "2026-12-17T14:50:24+00:00",
+    "ts": "2026-12-17T15:25:26+00:00",
     "promo_codes": [
       "APPX30",
       "NEW20"
@@ -7943,7 +7962,7 @@
     "price": 665.0,
     "was_price": 889.99
   },
-  "last_template": 2,
-  "last_type": "ROBOTIC_VACUUM_CLEANER",
+  "last_template": 1,
+  "last_type": "LAMP",
   "last_fee_bucket": "home_grocery_outdoor_appliances_pets_toys"
 }
