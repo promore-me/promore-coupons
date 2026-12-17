@@ -7858,33 +7858,53 @@
       "was_price": 1249.0
     },
     {
+      "asin": "B0FQBQWWDP",
+      "ts": "2026-12-17T12:20:50+00:00",
+      "discount_percent": 34,
+      "name": "شاشة العاب 27 انش 4K 60Hz من جاوفولك",
+      "title": "شاشة العاب 27 انش 4K 60Hz IPS من جاوفولك | شاشة UHD (3840x2160P) 300 شمعة لكل متر مربع 100% sRGB فري سينك HDR10 مناسبة للترفيه والعمل المكتبي والفيديو وإنتاج الصور",
+      "product_key": [
+        "شاشه",
+        "العاب",
+        "27",
+        "انش",
+        "4k",
+        "60hz",
+        "من",
+        "جاوفولك"
+      ],
+      "url": "https://www.amazon.sa/dp/B0FQBQWWDP?tag=pmme06-21",
+      "price": 499.0,
+      "was_price": 759.99
+    },
+    {
       "asin": "B0FG25KJLY",
       "ts": "2026-12-17T12:30:24+03:00",
       "message_id": 2872
     }
   ],
   "last_draft": {
-    "asin": "B0CX8MT2M2",
-    "template": 3,
+    "asin": "B0FQBQWWDP",
+    "template": 2,
     "cta": null,
-    "product_type": "AMAZON_BOOK_READER",
-    "discount_percent": 52,
-    "name": "قارئ كتب إلكترونية Amazon Kindle Colorsoft",
-    "title": "Amazon Kindle Colorsoft (16 جيجا بايت) - مزود بشاشة ملونة ولون ضوء دافئ قابل للتعديل - أسود",
-    "url": "https://www.amazon.sa/dp/B0CX8MT2M2?tag=pmme06-21",
+    "product_type": "MONITOR",
+    "discount_percent": 34,
+    "name": "شاشة العاب 27 انش 4K 60Hz من جاوفولك",
+    "title": "شاشة العاب 27 انش 4K 60Hz IPS من جاوفولك | شاشة UHD (3840x2160P) 300 شمعة لكل متر مربع 100% sRGB فري سينك HDR10 مناسبة للترفيه والعمل المكتبي والفيديو وإنتاج الصور",
+    "url": "https://www.amazon.sa/dp/B0FQBQWWDP?tag=pmme06-21",
     "fee_bucket": "electronics_pc_wireless_camera_video_games_giftcard",
     "fee_rate": 0.02,
-    "estimated_commission": 11.98,
-    "ts": "2026-12-17T11:20:26+00:00",
+    "estimated_commission": 9.98,
+    "ts": "2026-12-17T12:20:48+00:00",
     "promo_codes": [
-      "APPX30",
-      "NEW20"
+      "NEW20",
+      "APPX30"
     ],
-    "promo_line": "🎟️ كود إضافي: <b>APPX30</b> (التطبيق، 10% حتى 30 ⃁) و<b>NEW20</b> (للعملاء الجدد، 20% حتى 30 ⃁)",
-    "price": 599.0,
-    "was_price": 1249.0
+    "promo_line": "🎟️ كود إضافي: <b>NEW20</b> (للعملاء الجدد، 20% حتى 30 ⃁) و<b>APPX30</b> (التطبيق، 10% حتى 30 ⃁)",
+    "price": 499.0,
+    "was_price": 759.99
   },
-  "last_template": 3,
-  "last_type": "AMAZON_BOOK_READER",
+  "last_template": 2,
+  "last_type": "MONITOR",
   "last_fee_bucket": "electronics_pc_wireless_camera_video_games_giftcard"
 }
