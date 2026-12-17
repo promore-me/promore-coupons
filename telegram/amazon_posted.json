@@ -7900,30 +7900,50 @@
       "url": "https://www.amazon.sa/dp/B0FYCW1KHD?tag=pmme06-21",
       "price": 879.99,
       "was_price": 1099.99
+    },
+    {
+      "asin": "B0DFYFYS4N",
+      "ts": "2026-12-17T14:30:28+00:00",
+      "discount_percent": 65,
+      "name": "مكنسة وممسحة روبوتية ديبوت N20e بلس من إيكوفاكس",
+      "title": "مكنسة وممسحة روبوتية ديبوت N20e بلس، شفط قوي 10000 باسكال، محطة تفريغ تلقائي بدون كيس وفرشاة زيرو تانجل 2.0 مضادة للتشابك، سعة غبار 45 يوم، بطارية 5200 مللي امبير، لون أبيض من إيكوفاكس (N20-L)",
+      "product_key": [
+        "مكنسه",
+        "ممسحه",
+        "روبوتيه",
+        "ديبوت",
+        "n20e",
+        "بلس",
+        "من",
+        "ايكوفاكس"
+      ],
+      "url": "https://www.amazon.sa/dp/B0DFYFYS4N?tag=pmme06-21",
+      "price": 799.0,
+      "was_price": 2299.0
     }
   ],
   "last_draft": {
-    "asin": "B0FYCW1KHD",
-    "template": 4,
+    "asin": "B0DFYFYS4N",
+    "template": 2,
     "cta": null,
-    "product_type": "CHAIR",
-    "discount_percent": 20,
-    "name": "كرسي حديث من سيهو للمكتب و الألعاب",
-    "title": "كرسي حديث من سيهو للمكتب و الألعاب و الاستراحة مريح هندسياً بدعم قطني و مسند رأس قابل للتعديل، مصنوع من الشبك، باللون الأبيض",
-    "url": "https://www.amazon.sa/dp/B0FYCW1KHD?tag=pmme06-21",
-    "fee_bucket": "furniture_music_office_tools",
-    "fee_rate": 0.05,
-    "estimated_commission": 43.9995,
-    "ts": "2026-12-17T14:15:48+00:00",
+    "product_type": "ROBOTIC_VACUUM_CLEANER",
+    "discount_percent": 65,
+    "name": "مكنسة وممسحة روبوتية ديبوت N20e بلس من إيكوفاكس",
+    "title": "مكنسة وممسحة روبوتية ديبوت N20e بلس، شفط قوي 10000 باسكال، محطة تفريغ تلقائي بدون كيس وفرشاة زيرو تانجل 2.0 مضادة للتشابك، سعة غبار 45 يوم، بطارية 5200 مللي امبير، لون أبيض من إيكوفاكس (N20-L)",
+    "url": "https://www.amazon.sa/dp/B0DFYFYS4N?tag=pmme06-21",
+    "fee_bucket": "home_grocery_outdoor_appliances_pets_toys",
+    "fee_rate": 0.04,
+    "estimated_commission": 31.96,
+    "ts": "2026-12-17T14:30:26+00:00",
     "promo_codes": [
-      "APPX30",
-      "NEW20"
+      "NEW20",
+      "APPX30"
     ],
-    "promo_line": "🎟️ كود إضافي: <b>APPX30</b> (التطبيق، 10% حتى 30 ⃁) و<b>NEW20</b> (للعملاء الجدد، 20% حتى 30 ⃁)",
-    "price": 879.99,
-    "was_price": 1099.99
+    "promo_line": "🎟️ كود إضافي: <b>NEW20</b> (للعملاء الجدد، 20% حتى 30 ⃁) و<b>APPX30</b> (التطبيق، 10% حتى 30 ⃁)",
+    "price": 799.0,
+    "was_price": 2299.0
   },
-  "last_template": 4,
-  "last_type": "CHAIR",
-  "last_fee_bucket": "furniture_music_office_tools"
+  "last_template": 2,
+  "last_type": "ROBOTIC_VACUUM_CLEANER",
+  "last_fee_bucket": "home_grocery_outdoor_appliances_pets_toys"
 }
