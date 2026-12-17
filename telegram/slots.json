@@ -10142,6 +10142,18 @@
       "message_id": 2870,
       "event_id": "aliexpress-snowfall-offers-2026-12-15",
       "ts": "2026-12-17T12:00:26+03:00"
+    },
+    "2026-12-17T12:15": {
+      "kind": "coupon",
+      "role": null,
+      "source": null,
+      "asin": null,
+      "product_id": null,
+      "store_key": "sun-and-sand-sports",
+      "code": null,
+      "message_id": 2871,
+      "event_id": null,
+      "ts": "2026-12-17T12:15:26+03:00"
     }
   },
   "campaigns": {

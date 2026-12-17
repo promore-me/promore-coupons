@@ -581,6 +581,25 @@
     "campaign_id": 1650
   },
   {
+    "store_name": "R&B Fashion",
+    "store_key": "r-and-b-fashion",
+    "code": "NAM1",
+    "desc": "Get 15% off sitewide",
+    "terms": "",
+    "countries": [
+      "Bahrain",
+      "Kuwait",
+      "Oman",
+      "Qatar",
+      "Saudi Arabia",
+      "United Arab Emirates"
+    ],
+    "end_date": null,
+    "logo": "https://media.go2speed.org/brand/files/dcm/1984/thumbnails_100/unnamed.png",
+    "updated_at": "2026-12-17T09:04:00.419Z",
+    "campaign_id": 1628
+  },
+  {
     "store_name": "Under 500",
     "store_key": "under-500",
     "code": "MEALS6",
