@@ -7761,30 +7761,47 @@
       "url": "https://www.amazon.sa/dp/B0CBRM3YSV?tag=pmme06-21",
       "price": 799.98,
       "was_price": 1299.0
+    },
+    {
+      "asin": "B0CCF2KFHR",
+      "ts": "2026-12-17T08:40:27+00:00",
+      "discount_percent": 51,
+      "name": "فيليبس منقي هواء صغير سلسلة 600",
+      "title": "فيليبس منقي هواء صغير سلسلة 600 - للغرف حتى 44 م2، فلتر HEPA نانو بروتكت، 4 سرعات - أبيض AC0651/10",
+      "product_key": [
+        "فيليبس",
+        "منقي",
+        "هواء",
+        "سلسله",
+        "600"
+      ],
+      "url": "https://www.amazon.sa/dp/B0CCF2KFHR?tag=pmme06-21",
+      "price": 363.98,
+      "was_price": 743.6
     }
   ],
   "last_draft": {
-    "asin": "B0CBRM3YSV",
-    "template": 0,
+    "asin": "B0CCF2KFHR",
+    "template": 1,
     "cta": null,
-    "product_type": "CHAIR",
-    "discount_percent": 38,
-    "name": "كرسي تنفيذي من إكسيبيت للمكتب والدراسة بدعم قطني",
-    "title": "كرسي تنفيذي من إكسيبيت للمكتب والدراسة بدعم قطني ومسند قدم ودوران 360 درجة، مصنوع من جلد PU، بيج",
-    "url": "https://www.amazon.sa/dp/B0CBRM3YSV?tag=pmme06-21",
-    "fee_bucket": "furniture_music_office_tools",
-    "fee_rate": 0.05,
-    "estimated_commission": 39.999,
-    "ts": "2026-12-17T08:25:50+00:00",
+    "product_type": "AIR_PURIFIER",
+    "discount_percent": 51,
+    "name": "فيليبس منقي هواء صغير سلسلة 600",
+    "title": "فيليبس منقي هواء صغير سلسلة 600 - للغرف حتى 44 م2، فلتر HEPA نانو بروتكت، 4 سرعات - أبيض AC0651/10",
+    "url": "https://www.amazon.sa/dp/B0CCF2KFHR?tag=pmme06-21",
+    "fee_bucket": "home_grocery_outdoor_appliances_pets_toys",
+    "fee_rate": 0.04,
+    "estimated_commission": 14.5592,
+    "ts": "2026-12-17T08:40:25+00:00",
     "promo_codes": [
-      "NEW20",
-      "APPX30"
+      "APPX30",
+      "NEW20"
     ],
-    "promo_line": "🎟️ كود إضافي: <b>NEW20</b> (للعملاء الجدد، 20% حتى 30 ⃁) و<b>APPX30</b> (التطبيق، 10% حتى 30 ⃁)",
-    "price": 799.98,
-    "was_price": 1299.0
+    "promo_line": "🎟️ كود إضافي: <b>APPX30</b> (التطبيق، 10% حتى 30 ⃁) و<b>NEW20</b> (للعملاء الجدد، 20% حتى 30 ⃁)",
+    "price": 363.98,
+    "was_price": 743.6
   },
-  "last_template": 0,
-  "last_type": "CHAIR",
-  "last_fee_bucket": "furniture_music_office_tools"
+  "last_template": 1,
+  "last_type": "AIR_PURIFIER",
+  "last_fee_bucket": "home_grocery_outdoor_appliances_pets_toys"
 }
