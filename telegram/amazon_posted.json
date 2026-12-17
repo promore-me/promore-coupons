@@ -8042,30 +8042,54 @@
       "url": "https://www.amazon.sa/dp/B09QG6Z8K9?tag=pmme06-21",
       "price": 108.0,
       "was_price": 159.0
+    },
+    {
+      "asin": "B0H8YNVZSS",
+      "ts": "2026-12-17T19:05:27+00:00",
+      "discount_percent": 17,
+      "name": "كاميرا داش N4T برو ثلاثية القنوات بدقة 4K+1080+1080 من جيجابايت",
+      "title": "كاميرا داش N4T برو ثلاثية القنوات بدقة 4K+1080+1080 أمامية وداخلية وخلفية، كاميرا داش HDR وبطاقة ذاكرة 64 جيجابايت واي فاي 6 وGPS ومعالج صور ورؤية ليلية، وضع ركن السيارة 24 ساعة وشبكة 4G من DDPAI",
+      "product_key": [
+        "كاميرا",
+        "داش",
+        "n4t",
+        "برو",
+        "ثلاثيه",
+        "القنوات",
+        "بدقه",
+        "4k",
+        "1080",
+        "1080",
+        "من",
+        "جيجابايت"
+      ],
+      "url": "https://www.amazon.sa/dp/B0H8YNVZSS?tag=pmme06-21",
+      "price": 479.99,
+      "was_price": 579.99
     }
   ],
   "last_draft": {
-    "asin": "B09QG6Z8K9",
-    "template": 1,
+    "asin": "B0H8YNVZSS",
+    "template": 3,
     "cta": null,
-    "product_type": "SECURITY_CAMERA",
-    "discount_percent": 32,
-    "name": "كاميرا أمان خارجية ملونة C3TN من ايزفيز",
-    "title": "كاميرا أمان خارجية ملونة C3TN من ايزفيز بدقة FHD 1080p وواي فاي مع التقاط الصوت ورؤية ليلية ملونة وكشف الحركة ومقاومة IP67 للعوامل الجوية وتدعم بطاقة microSD حتى 256 جيجابايت وتعمل مع أليكسا",
-    "url": "https://www.amazon.sa/dp/B09QG6Z8K9?tag=pmme06-21",
+    "product_type": "ONBOARD_CAMERA",
+    "discount_percent": 17,
+    "name": "كاميرا داش N4T برو ثلاثية القنوات بدقة 4K+1080+1080 من جيجابايت",
+    "title": "كاميرا داش N4T برو ثلاثية القنوات بدقة 4K+1080+1080 أمامية وداخلية وخلفية، كاميرا داش HDR وبطاقة ذاكرة 64 جيجابايت واي فاي 6 وGPS ومعالج صور ورؤية ليلية، وضع ركن السيارة 24 ساعة وشبكة 4G من DDPAI",
+    "url": "https://www.amazon.sa/dp/B0H8YNVZSS?tag=pmme06-21",
     "fee_bucket": "electronics_pc_wireless_camera_video_games_giftcard",
     "fee_rate": 0.02,
-    "estimated_commission": 2.16,
-    "ts": "2026-12-17T18:10:25+00:00",
+    "estimated_commission": 9.5998,
+    "ts": "2026-12-17T19:05:25+00:00",
     "promo_codes": [
-      "NEW20",
-      "APPX30"
+      "APPX30",
+      "NEW20"
     ],
-    "promo_line": "🎟️ كود إضافي: <b>NEW20</b> (للعملاء الجدد، 20% حتى 30 ⃁) و<b>APPX30</b> (التطبيق، 10% حتى 30 ⃁)",
-    "price": 108.0,
-    "was_price": 159.0
+    "promo_line": "🎟️ كود إضافي: <b>APPX30</b> (التطبيق، 10% حتى 30 ⃁) و<b>NEW20</b> (للعملاء الجدد، 20% حتى 30 ⃁)",
+    "price": 479.99,
+    "was_price": 579.99
   },
-  "last_template": 1,
-  "last_type": "SECURITY_CAMERA",
+  "last_template": 3,
+  "last_type": "ONBOARD_CAMERA",
   "last_fee_bucket": "electronics_pc_wireless_camera_video_games_giftcard"
 }
