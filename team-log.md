@@ -664,3 +664,4 @@
 2026-12-18 | telegram | علي+منتج | https://t.me/promoredotme/2963
 2026-12-18 | telegram | أمازون | https://t.me/promoredotme/2964
 2026-12-18 | telegram | أمازون | https://t.me/promoredotme/2965
+2026-12-18 | telegram | كوبون+osma | https://t.me/promoredotme/2966
