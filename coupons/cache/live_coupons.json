@@ -209,23 +209,6 @@
     "campaign_id": 1317
   },
   {
-    "store_name": "Victoria's Secret",
-    "store_key": "victorias-secret",
-    "code": "DTCJ",
-    "desc": "Get 10% Off On Full Price Items",
-    "terms": "",
-    "countries": [
-      "Kuwait",
-      "Qatar",
-      "Saudi Arabia",
-      "United Arab Emirates"
-    ],
-    "end_date": null,
-    "logo": "https://media.go2speed.org/brand/files/dcm/1545/thumbnails_100/Screenshot 2023-09-26 122002.png",
-    "updated_at": "2026-10-15T05:25:35.466Z",
-    "campaign_id": 1402
-  },
-  {
     "store_name": "Crocs",
     "store_key": "crocs",
     "code": "RN",
