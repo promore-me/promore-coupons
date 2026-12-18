@@ -625,3 +625,4 @@
 2026-12-18 | telegram | كوبون+foot-locker | https://t.me/promoredotme/2918
 2026-12-18 | telegram | علي+منتج | https://t.me/promoredotme/2919
 2026-12-18 | telegram | أمازون | https://t.me/promoredotme/2921
+2026-12-18 | telegram | تذكير+علي | https://t.me/promoredotme/2922

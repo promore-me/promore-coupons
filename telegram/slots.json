@@ -10694,6 +10694,18 @@
       "message_id": 2921,
       "event_id": null,
       "ts": "2026-12-18T11:35:25+03:00"
+    },
+    "2026-12-18T12:00": {
+      "kind": "event",
+      "role": "reminder",
+      "source": "aliexpress",
+      "asin": null,
+      "product_id": null,
+      "store_key": null,
+      "code": null,
+      "message_id": 2922,
+      "event_id": "aliexpress-snowfall-offers-2026-12-15",
+      "ts": "2026-12-18T12:00:25+03:00"
     }
   },
   "campaigns": {
