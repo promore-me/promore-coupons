@@ -8423,30 +8423,50 @@
       "url": "https://www.amazon.sa/dp/B0GCLCWDR4?tag=pmme06-21",
       "price": 1327.6,
       "was_price": 1999.0
+    },
+    {
+      "asin": "B0G7Y2JZ82",
+      "ts": "2026-12-18T19:46:03+00:00",
+      "discount_percent": 15,
+      "name": "كرسي كلاسيكي من ANJ لغرفة المعيشة و النوم",
+      "title": "كرسي كلاسيكي من ANJ لغرفة المعيشة و النوم و المكتب بتدليك و تدفئة و قابل للاستلقاء، مصنوع من القماش، باللون الرمادي",
+      "product_key": [
+        "كرسي",
+        "كلاسيكي",
+        "من",
+        "anj",
+        "لغرفه",
+        "المعيشه",
+        "و",
+        "النوم"
+      ],
+      "url": "https://www.amazon.sa/dp/B0G7Y2JZ82?tag=pmme06-21",
+      "price": 1099.98,
+      "was_price": 1299.99
     }
   ],
   "last_draft": {
-    "asin": "B0GCLCWDR4",
-    "template": 2,
+    "asin": "B0G7Y2JZ82",
+    "template": 0,
     "cta": null,
-    "product_type": "VIDEO_PROJECTOR",
-    "discount_percent": 34,
-    "name": "جهاز العرض الذكي D1 ماكس من اورزن المطور",
-    "title": "جهاز العرض الذكي D1 ماكس من اورزن المطور بنظام جوجل TV والدعم لدقة 4K | جهاز عرض للسينما المنزلية بسطوع فائقة يبلغ 1000 شمعة (ANSI)، وتقنية MEMC، وضبط تلقائي بالكامل، وصوت Dolby Audio بقدرة 20 واط",
-    "url": "https://www.amazon.sa/dp/B0GCLCWDR4?tag=pmme06-21",
-    "fee_bucket": "electronics_pc_wireless_camera_video_games_giftcard",
-    "fee_rate": 0.02,
-    "estimated_commission": 26.552,
-    "ts": "2026-12-18T18:00:22+00:00",
+    "product_type": "CHAIR",
+    "discount_percent": 15,
+    "name": "كرسي كلاسيكي من ANJ لغرفة المعيشة و النوم",
+    "title": "كرسي كلاسيكي من ANJ لغرفة المعيشة و النوم و المكتب بتدليك و تدفئة و قابل للاستلقاء، مصنوع من القماش، باللون الرمادي",
+    "url": "https://www.amazon.sa/dp/B0G7Y2JZ82?tag=pmme06-21",
+    "fee_bucket": "furniture_music_office_tools",
+    "fee_rate": 0.05,
+    "estimated_commission": 54.999,
+    "ts": "2026-12-18T19:46:01+00:00",
     "promo_codes": [
-      "APPX30",
-      "NEW20"
+      "NEW20",
+      "APPX30"
     ],
-    "promo_line": "🎟️ كود إضافي: <b>APPX30</b> (التطبيق، 10% حتى 30 ⃁) و<b>NEW20</b> (للعملاء الجدد، 20% حتى 30 ⃁)",
-    "price": 1327.6,
-    "was_price": 1999.0
+    "promo_line": "🎟️ كود إضافي: <b>NEW20</b> (للعملاء الجدد، 20% حتى 30 ⃁) و<b>APPX30</b> (التطبيق، 10% حتى 30 ⃁)",
+    "price": 1099.98,
+    "was_price": 1299.99
   },
-  "last_template": 2,
-  "last_type": "VIDEO_PROJECTOR",
-  "last_fee_bucket": "electronics_pc_wireless_camera_video_games_giftcard"
+  "last_template": 0,
+  "last_type": "CHAIR",
+  "last_fee_bucket": "furniture_music_office_tools"
 }
