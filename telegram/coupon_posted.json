@@ -3402,6 +3402,12 @@
       "posted_at": "2026-12-18T12:30:29+0300",
       "template_id": 3,
       "code": "NDC50"
+    },
+    {
+      "store_key": "vogacloset",
+      "posted_at": "2026-12-18T13:00:29+0300",
+      "template_id": 3,
+      "code": "FRB"
     }
   ]
 }
