@@ -8328,30 +8328,48 @@
       "url": "https://www.amazon.sa/dp/B07WYX1D4H?tag=pmme06-21",
       "price": 359.98,
       "was_price": 489.0
+    },
+    {
+      "asin": "B0BHJJCPJB",
+      "ts": "2026-12-18T15:45:45+00:00",
+      "discount_percent": 36,
+      "name": "ساعة أنالوج أوتوماتيكية للرجال من سيتيزن",
+      "title": "ساعة أنالوج أوتوماتيكية للرجال من سيتيزن",
+      "product_key": [
+        "ساعه",
+        "انالوج",
+        "اوتوماتيكيه",
+        "للرجال",
+        "من",
+        "سيتيزن"
+      ],
+      "url": "https://www.amazon.sa/dp/B0BHJJCPJB?tag=pmme06-21",
+      "price": 929.0,
+      "was_price": 1456.0
     }
   ],
   "last_draft": {
-    "asin": "B07WYX1D4H",
-    "template": 2,
+    "asin": "B0BHJJCPJB",
+    "template": 5,
     "cta": null,
-    "product_type": "MASSAGER",
-    "discount_percent": 26,
-    "name": "نيكتيك جهاز تدليك القدم من شياتسو",
-    "title": "نيكتيك جهاز تدليك القدم من شياتسو مع حرارة مهدئة، تدليك عميق للعجن، ضغط الهواء، راحة القدم والاسترخاء، للاستخدام المنزلي او المكتب",
-    "url": "https://www.amazon.sa/dp/B07WYX1D4H?tag=pmme06-21",
-    "fee_bucket": "baby_beauty_health_sports_auto",
-    "fee_rate": 0.07,
-    "estimated_commission": 25.1986,
-    "ts": "2026-12-18T15:00:22+00:00",
+    "product_type": "WATCH",
+    "discount_percent": 36,
+    "name": "ساعة أنالوج أوتوماتيكية للرجال من سيتيزن",
+    "title": "ساعة أنالوج أوتوماتيكية للرجال من سيتيزن",
+    "url": "https://www.amazon.sa/dp/B0BHJJCPJB?tag=pmme06-21",
+    "fee_bucket": "book_jewelry_watch",
+    "fee_rate": 0.08,
+    "estimated_commission": 74.32,
+    "ts": "2026-12-18T15:45:44+00:00",
     "promo_codes": [
-      "NEW20",
-      "APPX30"
+      "APPX30",
+      "NEW20"
     ],
-    "promo_line": "🎟️ كود إضافي: <b>NEW20</b> (للعملاء الجدد، 20% حتى 30 ⃁) و<b>APPX30</b> (التطبيق، 10% حتى 30 ⃁)",
-    "price": 359.98,
-    "was_price": 489.0
+    "promo_line": "🎟️ كود إضافي: <b>APPX30</b> (التطبيق، 10% حتى 30 ⃁) و<b>NEW20</b> (للعملاء الجدد، 20% حتى 30 ⃁)",
+    "price": 929.0,
+    "was_price": 1456.0
   },
-  "last_template": 2,
-  "last_type": "MASSAGER",
-  "last_fee_bucket": "baby_beauty_health_sports_auto"
+  "last_template": 5,
+  "last_type": "WATCH",
+  "last_fee_bucket": "book_jewelry_watch"
 }
