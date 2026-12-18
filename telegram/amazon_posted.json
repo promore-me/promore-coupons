@@ -8127,30 +8127,49 @@
       "url": "https://www.amazon.sa/dp/B0H6TW1B74?tag=pmme06-21",
       "price": 719.99,
       "was_price": 999.99
+    },
+    {
+      "asin": "B0H7JCZY4S",
+      "ts": "2026-12-18T08:35:27+00:00",
+      "discount_percent": 30,
+      "name": "خلاط قائم من كيتشن إن ذا بوكس",
+      "title": "خلاط قائم من كيتشن إن ذا بوكس بسعة 6 لترات و10 سرعات وقدرة 1300 واط برأس | وعاء من الستانلس ستيل سعة 6 لترات، تحكم بـ 10 سرعات للمزج، تصميم برأس مائل، يشمل خطاف العجين والخفق والمضرب",
+      "product_key": [
+        "خلاط",
+        "قايم",
+        "من",
+        "كيتشن",
+        "ان",
+        "ذا",
+        "بوكس"
+      ],
+      "url": "https://www.amazon.sa/dp/B0H7JCZY4S?tag=pmme06-21",
+      "price": 419.0,
+      "was_price": 599.0
     }
   ],
   "last_draft": {
-    "asin": "B0H6TW1B74",
-    "template": 5,
+    "asin": "B0H7JCZY4S",
+    "template": 2,
     "cta": null,
-    "product_type": "TREADMILL",
-    "discount_percent": 28,
-    "name": "جهاز مشي كهربي 4 في 1 للاستخدام المنزلي من فوساي",
-    "title": "جهاز مشي كهربي 4 في 1 للاستخدام المنزلي بسرعة تصل إلى 10 كم/ساعة، يدعم ضبط الميل حتى 9% مع شاشة ليد كاملة و12 برنامج تدريب متقطع عالي الكثافة من فوساي - محرك عديم المسفرات 2.5 حصان، يتحمل حتى 150 كجم.",
-    "url": "https://www.amazon.sa/dp/B0H6TW1B74?tag=pmme06-21",
-    "fee_bucket": "baby_beauty_health_sports_auto",
-    "fee_rate": 0.07,
-    "estimated_commission": 50.3993,
-    "ts": "2026-12-18T07:40:52+00:00",
+    "product_type": "FOOD_MIXER",
+    "discount_percent": 30,
+    "name": "خلاط قائم من كيتشن إن ذا بوكس",
+    "title": "خلاط قائم من كيتشن إن ذا بوكس بسعة 6 لترات و10 سرعات وقدرة 1300 واط برأس | وعاء من الستانلس ستيل سعة 6 لترات، تحكم بـ 10 سرعات للمزج، تصميم برأس مائل، يشمل خطاف العجين والخفق والمضرب",
+    "url": "https://www.amazon.sa/dp/B0H7JCZY4S?tag=pmme06-21",
+    "fee_bucket": "home_grocery_outdoor_appliances_pets_toys",
+    "fee_rate": 0.04,
+    "estimated_commission": 16.76,
+    "ts": "2026-12-18T08:35:25+00:00",
     "promo_codes": [
-      "NEW20",
-      "APPX30"
+      "APPX30",
+      "NEW20"
     ],
-    "promo_line": "🎟️ كود إضافي: <b>NEW20</b> (للعملاء الجدد، 20% حتى 30 ⃁) و<b>APPX30</b> (التطبيق، 10% حتى 30 ⃁)",
-    "price": 719.99,
-    "was_price": 999.99
+    "promo_line": "🎟️ كود إضافي: <b>APPX30</b> (التطبيق، 10% حتى 30 ⃁) و<b>NEW20</b> (للعملاء الجدد، 20% حتى 30 ⃁)",
+    "price": 419.0,
+    "was_price": 599.0
   },
-  "last_template": 5,
-  "last_type": "TREADMILL",
-  "last_fee_bucket": "baby_beauty_health_sports_auto"
+  "last_template": 2,
+  "last_type": "FOOD_MIXER",
+  "last_fee_bucket": "home_grocery_outdoor_appliances_pets_toys"
 }
