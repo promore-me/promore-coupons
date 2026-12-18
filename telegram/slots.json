@@ -11078,6 +11078,18 @@
       "message_id": 2958,
       "event_id": null,
       "ts": "2026-12-18T21:00:22+03:00"
+    },
+    "2026-12-18T21:15": {
+      "kind": "coupon",
+      "role": null,
+      "source": null,
+      "asin": null,
+      "product_id": null,
+      "store_key": "jeeny",
+      "code": null,
+      "message_id": 2959,
+      "event_id": null,
+      "ts": "2026-12-18T21:15:22+03:00"
     }
   },
   "campaigns": {
