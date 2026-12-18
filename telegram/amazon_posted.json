@@ -8403,30 +8403,50 @@
       "url": "https://www.amazon.sa/dp/B0F2B122XW?tag=pmme06-21",
       "price": 1249.0,
       "was_price": 1699.0
+    },
+    {
+      "asin": "B0GCLCWDR4",
+      "ts": "2026-12-18T18:00:24+00:00",
+      "discount_percent": 34,
+      "name": "جهاز العرض الذكي D1 ماكس من اورزن المطور",
+      "title": "جهاز العرض الذكي D1 ماكس من اورزن المطور بنظام جوجل TV والدعم لدقة 4K | جهاز عرض للسينما المنزلية بسطوع فائقة يبلغ 1000 شمعة (ANSI)، وتقنية MEMC، وضبط تلقائي بالكامل، وصوت Dolby Audio بقدرة 20 واط",
+      "product_key": [
+        "جهاز",
+        "العرض",
+        "الذكي",
+        "d1",
+        "ماكس",
+        "من",
+        "اورزن",
+        "المطور"
+      ],
+      "url": "https://www.amazon.sa/dp/B0GCLCWDR4?tag=pmme06-21",
+      "price": 1327.6,
+      "was_price": 1999.0
     }
   ],
   "last_draft": {
-    "asin": "B0F2B122XW",
-    "template": 4,
+    "asin": "B0GCLCWDR4",
+    "template": 2,
     "cta": null,
-    "product_type": "SPEAKERS",
-    "discount_percent": 26,
-    "name": "مكبر صوت بلوتوث محمول من جي بي ال من انكور",
-    "title": "مكبر صوت بلوتوث محمول بارتي بوكس انكور 2 مع ميكروفون لاسلكي وتقنية ايه اي بوست وبطارية تدوم 15 ساعة وأضواء ديناميكية واوراكاست وإدخال كاريوكي وجيتار ومقاوم للرذاذ IPX4 JBLPBENCORE2UK من جي بي ال",
-    "url": "https://www.amazon.sa/dp/B0F2B122XW?tag=pmme06-21",
+    "product_type": "VIDEO_PROJECTOR",
+    "discount_percent": 34,
+    "name": "جهاز العرض الذكي D1 ماكس من اورزن المطور",
+    "title": "جهاز العرض الذكي D1 ماكس من اورزن المطور بنظام جوجل TV والدعم لدقة 4K | جهاز عرض للسينما المنزلية بسطوع فائقة يبلغ 1000 شمعة (ANSI)، وتقنية MEMC، وضبط تلقائي بالكامل، وصوت Dolby Audio بقدرة 20 واط",
+    "url": "https://www.amazon.sa/dp/B0GCLCWDR4?tag=pmme06-21",
     "fee_bucket": "electronics_pc_wireless_camera_video_games_giftcard",
     "fee_rate": 0.02,
-    "estimated_commission": 24.98,
-    "ts": "2026-12-18T17:45:45+00:00",
+    "estimated_commission": 26.552,
+    "ts": "2026-12-18T18:00:22+00:00",
     "promo_codes": [
-      "NEW20",
-      "APPX30"
+      "APPX30",
+      "NEW20"
     ],
-    "promo_line": "🎟️ كود إضافي: <b>NEW20</b> (للعملاء الجدد، 20% حتى 30 ⃁) و<b>APPX30</b> (التطبيق، 10% حتى 30 ⃁)",
-    "price": 1249.0,
-    "was_price": 1699.0
+    "promo_line": "🎟️ كود إضافي: <b>APPX30</b> (التطبيق، 10% حتى 30 ⃁) و<b>NEW20</b> (للعملاء الجدد، 20% حتى 30 ⃁)",
+    "price": 1327.6,
+    "was_price": 1999.0
   },
-  "last_template": 4,
-  "last_type": "SPEAKERS",
+  "last_template": 2,
+  "last_type": "VIDEO_PROJECTOR",
   "last_fee_bucket": "electronics_pc_wireless_camera_video_games_giftcard"
 }
