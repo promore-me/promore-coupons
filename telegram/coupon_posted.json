@@ -3426,6 +3426,12 @@
       "posted_at": "2026-12-18T16:15:26+0300",
       "template_id": 3,
       "code": "DCM43"
+    },
+    {
+      "store_key": "right-bite-ksa",
+      "posted_at": "2026-12-18T17:15:26+0300",
+      "template_id": 3,
+      "code": "RSA94"
     }
   ]
 }

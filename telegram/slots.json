@@ -10894,6 +10894,18 @@
       "message_id": 2940,
       "event_id": null,
       "ts": "2026-12-18T17:00:22+03:00"
+    },
+    "2026-12-18T17:15": {
+      "kind": "coupon",
+      "role": null,
+      "source": null,
+      "asin": null,
+      "product_id": null,
+      "store_key": "right-bite-ksa",
+      "code": null,
+      "message_id": 2941,
+      "event_id": null,
+      "ts": "2026-12-18T17:15:22+03:00"
     }
   },
   "campaigns": {
