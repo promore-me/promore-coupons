@@ -597,44 +597,6 @@
     "campaign_id": 1653
   },
   {
-    "store_name": "Foot Locker",
-    "store_key": "foot-locker",
-    "code": "DZP6",
-    "desc": "Get 10% Off All Products",
-    "terms": "10% off on all products including discounted and full price items",
-    "countries": [
-      "Bahrain",
-      "Egypt",
-      "Kuwait",
-      "Qatar",
-      "Saudi Arabia",
-      "United Arab Emirates"
-    ],
-    "end_date": null,
-    "logo": "https://media.go2speed.org/brand/files/dcm/1499/thumbnails_100/footlocker-logo.png",
-    "updated_at": "2026-10-22T13:42:06.106Z",
-    "campaign_id": 1366
-  },
-  {
-    "store_name": "Foot Locker",
-    "store_key": "foot-locker",
-    "code": "DG7J",
-    "desc": "Get 10% Off All Products",
-    "terms": "10% off on all products including discounted and full price items",
-    "countries": [
-      "Bahrain",
-      "Egypt",
-      "Kuwait",
-      "Qatar",
-      "Saudi Arabia",
-      "United Arab Emirates"
-    ],
-    "end_date": null,
-    "logo": "https://media.go2speed.org/brand/files/dcm/1499/thumbnails_100/footlocker-logo.png",
-    "updated_at": "2026-10-22T13:42:06.163Z",
-    "campaign_id": 1366
-  },
-  {
     "store_name": "Raising Canes",
     "store_key": "raising-canes",
     "code": "D59JHYXW",
