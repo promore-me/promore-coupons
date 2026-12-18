@@ -8310,30 +8310,48 @@
       "url": "https://www.amazon.sa/dp/B0F4XRXMVH?tag=pmme06-21",
       "price": 110.14,
       "was_price": 188.0
+    },
+    {
+      "asin": "B07WYX1D4H",
+      "ts": "2026-12-18T15:00:23+00:00",
+      "discount_percent": 26,
+      "name": "نيكتيك جهاز تدليك القدم من شياتسو",
+      "title": "نيكتيك جهاز تدليك القدم من شياتسو مع حرارة مهدئة، تدليك عميق للعجن، ضغط الهواء، راحة القدم والاسترخاء، للاستخدام المنزلي او المكتب",
+      "product_key": [
+        "نيكتيك",
+        "جهاز",
+        "تدليك",
+        "القدم",
+        "من",
+        "شياتسو"
+      ],
+      "url": "https://www.amazon.sa/dp/B07WYX1D4H?tag=pmme06-21",
+      "price": 359.98,
+      "was_price": 489.0
     }
   ],
   "last_draft": {
-    "asin": "B0F4XRXMVH",
-    "template": 5,
+    "asin": "B07WYX1D4H",
+    "template": 2,
     "cta": null,
-    "product_type": "FABRIC_SOFTENER",
-    "discount_percent": 41,
-    "name": "منعم الملابس انستوبابلز والمعزز بالحبيبات المعطرة من داوني",
-    "title": "منعم الملابس انستوبابلز والمعزز بالحبيبات المعطرة، رائحة منعشة، 6 عبوات × 162 جرام من داوني",
-    "url": "https://www.amazon.sa/dp/B0F4XRXMVH?tag=pmme06-21",
+    "product_type": "MASSAGER",
+    "discount_percent": 26,
+    "name": "نيكتيك جهاز تدليك القدم من شياتسو",
+    "title": "نيكتيك جهاز تدليك القدم من شياتسو مع حرارة مهدئة، تدليك عميق للعجن، ضغط الهواء، راحة القدم والاسترخاء، للاستخدام المنزلي او المكتب",
+    "url": "https://www.amazon.sa/dp/B07WYX1D4H?tag=pmme06-21",
     "fee_bucket": "baby_beauty_health_sports_auto",
     "fee_rate": 0.07,
-    "estimated_commission": 7.7098,
-    "ts": "2026-12-18T14:45:22+00:00",
+    "estimated_commission": 25.1986,
+    "ts": "2026-12-18T15:00:22+00:00",
     "promo_codes": [
-      "APPX30",
-      "NEW20"
+      "NEW20",
+      "APPX30"
     ],
-    "promo_line": "🎟️ كود إضافي: <b>APPX30</b> (التطبيق، 10% حتى 30 ⃁) و<b>NEW20</b> (للعملاء الجدد، 20% حتى 30 ⃁)",
-    "price": 110.14,
-    "was_price": 188.0
+    "promo_line": "🎟️ كود إضافي: <b>NEW20</b> (للعملاء الجدد، 20% حتى 30 ⃁) و<b>APPX30</b> (التطبيق، 10% حتى 30 ⃁)",
+    "price": 359.98,
+    "was_price": 489.0
   },
-  "last_template": 5,
-  "last_type": "FABRIC_SOFTENER",
+  "last_template": 2,
+  "last_type": "MASSAGER",
   "last_fee_bucket": "baby_beauty_health_sports_auto"
 }
