@@ -8254,30 +8254,50 @@
       "url": "https://www.amazon.sa/dp/B0BBGHX9VW?tag=pmme06-21",
       "price": 144.49,
       "was_price": 169.99
+    },
+    {
+      "asin": "B0D7TDK57K",
+      "ts": "2026-12-18T13:45:52+00:00",
+      "discount_percent": 24,
+      "name": "أريكة سرير هيما منجدة مخملية من ان هاوس",
+      "title": "أريكة سرير هيما منجدة مخملية مع حامل أكواب 2 في 1 من ان هاوس، بني فاتح",
+      "product_key": [
+        "اريكه",
+        "سرير",
+        "هيما",
+        "منجده",
+        "مخمليه",
+        "من",
+        "ان",
+        "هاوس"
+      ],
+      "url": "https://www.amazon.sa/dp/B0D7TDK57K?tag=pmme06-21",
+      "price": 764.1,
+      "was_price": 999.0
     }
   ],
   "last_draft": {
-    "asin": "B0BBGHX9VW",
-    "template": 6,
+    "asin": "B0D7TDK57K",
+    "template": 1,
     "cta": null,
-    "product_type": "POWER_STRIP",
-    "discount_percent": 15,
-    "name": "توصيلة كهربائية عمودية بتصميم برج بـ 8 منافذ من زيادة",
-    "title": "توصيلة كهربائية عمودية بتصميم برج بـ 8 منافذ و3 منافذ USB، مع حماية من زيادة التيار ومفتاح تشغيل للمنزل والمكتب - كيبل توصيل بطول 5 م من تيسان | 5 Metre Extension Cable Multi Plug Socket, Surge Protected Power Strip with Switch for Home, Office",
-    "url": "https://www.amazon.sa/dp/B0BBGHX9VW?tag=pmme06-21",
-    "fee_bucket": "electronics_pc_wireless_camera_video_games_giftcard",
-    "fee_rate": 0.02,
-    "estimated_commission": 2.8898,
-    "ts": "2026-12-18T12:55:25+00:00",
+    "product_type": "SOFA",
+    "discount_percent": 24,
+    "name": "أريكة سرير هيما منجدة مخملية من ان هاوس",
+    "title": "أريكة سرير هيما منجدة مخملية مع حامل أكواب 2 في 1 من ان هاوس، بني فاتح",
+    "url": "https://www.amazon.sa/dp/B0D7TDK57K?tag=pmme06-21",
+    "fee_bucket": "home_grocery_outdoor_appliances_pets_toys",
+    "fee_rate": 0.04,
+    "estimated_commission": 30.564,
+    "ts": "2026-12-18T13:45:50+00:00",
     "promo_codes": [
-      "NEW20",
-      "APPX30"
+      "APPX30",
+      "NEW20"
     ],
-    "promo_line": "🎟️ كود إضافي: <b>NEW20</b> (للعملاء الجدد، 20% حتى 30 ⃁) و<b>APPX30</b> (التطبيق، 10% حتى 30 ⃁)",
-    "price": 144.49,
-    "was_price": 169.99
+    "promo_line": "🎟️ كود إضافي: <b>APPX30</b> (التطبيق، 10% حتى 30 ⃁) و<b>NEW20</b> (للعملاء الجدد، 20% حتى 30 ⃁)",
+    "price": 764.1,
+    "was_price": 999.0
   },
-  "last_template": 6,
-  "last_type": "POWER_STRIP",
-  "last_fee_bucket": "electronics_pc_wireless_camera_video_games_giftcard"
+  "last_template": 1,
+  "last_type": "SOFA",
+  "last_fee_bucket": "home_grocery_outdoor_appliances_pets_toys"
 }
