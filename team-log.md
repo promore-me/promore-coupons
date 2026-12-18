@@ -626,3 +626,4 @@
 2026-12-18 | telegram | علي+منتج | https://t.me/promoredotme/2919
 2026-12-18 | telegram | أمازون | https://t.me/promoredotme/2921
 2026-12-18 | telegram | تذكير+علي | https://t.me/promoredotme/2922
+2026-12-18 | telegram | كوبون+noon | https://t.me/promoredotme/2923
