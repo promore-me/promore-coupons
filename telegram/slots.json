@@ -11030,6 +11030,18 @@
       "message_id": 2954,
       "event_id": null,
       "ts": "2026-12-18T20:00:22+03:00"
+    },
+    "2026-12-18T20:15": {
+      "kind": "coupon",
+      "role": null,
+      "source": null,
+      "asin": null,
+      "product_id": null,
+      "store_key": "crocs",
+      "code": null,
+      "message_id": 2955,
+      "event_id": null,
+      "ts": "2026-12-18T20:15:22+03:00"
     }
   },
   "campaigns": {
