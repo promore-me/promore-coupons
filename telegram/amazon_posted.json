@@ -8168,33 +8168,55 @@
       "was_price": 838.35
     },
     {
+      "asin": "B0GTQZW3VG",
+      "ts": "2026-12-18T11:35:49+00:00",
+      "discount_percent": 15,
+      "name": "ماكينة نقش وقطع بالليزر M2 بقدرة 10 واط من xTool",
+      "title": "ماكينة نقش وقطع بالليزر M2 بقدرة 10 واط، كاميرتين مدمجتين، تصميم مغلق آمن من الفئة الأولى للأعمال اليدوية والمشروعات المنزلية، تدعم النقش بالليزر على الخشب والجلد واللباد والأقمشة والورق من xTool",
+      "product_key": [
+        "ماكينه",
+        "نقش",
+        "قطع",
+        "بالليزر",
+        "m2",
+        "بقدره",
+        "10",
+        "واط",
+        "من",
+        "xtool"
+      ],
+      "url": "https://www.amazon.sa/dp/B0GTQZW3VG?tag=pmme06-21",
+      "price": 2151.94,
+      "was_price": 2539.0
+    },
+    {
       "asin": "B0BXP7TBJY",
       "ts": "2026-12-18T12:30:25+03:00",
       "message_id": 2924
     }
   ],
   "last_draft": {
-    "asin": "B0DWJTV3J5",
-    "template": 4,
+    "asin": "B0GTQZW3VG",
+    "template": 2,
     "cta": null,
-    "product_type": "WEARABLE_COMPUTER",
-    "discount_percent": 20,
-    "name": "خاتم ذكي رفيع للغاية الجيل الثاني من رينجكون",
-    "title": "خاتم ذكي رفيع للغاية الجيل الثاني اير من رينجكون، فضي، مقاس 9 | بدون اشتراك؛ بطارية تصل إلى 10 أيام؛ جهاز تتبع اللياقة البدنية/النوم/الإجهاد/الموارد البشرية للنساء والرجال؛ يعمل مع اندرويد",
-    "url": "https://www.amazon.sa/dp/B0DWJTV3J5?tag=pmme06-21",
-    "fee_bucket": "baby_beauty_health_sports_auto",
-    "fee_rate": 0.07,
-    "estimated_commission": 46.984,
-    "ts": "2026-12-18T10:46:03+00:00",
+    "product_type": "TOOLS",
+    "discount_percent": 15,
+    "name": "ماكينة نقش وقطع بالليزر M2 بقدرة 10 واط من xTool",
+    "title": "ماكينة نقش وقطع بالليزر M2 بقدرة 10 واط، كاميرتين مدمجتين، تصميم مغلق آمن من الفئة الأولى للأعمال اليدوية والمشروعات المنزلية، تدعم النقش بالليزر على الخشب والجلد واللباد والأقمشة والورق من xTool",
+    "url": "https://www.amazon.sa/dp/B0GTQZW3VG?tag=pmme06-21",
+    "fee_bucket": "furniture_music_office_tools",
+    "fee_rate": 0.05,
+    "estimated_commission": 107.597,
+    "ts": "2026-12-18T11:35:47+00:00",
     "promo_codes": [
-      "NEW20",
-      "APPX30"
+      "APPX30",
+      "NEW20"
     ],
-    "promo_line": "🎟️ كود إضافي: <b>NEW20</b> (للعملاء الجدد، 20% حتى 30 ⃁) و<b>APPX30</b> (التطبيق، 10% حتى 30 ⃁)",
-    "price": 671.2,
-    "was_price": 838.35
+    "promo_line": "🎟️ كود إضافي: <b>APPX30</b> (التطبيق، 10% حتى 30 ⃁) و<b>NEW20</b> (للعملاء الجدد، 20% حتى 30 ⃁)",
+    "price": 2151.94,
+    "was_price": 2539.0
   },
-  "last_template": 4,
-  "last_type": "WEARABLE_COMPUTER",
-  "last_fee_bucket": "baby_beauty_health_sports_auto"
+  "last_template": 2,
+  "last_type": "TOOLS",
+  "last_fee_bucket": "furniture_music_office_tools"
 }
