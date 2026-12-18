@@ -8274,30 +8274,46 @@
       "url": "https://www.amazon.sa/dp/B0D7TDK57K?tag=pmme06-21",
       "price": 764.1,
       "was_price": 999.0
+    },
+    {
+      "asin": "B0CFPL6CFY",
+      "ts": "2026-12-18T14:00:23+00:00",
+      "discount_percent": 45,
+      "name": "جهاز Amazon Kindle Paperwhite",
+      "title": "جهاز Amazon Kindle Paperwhite بسعة 16 جيجابايت (إصدار 2024) – شاشة مقاس 7 بوصات مضادة للوهج وبطارية تدوم لأسابيع – لون أسود",
+      "product_key": [
+        "جهاز",
+        "amazon",
+        "kindle",
+        "paperwhite"
+      ],
+      "url": "https://www.amazon.sa/dp/B0CFPL6CFY?tag=pmme06-21",
+      "price": 519.0,
+      "was_price": 949.0
     }
   ],
   "last_draft": {
-    "asin": "B0D7TDK57K",
-    "template": 1,
+    "asin": "B0CFPL6CFY",
+    "template": 6,
     "cta": null,
-    "product_type": "SOFA",
-    "discount_percent": 24,
-    "name": "أريكة سرير هيما منجدة مخملية من ان هاوس",
-    "title": "أريكة سرير هيما منجدة مخملية مع حامل أكواب 2 في 1 من ان هاوس، بني فاتح",
-    "url": "https://www.amazon.sa/dp/B0D7TDK57K?tag=pmme06-21",
-    "fee_bucket": "home_grocery_outdoor_appliances_pets_toys",
-    "fee_rate": 0.04,
-    "estimated_commission": 30.564,
-    "ts": "2026-12-18T13:45:50+00:00",
+    "product_type": "AMAZON_BOOK_READER",
+    "discount_percent": 45,
+    "name": "جهاز Amazon Kindle Paperwhite",
+    "title": "جهاز Amazon Kindle Paperwhite بسعة 16 جيجابايت (إصدار 2024) – شاشة مقاس 7 بوصات مضادة للوهج وبطارية تدوم لأسابيع – لون أسود",
+    "url": "https://www.amazon.sa/dp/B0CFPL6CFY?tag=pmme06-21",
+    "fee_bucket": "electronics_pc_wireless_camera_video_games_giftcard",
+    "fee_rate": 0.02,
+    "estimated_commission": 10.38,
+    "ts": "2026-12-18T14:00:22+00:00",
     "promo_codes": [
-      "APPX30",
-      "NEW20"
+      "NEW20",
+      "APPX30"
     ],
-    "promo_line": "🎟️ كود إضافي: <b>APPX30</b> (التطبيق، 10% حتى 30 ⃁) و<b>NEW20</b> (للعملاء الجدد، 20% حتى 30 ⃁)",
-    "price": 764.1,
-    "was_price": 999.0
+    "promo_line": "🎟️ كود إضافي: <b>NEW20</b> (للعملاء الجدد، 20% حتى 30 ⃁) و<b>APPX30</b> (التطبيق، 10% حتى 30 ⃁)",
+    "price": 519.0,
+    "was_price": 949.0
   },
-  "last_template": 1,
-  "last_type": "SOFA",
-  "last_fee_bucket": "home_grocery_outdoor_appliances_pets_toys"
+  "last_template": 6,
+  "last_type": "AMAZON_BOOK_READER",
+  "last_fee_bucket": "electronics_pc_wireless_camera_video_games_giftcard"
 }
