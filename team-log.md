@@ -634,3 +634,4 @@
 2026-12-18 | telegram | علي+منتج | https://t.me/promoredotme/2930
 2026-12-18 | telegram | أمازون | https://t.me/promoredotme/2931
 2026-12-18 | telegram | أمازون | https://t.me/promoredotme/2932
+2026-12-18 | telegram | كوبون+sun-and-sand-sports | https://t.me/promoredotme/2933
