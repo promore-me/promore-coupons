@@ -8462,30 +8462,47 @@
       "url": "https://www.amazon.sa/dp/B0FPXFJKPN?tag=pmme06-21",
       "price": 409.0,
       "was_price": 549.0
+    },
+    {
+      "asin": "B0FKMY2K9C",
+      "ts": "2026-12-18T21:45:45+00:00",
+      "discount_percent": 42,
+      "name": "مسحوق غسيل الملابس من تايد",
+      "title": "مسحوق غسيل الملابس بقوة ثلاثية ورائحة اللافندر من تايد، 8 كجم",
+      "product_key": [
+        "مسحوق",
+        "غسيل",
+        "الملابس",
+        "من",
+        "تايد"
+      ],
+      "url": "https://www.amazon.sa/dp/B0FKMY2K9C?tag=pmme06-21",
+      "price": 55.95,
+      "was_price": 96.21
     }
   ],
   "last_draft": {
-    "asin": "B0FPXFJKPN",
-    "template": 4,
+    "asin": "B0FKMY2K9C",
+    "template": 1,
     "cta": null,
-    "product_type": "TOY_BUILDING_BLOCK",
-    "discount_percent": 26,
-    "name": "ليغو آرت مناظر أزهار الكرز اليابانية 31218",
-    "title": "ليغو آرت مناظر أزهار الكرز اليابانية 31218 | لوحة جدارية ثلاثية الأبعاد، مجموعة بناء للبالغين، ديكور فني ياباني، نشاط يبعث على الاسترخاء، هدية لهواة الفن، ١٨٩٢ قطعة",
-    "url": "https://www.amazon.sa/dp/B0FPXFJKPN?tag=pmme06-21",
-    "fee_bucket": "home_grocery_outdoor_appliances_pets_toys",
-    "fee_rate": 0.04,
-    "estimated_commission": 16.36,
-    "ts": "2026-12-18T20:00:22+00:00",
+    "product_type": "LAUNDRY_DETERGENT",
+    "discount_percent": 42,
+    "name": "مسحوق غسيل الملابس من تايد",
+    "title": "مسحوق غسيل الملابس بقوة ثلاثية ورائحة اللافندر من تايد، 8 كجم",
+    "url": "https://www.amazon.sa/dp/B0FKMY2K9C?tag=pmme06-21",
+    "fee_bucket": "baby_beauty_health_sports_auto",
+    "fee_rate": 0.07,
+    "estimated_commission": 3.9165,
+    "ts": "2026-12-18T21:45:43+00:00",
     "promo_codes": [
-      "APPX30",
-      "NEW20"
+      "NEW20",
+      "APPX30"
     ],
-    "promo_line": "🎟️ كود إضافي: <b>APPX30</b> (التطبيق، 10% حتى 30 ⃁) و<b>NEW20</b> (للعملاء الجدد، 20% حتى 30 ⃁)",
-    "price": 409.0,
-    "was_price": 549.0
+    "promo_line": "🎟️ كود إضافي: <b>NEW20</b> (للعملاء الجدد، 20% حتى 30 ⃁) و<b>APPX30</b> (التطبيق، 10% حتى 30 ⃁)",
+    "price": 55.95,
+    "was_price": 96.21
   },
-  "last_template": 4,
-  "last_type": "TOY_BUILDING_BLOCK",
-  "last_fee_bucket": "home_grocery_outdoor_appliances_pets_toys"
+  "last_template": 1,
+  "last_type": "LAUNDRY_DETERGENT",
+  "last_fee_bucket": "baby_beauty_health_sports_auto"
 }
