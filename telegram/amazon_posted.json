@@ -8105,30 +8105,52 @@
       "url": "https://www.amazon.sa/dp/B0GH2CF49Y?tag=pmme06-21",
       "price": 259.93,
       "was_price": 319.99
+    },
+    {
+      "asin": "B0H6TW1B74",
+      "ts": "2026-12-18T07:40:53+00:00",
+      "discount_percent": 28,
+      "name": "جهاز مشي كهربي 4 في 1 للاستخدام المنزلي من فوساي",
+      "title": "جهاز مشي كهربي 4 في 1 للاستخدام المنزلي بسرعة تصل إلى 10 كم/ساعة، يدعم ضبط الميل حتى 9% مع شاشة ليد كاملة و12 برنامج تدريب متقطع عالي الكثافة من فوساي - محرك عديم المسفرات 2.5 حصان، يتحمل حتى 150 كجم.",
+      "product_key": [
+        "جهاز",
+        "مشي",
+        "كهربي",
+        "4",
+        "في",
+        "1",
+        "للاستخدام",
+        "المنزلي",
+        "من",
+        "فوساي"
+      ],
+      "url": "https://www.amazon.sa/dp/B0H6TW1B74?tag=pmme06-21",
+      "price": 719.99,
+      "was_price": 999.99
     }
   ],
   "last_draft": {
-    "asin": "B0GH2CF49Y",
-    "template": 3,
+    "asin": "B0H6TW1B74",
+    "template": 5,
     "cta": null,
-    "product_type": "MONITOR",
-    "discount_percent": 19,
-    "name": "شاشة كمبيوتر مسطحة FHD 100Hz من كروا",
-    "title": "شاشة كمبيوتر مسطحة FHD 100Hz مقاس 22 انش من كروا (1920x1080) | شاشات كمبيوتر 1080P 100% sRGB 0.5 مللي ثانية MPRT تصميم رفيع للغاية مناسب للاستخدام المنزلي والمكتبي، لون أبيض",
-    "url": "https://www.amazon.sa/dp/B0GH2CF49Y?tag=pmme06-21",
-    "fee_bucket": "electronics_pc_wireless_camera_video_games_giftcard",
-    "fee_rate": 0.02,
-    "estimated_commission": 5.1986,
-    "ts": "2026-12-17T20:55:26+00:00",
+    "product_type": "TREADMILL",
+    "discount_percent": 28,
+    "name": "جهاز مشي كهربي 4 في 1 للاستخدام المنزلي من فوساي",
+    "title": "جهاز مشي كهربي 4 في 1 للاستخدام المنزلي بسرعة تصل إلى 10 كم/ساعة، يدعم ضبط الميل حتى 9% مع شاشة ليد كاملة و12 برنامج تدريب متقطع عالي الكثافة من فوساي - محرك عديم المسفرات 2.5 حصان، يتحمل حتى 150 كجم.",
+    "url": "https://www.amazon.sa/dp/B0H6TW1B74?tag=pmme06-21",
+    "fee_bucket": "baby_beauty_health_sports_auto",
+    "fee_rate": 0.07,
+    "estimated_commission": 50.3993,
+    "ts": "2026-12-18T07:40:52+00:00",
     "promo_codes": [
-      "APPX30",
-      "NEW20"
+      "NEW20",
+      "APPX30"
     ],
-    "promo_line": "🎟️ كود إضافي: <b>APPX30</b> (التطبيق، 10% حتى 30 ⃁) و<b>NEW20</b> (للعملاء الجدد، 20% حتى 30 ⃁)",
-    "price": 259.93,
-    "was_price": 319.99
+    "promo_line": "🎟️ كود إضافي: <b>NEW20</b> (للعملاء الجدد، 20% حتى 30 ⃁) و<b>APPX30</b> (التطبيق، 10% حتى 30 ⃁)",
+    "price": 719.99,
+    "was_price": 999.99
   },
-  "last_template": 3,
-  "last_type": "MONITOR",
-  "last_fee_bucket": "electronics_pc_wireless_camera_video_games_giftcard"
+  "last_template": 5,
+  "last_type": "TREADMILL",
+  "last_fee_bucket": "baby_beauty_health_sports_auto"
 }
