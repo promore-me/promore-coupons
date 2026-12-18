@@ -8190,33 +8190,53 @@
       "was_price": 2539.0
     },
     {
+      "asin": "B0FT3ZBJSZ",
+      "ts": "2026-12-18T11:50:27+00:00",
+      "discount_percent": 50,
+      "name": "حذاء رياضي اديزيرو بيسر للجري للرجال من اديداس",
+      "title": "حذاء رياضي اديزيرو بيسر للجري للرجال من اديداس",
+      "product_key": [
+        "حذاء",
+        "رياضي",
+        "اديزيرو",
+        "بيسر",
+        "للجري",
+        "للرجال",
+        "من",
+        "اديداس"
+      ],
+      "url": "https://www.amazon.sa/dp/B0FT3ZBJSZ?tag=pmme06-21",
+      "price": 250.0,
+      "was_price": 499.0
+    },
+    {
       "asin": "B0BXP7TBJY",
       "ts": "2026-12-18T12:30:25+03:00",
       "message_id": 2924
     }
   ],
   "last_draft": {
-    "asin": "B0GTQZW3VG",
-    "template": 2,
+    "asin": "B0FT3ZBJSZ",
+    "template": 6,
     "cta": null,
-    "product_type": "TOOLS",
-    "discount_percent": 15,
-    "name": "ماكينة نقش وقطع بالليزر M2 بقدرة 10 واط من xTool",
-    "title": "ماكينة نقش وقطع بالليزر M2 بقدرة 10 واط، كاميرتين مدمجتين، تصميم مغلق آمن من الفئة الأولى للأعمال اليدوية والمشروعات المنزلية، تدعم النقش بالليزر على الخشب والجلد واللباد والأقمشة والورق من xTool",
-    "url": "https://www.amazon.sa/dp/B0GTQZW3VG?tag=pmme06-21",
-    "fee_bucket": "furniture_music_office_tools",
-    "fee_rate": 0.05,
-    "estimated_commission": 107.597,
-    "ts": "2026-12-18T11:35:47+00:00",
+    "product_type": "SHOES",
+    "discount_percent": 50,
+    "name": "حذاء رياضي اديزيرو بيسر للجري للرجال من اديداس",
+    "title": "حذاء رياضي اديزيرو بيسر للجري للرجال من اديداس",
+    "url": "https://www.amazon.sa/dp/B0FT3ZBJSZ?tag=pmme06-21",
+    "fee_bucket": "luggage_apparel_shoes",
+    "fee_rate": 0.09,
+    "estimated_commission": 22.5,
+    "ts": "2026-12-18T11:50:26+00:00",
     "promo_codes": [
-      "APPX30",
-      "NEW20"
+      "NEW20",
+      "APPX30"
     ],
-    "promo_line": "🎟️ كود إضافي: <b>APPX30</b> (التطبيق، 10% حتى 30 ⃁) و<b>NEW20</b> (للعملاء الجدد، 20% حتى 30 ⃁)",
-    "price": 2151.94,
-    "was_price": 2539.0
+    "promo_line": "🎟️ كود إضافي: <b>NEW20</b> (للعملاء الجدد، 20% حتى 30 ⃁) و<b>APPX30</b> (التطبيق، 10% حتى 30 ⃁)",
+    "price": 250.0,
+    "was_price": 499.0
   },
-  "last_template": 2,
-  "last_type": "TOOLS",
-  "last_fee_bucket": "furniture_music_office_tools"
+  "last_template": 6,
+  "last_type": "SHOES",
+  "last_fee_bucket": "luggage_apparel_shoes"
 }
