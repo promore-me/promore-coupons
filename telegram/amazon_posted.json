@@ -8443,30 +8443,49 @@
       "url": "https://www.amazon.sa/dp/B0G7Y2JZ82?tag=pmme06-21",
       "price": 1099.98,
       "was_price": 1299.99
+    },
+    {
+      "asin": "B0FPXFJKPN",
+      "ts": "2026-12-18T20:00:23+00:00",
+      "discount_percent": 26,
+      "name": "ليغو آرت مناظر أزهار الكرز اليابانية 31218",
+      "title": "ليغو آرت مناظر أزهار الكرز اليابانية 31218 | لوحة جدارية ثلاثية الأبعاد، مجموعة بناء للبالغين، ديكور فني ياباني، نشاط يبعث على الاسترخاء، هدية لهواة الفن، ١٨٩٢ قطعة",
+      "product_key": [
+        "ليغو",
+        "ارت",
+        "مناظر",
+        "ازهار",
+        "الكرز",
+        "اليابانيه",
+        "31218"
+      ],
+      "url": "https://www.amazon.sa/dp/B0FPXFJKPN?tag=pmme06-21",
+      "price": 409.0,
+      "was_price": 549.0
     }
   ],
   "last_draft": {
-    "asin": "B0G7Y2JZ82",
-    "template": 0,
+    "asin": "B0FPXFJKPN",
+    "template": 4,
     "cta": null,
-    "product_type": "CHAIR",
-    "discount_percent": 15,
-    "name": "كرسي كلاسيكي من ANJ لغرفة المعيشة و النوم",
-    "title": "كرسي كلاسيكي من ANJ لغرفة المعيشة و النوم و المكتب بتدليك و تدفئة و قابل للاستلقاء، مصنوع من القماش، باللون الرمادي",
-    "url": "https://www.amazon.sa/dp/B0G7Y2JZ82?tag=pmme06-21",
-    "fee_bucket": "furniture_music_office_tools",
-    "fee_rate": 0.05,
-    "estimated_commission": 54.999,
-    "ts": "2026-12-18T19:46:01+00:00",
+    "product_type": "TOY_BUILDING_BLOCK",
+    "discount_percent": 26,
+    "name": "ليغو آرت مناظر أزهار الكرز اليابانية 31218",
+    "title": "ليغو آرت مناظر أزهار الكرز اليابانية 31218 | لوحة جدارية ثلاثية الأبعاد، مجموعة بناء للبالغين، ديكور فني ياباني، نشاط يبعث على الاسترخاء، هدية لهواة الفن، ١٨٩٢ قطعة",
+    "url": "https://www.amazon.sa/dp/B0FPXFJKPN?tag=pmme06-21",
+    "fee_bucket": "home_grocery_outdoor_appliances_pets_toys",
+    "fee_rate": 0.04,
+    "estimated_commission": 16.36,
+    "ts": "2026-12-18T20:00:22+00:00",
     "promo_codes": [
-      "NEW20",
-      "APPX30"
+      "APPX30",
+      "NEW20"
     ],
-    "promo_line": "🎟️ كود إضافي: <b>NEW20</b> (للعملاء الجدد، 20% حتى 30 ⃁) و<b>APPX30</b> (التطبيق، 10% حتى 30 ⃁)",
-    "price": 1099.98,
-    "was_price": 1299.99
+    "promo_line": "🎟️ كود إضافي: <b>APPX30</b> (التطبيق، 10% حتى 30 ⃁) و<b>NEW20</b> (للعملاء الجدد، 20% حتى 30 ⃁)",
+    "price": 409.0,
+    "was_price": 549.0
   },
-  "last_template": 0,
-  "last_type": "CHAIR",
-  "last_fee_bucket": "furniture_music_office_tools"
+  "last_template": 4,
+  "last_type": "TOY_BUILDING_BLOCK",
+  "last_fee_bucket": "home_grocery_outdoor_appliances_pets_toys"
 }
