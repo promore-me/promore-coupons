@@ -8381,30 +8381,52 @@
       "url": "https://www.amazon.sa/dp/B0G393WVZD?tag=pmme06-21",
       "price": 799.99,
       "was_price": 999.99
+    },
+    {
+      "asin": "B0F2B122XW",
+      "ts": "2026-12-18T17:45:46+00:00",
+      "discount_percent": 26,
+      "name": "مكبر صوت بلوتوث محمول من جي بي ال من انكور",
+      "title": "مكبر صوت بلوتوث محمول بارتي بوكس انكور 2 مع ميكروفون لاسلكي وتقنية ايه اي بوست وبطارية تدوم 15 ساعة وأضواء ديناميكية واوراكاست وإدخال كاريوكي وجيتار ومقاوم للرذاذ IPX4 JBLPBENCORE2UK من جي بي ال",
+      "product_key": [
+        "مكبر",
+        "صوت",
+        "بلوتوث",
+        "محمول",
+        "من",
+        "جي",
+        "بي",
+        "ال",
+        "من",
+        "انكور"
+      ],
+      "url": "https://www.amazon.sa/dp/B0F2B122XW?tag=pmme06-21",
+      "price": 1249.0,
+      "was_price": 1699.0
     }
   ],
   "last_draft": {
-    "asin": "B0G393WVZD",
-    "template": 1,
+    "asin": "B0F2B122XW",
+    "template": 4,
     "cta": null,
-    "product_type": "TREADMILL",
-    "discount_percent": 20,
-    "name": "جهاز سير كهربائي ذكي ووكينج باد من روفيفوتا",
-    "title": "جهاز سير كهربائي ذكي ووكينج باد 3 في 1 ومزدوج الطي، أجهزة سير قابلة للطي للمنزل والمكتب، جهاز سير هادئ بقدرة 3 حصان وسعة حمولة 154.2 كجم مزود بتطبيق للتحكم وجهاز تحكم عن بعد من روفيفوتا",
-    "url": "https://www.amazon.sa/dp/B0G393WVZD?tag=pmme06-21",
-    "fee_bucket": "baby_beauty_health_sports_auto",
-    "fee_rate": 0.07,
-    "estimated_commission": 55.9993,
-    "ts": "2026-12-18T17:00:22+00:00",
+    "product_type": "SPEAKERS",
+    "discount_percent": 26,
+    "name": "مكبر صوت بلوتوث محمول من جي بي ال من انكور",
+    "title": "مكبر صوت بلوتوث محمول بارتي بوكس انكور 2 مع ميكروفون لاسلكي وتقنية ايه اي بوست وبطارية تدوم 15 ساعة وأضواء ديناميكية واوراكاست وإدخال كاريوكي وجيتار ومقاوم للرذاذ IPX4 JBLPBENCORE2UK من جي بي ال",
+    "url": "https://www.amazon.sa/dp/B0F2B122XW?tag=pmme06-21",
+    "fee_bucket": "electronics_pc_wireless_camera_video_games_giftcard",
+    "fee_rate": 0.02,
+    "estimated_commission": 24.98,
+    "ts": "2026-12-18T17:45:45+00:00",
     "promo_codes": [
-      "APPX30",
-      "NEW20"
+      "NEW20",
+      "APPX30"
     ],
-    "promo_line": "🎟️ كود إضافي: <b>APPX30</b> (التطبيق، 10% حتى 30 ⃁) و<b>NEW20</b> (للعملاء الجدد، 20% حتى 30 ⃁)",
-    "price": 799.99,
-    "was_price": 999.99
+    "promo_line": "🎟️ كود إضافي: <b>NEW20</b> (للعملاء الجدد، 20% حتى 30 ⃁) و<b>APPX30</b> (التطبيق، 10% حتى 30 ⃁)",
+    "price": 1249.0,
+    "was_price": 1699.0
   },
-  "last_template": 1,
-  "last_type": "TREADMILL",
-  "last_fee_bucket": "baby_beauty_health_sports_auto"
+  "last_template": 4,
+  "last_type": "SPEAKERS",
+  "last_fee_bucket": "electronics_pc_wireless_camera_video_games_giftcard"
 }
