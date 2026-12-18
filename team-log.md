@@ -667,3 +667,4 @@
 2026-12-18 | telegram | كوبون+osma | https://t.me/promoredotme/2966
 2026-12-18 | telegram | علي+منتج | https://t.me/promoredotme/2967
 2026-12-19 | telegram | كوبون+namshi | https://t.me/promoredotme/2968
+2026-12-19 | telegram | علي+منتج | https://t.me/promoredotme/2969
