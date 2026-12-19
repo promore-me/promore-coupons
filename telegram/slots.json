@@ -11450,6 +11450,18 @@
       "message_id": 2992,
       "event_id": null,
       "ts": "2026-12-19T17:20:22+03:00"
+    },
+    "2026-12-19T17:45": {
+      "kind": "amazon",
+      "role": null,
+      "source": null,
+      "asin": "B09BR8CCSS",
+      "product_id": null,
+      "store_key": null,
+      "code": null,
+      "message_id": 2993,
+      "event_id": null,
+      "ts": "2026-12-19T17:50:22+03:00"
     }
   },
   "campaigns": {

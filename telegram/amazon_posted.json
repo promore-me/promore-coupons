@@ -8592,30 +8592,50 @@
       "asin": "B01ED2X73C",
       "ts": "2026-12-19T12:30:23+03:00",
       "message_id": 2979
+    },
+    {
+      "asin": "B09BR8CCSS",
+      "ts": "2026-12-19T14:50:54+00:00",
+      "discount_percent": 16,
+      "name": "هاي بوي سكوتر كهربائي للبالغين من اس ماكس",
+      "title": "هاي بوي سكوتر كهربائي للبالغين من اس 2 ماكس، مدى طويل 65 كم، محرك 500 واط، سرعة قصوى 30 كم/ساعة، فرامل مزدوجة، تحكم عن طريق التطبيق",
+      "product_key": [
+        "هاي",
+        "بوي",
+        "سكوتر",
+        "كهربايي",
+        "للبالغين",
+        "من",
+        "اس",
+        "ماكس"
+      ],
+      "url": "https://www.amazon.sa/dp/B09BR8CCSS?tag=pmme06-21",
+      "price": 1650.21,
+      "was_price": 1959.99
     }
   ],
   "last_draft": {
-    "asin": "B01M4HCCZQ",
-    "template": 4,
+    "asin": "B09BR8CCSS",
+    "template": 1,
     "cta": null,
-    "product_type": "INCONTINENCE_PROTECTOR",
-    "discount_percent": 29,
-    "name": "هجيز العناية الفائقة حفائض حديثي الولادة",
-    "title": "هجيز العناية الفائقة حفائض حديثي الولادة مقاس 2 (4 - 6 كجم) 64 حفاضة",
-    "url": "https://www.amazon.sa/dp/B01M4HCCZQ?tag=pmme06-21",
-    "fee_bucket": "baby_beauty_health_sports_auto",
-    "fee_rate": 0.07,
-    "estimated_commission": 4.0677,
-    "ts": "2026-12-19T11:55:22+00:00",
+    "product_type": "SCOOTER",
+    "discount_percent": 16,
+    "name": "هاي بوي سكوتر كهربائي للبالغين من اس ماكس",
+    "title": "هاي بوي سكوتر كهربائي للبالغين من اس 2 ماكس، مدى طويل 65 كم، محرك 500 واط، سرعة قصوى 30 كم/ساعة، فرامل مزدوجة، تحكم عن طريق التطبيق",
+    "url": "https://www.amazon.sa/dp/B09BR8CCSS?tag=pmme06-21",
+    "fee_bucket": "book_jewelry_watch",
+    "fee_rate": 0.08,
+    "estimated_commission": 132.0168,
+    "ts": "2026-12-19T14:50:52+00:00",
     "promo_codes": [
-      "NEW20",
-      "APPX30"
+      "APPX30",
+      "NEW20"
     ],
-    "promo_line": "🎟️ كود إضافي: <b>NEW20</b> (للعملاء الجدد، 20% حتى 30 ⃁) و<b>APPX30</b> (التطبيق، 10% حتى 30 ⃁)",
-    "price": 58.11,
-    "was_price": 81.95
+    "promo_line": "🎟️ كود إضافي: <b>APPX30</b> (التطبيق، 10% حتى 30 ⃁) و<b>NEW20</b> (للعملاء الجدد، 20% حتى 30 ⃁)",
+    "price": 1650.21,
+    "was_price": 1959.99
   },
-  "last_template": 4,
-  "last_type": "INCONTINENCE_PROTECTOR",
-  "last_fee_bucket": "baby_beauty_health_sports_auto"
+  "last_template": 1,
+  "last_type": "SCOOTER",
+  "last_fee_bucket": "book_jewelry_watch"
 }

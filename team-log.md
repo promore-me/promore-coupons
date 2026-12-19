@@ -688,3 +688,4 @@
 2026-12-19 | telegram | كوبون+sun-and-sand-sports | https://t.me/promoredotme/2989
 2026-12-19 | telegram | كوبون+under-armour | https://t.me/promoredotme/2991
 2026-12-19 | telegram | كوبون+metro-brazil | https://t.me/promoredotme/2992
+2026-12-19 | telegram | أمازون | https://t.me/promoredotme/2993
