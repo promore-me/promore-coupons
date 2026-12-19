@@ -11474,6 +11474,18 @@
       "message_id": 2994,
       "event_id": null,
       "ts": "2026-12-19T18:05:22+03:00"
+    },
+    "2026-12-19T18:15": {
+      "kind": "coupon",
+      "role": null,
+      "source": null,
+      "asin": null,
+      "product_id": null,
+      "store_key": "squatwolf",
+      "code": null,
+      "message_id": 2995,
+      "event_id": null,
+      "ts": "2026-12-19T18:20:22+03:00"
     }
   },
   "campaigns": {
