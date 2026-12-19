@@ -681,3 +681,4 @@
 2026-12-19 | telegram | أمازون | https://t.me/promoredotme/2981
 2026-12-19 | telegram | كوبون+noon | https://t.me/promoredotme/2983
 2026-12-19 | telegram | علي+منتج | https://t.me/promoredotme/2984
+2026-12-19 | telegram | أمازون | https://t.me/promoredotme/2985

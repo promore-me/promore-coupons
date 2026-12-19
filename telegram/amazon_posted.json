@@ -8533,33 +8533,53 @@
       "was_price": 4799.0
     },
     {
+      "asin": "B081MD2CMW",
+      "ts": "2026-12-19T10:50:23+00:00",
+      "discount_percent": 34,
+      "name": "كلينكس ورق مطبخ مناشف رول امتصاص عالي 3",
+      "title": "كلينكس ورق مطبخ مناشف رول امتصاص عالي 3 طبقات حزمة من 24 * 50 منديل",
+      "product_key": [
+        "كلينكس",
+        "ورق",
+        "مطبخ",
+        "مناشف",
+        "رول",
+        "امتصاص",
+        "عالي",
+        "3"
+      ],
+      "url": "https://www.amazon.sa/dp/B081MD2CMW?tag=pmme06-21",
+      "price": 88.95,
+      "was_price": 134.95
+    },
+    {
       "asin": "B01ED2X73C",
       "ts": "2026-12-19T12:30:23+03:00",
       "message_id": 2979
     }
   ],
   "last_draft": {
-    "asin": "B0F4WL1YKB",
-    "template": 6,
+    "asin": "B081MD2CMW",
+    "template": 5,
     "cta": null,
-    "product_type": "ROBOTIC_VACUUM_CLEANER",
-    "discount_percent": 61,
-    "name": "مكنسة كهربائية روبوتية من إيكوفاكس",
-    "title": "مكنسة كهربائية روبوتية من إيكوفاكس بشفط 15000 باسكال و زيرو تانجل 2.0 و كاميرا فيديو مباشر للسجاد تعمل بالبطارية",
-    "url": "https://www.amazon.sa/dp/B0F4WL1YKB?tag=pmme06-21",
-    "fee_bucket": "home_grocery_outdoor_appliances_pets_toys",
-    "fee_rate": 0.04,
-    "estimated_commission": 73.96,
-    "ts": "2026-12-19T10:05:45+00:00",
+    "product_type": "PAPER_TOWEL",
+    "discount_percent": 34,
+    "name": "كلينكس ورق مطبخ مناشف رول امتصاص عالي 3",
+    "title": "كلينكس ورق مطبخ مناشف رول امتصاص عالي 3 طبقات حزمة من 24 * 50 منديل",
+    "url": "https://www.amazon.sa/dp/B081MD2CMW?tag=pmme06-21",
+    "fee_bucket": "baby_beauty_health_sports_auto",
+    "fee_rate": 0.07,
+    "estimated_commission": 6.2265,
+    "ts": "2026-12-19T10:50:22+00:00",
     "promo_codes": [
-      "APPX30",
-      "NEW20"
+      "NEW20",
+      "APPX30"
     ],
-    "promo_line": "🎟️ كود إضافي: <b>APPX30</b> (التطبيق، 10% حتى 30 ⃁) و<b>NEW20</b> (للعملاء الجدد، 20% حتى 30 ⃁)",
-    "price": 1849.0,
-    "was_price": 4799.0
+    "promo_line": "🎟️ كود إضافي: <b>NEW20</b> (للعملاء الجدد، 20% حتى 30 ⃁) و<b>APPX30</b> (التطبيق، 10% حتى 30 ⃁)",
+    "price": 88.95,
+    "was_price": 134.95
   },
-  "last_template": 6,
-  "last_type": "ROBOTIC_VACUUM_CLEANER",
-  "last_fee_bucket": "home_grocery_outdoor_appliances_pets_toys"
+  "last_template": 5,
+  "last_type": "PAPER_TOWEL",
+  "last_fee_bucket": "baby_beauty_health_sports_auto"
 }
