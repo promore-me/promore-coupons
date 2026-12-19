@@ -3474,6 +3474,12 @@
       "posted_at": "2026-12-19T00:15:25+0300",
       "template_id": 3,
       "code": "NM553"
+    },
+    {
+      "store_key": "hm",
+      "posted_at": "2026-12-19T10:20:25+0300",
+      "template_id": 3,
+      "code": "DIP7"
     }
   ]
 }
