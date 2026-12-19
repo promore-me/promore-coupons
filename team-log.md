@@ -679,3 +679,4 @@
 2026-12-19 | telegram | كوبون+raising-canes | https://t.me/promoredotme/2978
 2026-12-19 | telegram | علي+منتج | https://t.me/promoredotme/2980
 2026-12-19 | telegram | أمازون | https://t.me/promoredotme/2981
+2026-12-19 | telegram | كوبون+noon | https://t.me/promoredotme/2983
