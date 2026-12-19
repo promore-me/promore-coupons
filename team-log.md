@@ -700,3 +700,4 @@
 2026-12-19 | telegram | كوبون+jeeny | https://t.me/promoredotme/3006
 2026-12-19 | telegram | أمازون | https://t.me/promoredotme/3007
 2026-12-19 | telegram | أمازون | https://t.me/promoredotme/3008
+2026-12-19 | telegram | كوبون+muji | https://t.me/promoredotme/3009
