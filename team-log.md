@@ -684,3 +684,4 @@
 2026-12-19 | telegram | أمازون | https://t.me/promoredotme/2985
 2026-12-19 | telegram | كوبون+vogacloset | https://t.me/promoredotme/2986
 2026-12-19 | telegram | أمازون | https://t.me/promoredotme/2987
+2026-12-19 | telegram | أمازون | https://t.me/promoredotme/2988
