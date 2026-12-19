@@ -8680,30 +8680,51 @@
     {
       "asin": "B0F1CS4VC2",
       "ts": "2026-12-19T18:35:22+00:00"
+    },
+    {
+      "asin": "B0BD4X57CY",
+      "ts": "2026-12-19T19:45:45+00:00",
+      "discount_percent": 20,
+      "name": "ساعة TSAR BOMBA Mens Luxury Quartz Watch Luminous Dial",
+      "title": "TSAR BOMBA Mens Luxury Quartz Watch Luminous Dial 5ATM Waterproof Silicone Strap - Business Men Watch Holiday Gift",
+      "product_key": [
+        "ساعه",
+        "tsar",
+        "bomba",
+        "mens",
+        "luxury",
+        "quartz",
+        "watch",
+        "luminous",
+        "dial"
+      ],
+      "url": "https://www.amazon.sa/dp/B0BD4X57CY?tag=pmme06-21",
+      "price": 1313.16,
+      "was_price": 1650.82
     }
   ],
   "last_draft": {
-    "asin": "B0FVL67HHY",
-    "template": 6,
+    "asin": "B0BD4X57CY",
+    "template": 5,
     "cta": null,
-    "product_type": "TABLET_COMPUTER",
-    "discount_percent": 31,
-    "name": "تابلت من جيجابايت",
-    "title": "تابلت مقاس 12 بوصة مع لوحة مفاتيح وقلم، بشاشة كيو اتش دي+ بدقة 2.5K مريحة | 48 جيجابايت من ذاكرة الوصول العشوائي + 256 جيجابايت من ذاكرة التخزين الداخلية، بطارية بسعة 10,000 مللي أمبير، دعم وايدفاين إل",
-    "url": "https://www.amazon.sa/dp/B0FVL67HHY?tag=pmme06-21",
-    "fee_bucket": "electronics_pc_wireless_camera_video_games_giftcard",
-    "fee_rate": 0.02,
-    "estimated_commission": 17.9996,
-    "ts": "2026-12-19T18:10:46+00:00",
+    "product_type": "WATCH",
+    "discount_percent": 20,
+    "name": "ساعة TSAR BOMBA Mens Luxury Quartz Watch Luminous Dial",
+    "title": "TSAR BOMBA Mens Luxury Quartz Watch Luminous Dial 5ATM Waterproof Silicone Strap - Business Men Watch Holiday Gift",
+    "url": "https://www.amazon.sa/dp/B0BD4X57CY?tag=pmme06-21",
+    "fee_bucket": "book_jewelry_watch",
+    "fee_rate": 0.08,
+    "estimated_commission": 105.0528,
+    "ts": "2026-12-19T19:45:44+00:00",
     "promo_codes": [
-      "NEW20",
-      "APPX30"
+      "APPX30",
+      "NEW20"
     ],
-    "promo_line": "🎟️ كود إضافي: <b>NEW20</b> (للعملاء الجدد، 20% حتى 30 ⃁) و<b>APPX30</b> (التطبيق، 10% حتى 30 ⃁)",
-    "price": 899.98,
-    "was_price": 1299.99
+    "promo_line": "🎟️ كود إضافي: <b>APPX30</b> (التطبيق، 10% حتى 30 ⃁) و<b>NEW20</b> (للعملاء الجدد، 20% حتى 30 ⃁)",
+    "price": 1313.16,
+    "was_price": 1650.82
   },
-  "last_template": 6,
-  "last_type": "TABLET_COMPUTER",
-  "last_fee_bucket": "electronics_pc_wireless_camera_video_games_giftcard"
+  "last_template": 5,
+  "last_type": "WATCH",
+  "last_fee_bucket": "book_jewelry_watch"
 }
