@@ -8701,30 +8701,48 @@
       "url": "https://www.amazon.sa/dp/B0BD4X57CY?tag=pmme06-21",
       "price": 1313.16,
       "was_price": 1650.82
+    },
+    {
+      "asin": "B0C3HMGCBN",
+      "ts": "2026-12-19T20:00:23+00:00",
+      "discount_percent": 23,
+      "name": "كاميرا M550 برو 5G من ازدوم",
+      "title": "كاميرا M550 برو 5G مع واي فاي بثلاث قنوات ونظام GPS مدمج، كاميرا أمامية وخلفية 4K+1080P تدعم 512GB بشاشة 3.2 بوصة IPS مع رؤية ليلية بالأشعة تحت الحمراء ووضع مراقبة وقوف السيارات 24 ساعة من ازدوم",
+      "product_key": [
+        "كاميرا",
+        "m550",
+        "برو",
+        "5g",
+        "من",
+        "ازدوم"
+      ],
+      "url": "https://www.amazon.sa/dp/B0C3HMGCBN?tag=pmme06-21",
+      "price": 344.0,
+      "was_price": 449.0
     }
   ],
   "last_draft": {
-    "asin": "B0BD4X57CY",
-    "template": 5,
+    "asin": "B0C3HMGCBN",
+    "template": 2,
     "cta": null,
-    "product_type": "WATCH",
-    "discount_percent": 20,
-    "name": "ساعة TSAR BOMBA Mens Luxury Quartz Watch Luminous Dial",
-    "title": "TSAR BOMBA Mens Luxury Quartz Watch Luminous Dial 5ATM Waterproof Silicone Strap - Business Men Watch Holiday Gift",
-    "url": "https://www.amazon.sa/dp/B0BD4X57CY?tag=pmme06-21",
-    "fee_bucket": "book_jewelry_watch",
-    "fee_rate": 0.08,
-    "estimated_commission": 105.0528,
-    "ts": "2026-12-19T19:45:44+00:00",
+    "product_type": "ONBOARD_CAMERA",
+    "discount_percent": 23,
+    "name": "كاميرا M550 برو 5G من ازدوم",
+    "title": "كاميرا M550 برو 5G مع واي فاي بثلاث قنوات ونظام GPS مدمج، كاميرا أمامية وخلفية 4K+1080P تدعم 512GB بشاشة 3.2 بوصة IPS مع رؤية ليلية بالأشعة تحت الحمراء ووضع مراقبة وقوف السيارات 24 ساعة من ازدوم",
+    "url": "https://www.amazon.sa/dp/B0C3HMGCBN?tag=pmme06-21",
+    "fee_bucket": "electronics_pc_wireless_camera_video_games_giftcard",
+    "fee_rate": 0.02,
+    "estimated_commission": 6.88,
+    "ts": "2026-12-19T20:00:22+00:00",
     "promo_codes": [
-      "APPX30",
-      "NEW20"
+      "NEW20",
+      "APPX30"
     ],
-    "promo_line": "🎟️ كود إضافي: <b>APPX30</b> (التطبيق، 10% حتى 30 ⃁) و<b>NEW20</b> (للعملاء الجدد، 20% حتى 30 ⃁)",
-    "price": 1313.16,
-    "was_price": 1650.82
+    "promo_line": "🎟️ كود إضافي: <b>NEW20</b> (للعملاء الجدد، 20% حتى 30 ⃁) و<b>APPX30</b> (التطبيق، 10% حتى 30 ⃁)",
+    "price": 344.0,
+    "was_price": 449.0
   },
-  "last_template": 5,
-  "last_type": "WATCH",
-  "last_fee_bucket": "book_jewelry_watch"
+  "last_template": 2,
+  "last_type": "ONBOARD_CAMERA",
+  "last_fee_bucket": "electronics_pc_wireless_camera_video_games_giftcard"
 }
