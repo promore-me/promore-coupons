@@ -11610,6 +11610,18 @@
       "message_id": 3009,
       "event_id": null,
       "ts": "2026-12-19T23:25:22+03:00"
+    },
+    "2026-12-20T00:15": {
+      "kind": "event",
+      "role": "announcement",
+      "source": "aliexpress",
+      "asin": null,
+      "product_id": null,
+      "store_key": null,
+      "code": null,
+      "message_id": 3010,
+      "event_id": "aliexpress-brand-day-2026-12-20",
+      "ts": "2026-12-20T00:20:22+03:00"
     }
   },
   "campaigns": {
@@ -11632,6 +11644,17 @@
       "title": "",
       "url": "",
       "updated_at": "2026-12-16T12:20:25+03:00"
+    },
+    "aliexpress-brand-day-2026-12-20": {
+      "event_id": "aliexpress-brand-day-2026-12-20",
+      "caption": "🔥 <b>أحدث عروض علي إكسبرس</b>\n🗓️ من 20 ديسمبر إلى 23 ديسمبر\n💸 عروض وخصومات على منتجات مختارة\n\n🎟️ الخصومات والكوبونات داخل صفحة العروض\n\n👈 <b><a href=\"https://s.click.aliexpress.com/e/_c3RUR1XB\">اضغط هنا لصفحة العروض</a></b>\n\n#عروض_السعودية #علي_اكسبرس @promoredotme",
+      "image_url": "",
+      "source": "aliexpress",
+      "starts_at": "2026-12-20T00:00:00+03:00",
+      "ends_at": "2026-12-23T23:59:00+03:00",
+      "title": "",
+      "url": "",
+      "updated_at": "2026-12-20T00:20:22+03:00"
     }
   }
 }

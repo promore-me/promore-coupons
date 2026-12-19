@@ -701,3 +701,4 @@
 2026-12-19 | telegram | أمازون | https://t.me/promoredotme/3007
 2026-12-19 | telegram | أمازون | https://t.me/promoredotme/3008
 2026-12-19 | telegram | كوبون+muji | https://t.me/promoredotme/3009
+2026-12-20 | telegram | حملة+علي | https://t.me/promoredotme/3010

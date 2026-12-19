@@ -21,6 +21,12 @@
       "source": "aliexpress",
       "ts": "2026-12-16T12:20:26+03:00",
       "message_id": 2818
+    },
+    {
+      "event_id": "aliexpress-brand-day-2026-12-20",
+      "source": "aliexpress",
+      "ts": "2026-12-20T00:20:23+03:00",
+      "message_id": 3010
     }
   ]
 }
