@@ -669,3 +669,4 @@
 2026-12-19 | telegram | كوبون+namshi | https://t.me/promoredotme/2968
 2026-12-19 | telegram | علي+منتج | https://t.me/promoredotme/2969
 2026-12-19 | telegram | أمازون | https://t.me/promoredotme/2970
+2026-12-19 | telegram | علي+منتج | https://t.me/promoredotme/2971
