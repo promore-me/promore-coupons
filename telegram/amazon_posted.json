@@ -8630,30 +8630,49 @@
       "url": "https://www.amazon.sa/dp/B0D921Q9G7?tag=pmme06-21",
       "price": 1259.1,
       "was_price": 1499.0
+    },
+    {
+      "asin": "B0F6TXP67T",
+      "ts": "2026-12-19T16:36:06+00:00",
+      "discount_percent": 33,
+      "name": "كرسي تنفيذي من إيفوماو للمكتب والألعاب والدراسة",
+      "title": "كرسي تنفيذي من إيفوماو للمكتب والألعاب والدراسة، إرغونومي بمسند قدمين وارتفاع قابل للتعديل، معدن وإسفنج، بني",
+      "product_key": [
+        "كرسي",
+        "تنفيذي",
+        "من",
+        "ايفوماو",
+        "للمكتب",
+        "الالعاب",
+        "الدراسه"
+      ],
+      "url": "https://www.amazon.sa/dp/B0F6TXP67T?tag=pmme06-21",
+      "price": 999.0,
+      "was_price": 1499.0
     }
   ],
   "last_draft": {
-    "asin": "B0D921Q9G7",
-    "template": 6,
+    "asin": "B0F6TXP67T",
+    "template": 4,
     "cta": null,
-    "product_type": "WATCH",
-    "discount_percent": 16,
-    "name": "جهاز تدوير ساعات اوتوماتيك من دوكوين",
-    "title": "جهاز تدوير ساعات اوتوماتيك بسعة 2 و4 و6 و8 ساعات مع مساحة إضافية مزود بإضاءة ليد بيضاء و4 أوضاع دوران وقفل بمفتاح ودرج لتخزين المجوهرات مناسب للرجال والنساء من دوكوين | Lockable Luxury Watch Rotator with Extra Watch Holder, Jewelry Storage, Adjustable Pillow, LED Light，Open‑Stop Protection",
-    "url": "https://www.amazon.sa/dp/B0D921Q9G7?tag=pmme06-21",
-    "fee_bucket": "book_jewelry_watch",
-    "fee_rate": 0.08,
-    "estimated_commission": 100.728,
-    "ts": "2026-12-19T15:05:22+00:00",
+    "product_type": "CHAIR",
+    "discount_percent": 33,
+    "name": "كرسي تنفيذي من إيفوماو للمكتب والألعاب والدراسة",
+    "title": "كرسي تنفيذي من إيفوماو للمكتب والألعاب والدراسة، إرغونومي بمسند قدمين وارتفاع قابل للتعديل، معدن وإسفنج، بني",
+    "url": "https://www.amazon.sa/dp/B0F6TXP67T?tag=pmme06-21",
+    "fee_bucket": "furniture_music_office_tools",
+    "fee_rate": 0.05,
+    "estimated_commission": 49.95,
+    "ts": "2026-12-19T16:36:04+00:00",
     "promo_codes": [
-      "NEW20",
-      "APPX30"
+      "APPX30",
+      "NEW20"
     ],
-    "promo_line": "🎟️ كود إضافي: <b>NEW20</b> (للعملاء الجدد، 20% حتى 30 ⃁) و<b>APPX30</b> (التطبيق، 10% حتى 30 ⃁)",
-    "price": 1259.1,
+    "promo_line": "🎟️ كود إضافي: <b>APPX30</b> (التطبيق، 10% حتى 30 ⃁) و<b>NEW20</b> (للعملاء الجدد، 20% حتى 30 ⃁)",
+    "price": 999.0,
     "was_price": 1499.0
   },
-  "last_template": 6,
-  "last_type": "WATCH",
-  "last_fee_bucket": "book_jewelry_watch"
+  "last_template": 4,
+  "last_type": "CHAIR",
+  "last_fee_bucket": "furniture_music_office_tools"
 }
