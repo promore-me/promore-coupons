@@ -11622,6 +11622,18 @@
       "message_id": 3010,
       "event_id": "aliexpress-brand-day-2026-12-20",
       "ts": "2026-12-20T00:20:22+03:00"
+    },
+    "2026-12-20T00:30": {
+      "kind": "coupon",
+      "role": null,
+      "source": null,
+      "asin": null,
+      "product_id": null,
+      "store_key": "namshi",
+      "code": null,
+      "message_id": 3011,
+      "event_id": null,
+      "ts": "2026-12-20T00:40:22+03:00"
     }
   },
   "campaigns": {
