@@ -8719,30 +8719,50 @@
       "url": "https://www.amazon.sa/dp/B0C3HMGCBN?tag=pmme06-21",
       "price": 344.0,
       "was_price": 449.0
+    },
+    {
+      "asin": "B0D8C118YL",
+      "ts": "2026-12-20T06:40:45+00:00",
+      "discount_percent": 29,
+      "name": "مكبر صوت ذكي بتقنية دولبي اتموس من بوز",
+      "title": "مكبر صوت ذكي بتقنية دولبي اتموس من بوز، مكبر صوت بلوتوث مع تحكم صوتي، يعمل مع قدرات مساعد جوجل، لون أسود",
+      "product_key": [
+        "مكبر",
+        "صوت",
+        "ذكي",
+        "بتقنيه",
+        "دولبي",
+        "اتموس",
+        "من",
+        "بوز"
+      ],
+      "url": "https://www.amazon.sa/dp/B0D8C118YL?tag=pmme06-21",
+      "price": 1699.0,
+      "was_price": 2399.0
     }
   ],
   "last_draft": {
-    "asin": "B0C3HMGCBN",
-    "template": 2,
+    "asin": "B0D8C118YL",
+    "template": 4,
     "cta": null,
-    "product_type": "ONBOARD_CAMERA",
-    "discount_percent": 23,
-    "name": "كاميرا M550 برو 5G من ازدوم",
-    "title": "كاميرا M550 برو 5G مع واي فاي بثلاث قنوات ونظام GPS مدمج، كاميرا أمامية وخلفية 4K+1080P تدعم 512GB بشاشة 3.2 بوصة IPS مع رؤية ليلية بالأشعة تحت الحمراء ووضع مراقبة وقوف السيارات 24 ساعة من ازدوم",
-    "url": "https://www.amazon.sa/dp/B0C3HMGCBN?tag=pmme06-21",
+    "product_type": "SPEAKERS",
+    "discount_percent": 29,
+    "name": "مكبر صوت ذكي بتقنية دولبي اتموس من بوز",
+    "title": "مكبر صوت ذكي بتقنية دولبي اتموس من بوز، مكبر صوت بلوتوث مع تحكم صوتي، يعمل مع قدرات مساعد جوجل، لون أسود",
+    "url": "https://www.amazon.sa/dp/B0D8C118YL?tag=pmme06-21",
     "fee_bucket": "electronics_pc_wireless_camera_video_games_giftcard",
     "fee_rate": 0.02,
-    "estimated_commission": 6.88,
-    "ts": "2026-12-19T20:00:22+00:00",
+    "estimated_commission": 33.98,
+    "ts": "2026-12-20T06:40:44+00:00",
     "promo_codes": [
-      "NEW20",
-      "APPX30"
+      "APPX30",
+      "NEW20"
     ],
-    "promo_line": "🎟️ كود إضافي: <b>NEW20</b> (للعملاء الجدد، 20% حتى 30 ⃁) و<b>APPX30</b> (التطبيق، 10% حتى 30 ⃁)",
-    "price": 344.0,
-    "was_price": 449.0
+    "promo_line": "🎟️ كود إضافي: <b>APPX30</b> (التطبيق، 10% حتى 30 ⃁) و<b>NEW20</b> (للعملاء الجدد، 20% حتى 30 ⃁)",
+    "price": 1699.0,
+    "was_price": 2399.0
   },
-  "last_template": 2,
-  "last_type": "ONBOARD_CAMERA",
+  "last_template": 4,
+  "last_type": "SPEAKERS",
   "last_fee_bucket": "electronics_pc_wireless_camera_video_games_giftcard"
 }
