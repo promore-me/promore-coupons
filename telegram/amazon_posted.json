@@ -8871,30 +8871,52 @@
       "asin": "B0CJ5GW8RY",
       "ts": "2026-12-20T12:30:21+03:00",
       "message_id": 3028
+    },
+    {
+      "asin": "B0DD3JZ1QR",
+      "ts": "2026-12-20T12:40:23+00:00",
+      "discount_percent": 45,
+      "name": "اي ان اي يو باور بانك سريع الشحن من سامسونج",
+      "title": "اي ان اي يو باور بانك سريع الشحن 45 واط، شاحن محمول صغير 10000 مللي امبير | آمن على الطيران، كيبل USB C مدمج، حزمة بطارية أساسية للسفر لهاتف ايفون 18 17 16، سامسونج S26 S25، هواوي، آيباد، إلخ",
+      "product_key": [
+        "اي",
+        "ان",
+        "اي",
+        "يو",
+        "باور",
+        "بانك",
+        "سريع",
+        "الشحن",
+        "من",
+        "سامسونج"
+      ],
+      "url": "https://www.amazon.sa/dp/B0DD3JZ1QR?tag=pmme06-21",
+      "price": 105.27,
+      "was_price": 189.99
     }
   ],
   "last_draft": {
-    "asin": "B0H5W6FGKW",
-    "template": 6,
+    "asin": "B0DD3JZ1QR",
+    "template": 5,
     "cta": null,
-    "product_type": "ELECTRIC_SHAVER",
-    "discount_percent": 29,
-    "name": "ماكينة حلاقة الجسم الآمنة للفخذ من مانسبوت",
-    "title": "ماكينة حلاقة الجسم الآمنة للفخذ والجسم للرجال من مانسبوت | شفرة لطيفة على البشرة من السيراميك، مقاومة للماء الرطب والجاف، 4 أمشاط قابلة للتعديل، شحن بمنفذ USB-C، طاقة لاسلكية لمدة 90",
-    "url": "https://www.amazon.sa/dp/B0H5W6FGKW?tag=pmme06-21",
-    "fee_bucket": "baby_beauty_health_sports_auto",
-    "fee_rate": 0.07,
-    "estimated_commission": 6.9279,
-    "ts": "2026-12-20T11:40:22+00:00",
+    "product_type": "POWER_BANK",
+    "discount_percent": 45,
+    "name": "اي ان اي يو باور بانك سريع الشحن من سامسونج",
+    "title": "اي ان اي يو باور بانك سريع الشحن 45 واط، شاحن محمول صغير 10000 مللي امبير | آمن على الطيران، كيبل USB C مدمج، حزمة بطارية أساسية للسفر لهاتف ايفون 18 17 16، سامسونج S26 S25، هواوي، آيباد، إلخ",
+    "url": "https://www.amazon.sa/dp/B0DD3JZ1QR?tag=pmme06-21",
+    "fee_bucket": "electronics_pc_wireless_camera_video_games_giftcard",
+    "fee_rate": 0.02,
+    "estimated_commission": 2.1054,
+    "ts": "2026-12-20T12:40:22+00:00",
     "promo_codes": [
-      "NEW20",
-      "APPX30"
+      "APPX30",
+      "NEW20"
     ],
-    "promo_line": "🎟️ كود إضافي: <b>NEW20</b> (للعملاء الجدد، 20% حتى 30 ⃁) و<b>APPX30</b> (التطبيق، 10% حتى 30 ⃁)",
-    "price": 98.97,
-    "was_price": 139.0
+    "promo_line": "🎟️ كود إضافي: <b>APPX30</b> (التطبيق، 10% حتى 30 ⃁) و<b>NEW20</b> (للعملاء الجدد، 20% حتى 30 ⃁)",
+    "price": 105.27,
+    "was_price": 189.99
   },
-  "last_template": 6,
-  "last_type": "ELECTRIC_SHAVER",
-  "last_fee_bucket": "baby_beauty_health_sports_auto"
+  "last_template": 5,
+  "last_type": "POWER_BANK",
+  "last_fee_bucket": "electronics_pc_wireless_camera_video_games_giftcard"
 }
