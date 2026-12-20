@@ -707,3 +707,4 @@
 2026-12-20 | telegram | كوبون+osma | https://t.me/promoredotme/3013
 2026-12-20 | telegram | علي+منتج | https://t.me/promoredotme/3014
 2026-12-20 | telegram | كوبون+under-500 | https://t.me/promoredotme/3015
+2026-12-20 | telegram | علي+منتج | https://t.me/promoredotme/3016
