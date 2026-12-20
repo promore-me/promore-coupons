@@ -8913,30 +8913,47 @@
       "url": "https://www.amazon.sa/dp/B0FQCK563G?tag=pmme06-21",
       "price": 3090.0,
       "was_price": 3699.0
+    },
+    {
+      "asin": "B0G4SMGD8C",
+      "ts": "2026-12-20T14:30:23+00:00",
+      "discount_percent": 22,
+      "name": "قارئ كتب إلكترونية Amazon Kindle",
+      "title": "Amazon Kindle (أحدث طراز)، شاشة 6 بوصات، 16 جيجابايت، بنفسجي فاتح | أنحف وأخف وأسرع",
+      "product_key": [
+        "قاري",
+        "كتب",
+        "الكترونيه",
+        "amazon",
+        "kindle"
+      ],
+      "url": "https://www.amazon.sa/dp/B0G4SMGD8C?tag=pmme06-21",
+      "price": 569.0,
+      "was_price": 729.0
     }
   ],
   "last_draft": {
-    "asin": "B0FQCK563G",
-    "template": 6,
+    "asin": "B0G4SMGD8C",
+    "template": 0,
     "cta": null,
-    "product_type": "SPEAKERS",
-    "discount_percent": 16,
-    "name": "JBL PartyBox 720 مكبر صوت حفلات لاسلكي بلوتوث",
-    "title": "JBL PartyBox 720 مكبر صوت حفلات لاسلكي بلوتوث، أسود | عرض ضوئي ديناميكي، مقاوم لرذاذ الماء IPX4، صوت JBL Pro بقوة 800 واط، اتصال Auracast متعدد المكبرات، تشغيل حتى 15 ساعة",
-    "url": "https://www.amazon.sa/dp/B0FQCK563G?tag=pmme06-21",
+    "product_type": "AMAZON_BOOK_READER",
+    "discount_percent": 22,
+    "name": "قارئ كتب إلكترونية Amazon Kindle",
+    "title": "Amazon Kindle (أحدث طراز)، شاشة 6 بوصات، 16 جيجابايت، بنفسجي فاتح | أنحف وأخف وأسرع",
+    "url": "https://www.amazon.sa/dp/B0G4SMGD8C?tag=pmme06-21",
     "fee_bucket": "electronics_pc_wireless_camera_video_games_giftcard",
     "fee_rate": 0.02,
-    "estimated_commission": 61.8,
-    "ts": "2026-12-20T13:40:44+00:00",
+    "estimated_commission": 11.38,
+    "ts": "2026-12-20T14:30:22+00:00",
     "promo_codes": [
-      "NEW20",
-      "APPX30"
+      "APPX30",
+      "NEW20"
     ],
-    "promo_line": "🎟️ كود إضافي: <b>NEW20</b> (للعملاء الجدد، 20% حتى 30 ⃁) و<b>APPX30</b> (التطبيق، 10% حتى 30 ⃁)",
-    "price": 3090.0,
-    "was_price": 3699.0
+    "promo_line": "🎟️ كود إضافي: <b>APPX30</b> (التطبيق، 10% حتى 30 ⃁) و<b>NEW20</b> (للعملاء الجدد، 20% حتى 30 ⃁)",
+    "price": 569.0,
+    "was_price": 729.0
   },
-  "last_template": 6,
-  "last_type": "SPEAKERS",
+  "last_template": 0,
+  "last_type": "AMAZON_BOOK_READER",
   "last_fee_bucket": "electronics_pc_wireless_camera_video_games_giftcard"
 }
