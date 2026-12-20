@@ -721,3 +721,4 @@
 2026-12-20 | telegram | كوبون+maje | https://t.me/promoredotme/3029
 2026-12-20 | telegram | أمازون | https://t.me/promoredotme/3030
 2026-12-20 | telegram | علي+منتج | https://t.me/promoredotme/3032
+2026-12-20 | telegram | أمازون | https://t.me/promoredotme/3033
