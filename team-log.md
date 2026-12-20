@@ -711,3 +711,4 @@
 2026-12-20 | telegram | أمازون | https://t.me/promoredotme/3017
 2026-12-20 | telegram | أمازون | https://t.me/promoredotme/3018
 2026-12-20 | telegram | كوبون+watsons | https://t.me/promoredotme/3019
+2026-12-20 | telegram | علي+منتج | https://t.me/promoredotme/3020
