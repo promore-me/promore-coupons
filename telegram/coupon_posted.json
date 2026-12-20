@@ -3570,6 +3570,12 @@
       "posted_at": "2026-12-20T08:00:26+0300",
       "template_id": 3,
       "code": "GRR2"
+    },
+    {
+      "store_key": "under-500",
+      "posted_at": "2026-12-20T09:00:25+0300",
+      "template_id": 3,
+      "code": "MEALS6"
     }
   ]
 }
