@@ -8829,33 +8829,53 @@
       "was_price": 1313.95
     },
     {
+      "asin": "B0H5N5BCSM",
+      "ts": "2026-12-20T11:20:45+00:00",
+      "discount_percent": 16,
+      "name": "شاشة ألعاب منحنية 1800R بدقة FHD من كروا",
+      "title": "شاشة ألعاب منحنية 1800R بدقة FHD (1920×1080) ومعدل تحديث 240 هرتز من كروا | شاشة عرض 1080P، استجابة سريعة 1 ملي ثانية (GTG)، FreeSync، تغطية 120% sRGB، إطار نحيف جداً بدون حواف، VESA، مناسبة لألعاب",
+      "product_key": [
+        "شاشه",
+        "العاب",
+        "منحنيه",
+        "1800r",
+        "بدقه",
+        "fhd",
+        "من",
+        "كروا"
+      ],
+      "url": "https://www.amazon.sa/dp/B0H5N5BCSM?tag=pmme06-21",
+      "price": 669.95,
+      "was_price": 799.99
+    },
+    {
       "asin": "B0CJ5GW8RY",
       "ts": "2026-12-20T12:30:21+03:00",
       "message_id": 3028
     }
   ],
   "last_draft": {
-    "asin": "B0BGQB2L6D",
-    "template": 5,
+    "asin": "B0H5N5BCSM",
+    "template": 0,
     "cta": null,
-    "product_type": "HEAT_PRESS",
-    "discount_percent": 37,
-    "name": "أكواب ضغط للمبتدئين من كريكوت",
-    "title": "أكواب ضغط للمبتدئين من كريكوت",
-    "url": "https://www.amazon.sa/dp/B0BGQB2L6D?tag=pmme06-21",
-    "fee_bucket": "home_grocery_outdoor_appliances_pets_toys",
-    "fee_rate": 0.04,
-    "estimated_commission": 33.238,
-    "ts": "2026-12-20T10:35:22+00:00",
+    "product_type": "MONITOR",
+    "discount_percent": 16,
+    "name": "شاشة ألعاب منحنية 1800R بدقة FHD من كروا",
+    "title": "شاشة ألعاب منحنية 1800R بدقة FHD (1920×1080) ومعدل تحديث 240 هرتز من كروا | شاشة عرض 1080P، استجابة سريعة 1 ملي ثانية (GTG)، FreeSync، تغطية 120% sRGB، إطار نحيف جداً بدون حواف، VESA، مناسبة لألعاب",
+    "url": "https://www.amazon.sa/dp/B0H5N5BCSM?tag=pmme06-21",
+    "fee_bucket": "electronics_pc_wireless_camera_video_games_giftcard",
+    "fee_rate": 0.02,
+    "estimated_commission": 13.399,
+    "ts": "2026-12-20T11:20:43+00:00",
     "promo_codes": [
-      "NEW20",
-      "APPX30"
+      "APPX30",
+      "NEW20"
     ],
-    "promo_line": "🎟️ كود إضافي: <b>NEW20</b> (للعملاء الجدد، 20% حتى 30 ⃁) و<b>APPX30</b> (التطبيق، 10% حتى 30 ⃁)",
-    "price": 830.95,
-    "was_price": 1313.95
+    "promo_line": "🎟️ كود إضافي: <b>APPX30</b> (التطبيق، 10% حتى 30 ⃁) و<b>NEW20</b> (للعملاء الجدد، 20% حتى 30 ⃁)",
+    "price": 669.95,
+    "was_price": 799.99
   },
-  "last_template": 5,
-  "last_type": "HEAT_PRESS",
-  "last_fee_bucket": "home_grocery_outdoor_appliances_pets_toys"
+  "last_template": 0,
+  "last_type": "MONITOR",
+  "last_fee_bucket": "electronics_pc_wireless_camera_video_games_giftcard"
 }
