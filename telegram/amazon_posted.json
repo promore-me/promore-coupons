@@ -8930,30 +8930,50 @@
       "url": "https://www.amazon.sa/dp/B0G4SMGD8C?tag=pmme06-21",
       "price": 569.0,
       "was_price": 729.0
+    },
+    {
+      "asin": "B0F7HTBWTY",
+      "ts": "2026-12-20T14:45:24+00:00",
+      "discount_percent": 22,
+      "name": "JBL PartyBox 520 مكبر صوت حفلات بلوتوث لاسلكي",
+      "title": "JBL PartyBox 520 مكبر صوت حفلات بلوتوث لاسلكي، تشغيل 15 ساعة، أسود | 400 واط RMS، عرض ضوئي ديناميكي، مقاوم لرذاذ الماء IPX4، Auracast لمكبرات صوت متعددة، AI Sound Boost، مدخل ميكروفون",
+      "product_key": [
+        "jbl",
+        "partybox",
+        "520",
+        "مكبر",
+        "صوت",
+        "حفلات",
+        "بلوتوث",
+        "لاسلكي"
+      ],
+      "url": "https://www.amazon.sa/dp/B0F7HTBWTY?tag=pmme06-21",
+      "price": 2490.0,
+      "was_price": 3199.0
     }
   ],
   "last_draft": {
-    "asin": "B0G4SMGD8C",
-    "template": 0,
+    "asin": "B0F7HTBWTY",
+    "template": 5,
     "cta": null,
-    "product_type": "AMAZON_BOOK_READER",
+    "product_type": "SPEAKERS",
     "discount_percent": 22,
-    "name": "قارئ كتب إلكترونية Amazon Kindle",
-    "title": "Amazon Kindle (أحدث طراز)، شاشة 6 بوصات، 16 جيجابايت، بنفسجي فاتح | أنحف وأخف وأسرع",
-    "url": "https://www.amazon.sa/dp/B0G4SMGD8C?tag=pmme06-21",
+    "name": "JBL PartyBox 520 مكبر صوت حفلات بلوتوث لاسلكي",
+    "title": "JBL PartyBox 520 مكبر صوت حفلات بلوتوث لاسلكي، تشغيل 15 ساعة، أسود | 400 واط RMS، عرض ضوئي ديناميكي، مقاوم لرذاذ الماء IPX4، Auracast لمكبرات صوت متعددة، AI Sound Boost، مدخل ميكروفون",
+    "url": "https://www.amazon.sa/dp/B0F7HTBWTY?tag=pmme06-21",
     "fee_bucket": "electronics_pc_wireless_camera_video_games_giftcard",
     "fee_rate": 0.02,
-    "estimated_commission": 11.38,
-    "ts": "2026-12-20T14:30:22+00:00",
+    "estimated_commission": 49.8,
+    "ts": "2026-12-20T14:45:22+00:00",
     "promo_codes": [
-      "APPX30",
-      "NEW20"
+      "NEW20",
+      "APPX30"
     ],
-    "promo_line": "🎟️ كود إضافي: <b>APPX30</b> (التطبيق، 10% حتى 30 ⃁) و<b>NEW20</b> (للعملاء الجدد، 20% حتى 30 ⃁)",
-    "price": 569.0,
-    "was_price": 729.0
+    "promo_line": "🎟️ كود إضافي: <b>NEW20</b> (للعملاء الجدد، 20% حتى 30 ⃁) و<b>APPX30</b> (التطبيق، 10% حتى 30 ⃁)",
+    "price": 2490.0,
+    "was_price": 3199.0
   },
-  "last_template": 0,
-  "last_type": "AMAZON_BOOK_READER",
+  "last_template": 5,
+  "last_type": "SPEAKERS",
   "last_fee_bucket": "electronics_pc_wireless_camera_video_games_giftcard"
 }
