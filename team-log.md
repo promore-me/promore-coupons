@@ -743,3 +743,4 @@
 2026-12-20 | telegram | علي+منتج | https://t.me/promoredotme/3055
 2026-12-20 | telegram | كوبون+right-bite-ksa | https://t.me/promoredotme/3056
 2026-12-20 | telegram | علي+منتج | https://t.me/promoredotme/3057
+2026-12-20 | telegram | كوبون+crocs | https://t.me/promoredotme/3058
