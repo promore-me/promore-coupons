@@ -3576,6 +3576,12 @@
       "posted_at": "2026-12-20T09:00:25+0300",
       "template_id": 3,
       "code": "MEALS6"
+    },
+    {
+      "store_key": "watsons",
+      "posted_at": "2026-12-20T10:20:25+0300",
+      "template_id": 3,
+      "code": "WA93"
     }
   ]
 }

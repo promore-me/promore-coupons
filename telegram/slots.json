@@ -11718,6 +11718,18 @@
       "message_id": 3018,
       "event_id": null,
       "ts": "2026-12-20T10:00:22+03:00"
+    },
+    "2026-12-20T10:20": {
+      "kind": "coupon",
+      "role": null,
+      "source": null,
+      "asin": null,
+      "product_id": null,
+      "store_key": "watsons",
+      "code": null,
+      "message_id": 3019,
+      "event_id": null,
+      "ts": "2026-12-20T10:20:22+03:00"
     }
   },
   "campaigns": {
