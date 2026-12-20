@@ -3642,6 +3642,12 @@
       "posted_at": "2026-12-20T21:20:26+0300",
       "template_id": 3,
       "code": "RN"
+    },
+    {
+      "store_key": "new-balance",
+      "posted_at": "2026-12-20T22:20:26+0300",
+      "template_id": 3,
+      "code": "D1NV"
     }
   ]
 }
