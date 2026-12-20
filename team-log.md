@@ -741,3 +741,4 @@
 2026-12-20 | telegram | أمازون | https://t.me/promoredotme/3051
 2026-12-20 | telegram | كوبون+squatwolf | https://t.me/promoredotme/3054
 2026-12-20 | telegram | علي+منتج | https://t.me/promoredotme/3055
+2026-12-20 | telegram | كوبون+right-bite-ksa | https://t.me/promoredotme/3056
