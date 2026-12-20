@@ -8950,30 +8950,48 @@
       "url": "https://www.amazon.sa/dp/B0F7HTBWTY?tag=pmme06-21",
       "price": 2490.0,
       "was_price": 3199.0
+    },
+    {
+      "asin": "B08LDRQ6TP",
+      "ts": "2026-12-20T15:30:48+00:00",
+      "discount_percent": 29,
+      "name": "زيت زيتون الجوف عضوي بكر ممتاز",
+      "title": "زيت زيتون الجوف عضوي بكر ممتاز – 4 لتر – تنك",
+      "product_key": [
+        "زيت",
+        "زيتون",
+        "الجوف",
+        "عضوي",
+        "بكر",
+        "ممتاز"
+      ],
+      "url": "https://www.amazon.sa/dp/B08LDRQ6TP?tag=pmme06-21",
+      "price": 184.63,
+      "was_price": 259.0
     }
   ],
   "last_draft": {
-    "asin": "B0F7HTBWTY",
-    "template": 5,
+    "asin": "B08LDRQ6TP",
+    "template": 6,
     "cta": null,
-    "product_type": "SPEAKERS",
-    "discount_percent": 22,
-    "name": "JBL PartyBox 520 مكبر صوت حفلات بلوتوث لاسلكي",
-    "title": "JBL PartyBox 520 مكبر صوت حفلات بلوتوث لاسلكي، تشغيل 15 ساعة، أسود | 400 واط RMS، عرض ضوئي ديناميكي، مقاوم لرذاذ الماء IPX4، Auracast لمكبرات صوت متعددة، AI Sound Boost، مدخل ميكروفون",
-    "url": "https://www.amazon.sa/dp/B0F7HTBWTY?tag=pmme06-21",
-    "fee_bucket": "electronics_pc_wireless_camera_video_games_giftcard",
-    "fee_rate": 0.02,
-    "estimated_commission": 49.8,
-    "ts": "2026-12-20T14:45:22+00:00",
+    "product_type": "EDIBLE_OIL_VEGETABLE",
+    "discount_percent": 29,
+    "name": "زيت زيتون الجوف عضوي بكر ممتاز",
+    "title": "زيت زيتون الجوف عضوي بكر ممتاز – 4 لتر – تنك",
+    "url": "https://www.amazon.sa/dp/B08LDRQ6TP?tag=pmme06-21",
+    "fee_bucket": "home_grocery_outdoor_appliances_pets_toys",
+    "fee_rate": 0.04,
+    "estimated_commission": 7.3852,
+    "ts": "2026-12-20T15:30:47+00:00",
     "promo_codes": [
-      "NEW20",
-      "APPX30"
+      "APPX30",
+      "NEW20"
     ],
-    "promo_line": "🎟️ كود إضافي: <b>NEW20</b> (للعملاء الجدد، 20% حتى 30 ⃁) و<b>APPX30</b> (التطبيق، 10% حتى 30 ⃁)",
-    "price": 2490.0,
-    "was_price": 3199.0
+    "promo_line": "🎟️ كود إضافي: <b>APPX30</b> (التطبيق، 10% حتى 30 ⃁) و<b>NEW20</b> (للعملاء الجدد، 20% حتى 30 ⃁)",
+    "price": 184.63,
+    "was_price": 259.0
   },
-  "last_template": 5,
-  "last_type": "SPEAKERS",
-  "last_fee_bucket": "electronics_pc_wireless_camera_video_games_giftcard"
+  "last_template": 6,
+  "last_type": "EDIBLE_OIL_VEGETABLE",
+  "last_fee_bucket": "home_grocery_outdoor_appliances_pets_toys"
 }

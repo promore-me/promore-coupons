@@ -12054,6 +12054,18 @@
       "message_id": 3050,
       "event_id": null,
       "ts": "2026-12-20T18:15:22+03:00"
+    },
+    "2026-12-20T18:30": {
+      "kind": "amazon",
+      "role": null,
+      "source": null,
+      "asin": "B08LDRQ6TP",
+      "product_id": null,
+      "store_key": null,
+      "code": null,
+      "message_id": 3051,
+      "event_id": null,
+      "ts": "2026-12-20T18:30:22+03:00"
     }
   },
   "campaigns": {
