@@ -749,3 +749,4 @@
 2026-12-20 | telegram | كوبون+new-balance | https://t.me/promoredotme/3062
 2026-12-20 | telegram | علي+منتج | https://t.me/promoredotme/3063
 2026-12-20 | telegram | كوبون+jeeny | https://t.me/promoredotme/3064
+2026-12-20 | telegram | علي+منتج | https://t.me/promoredotme/3065
