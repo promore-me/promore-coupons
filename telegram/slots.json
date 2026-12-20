@@ -11790,6 +11790,18 @@
       "message_id": 3024,
       "event_id": "aliexpress-brand-day-2026-12-20",
       "ts": "2026-12-20T12:00:22+03:00"
+    },
+    "2026-12-20T12:15": {
+      "kind": "amazon",
+      "role": null,
+      "source": null,
+      "asin": "B0CGNQ929S",
+      "product_id": null,
+      "store_key": null,
+      "code": null,
+      "message_id": 3026,
+      "event_id": null,
+      "ts": "2026-12-20T12:15:22+03:00"
     }
   },
   "campaigns": {

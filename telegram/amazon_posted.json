@@ -8778,30 +8778,46 @@
       "url": "https://www.amazon.sa/dp/B0DXKMWZ61?tag=pmme06-21",
       "price": 489.0,
       "was_price": 749.0
+    },
+    {
+      "asin": "B0CGNQ929S",
+      "ts": "2026-12-20T09:16:00+00:00",
+      "discount_percent": 28,
+      "name": "ليغو أيكونز كونكورد 10318",
+      "title": "ليغو أيكونز كونكورد 10318 | نموذج طائرة للعرض، مجموعة بناء للبالغين، ديكور للمنزل والمكتب، هدية لهواة الطيران، ٢٠٨٣ قطعة",
+      "product_key": [
+        "ليغو",
+        "ايكونز",
+        "كونكورد",
+        "10318"
+      ],
+      "url": "https://www.amazon.sa/dp/B0CGNQ929S?tag=pmme06-21",
+      "price": 639.99,
+      "was_price": 889.0
     }
   ],
   "last_draft": {
-    "asin": "B0DXKMWZ61",
-    "template": 5,
+    "asin": "B0CGNQ929S",
+    "template": 3,
     "cta": null,
-    "product_type": "SPEAKERS",
-    "discount_percent": 35,
-    "name": "مكبر صوت تشارج 6 من جيه بي ال",
-    "title": "مكبر صوت تشارج 6 محمول مقاوم للماء والصدمات الناتجة عن السقوط ببطارية خارجية مدمجة يدعم الاتصال بعدة مكبرات صوت عبر اوراكاست بمدة تشغيل تصل إلى 28 ساعة مع شحن سريع وصوت قوي من جيه بي ال، لون أحمر",
-    "url": "https://www.amazon.sa/dp/B0DXKMWZ61?tag=pmme06-21",
-    "fee_bucket": "electronics_pc_wireless_camera_video_games_giftcard",
-    "fee_rate": 0.02,
-    "estimated_commission": 9.78,
-    "ts": "2026-12-20T08:00:22+00:00",
+    "product_type": "ART_CRAFT_KIT",
+    "discount_percent": 28,
+    "name": "ليغو أيكونز كونكورد 10318",
+    "title": "ليغو أيكونز كونكورد 10318 | نموذج طائرة للعرض، مجموعة بناء للبالغين، ديكور للمنزل والمكتب، هدية لهواة الطيران، ٢٠٨٣ قطعة",
+    "url": "https://www.amazon.sa/dp/B0CGNQ929S?tag=pmme06-21",
+    "fee_bucket": "furniture_music_office_tools",
+    "fee_rate": 0.05,
+    "estimated_commission": 31.9995,
+    "ts": "2026-12-20T09:15:59+00:00",
     "promo_codes": [
-      "APPX30",
-      "NEW20"
+      "NEW20",
+      "APPX30"
     ],
-    "promo_line": "🎟️ كود إضافي: <b>APPX30</b> (التطبيق، 10% حتى 30 ⃁) و<b>NEW20</b> (للعملاء الجدد، 20% حتى 30 ⃁)",
-    "price": 489.0,
-    "was_price": 749.0
+    "promo_line": "🎟️ كود إضافي: <b>NEW20</b> (للعملاء الجدد، 20% حتى 30 ⃁) و<b>APPX30</b> (التطبيق، 10% حتى 30 ⃁)",
+    "price": 639.99,
+    "was_price": 889.0
   },
-  "last_template": 5,
-  "last_type": "SPEAKERS",
-  "last_fee_bucket": "electronics_pc_wireless_camera_video_games_giftcard"
+  "last_template": 3,
+  "last_type": "ART_CRAFT_KIT",
+  "last_fee_bucket": "furniture_music_office_tools"
 }
