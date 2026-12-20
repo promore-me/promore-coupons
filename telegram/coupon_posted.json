@@ -3564,6 +3564,12 @@
       "posted_at": "2026-12-20T00:40:25+0300",
       "template_id": 3,
       "code": "NM553"
+    },
+    {
+      "store_key": "osma",
+      "posted_at": "2026-12-20T08:00:26+0300",
+      "template_id": 3,
+      "code": "GRR2"
     }
   ]
 }

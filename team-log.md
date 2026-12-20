@@ -704,3 +704,4 @@
 2026-12-20 | telegram | حملة+علي | https://t.me/promoredotme/3010
 2026-12-20 | telegram | كوبون+namshi | https://t.me/promoredotme/3011
 2026-12-20 | telegram | علي+منتج | https://t.me/promoredotme/3012
+2026-12-20 | telegram | كوبون+osma | https://t.me/promoredotme/3013
