@@ -12278,6 +12278,18 @@
       "message_id": 3072,
       "event_id": null,
       "ts": "2026-12-21T11:00:22+03:00"
+    },
+    "2026-12-21T12:00": {
+      "kind": "event",
+      "role": "reminder",
+      "source": "aliexpress",
+      "asin": null,
+      "product_id": null,
+      "store_key": null,
+      "code": null,
+      "message_id": 3073,
+      "event_id": "aliexpress-brand-day-2026-12-20",
+      "ts": "2026-12-21T12:00:22+03:00"
     }
   },
   "campaigns": {

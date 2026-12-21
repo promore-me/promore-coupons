@@ -757,3 +757,4 @@
 2026-12-21 | telegram | كوبون+mothercare | https://t.me/promoredotme/3070
 2026-12-21 | telegram | علي+منتج | https://t.me/promoredotme/3071
 2026-12-21 | telegram | كوبون+raising-canes | https://t.me/promoredotme/3072
+2026-12-21 | telegram | تذكير+علي | https://t.me/promoredotme/3073
