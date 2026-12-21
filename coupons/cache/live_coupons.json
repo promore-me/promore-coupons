@@ -209,25 +209,6 @@
     "campaign_id": 1317
   },
   {
-    "store_name": "Crocs",
-    "store_key": "crocs",
-    "code": "RN",
-    "desc": "Get 5% Off Sitewide",
-    "terms": "-5% Off Discounted Items -10% Off Full-Priced Items",
-    "countries": [
-      "Andorra",
-      "Bahrain",
-      "Oman",
-      "Qatar",
-      "Saudi Arabia",
-      "United Arab Emirates"
-    ],
-    "end_date": null,
-    "logo": "https://media.go2speed.org/brand/files/dcm/1669/thumbnails_100/images.jpg",
-    "updated_at": "2026-11-21T19:08:12.296Z",
-    "campaign_id": 1463
-  },
-  {
     "store_name": "Metro Brazil",
     "store_key": "metro-brazil",
     "code": "DCM43",
@@ -245,20 +226,6 @@
     "logo": "https://media.go2speed.org/brand/files/dcm/1884/thumbnails_100/download.png",
     "updated_at": "2026-09-14T05:30:34.164Z",
     "campaign_id": 1575
-  },
-  {
-    "store_name": "ToYou",
-    "store_key": "toyou",
-    "code": "G206",
-    "desc": "Get 10 SAR Off on Delivery",
-    "terms": "-10 SAR off on delivery fees -Minimum Order Value: 35SAR Important Note: Coupon is applicable to be used only ONCE per user",
-    "countries": [
-      "Saudi Arabia"
-    ],
-    "end_date": null,
-    "logo": "https://media.go2speed.org/brand/files/dcm/1794/thumbnails_100/download (13) (1).png",
-    "updated_at": "2026-11-21T19:08:49.941Z",
-    "campaign_id": 1523
   },
   {
     "store_name": "SquatWolf",
