@@ -12494,6 +12494,18 @@
     "2026-12-21T19:00": {
       "kind": "share",
       "ts": "2026-12-21T19:00:22+03:00"
+    },
+    "2026-12-21T19:15": {
+      "kind": "amazon",
+      "role": null,
+      "source": null,
+      "asin": "B0CPDVV72T",
+      "product_id": null,
+      "store_key": null,
+      "code": null,
+      "message_id": 3095,
+      "event_id": null,
+      "ts": "2026-12-21T19:15:22+03:00"
     }
   },
   "campaigns": {
