@@ -8987,30 +8987,48 @@
       "url": "https://www.amazon.sa/dp/B0GVQLB88P?tag=pmme06-21",
       "price": 1859.0,
       "was_price": 3599.0
+    },
+    {
+      "asin": "B0DJBWW6NJ",
+      "ts": "2026-12-21T15:05:23+00:00",
+      "discount_percent": 20,
+      "name": "تلفزيون ذكي 98UT90006LA من ال جي",
+      "title": "تلفزيون ذكي 98UT90006LA بحجم 98 بوصة دقة عالية UT90 4K ماجيك HDR 10 برو/HLG ويب او اس 120 8 هرتز الفا 9.1.2 معالج 4K من ال جي (صوت محيطي افتراضي 9.1.2)",
+      "product_key": [
+        "تلفزيون",
+        "ذكي",
+        "98ut90006la",
+        "من",
+        "ال",
+        "جي"
+      ],
+      "url": "https://www.amazon.sa/dp/B0DJBWW6NJ?tag=pmme06-21",
+      "price": 4499.0,
+      "was_price": 5599.0
     }
   ],
   "last_draft": {
-    "asin": "B0GVQLB88P",
-    "template": 4,
+    "asin": "B0DJBWW6NJ",
+    "template": 3,
     "cta": null,
-    "product_type": "ROBOTIC_VACUUM_CLEANER",
-    "discount_percent": 48,
-    "name": "مكنسة كهربائية روبوتية من روبوروك بتفريغ ذاتي",
-    "title": "مكنسة كهربائية روبوتية من روبوروك بتفريغ ذاتي وغسيل بالماء الساخن وتجنب عوائق ذكي للأرضية الصلبة والسجاد تعمل بالبطارية",
-    "url": "https://www.amazon.sa/dp/B0GVQLB88P?tag=pmme06-21",
-    "fee_bucket": "home_grocery_outdoor_appliances_pets_toys",
-    "fee_rate": 0.04,
-    "estimated_commission": 74.36,
-    "ts": "2026-12-21T14:50:22+00:00",
+    "product_type": "TELEVISION",
+    "discount_percent": 20,
+    "name": "تلفزيون ذكي 98UT90006LA من ال جي",
+    "title": "تلفزيون ذكي 98UT90006LA بحجم 98 بوصة دقة عالية UT90 4K ماجيك HDR 10 برو/HLG ويب او اس 120 8 هرتز الفا 9.1.2 معالج 4K من ال جي (صوت محيطي افتراضي 9.1.2)",
+    "url": "https://www.amazon.sa/dp/B0DJBWW6NJ?tag=pmme06-21",
+    "fee_bucket": "electronics_pc_wireless_camera_video_games_giftcard",
+    "fee_rate": 0.02,
+    "estimated_commission": 89.98,
+    "ts": "2026-12-21T15:05:22+00:00",
     "promo_codes": [
-      "NEW20",
-      "APPX30"
+      "APPX30",
+      "NEW20"
     ],
-    "promo_line": "🎟️ كود إضافي: <b>NEW20</b> (للعملاء الجدد، 20% حتى 30 ⃁) و<b>APPX30</b> (التطبيق، 10% حتى 30 ⃁)",
-    "price": 1859.0,
-    "was_price": 3599.0
+    "promo_line": "🎟️ كود إضافي: <b>APPX30</b> (التطبيق، 10% حتى 30 ⃁) و<b>NEW20</b> (للعملاء الجدد، 20% حتى 30 ⃁)",
+    "price": 4499.0,
+    "was_price": 5599.0
   },
-  "last_template": 4,
-  "last_type": "ROBOTIC_VACUUM_CLEANER",
-  "last_fee_bucket": "home_grocery_outdoor_appliances_pets_toys"
+  "last_template": 3,
+  "last_type": "TELEVISION",
+  "last_fee_bucket": "electronics_pc_wireless_camera_video_games_giftcard"
 }
