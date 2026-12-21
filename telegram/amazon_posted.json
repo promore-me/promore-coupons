@@ -8968,30 +8968,49 @@
       "url": "https://www.amazon.sa/dp/B08LDRQ6TP?tag=pmme06-21",
       "price": 184.63,
       "was_price": 259.0
+    },
+    {
+      "asin": "B0GVQLB88P",
+      "ts": "2026-12-21T14:50:24+00:00",
+      "discount_percent": 48,
+      "name": "مكنسة كهربائية روبوتية من روبوروك بتفريغ ذاتي",
+      "title": "مكنسة كهربائية روبوتية من روبوروك بتفريغ ذاتي وغسيل بالماء الساخن وتجنب عوائق ذكي للأرضية الصلبة والسجاد تعمل بالبطارية",
+      "product_key": [
+        "مكنسه",
+        "كهرباييه",
+        "روبوتيه",
+        "من",
+        "روبوروك",
+        "بتفريغ",
+        "ذاتي"
+      ],
+      "url": "https://www.amazon.sa/dp/B0GVQLB88P?tag=pmme06-21",
+      "price": 1859.0,
+      "was_price": 3599.0
     }
   ],
   "last_draft": {
-    "asin": "B08LDRQ6TP",
-    "template": 6,
+    "asin": "B0GVQLB88P",
+    "template": 4,
     "cta": null,
-    "product_type": "EDIBLE_OIL_VEGETABLE",
-    "discount_percent": 29,
-    "name": "زيت زيتون الجوف عضوي بكر ممتاز",
-    "title": "زيت زيتون الجوف عضوي بكر ممتاز – 4 لتر – تنك",
-    "url": "https://www.amazon.sa/dp/B08LDRQ6TP?tag=pmme06-21",
+    "product_type": "ROBOTIC_VACUUM_CLEANER",
+    "discount_percent": 48,
+    "name": "مكنسة كهربائية روبوتية من روبوروك بتفريغ ذاتي",
+    "title": "مكنسة كهربائية روبوتية من روبوروك بتفريغ ذاتي وغسيل بالماء الساخن وتجنب عوائق ذكي للأرضية الصلبة والسجاد تعمل بالبطارية",
+    "url": "https://www.amazon.sa/dp/B0GVQLB88P?tag=pmme06-21",
     "fee_bucket": "home_grocery_outdoor_appliances_pets_toys",
     "fee_rate": 0.04,
-    "estimated_commission": 7.3852,
-    "ts": "2026-12-20T15:30:47+00:00",
+    "estimated_commission": 74.36,
+    "ts": "2026-12-21T14:50:22+00:00",
     "promo_codes": [
-      "APPX30",
-      "NEW20"
+      "NEW20",
+      "APPX30"
     ],
-    "promo_line": "🎟️ كود إضافي: <b>APPX30</b> (التطبيق، 10% حتى 30 ⃁) و<b>NEW20</b> (للعملاء الجدد، 20% حتى 30 ⃁)",
-    "price": 184.63,
-    "was_price": 259.0
+    "promo_line": "🎟️ كود إضافي: <b>NEW20</b> (للعملاء الجدد، 20% حتى 30 ⃁) و<b>APPX30</b> (التطبيق، 10% حتى 30 ⃁)",
+    "price": 1859.0,
+    "was_price": 3599.0
   },
-  "last_template": 6,
-  "last_type": "EDIBLE_OIL_VEGETABLE",
+  "last_template": 4,
+  "last_type": "ROBOTIC_VACUUM_CLEANER",
   "last_fee_bucket": "home_grocery_outdoor_appliances_pets_toys"
 }
