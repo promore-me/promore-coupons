@@ -760,3 +760,4 @@
 2026-12-21 | telegram | تذكير+علي | https://t.me/promoredotme/3073
 2026-12-21 | telegram | كوبون+hm | https://t.me/promoredotme/3074
 2026-12-21 | telegram | علي+منتج | https://t.me/promoredotme/3075
+2026-12-21 | telegram | كوبون+osma | https://t.me/promoredotme/3077
