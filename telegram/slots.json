@@ -12654,6 +12654,18 @@
       "message_id": 3109,
       "event_id": null,
       "ts": "2026-12-21T22:35:22+03:00"
+    },
+    "2026-12-21T22:45": {
+      "kind": "coupon",
+      "role": null,
+      "source": null,
+      "asin": null,
+      "product_id": null,
+      "store_key": "new-balance",
+      "code": null,
+      "message_id": 3110,
+      "event_id": null,
+      "ts": "2026-12-21T22:50:22+03:00"
     }
   },
   "campaigns": {
