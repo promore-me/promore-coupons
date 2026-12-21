@@ -9160,30 +9160,49 @@
       "url": "https://www.amazon.sa/dp/B0FYCW1KHD?tag=pmme06-21",
       "price": 799.99,
       "was_price": 1099.99
+    },
+    {
+      "asin": "B0DFWJS7Q9",
+      "ts": "2026-12-21T20:35:23+00:00",
+      "discount_percent": 24,
+      "name": "شوكز سماعة راس يو سي 2025 مطورة",
+      "title": "شوكز سماعة راس يو سي 2025 مطورة بتقنية التوصيل العظمي مع محول USB-A من اوبن كوم2، سماعة بلوتوث مفتوحة الاذن مع ميكروفون بخاصية الغاء الضوضاء، سماعة اذن لاسلكية للعمل والمكالمات والاجتماعات والقيادة",
+      "product_key": [
+        "شوكز",
+        "سماعه",
+        "راس",
+        "يو",
+        "سي",
+        "2025",
+        "مطوره"
+      ],
+      "url": "https://www.amazon.sa/dp/B0DFWJS7Q9?tag=pmme06-21",
+      "price": 649.0,
+      "was_price": 859.0
     }
   ],
   "last_draft": {
-    "asin": "B0FYCW1KHD",
-    "template": 2,
+    "asin": "B0DFWJS7Q9",
+    "template": 3,
     "cta": null,
-    "product_type": "CHAIR",
-    "discount_percent": 27,
-    "name": "كرسي حديث من سيهو للمكتب و الألعاب",
-    "title": "كرسي حديث من سيهو للمكتب و الألعاب و الاستراحة مريح هندسياً بدعم قطني و مسند رأس قابل للتعديل، مصنوع من الشبك، باللون الأبيض",
-    "url": "https://www.amazon.sa/dp/B0FYCW1KHD?tag=pmme06-21",
-    "fee_bucket": "furniture_music_office_tools",
-    "fee_rate": 0.05,
-    "estimated_commission": 39.9995,
-    "ts": "2026-12-21T20:20:44+00:00",
+    "product_type": "HEADPHONES",
+    "discount_percent": 24,
+    "name": "شوكز سماعة راس يو سي 2025 مطورة",
+    "title": "شوكز سماعة راس يو سي 2025 مطورة بتقنية التوصيل العظمي مع محول USB-A من اوبن كوم2، سماعة بلوتوث مفتوحة الاذن مع ميكروفون بخاصية الغاء الضوضاء، سماعة اذن لاسلكية للعمل والمكالمات والاجتماعات والقيادة",
+    "url": "https://www.amazon.sa/dp/B0DFWJS7Q9?tag=pmme06-21",
+    "fee_bucket": "electronics_pc_wireless_camera_video_games_giftcard",
+    "fee_rate": 0.02,
+    "estimated_commission": 12.98,
+    "ts": "2026-12-21T20:35:22+00:00",
     "promo_codes": [
-      "APPX30",
-      "NEW20"
+      "NEW20",
+      "APPX30"
     ],
-    "promo_line": "🎟️ كود إضافي: <b>APPX30</b> (التطبيق، 10% حتى 30 ⃁) و<b>NEW20</b> (للعملاء الجدد، 20% حتى 30 ⃁)",
-    "price": 799.99,
-    "was_price": 1099.99
+    "promo_line": "🎟️ كود إضافي: <b>NEW20</b> (للعملاء الجدد، 20% حتى 30 ⃁) و<b>APPX30</b> (التطبيق، 10% حتى 30 ⃁)",
+    "price": 649.0,
+    "was_price": 859.0
   },
-  "last_template": 2,
-  "last_type": "CHAIR",
-  "last_fee_bucket": "furniture_music_office_tools"
+  "last_template": 3,
+  "last_type": "HEADPHONES",
+  "last_fee_bucket": "electronics_pc_wireless_camera_video_games_giftcard"
 }
