@@ -12606,6 +12606,18 @@
     "2026-12-21T21:30": {
       "kind": "digest",
       "ts": "2026-12-21T21:35:22+03:00"
+    },
+    "2026-12-21T21:45": {
+      "kind": "coupon",
+      "role": null,
+      "source": null,
+      "asin": null,
+      "product_id": null,
+      "store_key": "crocs",
+      "code": null,
+      "message_id": 3106,
+      "event_id": null,
+      "ts": "2026-12-21T21:50:22+03:00"
     }
   },
   "campaigns": {
