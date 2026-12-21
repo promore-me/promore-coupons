@@ -9124,30 +9124,47 @@
       "url": "https://www.amazon.sa/dp/B0D62PMB3R?tag=pmme06-21",
       "price": 797.8,
       "was_price": 999.0
+    },
+    {
+      "asin": "B0DCBB2YTR",
+      "ts": "2026-12-21T19:35:23+00:00",
+      "discount_percent": 15,
+      "name": "انكر باور بانك من سامسونج",
+      "title": "انكر باور بانك، 25,000mAh 165 واط إجمالي الطاقة المخرجة شاحن محمول لاجهزة | 3 منافذ USB-C بقدرة 100 واط كحد أقصى لكل منها، كابلات مدمجة، جاهزة للطيران، لسلسلة ايفون 17/16/15، ماك بوك، سامسونج وما إلى",
+      "product_key": [
+        "انكر",
+        "باور",
+        "بانك",
+        "من",
+        "سامسونج"
+      ],
+      "url": "https://www.amazon.sa/dp/B0DCBB2YTR?tag=pmme06-21",
+      "price": 297.99,
+      "was_price": 349.0
     }
   ],
   "last_draft": {
-    "asin": "B0D62PMB3R",
-    "template": 3,
+    "asin": "B0DCBB2YTR",
+    "template": 0,
     "cta": null,
-    "product_type": "ELECTRICITY_GENERATOR",
-    "discount_percent": 20,
-    "name": "باور بانك C300 تيار مستمر من سوليكس",
-    "title": "باور بانك C300 تيار مستمر من سوليكس، 288 واط في الساعة (90,000mAh)، محطة طاقة محمولة للاجهزة المتعددة، بطارية لايف بي او 4، مولد طاقة شمسية 300 واط، للتخييم والسفر والطوارئ من انكر",
-    "url": "https://www.amazon.sa/dp/B0D62PMB3R?tag=pmme06-21",
+    "product_type": "POWER_BANK",
+    "discount_percent": 15,
+    "name": "انكر باور بانك من سامسونج",
+    "title": "انكر باور بانك، 25,000mAh 165 واط إجمالي الطاقة المخرجة شاحن محمول لاجهزة | 3 منافذ USB-C بقدرة 100 واط كحد أقصى لكل منها، كابلات مدمجة، جاهزة للطيران، لسلسلة ايفون 17/16/15، ماك بوك، سامسونج وما إلى",
+    "url": "https://www.amazon.sa/dp/B0DCBB2YTR?tag=pmme06-21",
     "fee_bucket": "electronics_pc_wireless_camera_video_games_giftcard",
     "fee_rate": 0.02,
-    "estimated_commission": 15.956,
-    "ts": "2026-12-21T19:20:22+00:00",
+    "estimated_commission": 5.9598,
+    "ts": "2026-12-21T19:35:22+00:00",
     "promo_codes": [
-      "APPX30",
-      "NEW20"
+      "NEW20",
+      "APPX30"
     ],
-    "promo_line": "🎟️ كود إضافي: <b>APPX30</b> (التطبيق، 10% حتى 30 ⃁) و<b>NEW20</b> (للعملاء الجدد، 20% حتى 30 ⃁)",
-    "price": 797.8,
-    "was_price": 999.0
+    "promo_line": "🎟️ كود إضافي: <b>NEW20</b> (للعملاء الجدد، 20% حتى 30 ⃁) و<b>APPX30</b> (التطبيق، 10% حتى 30 ⃁)",
+    "price": 297.99,
+    "was_price": 349.0
   },
-  "last_template": 3,
-  "last_type": "ELECTRICITY_GENERATOR",
+  "last_template": 0,
+  "last_type": "POWER_BANK",
   "last_fee_bucket": "electronics_pc_wireless_camera_video_games_giftcard"
 }
