@@ -767,3 +767,4 @@
 2026-12-21 | telegram | كوبون+vogacloset | https://t.me/promoredotme/3081
 2026-12-21 | telegram | علي+منتج | https://t.me/promoredotme/3082
 2026-12-21 | telegram | كوبون+sun-and-sand-sports | https://t.me/promoredotme/3083
+2026-12-21 | telegram | علي+منتج | https://t.me/promoredotme/3084
