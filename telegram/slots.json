@@ -12338,6 +12338,18 @@
       "message_id": 3078,
       "event_id": null,
       "ts": "2026-12-21T13:35:22+03:00"
+    },
+    "2026-12-21T14:20": {
+      "kind": "coupon",
+      "role": null,
+      "source": null,
+      "asin": null,
+      "product_id": null,
+      "store_key": "noon",
+      "code": null,
+      "message_id": 3079,
+      "event_id": null,
+      "ts": "2026-12-21T14:20:22+03:00"
     }
   },
   "campaigns": {
