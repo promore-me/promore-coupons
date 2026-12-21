@@ -9066,33 +9066,50 @@
       "was_price": 1399.0
     },
     {
+      "asin": "B0CPSBYPJ8",
+      "ts": "2026-12-21T18:06:01+00:00",
+      "discount_percent": 36,
+      "name": "كرسي حديث من إيفوماو للمكتب",
+      "title": "كرسي حديث من إيفوماو للمكتب والعمل والألعاب بارتفاع قابل للتعديل ودعم قطني ومسند ساقين، مصنوع من جلد PU، وردي | Comfortable 60cm wide dual layer cushion 135 recline PU leather desk chair with footrest and lumbar pillow",
+      "product_key": [
+        "كرسي",
+        "حديث",
+        "من",
+        "ايفوماو",
+        "للمكتب"
+      ],
+      "url": "https://www.amazon.sa/dp/B0CPSBYPJ8?tag=pmme06-21",
+      "price": 899.98,
+      "was_price": 1399.0
+    },
+    {
       "asin": "B09MBYYNTX",
       "ts": "2026-12-21T18:30:22+03:00",
       "message_id": 3092
     }
   ],
   "last_draft": {
-    "asin": "B0B127CVGF",
-    "template": 6,
+    "asin": "B0CPSBYPJ8",
+    "template": 5,
     "cta": null,
     "product_type": "CHAIR",
-    "discount_percent": 38,
-    "name": "كرسي تنفيذي من إيفوماو للمكتب و الألعاب",
-    "title": "كرسي تنفيذي من إيفوماو للمكتب و الألعاب و العمل بارتفاع قابل للتعديل و دعم قطني و مسند قدم، مصنوع من الجلد و المعدن، رمادي | Comfortable 60cm wide dual layer cushion 135 recline PU leather desk chair with footrest and lumbar pillow",
-    "url": "https://www.amazon.sa/dp/B0B127CVGF?tag=pmme06-21",
+    "discount_percent": 36,
+    "name": "كرسي حديث من إيفوماو للمكتب",
+    "title": "كرسي حديث من إيفوماو للمكتب والعمل والألعاب بارتفاع قابل للتعديل ودعم قطني ومسند ساقين، مصنوع من جلد PU، وردي | Comfortable 60cm wide dual layer cushion 135 recline PU leather desk chair with footrest and lumbar pillow",
+    "url": "https://www.amazon.sa/dp/B0CPSBYPJ8?tag=pmme06-21",
     "fee_bucket": "furniture_music_office_tools",
     "fee_rate": 0.05,
-    "estimated_commission": 43.4495,
-    "ts": "2026-12-21T17:20:22+00:00",
+    "estimated_commission": 44.999,
+    "ts": "2026-12-21T18:05:59+00:00",
     "promo_codes": [
-      "NEW20",
-      "APPX30"
+      "APPX30",
+      "NEW20"
     ],
-    "promo_line": "🎟️ كود إضافي: <b>NEW20</b> (للعملاء الجدد، 20% حتى 30 ⃁) و<b>APPX30</b> (التطبيق، 10% حتى 30 ⃁)",
-    "price": 868.99,
+    "promo_line": "🎟️ كود إضافي: <b>APPX30</b> (التطبيق، 10% حتى 30 ⃁) و<b>NEW20</b> (للعملاء الجدد، 20% حتى 30 ⃁)",
+    "price": 899.98,
     "was_price": 1399.0
   },
-  "last_template": 6,
+  "last_template": 5,
   "last_type": "CHAIR",
   "last_fee_bucket": "furniture_music_office_tools"
 }
