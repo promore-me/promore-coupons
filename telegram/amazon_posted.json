@@ -9027,33 +9027,53 @@
       "was_price": 1999.0
     },
     {
+      "asin": "B0F4QW53ZQ",
+      "ts": "2026-12-21T17:05:24+00:00",
+      "discount_percent": 39,
+      "name": "كرسي ألعاب من إيفوماو للمكتب والألعاب والعمل إرجونومي",
+      "title": "كرسي ألعاب من إيفوماو للمكتب والألعاب والعمل إرجونومي قابل للاستلقاء مع مسند قدم، مصنوع من القماش، باللون الأسود | Pocket spring office chair, 14.5 cm seat, 400 lb capacity, 90°–135° recline, footrest, 3.5-inch adjustable arms.",
+      "product_key": [
+        "كرسي",
+        "العاب",
+        "من",
+        "ايفوماو",
+        "للمكتب",
+        "الالعاب",
+        "العمل",
+        "ارجونومي"
+      ],
+      "url": "https://www.amazon.sa/dp/B0F4QW53ZQ?tag=pmme06-21",
+      "price": 914.0,
+      "was_price": 1499.0
+    },
+    {
       "asin": "B09MBYYNTX",
       "ts": "2026-12-21T18:30:22+03:00",
       "message_id": 3092
     }
   ],
   "last_draft": {
-    "asin": "B0CPDVV72T",
-    "template": 0,
+    "asin": "B0F4QW53ZQ",
+    "template": 5,
     "cta": null,
-    "product_type": "ROBOTIC_VACUUM_CLEANER",
-    "discount_percent": 20,
-    "name": "مكنسة وممسحة روبوتية X10 برو اومني من يوفي",
-    "title": "مكنسة وممسحة روبوتية X10 برو اومني مع شفط 8000 باسكال من يوفي، ممسحة مزدوجة مع رفع تلقائي 12 ملم وكشف عن السجاد، تجنب العوائق بالذكاء الصناعي/غسيل تلقائي/تجفيف وتفريغ وإعادة تعبئة ذاتية، أسود | Dual Mops with 12 mm Auto-Lift and Carpet Detection, AI Obstacle Avoidance, Auto Mop Washing&Drying, Self-Emptying&Refilling",
-    "url": "https://www.amazon.sa/dp/B0CPDVV72T?tag=pmme06-21",
-    "fee_bucket": "home_grocery_outdoor_appliances_pets_toys",
-    "fee_rate": 0.04,
-    "estimated_commission": 63.9556,
-    "ts": "2026-12-21T16:15:59+00:00",
+    "product_type": "CHAIR",
+    "discount_percent": 39,
+    "name": "كرسي ألعاب من إيفوماو للمكتب والألعاب والعمل إرجونومي",
+    "title": "كرسي ألعاب من إيفوماو للمكتب والألعاب والعمل إرجونومي قابل للاستلقاء مع مسند قدم، مصنوع من القماش، باللون الأسود | Pocket spring office chair, 14.5 cm seat, 400 lb capacity, 90°–135° recline, footrest, 3.5-inch adjustable arms.",
+    "url": "https://www.amazon.sa/dp/B0F4QW53ZQ?tag=pmme06-21",
+    "fee_bucket": "furniture_music_office_tools",
+    "fee_rate": 0.05,
+    "estimated_commission": 45.7,
+    "ts": "2026-12-21T17:05:22+00:00",
     "promo_codes": [
-      "NEW20",
-      "APPX30"
+      "APPX30",
+      "NEW20"
     ],
-    "promo_line": "🎟️ كود إضافي: <b>NEW20</b> (للعملاء الجدد، 20% حتى 30 ⃁) و<b>APPX30</b> (التطبيق، 10% حتى 30 ⃁)",
-    "price": 1598.89,
-    "was_price": 1999.0
+    "promo_line": "🎟️ كود إضافي: <b>APPX30</b> (التطبيق، 10% حتى 30 ⃁) و<b>NEW20</b> (للعملاء الجدد، 20% حتى 30 ⃁)",
+    "price": 914.0,
+    "was_price": 1499.0
   },
-  "last_template": 0,
-  "last_type": "ROBOTIC_VACUUM_CLEANER",
-  "last_fee_bucket": "home_grocery_outdoor_appliances_pets_toys"
+  "last_template": 5,
+  "last_type": "CHAIR",
+  "last_fee_bucket": "furniture_music_office_tools"
 }
