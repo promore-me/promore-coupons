@@ -755,3 +755,4 @@
 2026-12-21 | telegram | كوبون+muji | https://t.me/promoredotme/3068
 2026-12-21 | telegram | علي+منتج | https://t.me/promoredotme/3069
 2026-12-21 | telegram | كوبون+mothercare | https://t.me/promoredotme/3070
+2026-12-21 | telegram | علي+منتج | https://t.me/promoredotme/3071
