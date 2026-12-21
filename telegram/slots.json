@@ -12242,6 +12242,18 @@
       "message_id": 3069,
       "event_id": null,
       "ts": "2026-12-21T09:20:22+03:00"
+    },
+    "2026-12-21T10:00": {
+      "kind": "coupon",
+      "role": null,
+      "source": null,
+      "asin": null,
+      "product_id": null,
+      "store_key": "mothercare",
+      "code": null,
+      "message_id": 3070,
+      "event_id": null,
+      "ts": "2026-12-21T10:00:22+03:00"
     }
   },
   "campaigns": {
