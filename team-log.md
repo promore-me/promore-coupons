@@ -750,3 +750,4 @@
 2026-12-20 | telegram | علي+منتج | https://t.me/promoredotme/3063
 2026-12-20 | telegram | كوبون+jeeny | https://t.me/promoredotme/3064
 2026-12-20 | telegram | علي+منتج | https://t.me/promoredotme/3065
+2026-12-21 | telegram | كوبون+namshi | https://t.me/promoredotme/3066
