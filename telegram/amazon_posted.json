@@ -9199,30 +9199,52 @@
       "url": "https://www.amazon.sa/dp/B0D46YLXBG?tag=pmme06-21",
       "price": 358.7,
       "was_price": 422.0
+    },
+    {
+      "asin": "B0H6TW1B74",
+      "ts": "2026-12-22T07:20:23+00:00",
+      "discount_percent": 28,
+      "name": "جهاز مشي كهربي 4 في 1 للاستخدام المنزلي من فوساي",
+      "title": "جهاز مشي كهربي 4 في 1 للاستخدام المنزلي بسرعة تصل إلى 10 كم/ساعة، يدعم ضبط الميل حتى 9% مع شاشة ليد كاملة و12 برنامج تدريب متقطع عالي الكثافة من فوساي - محرك عديم المسفرات 2.5 حصان، يتحمل حتى 150 كجم.",
+      "product_key": [
+        "جهاز",
+        "مشي",
+        "كهربي",
+        "4",
+        "في",
+        "1",
+        "للاستخدام",
+        "المنزلي",
+        "من",
+        "فوساي"
+      ],
+      "url": "https://www.amazon.sa/dp/B0H6TW1B74?tag=pmme06-21",
+      "price": 719.99,
+      "was_price": 999.99
     }
   ],
   "last_draft": {
-    "asin": "B0D46YLXBG",
-    "template": 5,
+    "asin": "B0H6TW1B74",
+    "template": 6,
     "cta": null,
-    "product_type": "HANDBAG",
-    "discount_percent": 15,
-    "name": "شنطة يد توت من جيه دبليو بي إي",
-    "title": "شنطة يد توت صغيرة للنساء من هانا من جيه دبليو بي إي آي.",
-    "url": "https://www.amazon.sa/dp/B0D46YLXBG?tag=pmme06-21",
-    "fee_bucket": "luggage_apparel_shoes",
-    "fee_rate": 0.09,
-    "estimated_commission": 32.283,
-    "ts": "2026-12-22T06:40:44+00:00",
+    "product_type": "TREADMILL",
+    "discount_percent": 28,
+    "name": "جهاز مشي كهربي 4 في 1 للاستخدام المنزلي من فوساي",
+    "title": "جهاز مشي كهربي 4 في 1 للاستخدام المنزلي بسرعة تصل إلى 10 كم/ساعة، يدعم ضبط الميل حتى 9% مع شاشة ليد كاملة و12 برنامج تدريب متقطع عالي الكثافة من فوساي - محرك عديم المسفرات 2.5 حصان، يتحمل حتى 150 كجم.",
+    "url": "https://www.amazon.sa/dp/B0H6TW1B74?tag=pmme06-21",
+    "fee_bucket": "baby_beauty_health_sports_auto",
+    "fee_rate": 0.07,
+    "estimated_commission": 50.3993,
+    "ts": "2026-12-22T07:20:22+00:00",
     "promo_codes": [
-      "APPX30",
-      "NEW20"
+      "NEW20",
+      "APPX30"
     ],
-    "promo_line": "🎟️ كود إضافي: <b>APPX30</b> (التطبيق، 10% حتى 30 ⃁) و<b>NEW20</b> (للعملاء الجدد، 20% حتى 30 ⃁)",
-    "price": 358.7,
-    "was_price": 422.0
+    "promo_line": "🎟️ كود إضافي: <b>NEW20</b> (للعملاء الجدد، 20% حتى 30 ⃁) و<b>APPX30</b> (التطبيق، 10% حتى 30 ⃁)",
+    "price": 719.99,
+    "was_price": 999.99
   },
-  "last_template": 5,
-  "last_type": "HANDBAG",
-  "last_fee_bucket": "luggage_apparel_shoes"
+  "last_template": 6,
+  "last_type": "TREADMILL",
+  "last_fee_bucket": "baby_beauty_health_sports_auto"
 }
