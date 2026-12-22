@@ -9457,30 +9457,45 @@
       "url": "https://www.amazon.sa/dp/B08BBYG117?tag=pmme06-21",
       "price": 899.97,
       "was_price": 1409.99
+    },
+    {
+      "asin": "B0G819R2Q2",
+      "ts": "2026-12-22T14:31:00+00:00",
+      "discount_percent": 36,
+      "name": "Gawfolk شاشة ألعاب",
+      "title": "Gawfolk شاشة ألعاب مقاس 24.5 بوصة 300 هرتز، مسطحة FHD 1080p | 1 مللي ثانية GTG, FreeSync, 280 cd/m², 100% sRGB, HDMI وDisplayPort, للرياضات الإلكترونية والمنزل والمكتب",
+      "product_key": [
+        "gawfolk",
+        "شاشه",
+        "العاب"
+      ],
+      "url": "https://www.amazon.sa/dp/B0G819R2Q2?tag=pmme06-21",
+      "price": 358.99,
+      "was_price": 559.99
     }
   ],
   "last_draft": {
-    "asin": "B08BBYG117",
-    "template": 6,
+    "asin": "B0G819R2Q2",
+    "template": 2,
     "cta": null,
-    "product_type": "CHAIR",
+    "product_type": "MONITOR",
     "discount_percent": 36,
-    "name": "كرسي حديث من سيهو للمكتب والألعاب بمسند رأس",
-    "title": "كرسي حديث من سيهو للمكتب والألعاب بمسند رأس قابل للتعديل ودعم قطني، مصنوع من الشبك والألومنيوم، باللون الأسود المات",
-    "url": "https://www.amazon.sa/dp/B08BBYG117?tag=pmme06-21",
-    "fee_bucket": "furniture_music_office_tools",
-    "fee_rate": 0.05,
-    "estimated_commission": 44.9985,
-    "ts": "2026-12-22T13:40:22+00:00",
+    "name": "Gawfolk شاشة ألعاب",
+    "title": "Gawfolk شاشة ألعاب مقاس 24.5 بوصة 300 هرتز، مسطحة FHD 1080p | 1 مللي ثانية GTG, FreeSync, 280 cd/m², 100% sRGB, HDMI وDisplayPort, للرياضات الإلكترونية والمنزل والمكتب",
+    "url": "https://www.amazon.sa/dp/B0G819R2Q2?tag=pmme06-21",
+    "fee_bucket": "electronics_pc_wireless_camera_video_games_giftcard",
+    "fee_rate": 0.02,
+    "estimated_commission": 7.1798,
+    "ts": "2026-12-22T14:30:58+00:00",
     "promo_codes": [
-      "NEW20",
-      "APPX30"
+      "APPX30",
+      "NEW20"
     ],
-    "promo_line": "🎟️ كود إضافي: <b>NEW20</b> (للعملاء الجدد، 20% حتى 30 ⃁) و<b>APPX30</b> (التطبيق، 10% حتى 30 ⃁)",
-    "price": 899.97,
-    "was_price": 1409.99
+    "promo_line": "🎟️ كود إضافي: <b>APPX30</b> (التطبيق، 10% حتى 30 ⃁) و<b>NEW20</b> (للعملاء الجدد، 20% حتى 30 ⃁)",
+    "price": 358.99,
+    "was_price": 559.99
   },
-  "last_template": 6,
-  "last_type": "CHAIR",
-  "last_fee_bucket": "furniture_music_office_tools"
+  "last_template": 2,
+  "last_type": "MONITOR",
+  "last_fee_bucket": "electronics_pc_wireless_camera_video_games_giftcard"
 }
