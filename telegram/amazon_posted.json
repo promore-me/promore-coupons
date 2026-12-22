@@ -9259,30 +9259,50 @@
       "url": "https://www.amazon.sa/dp/B0B6GKHRYZ?tag=pmme06-21",
       "price": 79.0,
       "was_price": 149.0
+    },
+    {
+      "asin": "B0DWF4J3B9",
+      "ts": "2026-12-22T08:21:02+00:00",
+      "discount_percent": 15,
+      "name": "شنطة يد لوشيا من جيه دبليو بي اي",
+      "title": "شنطة يد لوشيا كلاسيكية للنساء من جيه دبليو بي اي اي",
+      "product_key": [
+        "شنطه",
+        "يد",
+        "لوشيا",
+        "من",
+        "جيه",
+        "دبليو",
+        "بي",
+        "اي"
+      ],
+      "url": "https://www.amazon.sa/dp/B0DWF4J3B9?tag=pmme06-21",
+      "price": 358.7,
+      "was_price": 422.0
     }
   ],
   "last_draft": {
-    "asin": "B0B6GKHRYZ",
-    "template": 1,
+    "asin": "B0DWF4J3B9",
+    "template": 6,
     "cta": null,
-    "product_type": "VDO_DEVICES",
-    "discount_percent": 47,
-    "name": "كاميرا Ring الداخلية من إشتراك Ring",
-    "title": "كاميرا Ring الداخلية (الجيل الثاني) بالقابس الجديدة كلياً | فيديو فائق الجودة 1080 بيكسل، وغطاء خصوصية، و واي فاي، بديل كاميرات المراقبة CCTV | تجربة مجانية لمدة 30 يومًا من إشتراك Ring",
-    "url": "https://www.amazon.sa/dp/B0B6GKHRYZ?tag=pmme06-21",
-    "fee_bucket": "electronics_pc_wireless_camera_video_games_giftcard",
-    "fee_rate": 0.02,
-    "estimated_commission": 1.58,
-    "ts": "2026-12-22T08:00:25+00:00",
+    "product_type": "HANDBAG",
+    "discount_percent": 15,
+    "name": "شنطة يد لوشيا من جيه دبليو بي اي",
+    "title": "شنطة يد لوشيا كلاسيكية للنساء من جيه دبليو بي اي اي",
+    "url": "https://www.amazon.sa/dp/B0DWF4J3B9?tag=pmme06-21",
+    "fee_bucket": "luggage_apparel_shoes",
+    "fee_rate": 0.09,
+    "estimated_commission": 32.283,
+    "ts": "2026-12-22T08:21:00+00:00",
     "promo_codes": [
-      "NEW20",
-      "APPX30"
+      "APPX30",
+      "NEW20"
     ],
-    "promo_line": "🎟️ كود إضافي: <b>NEW20</b> (للعملاء الجدد، 20% حتى 30 ⃁) و<b>APPX30</b> (التطبيق، 10% حتى 30 ⃁)",
-    "price": 79.0,
-    "was_price": 149.0
+    "promo_line": "🎟️ كود إضافي: <b>APPX30</b> (التطبيق، 10% حتى 30 ⃁) و<b>NEW20</b> (للعملاء الجدد، 20% حتى 30 ⃁)",
+    "price": 358.7,
+    "was_price": 422.0
   },
-  "last_template": 1,
-  "last_type": "VDO_DEVICES",
-  "last_fee_bucket": "electronics_pc_wireless_camera_video_games_giftcard"
+  "last_template": 6,
+  "last_type": "HANDBAG",
+  "last_fee_bucket": "luggage_apparel_shoes"
 }

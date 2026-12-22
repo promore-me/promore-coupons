@@ -802,3 +802,4 @@
 2026-12-22 | telegram | أمازون | https://t.me/promoredotme/3121
 2026-12-22 | telegram | أمازون | https://t.me/promoredotme/3122
 2026-12-22 | telegram | أمازون | https://t.me/promoredotme/3123
+2026-12-22 | telegram | أمازون | https://t.me/promoredotme/3124
