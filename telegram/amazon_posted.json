@@ -9621,30 +9621,49 @@
       "url": "https://www.amazon.sa/dp/B0F1CS4VC2?tag=pmme06-21",
       "price": 665.0,
       "was_price": 889.99
+    },
+    {
+      "asin": "B0FPXFJKPN",
+      "ts": "2026-12-22T20:21:00+00:00",
+      "discount_percent": 26,
+      "name": "ليغو آرت مناظر أزهار الكرز اليابانية 31218",
+      "title": "ليغو آرت مناظر أزهار الكرز اليابانية 31218 | لوحة جدارية ثلاثية الأبعاد، مجموعة بناء للبالغين، ديكور فني ياباني، نشاط يبعث على الاسترخاء، هدية لهواة الفن، ١٨٩٢ قطعة",
+      "product_key": [
+        "ليغو",
+        "ارت",
+        "مناظر",
+        "ازهار",
+        "الكرز",
+        "اليابانيه",
+        "31218"
+      ],
+      "url": "https://www.amazon.sa/dp/B0FPXFJKPN?tag=pmme06-21",
+      "price": 409.0,
+      "was_price": 549.0
     }
   ],
   "last_draft": {
-    "asin": "B0F1CS4VC2",
-    "template": 2,
+    "asin": "B0FPXFJKPN",
+    "template": 6,
     "cta": null,
-    "product_type": "LAMP",
-    "discount_percent": 25,
-    "name": "مصابيح ارضية ثلاثية المناطق مستقلة من جوفي",
-    "title": "مصابيح ارضية ثلاثية المناطق مستقلة من جوفي، مصباح اضاءة متموج RGBIC | إضاءة بيضاء دافئة وباردة RGBIC 1000 لومن، تعمل مع ماتر واليكسا، أكثر من 80 وضع مشهد، 2700-6500 كلفن، مثالية لغرفة المعيشة",
-    "url": "https://www.amazon.sa/dp/B0F1CS4VC2?tag=pmme06-21",
+    "product_type": "TOY_BUILDING_BLOCK",
+    "discount_percent": 26,
+    "name": "ليغو آرت مناظر أزهار الكرز اليابانية 31218",
+    "title": "ليغو آرت مناظر أزهار الكرز اليابانية 31218 | لوحة جدارية ثلاثية الأبعاد، مجموعة بناء للبالغين، ديكور فني ياباني، نشاط يبعث على الاسترخاء، هدية لهواة الفن، ١٨٩٢ قطعة",
+    "url": "https://www.amazon.sa/dp/B0FPXFJKPN?tag=pmme06-21",
     "fee_bucket": "home_grocery_outdoor_appliances_pets_toys",
     "fee_rate": 0.04,
-    "estimated_commission": 26.6,
-    "ts": "2026-12-22T19:50:22+00:00",
+    "estimated_commission": 16.36,
+    "ts": "2026-12-22T20:20:58+00:00",
     "promo_codes": [
-      "APPX30",
-      "NEW20"
+      "NEW20",
+      "APPX30"
     ],
-    "promo_line": "🎟️ كود إضافي: <b>APPX30</b> (التطبيق، 10% حتى 30 ⃁) و<b>NEW20</b> (للعملاء الجدد، 20% حتى 30 ⃁)",
-    "price": 665.0,
-    "was_price": 889.99
+    "promo_line": "🎟️ كود إضافي: <b>NEW20</b> (للعملاء الجدد، 20% حتى 30 ⃁) و<b>APPX30</b> (التطبيق، 10% حتى 30 ⃁)",
+    "price": 409.0,
+    "was_price": 549.0
   },
-  "last_template": 2,
-  "last_type": "LAMP",
+  "last_template": 6,
+  "last_type": "TOY_BUILDING_BLOCK",
   "last_fee_bucket": "home_grocery_outdoor_appliances_pets_toys"
 }
