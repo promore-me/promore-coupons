@@ -806,3 +806,4 @@
 2026-12-22 | telegram | كوبون+maje | https://t.me/promoredotme/3125
 2026-12-22 | telegram | تذكير+علي | https://t.me/promoredotme/3126
 2026-12-22 | telegram | أمازون | https://t.me/promoredotme/3128
+2026-12-22 | telegram | أمازون | https://t.me/promoredotme/3129

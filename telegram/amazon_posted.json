@@ -9301,30 +9301,47 @@
       "url": "https://www.amazon.sa/dp/B0F2B122XW?tag=pmme06-21",
       "price": 1249.0,
       "was_price": 1699.0
+    },
+    {
+      "asin": "B08WYRXFKT",
+      "ts": "2026-12-22T09:30:23+00:00",
+      "discount_percent": 38,
+      "name": "ساعة من كاسيو EFR-S572GS",
+      "title": "ساعة من كاسيو EFR-S572GS",
+      "product_key": [
+        "ساعه",
+        "من",
+        "كاسيو",
+        "efr",
+        "s572gs"
+      ],
+      "url": "https://www.amazon.sa/dp/B08WYRXFKT?tag=pmme06-21",
+      "price": 779.0,
+      "was_price": 1255.0
     }
   ],
   "last_draft": {
-    "asin": "B0F2B122XW",
-    "template": 1,
+    "asin": "B08WYRXFKT",
+    "template": 5,
     "cta": null,
-    "product_type": "SPEAKERS",
-    "discount_percent": 26,
-    "name": "مكبر صوت بلوتوث محمول من جي بي ال من انكور",
-    "title": "مكبر صوت بلوتوث محمول بارتي بوكس انكور 2 مع ميكروفون لاسلكي وتقنية ايه اي بوست وبطارية تدوم 15 ساعة وأضواء ديناميكية واوراكاست وإدخال كاريوكي وجيتار ومقاوم للرذاذ IPX4 JBLPBENCORE2UK من جي بي ال",
-    "url": "https://www.amazon.sa/dp/B0F2B122XW?tag=pmme06-21",
-    "fee_bucket": "electronics_pc_wireless_camera_video_games_giftcard",
-    "fee_rate": 0.02,
-    "estimated_commission": 24.98,
-    "ts": "2026-12-22T09:15:43+00:00",
+    "product_type": "WATCH",
+    "discount_percent": 38,
+    "name": "ساعة من كاسيو EFR-S572GS",
+    "title": "ساعة من كاسيو EFR-S572GS",
+    "url": "https://www.amazon.sa/dp/B08WYRXFKT?tag=pmme06-21",
+    "fee_bucket": "book_jewelry_watch",
+    "fee_rate": 0.08,
+    "estimated_commission": 62.32,
+    "ts": "2026-12-22T09:30:22+00:00",
     "promo_codes": [
-      "NEW20",
-      "APPX30"
+      "APPX30",
+      "NEW20"
     ],
-    "promo_line": "🎟️ كود إضافي: <b>NEW20</b> (للعملاء الجدد، 20% حتى 30 ⃁) و<b>APPX30</b> (التطبيق، 10% حتى 30 ⃁)",
-    "price": 1249.0,
-    "was_price": 1699.0
+    "promo_line": "🎟️ كود إضافي: <b>APPX30</b> (التطبيق، 10% حتى 30 ⃁) و<b>NEW20</b> (للعملاء الجدد، 20% حتى 30 ⃁)",
+    "price": 779.0,
+    "was_price": 1255.0
   },
-  "last_template": 1,
-  "last_type": "SPEAKERS",
-  "last_fee_bucket": "electronics_pc_wireless_camera_video_games_giftcard"
+  "last_template": 5,
+  "last_type": "WATCH",
+  "last_fee_bucket": "book_jewelry_watch"
 }
