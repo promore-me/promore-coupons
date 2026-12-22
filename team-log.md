@@ -801,3 +801,4 @@
 2026-12-22 | telegram | كوبون+muji | https://t.me/promoredotme/3120
 2026-12-22 | telegram | أمازون | https://t.me/promoredotme/3121
 2026-12-22 | telegram | أمازون | https://t.me/promoredotme/3122
+2026-12-22 | telegram | أمازون | https://t.me/promoredotme/3123
