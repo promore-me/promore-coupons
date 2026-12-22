@@ -3780,6 +3780,12 @@
       "posted_at": "2026-12-22T12:45:26+0300",
       "template_id": 3,
       "code": "DWMX"
+    },
+    {
+      "store_key": "osma",
+      "posted_at": "2026-12-22T13:45:26+0300",
+      "template_id": 3,
+      "code": "GRR2"
     }
   ]
 }
