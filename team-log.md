@@ -796,3 +796,4 @@
 2026-12-22 | telegram | كوبون+squatwolf | https://t.me/promoredotme/3115
 2026-12-22 | telegram | علي+منتج | https://t.me/promoredotme/3116
 2026-12-22 | telegram | كوبون+namshi | https://t.me/promoredotme/3117
+2026-12-22 | telegram | علي+منتج | https://t.me/promoredotme/3118
