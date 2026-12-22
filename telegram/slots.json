@@ -13074,6 +13074,18 @@
       "message_id": 3149,
       "event_id": null,
       "ts": "2026-12-22T17:45:22+03:00"
+    },
+    "2026-12-22T18:00": {
+      "kind": "coupon",
+      "role": null,
+      "source": null,
+      "asin": null,
+      "product_id": null,
+      "store_key": "under-armour",
+      "code": null,
+      "message_id": 3150,
+      "event_id": null,
+      "ts": "2026-12-22T18:00:22+03:00"
     }
   },
   "campaigns": {
