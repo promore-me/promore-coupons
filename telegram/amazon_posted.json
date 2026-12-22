@@ -9545,30 +9545,49 @@
       "url": "https://www.amazon.sa/dp/B0CRM984YV?tag=pmme06-21",
       "price": 79.0,
       "was_price": 149.0
+    },
+    {
+      "asin": "B0HC7B1LQ6",
+      "ts": "2026-12-22T18:20:45+00:00",
+      "discount_percent": 15,
+      "name": "مكنسة روبوت يوفي اومني C30 من انكر",
+      "title": "مكنسة روبوت يوفي اومني C30 من انكر، قوة شفط 35000 باسكال، موب ماستر 2.0 | ترشيح ايروتيربو متعدد الأعاصير، تنظيف من مرة واحدة، فرشاة مانعة للتشابك، محطة 6 في 1، iPath 2.0",
+      "product_key": [
+        "مكنسه",
+        "روبوت",
+        "يوفي",
+        "اومني",
+        "c30",
+        "من",
+        "انكر"
+      ],
+      "url": "https://www.amazon.sa/dp/B0HC7B1LQ6?tag=pmme06-21",
+      "price": 2299.0,
+      "was_price": 2699.0
     }
   ],
   "last_draft": {
-    "asin": "B0CRM984YV",
-    "template": 2,
+    "asin": "B0HC7B1LQ6",
+    "template": 4,
     "cta": null,
-    "product_type": "VDO_DEVICES",
-    "discount_percent": 47,
-    "name": "كاميرا Ring الداخلية من أمازون",
-    "title": "كاميرا Ring الداخلية (الجيل الثاني) من أمازون | فيديو بجودة 1080p HD، محادثة باتجاهين، غطاء للخصوصية، تركيب ذاتي | بديل لنظام كاميرات المراقبة CCTV | تجربة مجانية لمدة 30 يومًا من إشتراك Ring",
-    "url": "https://www.amazon.sa/dp/B0CRM984YV?tag=pmme06-21",
-    "fee_bucket": "electronics_pc_wireless_camera_video_games_giftcard",
-    "fee_rate": 0.02,
-    "estimated_commission": 1.58,
-    "ts": "2026-12-22T17:00:22+00:00",
+    "product_type": "ROBOTIC_VACUUM_CLEANER",
+    "discount_percent": 15,
+    "name": "مكنسة روبوت يوفي اومني C30 من انكر",
+    "title": "مكنسة روبوت يوفي اومني C30 من انكر، قوة شفط 35000 باسكال، موب ماستر 2.0 | ترشيح ايروتيربو متعدد الأعاصير، تنظيف من مرة واحدة، فرشاة مانعة للتشابك، محطة 6 في 1، iPath 2.0",
+    "url": "https://www.amazon.sa/dp/B0HC7B1LQ6?tag=pmme06-21",
+    "fee_bucket": "home_grocery_outdoor_appliances_pets_toys",
+    "fee_rate": 0.04,
+    "estimated_commission": 91.96,
+    "ts": "2026-12-22T18:20:44+00:00",
     "promo_codes": [
-      "APPX30",
-      "NEW20"
+      "NEW20",
+      "APPX30"
     ],
-    "promo_line": "🎟️ كود إضافي: <b>APPX30</b> (التطبيق، 10% حتى 30 ⃁) و<b>NEW20</b> (للعملاء الجدد، 20% حتى 30 ⃁)",
-    "price": 79.0,
-    "was_price": 149.0
+    "promo_line": "🎟️ كود إضافي: <b>NEW20</b> (للعملاء الجدد، 20% حتى 30 ⃁) و<b>APPX30</b> (التطبيق، 10% حتى 30 ⃁)",
+    "price": 2299.0,
+    "was_price": 2699.0
   },
-  "last_template": 2,
-  "last_type": "VDO_DEVICES",
-  "last_fee_bucket": "electronics_pc_wireless_camera_video_games_giftcard"
+  "last_template": 4,
+  "last_type": "ROBOTIC_VACUUM_CLEANER",
+  "last_fee_bucket": "home_grocery_outdoor_appliances_pets_toys"
 }
