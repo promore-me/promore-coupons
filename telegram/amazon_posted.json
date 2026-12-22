@@ -9339,33 +9339,52 @@
       "was_price": 349.99
     },
     {
+      "asin": "B0F4QXKWZ9",
+      "ts": "2026-12-22T11:05:26+00:00",
+      "discount_percent": 39,
+      "name": "كرسي ألعاب من إيفوماو للمكتب و الألعاب",
+      "title": "كرسي ألعاب من إيفوماو للمكتب و الألعاب و المكتب المنزلي، مريح و قابل للاستلقاء مع دعم قطني، مصنوع من القماش، رمادي | Pocket spring office chair, 14.5 cm seat, 400 lb capacity, 90°–135° recline, footrest, 3.5-inch adjustable arms.",
+      "product_key": [
+        "كرسي",
+        "العاب",
+        "من",
+        "ايفوماو",
+        "للمكتب",
+        "و",
+        "الالعاب"
+      ],
+      "url": "https://www.amazon.sa/dp/B0F4QXKWZ9?tag=pmme06-21",
+      "price": 914.0,
+      "was_price": 1499.0
+    },
+    {
       "asin": "B08HMWZBXC",
       "ts": "2026-12-22T12:30:21+03:00",
       "message_id": 3130
     }
   ],
   "last_draft": {
-    "asin": "B0BZP6HCVS",
-    "template": 0,
+    "asin": "B0F4QXKWZ9",
+    "template": 5,
     "cta": null,
-    "product_type": "JUMP_STARTER",
-    "discount_percent": 24,
-    "name": "استرو ايه اي شاحن من جامب ستارتر",
-    "title": "استرو ايه اي شاحن بطارية سيارة محمول 12 فولت من جامب ستارتر | لمحركات الغاز والديزل بسعة تصل إلى 6.0 لتر و3.0 لتر مثل الدراجات النارية والسيارات وسيارات الدفع الرباعي والشاحنات الصغيرة",
-    "url": "https://www.amazon.sa/dp/B0BZP6HCVS?tag=pmme06-21",
-    "fee_bucket": "baby_beauty_health_sports_auto",
-    "fee_rate": 0.07,
-    "estimated_commission": 18.5493,
-    "ts": "2026-12-22T10:00:22+00:00",
+    "product_type": "CHAIR",
+    "discount_percent": 39,
+    "name": "كرسي ألعاب من إيفوماو للمكتب و الألعاب",
+    "title": "كرسي ألعاب من إيفوماو للمكتب و الألعاب و المكتب المنزلي، مريح و قابل للاستلقاء مع دعم قطني، مصنوع من القماش، رمادي | Pocket spring office chair, 14.5 cm seat, 400 lb capacity, 90°–135° recline, footrest, 3.5-inch adjustable arms.",
+    "url": "https://www.amazon.sa/dp/B0F4QXKWZ9?tag=pmme06-21",
+    "fee_bucket": "furniture_music_office_tools",
+    "fee_rate": 0.05,
+    "estimated_commission": 45.7,
+    "ts": "2026-12-22T11:05:24+00:00",
     "promo_codes": [
-      "NEW20",
-      "APPX30"
+      "APPX30",
+      "NEW20"
     ],
-    "promo_line": "🎟️ كود إضافي: <b>NEW20</b> (للعملاء الجدد، 20% حتى 30 ⃁) و<b>APPX30</b> (التطبيق، 10% حتى 30 ⃁)",
-    "price": 264.99,
-    "was_price": 349.99
+    "promo_line": "🎟️ كود إضافي: <b>APPX30</b> (التطبيق، 10% حتى 30 ⃁) و<b>NEW20</b> (للعملاء الجدد، 20% حتى 30 ⃁)",
+    "price": 914.0,
+    "was_price": 1499.0
   },
-  "last_template": 0,
-  "last_type": "JUMP_STARTER",
-  "last_fee_bucket": "baby_beauty_health_sports_auto"
+  "last_template": 5,
+  "last_type": "CHAIR",
+  "last_fee_bucket": "furniture_music_office_tools"
 }
