@@ -9583,30 +9583,49 @@
       "url": "https://www.amazon.sa/dp/B0CYQGT6YF?tag=pmme06-21",
       "price": 699.0,
       "was_price": 999.0
+    },
+    {
+      "asin": "B0CW1D3Q67",
+      "ts": "2026-12-22T19:35:23+00:00",
+      "discount_percent": 23,
+      "name": "طابعة اتش بي اوفيس جيت برو 9730",
+      "title": "طابعة اتش بي اوفيس جيت برو 9730 وايد فورمت شاملة للطباعة والنسخ والمسح الضوئي والفاكس والطباعة اللاسلكية، وحدة تغذية تلقائية للوثائق، طباعة ومسح ضوئي على الوجهين ومسح PDF وشاشة لمس سيمنت، 537P5C",
+      "product_key": [
+        "طابعه",
+        "اتش",
+        "بي",
+        "اوفيس",
+        "جيت",
+        "برو",
+        "9730"
+      ],
+      "url": "https://www.amazon.sa/dp/B0CW1D3Q67?tag=pmme06-21",
+      "price": 879.0,
+      "was_price": 1149.0
     }
   ],
   "last_draft": {
-    "asin": "B0CYQGT6YF",
-    "template": 1,
+    "asin": "B0CW1D3Q67",
+    "template": 4,
     "cta": null,
-    "product_type": "AIR_FRYER",
-    "discount_percent": 30,
-    "name": "COSORI قلاية هوائية مزدوجة الطبقات من PFAS",
-    "title": "COSORI قلاية هوائية مزدوجة الطبقات 8.6 لتر، محركا DC، طلاء سيراميك | مساحة أقل بنسبة 39%، تسخين علوي، خالية من PFAS، طهي أسرع، شاشة لمس رقمية، آمنة لغسالة الأطباق، وجبات عائلية",
-    "url": "https://www.amazon.sa/dp/B0CYQGT6YF?tag=pmme06-21",
-    "fee_bucket": "home_grocery_outdoor_appliances_pets_toys",
-    "fee_rate": 0.04,
-    "estimated_commission": 27.96,
-    "ts": "2026-12-22T19:20:22+00:00",
+    "product_type": "PRINTER",
+    "discount_percent": 23,
+    "name": "طابعة اتش بي اوفيس جيت برو 9730",
+    "title": "طابعة اتش بي اوفيس جيت برو 9730 وايد فورمت شاملة للطباعة والنسخ والمسح الضوئي والفاكس والطباعة اللاسلكية، وحدة تغذية تلقائية للوثائق، طباعة ومسح ضوئي على الوجهين ومسح PDF وشاشة لمس سيمنت، 537P5C",
+    "url": "https://www.amazon.sa/dp/B0CW1D3Q67?tag=pmme06-21",
+    "fee_bucket": "furniture_music_office_tools",
+    "fee_rate": 0.05,
+    "estimated_commission": 43.95,
+    "ts": "2026-12-22T19:35:22+00:00",
     "promo_codes": [
-      "APPX30",
-      "NEW20"
+      "NEW20",
+      "APPX30"
     ],
-    "promo_line": "🎟️ كود إضافي: <b>APPX30</b> (التطبيق، 10% حتى 30 ⃁) و<b>NEW20</b> (للعملاء الجدد، 20% حتى 30 ⃁)",
-    "price": 699.0,
-    "was_price": 999.0
+    "promo_line": "🎟️ كود إضافي: <b>NEW20</b> (للعملاء الجدد، 20% حتى 30 ⃁) و<b>APPX30</b> (التطبيق، 10% حتى 30 ⃁)",
+    "price": 879.0,
+    "was_price": 1149.0
   },
-  "last_template": 1,
-  "last_type": "AIR_FRYER",
-  "last_fee_bucket": "home_grocery_outdoor_appliances_pets_toys"
+  "last_template": 4,
+  "last_type": "PRINTER",
+  "last_fee_bucket": "furniture_music_office_tools"
 }
