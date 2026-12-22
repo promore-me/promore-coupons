@@ -9508,30 +9508,50 @@
       "url": "https://www.amazon.sa/dp/B0GH2P36PL?tag=pmme06-21",
       "price": 639.95,
       "was_price": 759.99
+    },
+    {
+      "asin": "B0FKN7KHJH",
+      "ts": "2026-12-22T16:45:46+00:00",
+      "discount_percent": 15,
+      "name": "شنطة كارمين بيد علوية من جيه دبليو باي",
+      "title": "شنطة كارمين بيد علوية للنساء من جيه دبليو باي",
+      "product_key": [
+        "شنطه",
+        "كارمين",
+        "بيد",
+        "علويه",
+        "من",
+        "جيه",
+        "دبليو",
+        "باي"
+      ],
+      "url": "https://www.amazon.sa/dp/B0FKN7KHJH?tag=pmme06-21",
+      "price": 430.95,
+      "was_price": 507.0
     }
   ],
   "last_draft": {
-    "asin": "B0GH2P36PL",
-    "template": 1,
+    "asin": "B0FKN7KHJH",
+    "template": 5,
     "cta": null,
-    "product_type": "MONITOR",
-    "discount_percent": 16,
-    "name": "CRUA شاشة ألعاب منحنية",
-    "title": "CRUA شاشة ألعاب منحنية 32 بوصة، 200 هرتز، دقة FHD 1920 × 1080 | شاشة كمبيوتر، زمن استجابة 1 مللي ثانية (GTG)، ألوان sRGB 120%، سلاسة FreeSync، للرياضات الإلكترونية والمنزل والمكتب",
-    "url": "https://www.amazon.sa/dp/B0GH2P36PL?tag=pmme06-21",
-    "fee_bucket": "electronics_pc_wireless_camera_video_games_giftcard",
-    "fee_rate": 0.02,
-    "estimated_commission": 12.799,
-    "ts": "2026-12-22T15:30:22+00:00",
+    "product_type": "HANDBAG",
+    "discount_percent": 15,
+    "name": "شنطة كارمين بيد علوية من جيه دبليو باي",
+    "title": "شنطة كارمين بيد علوية للنساء من جيه دبليو باي",
+    "url": "https://www.amazon.sa/dp/B0FKN7KHJH?tag=pmme06-21",
+    "fee_bucket": "luggage_apparel_shoes",
+    "fee_rate": 0.09,
+    "estimated_commission": 38.7855,
+    "ts": "2026-12-22T16:45:44+00:00",
     "promo_codes": [
-      "APPX30",
-      "NEW20"
+      "NEW20",
+      "APPX30"
     ],
-    "promo_line": "🎟️ كود إضافي: <b>APPX30</b> (التطبيق، 10% حتى 30 ⃁) و<b>NEW20</b> (للعملاء الجدد، 20% حتى 30 ⃁)",
-    "price": 639.95,
-    "was_price": 759.99
+    "promo_line": "🎟️ كود إضافي: <b>NEW20</b> (للعملاء الجدد، 20% حتى 30 ⃁) و<b>APPX30</b> (التطبيق، 10% حتى 30 ⃁)",
+    "price": 430.95,
+    "was_price": 507.0
   },
-  "last_template": 1,
-  "last_type": "MONITOR",
-  "last_fee_bucket": "electronics_pc_wireless_camera_video_games_giftcard"
+  "last_template": 5,
+  "last_type": "HANDBAG",
+  "last_fee_bucket": "luggage_apparel_shoes"
 }
