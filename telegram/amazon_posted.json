@@ -9395,33 +9395,52 @@
       "was_price": 229.0
     },
     {
+      "asin": "B0H6XYZZDH",
+      "ts": "2026-12-22T12:20:23+00:00",
+      "discount_percent": 35,
+      "name": "كرسي مكتب ايرجون M102 Pro من سيهو",
+      "title": "كرسي مكتب ايرجون M102 Pro من سيهو - مزود بدعم ديناميكي ثلاثي الأبعاد لأسفل | كرسي مكتب بشبكة جيدة التهوية، مع مقعد ناعم عالي المرونة وإمالة بزاوية حتى 130° ومساند ذراعين ثنائية الأبعاد قابلة للطي لأعلى",
+      "product_key": [
+        "كرسي",
+        "مكتب",
+        "ايرجون",
+        "m102",
+        "pro",
+        "من",
+        "سيهو"
+      ],
+      "url": "https://www.amazon.sa/dp/B0H6XYZZDH?tag=pmme06-21",
+      "price": 609.98,
+      "was_price": 939.99
+    },
+    {
       "asin": "B08HMWZBXC",
       "ts": "2026-12-22T12:30:21+03:00",
       "message_id": 3130
     }
   ],
   "last_draft": {
-    "asin": "B0F8J4WK57",
-    "template": 5,
+    "asin": "B0H6XYZZDH",
+    "template": 6,
     "cta": null,
-    "product_type": "POWER_BANK",
-    "discount_percent": 22,
-    "name": "انكر باور بانك نانو من كيو",
-    "title": "انكر باور بانك نانو، حزمة بطارية مغناطيسية فائقة النحافة 5000 مللي امبير في الساعة، معتمد من كيو اي 2 بقدرة 15 واط، شاحن محمول فائق السرعة متوافق مع ماج سيف، PD 20 واط، تصميم مريح، لايفون 17/16/15/14",
-    "url": "https://www.amazon.sa/dp/B0F8J4WK57?tag=pmme06-21",
-    "fee_bucket": "electronics_pc_wireless_camera_video_games_giftcard",
-    "fee_rate": 0.02,
-    "estimated_commission": 3.58,
-    "ts": "2026-12-22T11:40:22+00:00",
+    "product_type": "CHAIR",
+    "discount_percent": 35,
+    "name": "كرسي مكتب ايرجون M102 Pro من سيهو",
+    "title": "كرسي مكتب ايرجون M102 Pro من سيهو - مزود بدعم ديناميكي ثلاثي الأبعاد لأسفل | كرسي مكتب بشبكة جيدة التهوية، مع مقعد ناعم عالي المرونة وإمالة بزاوية حتى 130° ومساند ذراعين ثنائية الأبعاد قابلة للطي لأعلى",
+    "url": "https://www.amazon.sa/dp/B0H6XYZZDH?tag=pmme06-21",
+    "fee_bucket": "furniture_music_office_tools",
+    "fee_rate": 0.05,
+    "estimated_commission": 30.499,
+    "ts": "2026-12-22T12:20:22+00:00",
     "promo_codes": [
-      "APPX30",
-      "NEW20"
+      "NEW20",
+      "APPX30"
     ],
-    "promo_line": "🎟️ كود إضافي: <b>APPX30</b> (التطبيق، 10% حتى 30 ⃁) و<b>NEW20</b> (للعملاء الجدد، 20% حتى 30 ⃁)",
-    "price": 179.0,
-    "was_price": 229.0
+    "promo_line": "🎟️ كود إضافي: <b>NEW20</b> (للعملاء الجدد، 20% حتى 30 ⃁) و<b>APPX30</b> (التطبيق، 10% حتى 30 ⃁)",
+    "price": 609.98,
+    "was_price": 939.99
   },
-  "last_template": 5,
-  "last_type": "POWER_BANK",
-  "last_fee_bucket": "electronics_pc_wireless_camera_video_games_giftcard"
+  "last_template": 6,
+  "last_type": "CHAIR",
+  "last_fee_bucket": "furniture_music_office_tools"
 }
