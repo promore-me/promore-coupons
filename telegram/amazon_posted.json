@@ -9492,30 +9492,46 @@
       "url": "https://www.amazon.sa/dp/B0CQLQ3ZPW?tag=pmme06-21",
       "price": 1899.99,
       "was_price": 2699.99
+    },
+    {
+      "asin": "B0GH2P36PL",
+      "ts": "2026-12-22T15:30:23+00:00",
+      "discount_percent": 16,
+      "name": "CRUA شاشة ألعاب منحنية",
+      "title": "CRUA شاشة ألعاب منحنية 32 بوصة، 200 هرتز، دقة FHD 1920 × 1080 | شاشة كمبيوتر، زمن استجابة 1 مللي ثانية (GTG)، ألوان sRGB 120%، سلاسة FreeSync، للرياضات الإلكترونية والمنزل والمكتب",
+      "product_key": [
+        "crua",
+        "شاشه",
+        "العاب",
+        "منحنيه"
+      ],
+      "url": "https://www.amazon.sa/dp/B0GH2P36PL?tag=pmme06-21",
+      "price": 639.95,
+      "was_price": 759.99
     }
   ],
   "last_draft": {
-    "asin": "B0CQLQ3ZPW",
-    "template": 4,
+    "asin": "B0GH2P36PL",
+    "template": 1,
     "cta": null,
-    "product_type": "CHAIR",
-    "discount_percent": 30,
-    "name": "كرسي جيمنج من سيهو للألعاب والمكتب بدعم قطني",
-    "title": "كرسي جيمنج من سيهو للألعاب والمكتب بدعم قطني ومساند ذراع قابلة للتعديل، مصنوع من الشبك، باللون الأسود",
-    "url": "https://www.amazon.sa/dp/B0CQLQ3ZPW?tag=pmme06-21",
-    "fee_bucket": "furniture_music_office_tools",
-    "fee_rate": 0.05,
-    "estimated_commission": 94.9995,
-    "ts": "2026-12-22T14:45:44+00:00",
+    "product_type": "MONITOR",
+    "discount_percent": 16,
+    "name": "CRUA شاشة ألعاب منحنية",
+    "title": "CRUA شاشة ألعاب منحنية 32 بوصة، 200 هرتز، دقة FHD 1920 × 1080 | شاشة كمبيوتر، زمن استجابة 1 مللي ثانية (GTG)، ألوان sRGB 120%، سلاسة FreeSync، للرياضات الإلكترونية والمنزل والمكتب",
+    "url": "https://www.amazon.sa/dp/B0GH2P36PL?tag=pmme06-21",
+    "fee_bucket": "electronics_pc_wireless_camera_video_games_giftcard",
+    "fee_rate": 0.02,
+    "estimated_commission": 12.799,
+    "ts": "2026-12-22T15:30:22+00:00",
     "promo_codes": [
-      "NEW20",
-      "APPX30"
+      "APPX30",
+      "NEW20"
     ],
-    "promo_line": "🎟️ كود إضافي: <b>NEW20</b> (للعملاء الجدد، 20% حتى 30 ⃁) و<b>APPX30</b> (التطبيق، 10% حتى 30 ⃁)",
-    "price": 1899.99,
-    "was_price": 2699.99
+    "promo_line": "🎟️ كود إضافي: <b>APPX30</b> (التطبيق، 10% حتى 30 ⃁) و<b>NEW20</b> (للعملاء الجدد، 20% حتى 30 ⃁)",
+    "price": 639.95,
+    "was_price": 759.99
   },
-  "last_template": 4,
-  "last_type": "CHAIR",
-  "last_fee_bucket": "furniture_music_office_tools"
+  "last_template": 1,
+  "last_type": "MONITOR",
+  "last_fee_bucket": "electronics_pc_wireless_camera_video_games_giftcard"
 }
