@@ -9602,30 +9602,49 @@
       "url": "https://www.amazon.sa/dp/B0CW1D3Q67?tag=pmme06-21",
       "price": 879.0,
       "was_price": 1149.0
+    },
+    {
+      "asin": "B0F1CS4VC2",
+      "ts": "2026-12-22T19:50:23+00:00",
+      "discount_percent": 25,
+      "name": "مصابيح ارضية ثلاثية المناطق مستقلة من جوفي",
+      "title": "مصابيح ارضية ثلاثية المناطق مستقلة من جوفي، مصباح اضاءة متموج RGBIC | إضاءة بيضاء دافئة وباردة RGBIC 1000 لومن، تعمل مع ماتر واليكسا، أكثر من 80 وضع مشهد، 2700-6500 كلفن، مثالية لغرفة المعيشة",
+      "product_key": [
+        "مصابيح",
+        "ارضيه",
+        "ثلاثيه",
+        "المناطق",
+        "مستقله",
+        "من",
+        "جوفي"
+      ],
+      "url": "https://www.amazon.sa/dp/B0F1CS4VC2?tag=pmme06-21",
+      "price": 665.0,
+      "was_price": 889.99
     }
   ],
   "last_draft": {
-    "asin": "B0CW1D3Q67",
-    "template": 4,
+    "asin": "B0F1CS4VC2",
+    "template": 2,
     "cta": null,
-    "product_type": "PRINTER",
-    "discount_percent": 23,
-    "name": "طابعة اتش بي اوفيس جيت برو 9730",
-    "title": "طابعة اتش بي اوفيس جيت برو 9730 وايد فورمت شاملة للطباعة والنسخ والمسح الضوئي والفاكس والطباعة اللاسلكية، وحدة تغذية تلقائية للوثائق، طباعة ومسح ضوئي على الوجهين ومسح PDF وشاشة لمس سيمنت، 537P5C",
-    "url": "https://www.amazon.sa/dp/B0CW1D3Q67?tag=pmme06-21",
-    "fee_bucket": "furniture_music_office_tools",
-    "fee_rate": 0.05,
-    "estimated_commission": 43.95,
-    "ts": "2026-12-22T19:35:22+00:00",
+    "product_type": "LAMP",
+    "discount_percent": 25,
+    "name": "مصابيح ارضية ثلاثية المناطق مستقلة من جوفي",
+    "title": "مصابيح ارضية ثلاثية المناطق مستقلة من جوفي، مصباح اضاءة متموج RGBIC | إضاءة بيضاء دافئة وباردة RGBIC 1000 لومن، تعمل مع ماتر واليكسا، أكثر من 80 وضع مشهد، 2700-6500 كلفن، مثالية لغرفة المعيشة",
+    "url": "https://www.amazon.sa/dp/B0F1CS4VC2?tag=pmme06-21",
+    "fee_bucket": "home_grocery_outdoor_appliances_pets_toys",
+    "fee_rate": 0.04,
+    "estimated_commission": 26.6,
+    "ts": "2026-12-22T19:50:22+00:00",
     "promo_codes": [
-      "NEW20",
-      "APPX30"
+      "APPX30",
+      "NEW20"
     ],
-    "promo_line": "🎟️ كود إضافي: <b>NEW20</b> (للعملاء الجدد، 20% حتى 30 ⃁) و<b>APPX30</b> (التطبيق، 10% حتى 30 ⃁)",
-    "price": 879.0,
-    "was_price": 1149.0
+    "promo_line": "🎟️ كود إضافي: <b>APPX30</b> (التطبيق، 10% حتى 30 ⃁) و<b>NEW20</b> (للعملاء الجدد، 20% حتى 30 ⃁)",
+    "price": 665.0,
+    "was_price": 889.99
   },
-  "last_template": 4,
-  "last_type": "PRINTER",
-  "last_fee_bucket": "furniture_music_office_tools"
+  "last_template": 2,
+  "last_type": "LAMP",
+  "last_fee_bucket": "home_grocery_outdoor_appliances_pets_toys"
 }
