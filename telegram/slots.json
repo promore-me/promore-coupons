@@ -13210,6 +13210,18 @@
     "2026-12-22T21:30": {
       "kind": "digest",
       "ts": "2026-12-22T21:35:22+03:00"
+    },
+    "2026-12-22T21:45": {
+      "kind": "aliexpress",
+      "role": null,
+      "source": null,
+      "asin": null,
+      "product_id": "1005012313194343",
+      "store_key": null,
+      "code": null,
+      "message_id": 3164,
+      "event_id": null,
+      "ts": "2026-12-22T21:50:22+03:00"
     }
   },
   "campaigns": {
