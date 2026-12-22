@@ -9564,30 +9564,49 @@
       "url": "https://www.amazon.sa/dp/B0HC7B1LQ6?tag=pmme06-21",
       "price": 2299.0,
       "was_price": 2699.0
+    },
+    {
+      "asin": "B0CYQGT6YF",
+      "ts": "2026-12-22T19:20:23+00:00",
+      "discount_percent": 30,
+      "name": "COSORI قلاية هوائية مزدوجة الطبقات من PFAS",
+      "title": "COSORI قلاية هوائية مزدوجة الطبقات 8.6 لتر، محركا DC، طلاء سيراميك | مساحة أقل بنسبة 39%، تسخين علوي، خالية من PFAS، طهي أسرع، شاشة لمس رقمية، آمنة لغسالة الأطباق، وجبات عائلية",
+      "product_key": [
+        "cosori",
+        "قلايه",
+        "هواييه",
+        "مزدوجه",
+        "الطبقات",
+        "من",
+        "pfas"
+      ],
+      "url": "https://www.amazon.sa/dp/B0CYQGT6YF?tag=pmme06-21",
+      "price": 699.0,
+      "was_price": 999.0
     }
   ],
   "last_draft": {
-    "asin": "B0HC7B1LQ6",
-    "template": 4,
+    "asin": "B0CYQGT6YF",
+    "template": 1,
     "cta": null,
-    "product_type": "ROBOTIC_VACUUM_CLEANER",
-    "discount_percent": 15,
-    "name": "مكنسة روبوت يوفي اومني C30 من انكر",
-    "title": "مكنسة روبوت يوفي اومني C30 من انكر، قوة شفط 35000 باسكال، موب ماستر 2.0 | ترشيح ايروتيربو متعدد الأعاصير، تنظيف من مرة واحدة، فرشاة مانعة للتشابك، محطة 6 في 1، iPath 2.0",
-    "url": "https://www.amazon.sa/dp/B0HC7B1LQ6?tag=pmme06-21",
+    "product_type": "AIR_FRYER",
+    "discount_percent": 30,
+    "name": "COSORI قلاية هوائية مزدوجة الطبقات من PFAS",
+    "title": "COSORI قلاية هوائية مزدوجة الطبقات 8.6 لتر، محركا DC، طلاء سيراميك | مساحة أقل بنسبة 39%، تسخين علوي، خالية من PFAS، طهي أسرع، شاشة لمس رقمية، آمنة لغسالة الأطباق، وجبات عائلية",
+    "url": "https://www.amazon.sa/dp/B0CYQGT6YF?tag=pmme06-21",
     "fee_bucket": "home_grocery_outdoor_appliances_pets_toys",
     "fee_rate": 0.04,
-    "estimated_commission": 91.96,
-    "ts": "2026-12-22T18:20:44+00:00",
+    "estimated_commission": 27.96,
+    "ts": "2026-12-22T19:20:22+00:00",
     "promo_codes": [
-      "NEW20",
-      "APPX30"
+      "APPX30",
+      "NEW20"
     ],
-    "promo_line": "🎟️ كود إضافي: <b>NEW20</b> (للعملاء الجدد، 20% حتى 30 ⃁) و<b>APPX30</b> (التطبيق، 10% حتى 30 ⃁)",
-    "price": 2299.0,
-    "was_price": 2699.0
+    "promo_line": "🎟️ كود إضافي: <b>APPX30</b> (التطبيق، 10% حتى 30 ⃁) و<b>NEW20</b> (للعملاء الجدد، 20% حتى 30 ⃁)",
+    "price": 699.0,
+    "was_price": 999.0
   },
-  "last_template": 4,
-  "last_type": "ROBOTIC_VACUUM_CLEANER",
+  "last_template": 1,
+  "last_type": "AIR_FRYER",
   "last_fee_bucket": "home_grocery_outdoor_appliances_pets_toys"
 }
