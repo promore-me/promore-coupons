@@ -793,3 +793,4 @@
 2026-12-21 | telegram | أمازون | https://t.me/promoredotme/3112
 2026-12-21 | telegram | أمازون | https://t.me/promoredotme/3113
 2026-12-21 | telegram | كوبون+jeeny | https://t.me/promoredotme/3114
+2026-12-22 | telegram | كوبون+squatwolf | https://t.me/promoredotme/3115
