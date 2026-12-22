@@ -12858,6 +12858,18 @@
       "message_id": 3126,
       "event_id": "aliexpress-brand-day-2026-12-20",
       "ts": "2026-12-22T12:00:22+03:00"
+    },
+    "2026-12-22T12:15": {
+      "kind": "amazon",
+      "role": null,
+      "source": null,
+      "asin": "B0F2B122XW",
+      "product_id": null,
+      "store_key": null,
+      "code": null,
+      "message_id": 3128,
+      "event_id": null,
+      "ts": "2026-12-22T12:15:22+03:00"
     }
   },
   "campaigns": {
