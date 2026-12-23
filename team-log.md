@@ -853,3 +853,4 @@
 2026-12-23 | telegram | تذكير+علي | https://t.me/promoredotme/3179
 2026-12-23 | telegram | كوبون+muji | https://t.me/promoredotme/3180
 2026-12-23 | telegram | علي+منتج | https://t.me/promoredotme/3181
+2026-12-23 | telegram | أمازون | https://t.me/promoredotme/3183
