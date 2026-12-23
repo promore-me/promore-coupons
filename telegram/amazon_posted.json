@@ -9920,30 +9920,49 @@
       "url": "https://www.amazon.sa/dp/B0FH9WR3RW?tag=pmme06-21",
       "price": 997.0,
       "was_price": 1349.0
+    },
+    {
+      "asin": "B0G5XCGN2G",
+      "ts": "2026-12-23T18:10:56+00:00",
+      "discount_percent": 24,
+      "name": "كمبيوتر صغير للألعاب من جي ام كيه تيك",
+      "title": "كمبيوتر صغير للألعاب M6 الترا من جي ام كيه تيك بمعالج رايزن 7640HS (نسخة مطورة 6600H/ 6800U)، 16GB DDR5، 512GB SSD، شبكة مزدوجة LAN 2.5GbE، 3 شاشات بدقة 4K، واي فاي 6، USB4، بلوتوث 5.2، HDMI 2.0",
+      "product_key": [
+        "كمبيوتر",
+        "للالعاب",
+        "من",
+        "جي",
+        "ام",
+        "كيه",
+        "تيك"
+      ],
+      "url": "https://www.amazon.sa/dp/B0G5XCGN2G?tag=pmme06-21",
+      "price": 2279.96,
+      "was_price": 2999.95
     }
   ],
   "last_draft": {
-    "asin": "B0FH9WR3RW",
-    "template": 6,
+    "asin": "B0G5XCGN2G",
+    "template": 5,
     "cta": null,
-    "product_type": "SECURITY_CAMERA",
-    "discount_percent": 26,
-    "name": "يوفي سيكيوريتي كاميرا مراقبة لاسلكية تعمل بالطاقة الشمسية",
-    "title": "يوفي سيكيوريتي كاميرا مراقبة لاسلكية تعمل بالطاقة الشمسية بدقة 4K من يوفي | كاميرا سي سي تي في للمنزل، عدسة ثلاثية، دوران وإمالة 360 درجة، تتبع تلقائي، تكبير 8 مرات، رؤية ليلية ملونة، بدون رسوم شهرية",
-    "url": "https://www.amazon.sa/dp/B0FH9WR3RW?tag=pmme06-21",
+    "product_type": "PERSONAL_COMPUTER",
+    "discount_percent": 24,
+    "name": "كمبيوتر صغير للألعاب من جي ام كيه تيك",
+    "title": "كمبيوتر صغير للألعاب M6 الترا من جي ام كيه تيك بمعالج رايزن 7640HS (نسخة مطورة 6600H/ 6800U)، 16GB DDR5، 512GB SSD، شبكة مزدوجة LAN 2.5GbE، 3 شاشات بدقة 4K، واي فاي 6، USB4، بلوتوث 5.2، HDMI 2.0",
+    "url": "https://www.amazon.sa/dp/B0G5XCGN2G?tag=pmme06-21",
     "fee_bucket": "electronics_pc_wireless_camera_video_games_giftcard",
     "fee_rate": 0.02,
-    "estimated_commission": 19.94,
-    "ts": "2026-12-23T16:15:59+00:00",
+    "estimated_commission": 45.5992,
+    "ts": "2026-12-23T18:10:55+00:00",
     "promo_codes": [
-      "NEW20",
-      "APPX30"
+      "APPX30",
+      "NEW20"
     ],
-    "promo_line": "🎟️ كود إضافي: <b>NEW20</b> (للعملاء الجدد، 20% حتى 30 ⃁) و<b>APPX30</b> (التطبيق، 10% حتى 30 ⃁)",
-    "price": 997.0,
-    "was_price": 1349.0
+    "promo_line": "🎟️ كود إضافي: <b>APPX30</b> (التطبيق، 10% حتى 30 ⃁) و<b>NEW20</b> (للعملاء الجدد، 20% حتى 30 ⃁)",
+    "price": 2279.96,
+    "was_price": 2999.95
   },
-  "last_template": 6,
-  "last_type": "SECURITY_CAMERA",
+  "last_template": 5,
+  "last_type": "PERSONAL_COMPUTER",
   "last_fee_bucket": "electronics_pc_wireless_camera_video_games_giftcard"
 }
