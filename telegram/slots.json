@@ -13766,6 +13766,18 @@
       "message_id": 3219,
       "event_id": null,
       "ts": "2026-12-23T22:55:05+03:00"
+    },
+    "2026-12-23T23:45": {
+      "kind": "coupon",
+      "role": null,
+      "source": null,
+      "asin": null,
+      "product_id": null,
+      "store_key": "crocs",
+      "code": null,
+      "message_id": 3220,
+      "event_id": null,
+      "ts": "2026-12-23T23:55:05+03:00"
     }
   },
   "campaigns": {

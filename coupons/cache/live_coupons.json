@@ -520,20 +520,6 @@
     "campaign_id": 1641
   },
   {
-    "store_name": "OSMA",
-    "store_key": "osma",
-    "code": "GRR2",
-    "desc": "Get 5% off sitewide",
-    "terms": "",
-    "countries": [
-      "Saudi Arabia"
-    ],
-    "end_date": null,
-    "logo": "https://media.go2speed.org/brand/files/dcm/2016/thumbnails_100/osma-logo-en-arabiccoupon-osma-coupons-and-promo-codes-400x400.jpg",
-    "updated_at": "2026-12-01T13:40:26.247Z",
-    "campaign_id": 1648
-  },
-  {
     "store_name": "Jeeny",
     "store_key": "jeeny",
     "code": "AAKW",
