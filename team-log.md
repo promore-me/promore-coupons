@@ -850,3 +850,4 @@
 2026-12-23 | telegram | أمازون | https://t.me/promoredotme/3176
 2026-12-23 | telegram | أمازون | https://t.me/promoredotme/3177
 2026-12-23 | telegram | كوبون+squatwolf | https://t.me/promoredotme/3178
+2026-12-23 | telegram | تذكير+علي | https://t.me/promoredotme/3179
