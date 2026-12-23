@@ -13618,6 +13618,18 @@
       "message_id": 3200,
       "event_id": null,
       "ts": "2026-12-23T17:15:22+03:00"
+    },
+    "2026-12-23T17:30": {
+      "kind": "coupon",
+      "role": null,
+      "source": null,
+      "asin": null,
+      "product_id": null,
+      "store_key": "sun-and-sand-sports",
+      "code": null,
+      "message_id": 3201,
+      "event_id": null,
+      "ts": "2026-12-23T17:30:22+03:00"
     }
   },
   "campaigns": {
