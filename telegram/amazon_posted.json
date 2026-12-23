@@ -9640,30 +9640,49 @@
       "url": "https://www.amazon.sa/dp/B0FPXFJKPN?tag=pmme06-21",
       "price": 409.0,
       "was_price": 549.0
+    },
+    {
+      "asin": "B0DR8WHJQ8",
+      "ts": "2026-12-23T05:30:45+00:00",
+      "discount_percent": 33,
+      "name": "مكنسة كهربائية روبوتية من يوفي بنظام هيدروجيت",
+      "title": "مكنسة كهربائية روبوتية من يوفي بنظام هيدروجيت وشفط 20000 باسكال وفك تشابك تلقائي للأرضيات الصلبة والسجاد والخشب والبلاط تعمل بالبطارية | 20,000 Pa Turbo Suction, Spot Cleaner, HydroJet System, Tangle-Free, Corner-to-Edge Cleaning, All-In-One Station",
+      "product_key": [
+        "مكنسه",
+        "كهرباييه",
+        "روبوتيه",
+        "من",
+        "يوفي",
+        "بنظام",
+        "هيدروجيت"
+      ],
+      "url": "https://www.amazon.sa/dp/B0DR8WHJQ8?tag=pmme06-21",
+      "price": 2699.0,
+      "was_price": 3999.0
     }
   ],
   "last_draft": {
-    "asin": "B0FPXFJKPN",
-    "template": 6,
+    "asin": "B0DR8WHJQ8",
+    "template": 2,
     "cta": null,
-    "product_type": "TOY_BUILDING_BLOCK",
-    "discount_percent": 26,
-    "name": "ليغو آرت مناظر أزهار الكرز اليابانية 31218",
-    "title": "ليغو آرت مناظر أزهار الكرز اليابانية 31218 | لوحة جدارية ثلاثية الأبعاد، مجموعة بناء للبالغين، ديكور فني ياباني، نشاط يبعث على الاسترخاء، هدية لهواة الفن، ١٨٩٢ قطعة",
-    "url": "https://www.amazon.sa/dp/B0FPXFJKPN?tag=pmme06-21",
+    "product_type": "ROBOTIC_VACUUM_CLEANER",
+    "discount_percent": 33,
+    "name": "مكنسة كهربائية روبوتية من يوفي بنظام هيدروجيت",
+    "title": "مكنسة كهربائية روبوتية من يوفي بنظام هيدروجيت وشفط 20000 باسكال وفك تشابك تلقائي للأرضيات الصلبة والسجاد والخشب والبلاط تعمل بالبطارية | 20,000 Pa Turbo Suction, Spot Cleaner, HydroJet System, Tangle-Free, Corner-to-Edge Cleaning, All-In-One Station",
+    "url": "https://www.amazon.sa/dp/B0DR8WHJQ8?tag=pmme06-21",
     "fee_bucket": "home_grocery_outdoor_appliances_pets_toys",
     "fee_rate": 0.04,
-    "estimated_commission": 16.36,
-    "ts": "2026-12-22T20:20:58+00:00",
+    "estimated_commission": 107.96,
+    "ts": "2026-12-23T05:30:44+00:00",
     "promo_codes": [
-      "NEW20",
-      "APPX30"
+      "APPX30",
+      "NEW20"
     ],
-    "promo_line": "🎟️ كود إضافي: <b>NEW20</b> (للعملاء الجدد، 20% حتى 30 ⃁) و<b>APPX30</b> (التطبيق، 10% حتى 30 ⃁)",
-    "price": 409.0,
-    "was_price": 549.0
+    "promo_line": "🎟️ كود إضافي: <b>APPX30</b> (التطبيق، 10% حتى 30 ⃁) و<b>NEW20</b> (للعملاء الجدد، 20% حتى 30 ⃁)",
+    "price": 2699.0,
+    "was_price": 3999.0
   },
-  "last_template": 6,
-  "last_type": "TOY_BUILDING_BLOCK",
+  "last_template": 2,
+  "last_type": "ROBOTIC_VACUUM_CLEANER",
   "last_fee_bucket": "home_grocery_outdoor_appliances_pets_toys"
 }

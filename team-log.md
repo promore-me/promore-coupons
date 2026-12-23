@@ -843,3 +843,4 @@
 2026-12-22 | telegram | كوبون+new-balance | https://t.me/promoredotme/3169
 2026-12-22 | telegram | أمازون | https://t.me/promoredotme/3170
 2026-12-23 | telegram | كوبون+jeeny | https://t.me/promoredotme/3171
+2026-12-23 | telegram | أمازون | https://t.me/promoredotme/3172
