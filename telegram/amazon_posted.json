@@ -9781,33 +9781,49 @@
       "was_price": 2299.0
     },
     {
+      "asin": "B0D63KDK3G",
+      "ts": "2026-12-23T11:00:23+00:00",
+      "discount_percent": 29,
+      "name": "مسحوق غسيل من تايد",
+      "title": "مسحوق غسيل من تايد، مسحوق برائحة اللافندر، حجم 10 كيلوجرام، وزن 10 كيلوجرامات، مخصص للغسيل بالغسالة، أوتوماتيك",
+      "product_key": [
+        "مسحوق",
+        "غسيل",
+        "من",
+        "تايد"
+      ],
+      "url": "https://www.amazon.sa/dp/B0D63KDK3G?tag=pmme06-21",
+      "price": 69.95,
+      "was_price": 98.98
+    },
+    {
       "asin": "B07WDKTCVG",
       "ts": "2026-12-23T12:30:21+03:00",
       "message_id": 3182
     }
   ],
   "last_draft": {
-    "asin": "B0G3X7HX1V",
-    "template": 0,
+    "asin": "B0D63KDK3G",
+    "template": 2,
     "cta": null,
-    "product_type": "ROBOTIC_VACUUM_CLEANER",
-    "discount_percent": 26,
-    "name": "مكنسة كهربائية روبوتية من يوفي بممسحة ذاتية التنظيف",
-    "title": "مكنسة كهربائية روبوتية من يوفي بممسحة ذاتية التنظيف وشفط 15000 باسكال وتجنب عوائق AI لمتعدد الأسطح بالبطارية | Upgraded from X10 Pro, Powerful 15,000 Pa Suction, 5-in-1 Robot Vacuum for Home, Zero-Tangle Design, AI Obstacle Avoidance",
-    "url": "https://www.amazon.sa/dp/B0G3X7HX1V?tag=pmme06-21",
-    "fee_bucket": "home_grocery_outdoor_appliances_pets_toys",
-    "fee_rate": 0.04,
-    "estimated_commission": 68.36,
-    "ts": "2026-12-23T10:45:22+00:00",
+    "product_type": "LAUNDRY_DETERGENT",
+    "discount_percent": 29,
+    "name": "مسحوق غسيل من تايد",
+    "title": "مسحوق غسيل من تايد، مسحوق برائحة اللافندر، حجم 10 كيلوجرام، وزن 10 كيلوجرامات، مخصص للغسيل بالغسالة، أوتوماتيك",
+    "url": "https://www.amazon.sa/dp/B0D63KDK3G?tag=pmme06-21",
+    "fee_bucket": "baby_beauty_health_sports_auto",
+    "fee_rate": 0.07,
+    "estimated_commission": 4.8965,
+    "ts": "2026-12-23T11:00:22+00:00",
     "promo_codes": [
-      "APPX30",
-      "NEW20"
+      "NEW20",
+      "APPX30"
     ],
-    "promo_line": "🎟️ كود إضافي: <b>APPX30</b> (التطبيق، 10% حتى 30 ⃁) و<b>NEW20</b> (للعملاء الجدد، 20% حتى 30 ⃁)",
-    "price": 1709.0,
-    "was_price": 2299.0
+    "promo_line": "🎟️ كود إضافي: <b>NEW20</b> (للعملاء الجدد، 20% حتى 30 ⃁) و<b>APPX30</b> (التطبيق، 10% حتى 30 ⃁)",
+    "price": 69.95,
+    "was_price": 98.98
   },
-  "last_template": 0,
-  "last_type": "ROBOTIC_VACUUM_CLEANER",
-  "last_fee_bucket": "home_grocery_outdoor_appliances_pets_toys"
+  "last_template": 2,
+  "last_type": "LAUNDRY_DETERGENT",
+  "last_fee_bucket": "baby_beauty_health_sports_auto"
 }
