@@ -845,3 +845,4 @@
 2026-12-23 | telegram | كوبون+jeeny | https://t.me/promoredotme/3171
 2026-12-23 | telegram | أمازون | https://t.me/promoredotme/3172
 2026-12-23 | telegram | كوبون+watsons | https://t.me/promoredotme/3173
+2026-12-23 | telegram | أمازون | https://t.me/promoredotme/3174

@@ -9659,30 +9659,50 @@
       "url": "https://www.amazon.sa/dp/B0DR8WHJQ8?tag=pmme06-21",
       "price": 2699.0,
       "was_price": 3999.0
+    },
+    {
+      "asin": "B0F66LNB8D",
+      "ts": "2026-12-23T06:20:23+00:00",
+      "discount_percent": 20,
+      "name": "باور بانك من أنكر 26250 مللي امبير 4",
+      "title": "باور بانك من أنكر 26250 مللي امبير 4 ساعات شحن USB تايب A و C شحن سريع ثنائي للابتوب و الهاتف 3 منافذ رمادي",
+      "product_key": [
+        "باور",
+        "بانك",
+        "من",
+        "انكر",
+        "26250",
+        "مللي",
+        "امبير",
+        "4"
+      ],
+      "url": "https://www.amazon.sa/dp/B0F66LNB8D?tag=pmme06-21",
+      "price": 599.0,
+      "was_price": 749.0
     }
   ],
   "last_draft": {
-    "asin": "B0DR8WHJQ8",
-    "template": 2,
+    "asin": "B0F66LNB8D",
+    "template": 3,
     "cta": null,
-    "product_type": "ROBOTIC_VACUUM_CLEANER",
-    "discount_percent": 33,
-    "name": "مكنسة كهربائية روبوتية من يوفي بنظام هيدروجيت",
-    "title": "مكنسة كهربائية روبوتية من يوفي بنظام هيدروجيت وشفط 20000 باسكال وفك تشابك تلقائي للأرضيات الصلبة والسجاد والخشب والبلاط تعمل بالبطارية | 20,000 Pa Turbo Suction, Spot Cleaner, HydroJet System, Tangle-Free, Corner-to-Edge Cleaning, All-In-One Station",
-    "url": "https://www.amazon.sa/dp/B0DR8WHJQ8?tag=pmme06-21",
-    "fee_bucket": "home_grocery_outdoor_appliances_pets_toys",
-    "fee_rate": 0.04,
-    "estimated_commission": 107.96,
-    "ts": "2026-12-23T05:30:44+00:00",
+    "product_type": "POWER_BANK",
+    "discount_percent": 20,
+    "name": "باور بانك من أنكر 26250 مللي امبير 4",
+    "title": "باور بانك من أنكر 26250 مللي امبير 4 ساعات شحن USB تايب A و C شحن سريع ثنائي للابتوب و الهاتف 3 منافذ رمادي",
+    "url": "https://www.amazon.sa/dp/B0F66LNB8D?tag=pmme06-21",
+    "fee_bucket": "electronics_pc_wireless_camera_video_games_giftcard",
+    "fee_rate": 0.02,
+    "estimated_commission": 11.98,
+    "ts": "2026-12-23T06:20:22+00:00",
     "promo_codes": [
-      "APPX30",
-      "NEW20"
+      "NEW20",
+      "APPX30"
     ],
-    "promo_line": "🎟️ كود إضافي: <b>APPX30</b> (التطبيق، 10% حتى 30 ⃁) و<b>NEW20</b> (للعملاء الجدد، 20% حتى 30 ⃁)",
-    "price": 2699.0,
-    "was_price": 3999.0
+    "promo_line": "🎟️ كود إضافي: <b>NEW20</b> (للعملاء الجدد، 20% حتى 30 ⃁) و<b>APPX30</b> (التطبيق، 10% حتى 30 ⃁)",
+    "price": 599.0,
+    "was_price": 749.0
   },
-  "last_template": 2,
-  "last_type": "ROBOTIC_VACUUM_CLEANER",
-  "last_fee_bucket": "home_grocery_outdoor_appliances_pets_toys"
+  "last_template": 3,
+  "last_type": "POWER_BANK",
+  "last_fee_bucket": "electronics_pc_wireless_camera_video_games_giftcard"
 }
