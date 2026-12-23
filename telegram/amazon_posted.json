@@ -9900,30 +9900,50 @@
       "url": "https://www.amazon.sa/dp/B0FZDBDS69?tag=pmme06-21",
       "price": 619.0,
       "was_price": 819.0
+    },
+    {
+      "asin": "B0FH9WR3RW",
+      "ts": "2026-12-23T16:16:00+00:00",
+      "discount_percent": 26,
+      "name": "يوفي سيكيوريتي كاميرا مراقبة لاسلكية تعمل بالطاقة الشمسية",
+      "title": "يوفي سيكيوريتي كاميرا مراقبة لاسلكية تعمل بالطاقة الشمسية بدقة 4K من يوفي | كاميرا سي سي تي في للمنزل، عدسة ثلاثية، دوران وإمالة 360 درجة، تتبع تلقائي، تكبير 8 مرات، رؤية ليلية ملونة، بدون رسوم شهرية",
+      "product_key": [
+        "يوفي",
+        "سيكيوريتي",
+        "كاميرا",
+        "مراقبه",
+        "لاسلكيه",
+        "تعمل",
+        "بالطاقه",
+        "الشمسيه"
+      ],
+      "url": "https://www.amazon.sa/dp/B0FH9WR3RW?tag=pmme06-21",
+      "price": 997.0,
+      "was_price": 1349.0
     }
   ],
   "last_draft": {
-    "asin": "B0FZDBDS69",
-    "template": 0,
+    "asin": "B0FH9WR3RW",
+    "template": 6,
     "cta": null,
-    "product_type": "AMAZON_BOOK_READER",
-    "discount_percent": 24,
-    "name": "قارئ كتب إلكترونية Amazon Kindle",
-    "title": "Amazon Kindle (أحدث طراز)، شاشة 6 بوصات، 32 جيجابايت، ألومنيوم أخضر | أنحف، تصميم ألومنيوم جديد، بدون إعلانات",
-    "url": "https://www.amazon.sa/dp/B0FZDBDS69?tag=pmme06-21",
+    "product_type": "SECURITY_CAMERA",
+    "discount_percent": 26,
+    "name": "يوفي سيكيوريتي كاميرا مراقبة لاسلكية تعمل بالطاقة الشمسية",
+    "title": "يوفي سيكيوريتي كاميرا مراقبة لاسلكية تعمل بالطاقة الشمسية بدقة 4K من يوفي | كاميرا سي سي تي في للمنزل، عدسة ثلاثية، دوران وإمالة 360 درجة، تتبع تلقائي، تكبير 8 مرات، رؤية ليلية ملونة، بدون رسوم شهرية",
+    "url": "https://www.amazon.sa/dp/B0FH9WR3RW?tag=pmme06-21",
     "fee_bucket": "electronics_pc_wireless_camera_video_games_giftcard",
     "fee_rate": 0.02,
-    "estimated_commission": 12.38,
-    "ts": "2026-12-23T15:00:22+00:00",
+    "estimated_commission": 19.94,
+    "ts": "2026-12-23T16:15:59+00:00",
     "promo_codes": [
-      "APPX30",
-      "NEW20"
+      "NEW20",
+      "APPX30"
     ],
-    "promo_line": "🎟️ كود إضافي: <b>APPX30</b> (التطبيق، 10% حتى 30 ⃁) و<b>NEW20</b> (للعملاء الجدد، 20% حتى 30 ⃁)",
-    "price": 619.0,
-    "was_price": 819.0
+    "promo_line": "🎟️ كود إضافي: <b>NEW20</b> (للعملاء الجدد، 20% حتى 30 ⃁) و<b>APPX30</b> (التطبيق، 10% حتى 30 ⃁)",
+    "price": 997.0,
+    "was_price": 1349.0
   },
-  "last_template": 0,
-  "last_type": "AMAZON_BOOK_READER",
+  "last_template": 6,
+  "last_type": "SECURITY_CAMERA",
   "last_fee_bucket": "electronics_pc_wireless_camera_video_games_giftcard"
 }
