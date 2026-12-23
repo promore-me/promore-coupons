@@ -879,3 +879,4 @@
 2026-12-23 | telegram | كوبون+ubuy | https://t.me/promoredotme/3213
 2026-12-23 | telegram | أمازون | https://t.me/promoredotme/3214
 2026-12-23 | telegram | أمازون | https://t.me/promoredotme/3215
+2026-12-23 | telegram | أمازون | https://t.me/promoredotme/3216
