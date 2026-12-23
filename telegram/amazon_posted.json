@@ -9742,33 +9742,52 @@
       "was_price": 829.0
     },
     {
+      "asin": "B07KRVR37R",
+      "ts": "2026-12-23T10:00:23+00:00",
+      "discount_percent": 27,
+      "name": "EZVIZ CB2 كاميرا أمان لاسلكية بدقة 1080p",
+      "title": "EZVIZ CB2 كاميرا أمان لاسلكية بدقة 1080p، تحدث ثنائي الاتجاه، أسود | تتبع ذكي لأشكال البشر في الوقت الفعلي، مما يقلل التنبيهات الخاطئة الناتجة عن الحيوانات الأليفة أو الستائر المتحركة",
+      "product_key": [
+        "ezviz",
+        "cb2",
+        "كاميرا",
+        "امان",
+        "لاسلكيه",
+        "بدقه",
+        "1080p"
+      ],
+      "url": "https://www.amazon.sa/dp/B07KRVR37R?tag=pmme06-21",
+      "price": 219.0,
+      "was_price": 299.0
+    },
+    {
       "asin": "B07WDKTCVG",
       "ts": "2026-12-23T12:30:21+03:00",
       "message_id": 3182
     }
   ],
   "last_draft": {
-    "asin": "B0DDXCWMRK",
-    "template": 0,
+    "asin": "B07KRVR37R",
+    "template": 2,
     "cta": null,
     "product_type": "SECURITY_CAMERA",
-    "discount_percent": 16,
-    "name": "جهاز مراقبة الأطفال E21 من يوفي بكاميرا 4K",
-    "title": "جهاز مراقبة الأطفال E21 من يوفي بكاميرا 4K، اتصال مختلط بواي فاي وبدون واي فاي، تحكم عبر التطبيق والشاشة، رؤية ليلية فائقة الوضوح، خاصية الميل، تكبير 8 مرات، كاميرا ببطارية مدمجة، ANR، تنبيهات ذكية | No Wi-Fi Needed, Pan-Tilt, 8× Zoom, Night Vision, Two-Way Audio, Built-in Battery, Cry Detection, No Subscription Fee",
-    "url": "https://www.amazon.sa/dp/B0DDXCWMRK?tag=pmme06-21",
+    "discount_percent": 27,
+    "name": "EZVIZ CB2 كاميرا أمان لاسلكية بدقة 1080p",
+    "title": "EZVIZ CB2 كاميرا أمان لاسلكية بدقة 1080p، تحدث ثنائي الاتجاه، أسود | تتبع ذكي لأشكال البشر في الوقت الفعلي، مما يقلل التنبيهات الخاطئة الناتجة عن الحيوانات الأليفة أو الستائر المتحركة",
+    "url": "https://www.amazon.sa/dp/B07KRVR37R?tag=pmme06-21",
     "fee_bucket": "electronics_pc_wireless_camera_video_games_giftcard",
     "fee_rate": 0.02,
-    "estimated_commission": 13.98,
-    "ts": "2026-12-23T09:45:49+00:00",
+    "estimated_commission": 4.38,
+    "ts": "2026-12-23T10:00:22+00:00",
     "promo_codes": [
-      "APPX30",
-      "NEW20"
+      "NEW20",
+      "APPX30"
     ],
-    "promo_line": "🎟️ كود إضافي: <b>APPX30</b> (التطبيق، 10% حتى 30 ⃁) و<b>NEW20</b> (للعملاء الجدد، 20% حتى 30 ⃁)",
-    "price": 699.0,
-    "was_price": 829.0
+    "promo_line": "🎟️ كود إضافي: <b>NEW20</b> (للعملاء الجدد، 20% حتى 30 ⃁) و<b>APPX30</b> (التطبيق، 10% حتى 30 ⃁)",
+    "price": 219.0,
+    "was_price": 299.0
   },
-  "last_template": 0,
+  "last_template": 2,
   "last_type": "SECURITY_CAMERA",
   "last_fee_bucket": "electronics_pc_wireless_camera_video_games_giftcard"
 }
