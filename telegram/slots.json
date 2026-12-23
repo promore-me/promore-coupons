@@ -13742,6 +13742,18 @@
     "2026-12-23T21:30": {
       "kind": "digest",
       "ts": "2026-12-23T21:35:05+03:00"
+    },
+    "2026-12-23T21:45": {
+      "kind": "coupon",
+      "role": null,
+      "source": null,
+      "asin": null,
+      "product_id": null,
+      "store_key": "the-entertainer",
+      "code": null,
+      "message_id": 3218,
+      "event_id": null,
+      "ts": "2026-12-23T21:55:05+03:00"
     }
   },
   "campaigns": {
