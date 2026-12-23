@@ -3906,6 +3906,12 @@
       "posted_at": "2026-12-23T18:50:25+0300",
       "template_id": 3,
       "code": "MA9"
+    },
+    {
+      "store_key": "metro-brazil",
+      "posted_at": "2026-12-23T19:50:26+0300",
+      "template_id": 3,
+      "code": "DCM43"
     }
   ]
 }
