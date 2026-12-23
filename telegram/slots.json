@@ -13702,6 +13702,18 @@
       "message_id": 3210,
       "event_id": null,
       "ts": "2026-12-23T19:50:22+03:00"
+    },
+    "2026-12-23T20:45": {
+      "kind": "coupon",
+      "role": null,
+      "source": null,
+      "asin": null,
+      "product_id": null,
+      "store_key": "ubuy",
+      "code": null,
+      "message_id": 3213,
+      "event_id": null,
+      "ts": "2026-12-23T20:55:05+03:00"
     }
   },
   "campaigns": {

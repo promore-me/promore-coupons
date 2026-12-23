@@ -876,3 +876,4 @@
 2026-12-23 | telegram | كوبون+maje | https://t.me/promoredotme/3206
 2026-12-23 | telegram | أمازون | https://t.me/promoredotme/3208
 2026-12-23 | telegram | كوبون+metro-brazil | https://t.me/promoredotme/3210
+2026-12-23 | telegram | كوبون+ubuy | https://t.me/promoredotme/3213
