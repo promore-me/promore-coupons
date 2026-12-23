@@ -9819,30 +9819,50 @@
       "asin": "B07WDKTCVG",
       "ts": "2026-12-23T12:30:21+03:00",
       "message_id": 3182
+    },
+    {
+      "asin": "B09GTRVJQM",
+      "ts": "2026-12-23T13:00:23+00:00",
+      "discount_percent": 34,
+      "name": "منقي الهواء كور ميني من ليفويت لغرفة النوم",
+      "title": "منقي الهواء كور ميني من ليفويت لغرفة النوم مناسب كمنظف غرف صغير مع فلتر هيبا واسفنجة عطرية للحساسية والغبار والرائحة ووبر الحيوانات الاليفة والدخان في المكتب وعلى سطح الطاولة بـ3 سرعات رياح، ابيض",
+      "product_key": [
+        "منقي",
+        "الهواء",
+        "كور",
+        "ميني",
+        "من",
+        "ليفويت",
+        "لغرفه",
+        "النوم"
+      ],
+      "url": "https://www.amazon.sa/dp/B09GTRVJQM?tag=pmme06-21",
+      "price": 198.0,
+      "was_price": 299.0
     }
   ],
   "last_draft": {
-    "asin": "B0HMXJLS8L",
-    "template": 3,
+    "asin": "B09GTRVJQM",
+    "template": 6,
     "cta": null,
-    "product_type": "MONITOR",
-    "discount_percent": 29,
-    "name": "شاشة ذكية AI U7s من ال جي",
-    "title": "شاشة ذكية AI U7s طراز 32U721SB-W.AMI بدقة 4K ‏(3840 × 2160) ولوحة VA وتردد 60 هرتز وتقنية HDR10 من ال جي، أبيض، 32 بوصة",
-    "url": "https://www.amazon.sa/dp/B0HMXJLS8L?tag=pmme06-21",
-    "fee_bucket": "electronics_pc_wireless_camera_video_games_giftcard",
-    "fee_rate": 0.02,
-    "estimated_commission": 29.98,
-    "ts": "2026-12-23T12:00:44+00:00",
+    "product_type": "AIR_PURIFIER",
+    "discount_percent": 34,
+    "name": "منقي الهواء كور ميني من ليفويت لغرفة النوم",
+    "title": "منقي الهواء كور ميني من ليفويت لغرفة النوم مناسب كمنظف غرف صغير مع فلتر هيبا واسفنجة عطرية للحساسية والغبار والرائحة ووبر الحيوانات الاليفة والدخان في المكتب وعلى سطح الطاولة بـ3 سرعات رياح، ابيض",
+    "url": "https://www.amazon.sa/dp/B09GTRVJQM?tag=pmme06-21",
+    "fee_bucket": "home_grocery_outdoor_appliances_pets_toys",
+    "fee_rate": 0.04,
+    "estimated_commission": 7.92,
+    "ts": "2026-12-23T13:00:22+00:00",
     "promo_codes": [
-      "APPX30",
-      "NEW20"
+      "NEW20",
+      "APPX30"
     ],
-    "promo_line": "🎟️ كود إضافي: <b>APPX30</b> (التطبيق، 10% حتى 30 ⃁) و<b>NEW20</b> (للعملاء الجدد، 20% حتى 30 ⃁)",
-    "price": 1499.0,
-    "was_price": 2099.0
+    "promo_line": "🎟️ كود إضافي: <b>NEW20</b> (للعملاء الجدد، 20% حتى 30 ⃁) و<b>APPX30</b> (التطبيق، 10% حتى 30 ⃁)",
+    "price": 198.0,
+    "was_price": 299.0
   },
-  "last_template": 3,
-  "last_type": "MONITOR",
-  "last_fee_bucket": "electronics_pc_wireless_camera_video_games_giftcard"
+  "last_template": 6,
+  "last_type": "AIR_PURIFIER",
+  "last_fee_bucket": "home_grocery_outdoor_appliances_pets_toys"
 }
