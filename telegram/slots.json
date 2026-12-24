@@ -14002,6 +14002,18 @@
       "message_id": 3242,
       "event_id": null,
       "ts": "2026-12-24T14:40:05+03:00"
+    },
+    "2026-12-24T15:00": {
+      "kind": "coupon",
+      "role": null,
+      "source": null,
+      "asin": null,
+      "product_id": null,
+      "store_key": "muji",
+      "code": null,
+      "message_id": 3243,
+      "event_id": null,
+      "ts": "2026-12-24T15:00:05+03:00"
     }
   },
   "campaigns": {
