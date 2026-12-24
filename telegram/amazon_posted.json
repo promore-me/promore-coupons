@@ -10085,30 +10085,49 @@
       "url": "https://www.amazon.sa/dp/B0D2HHDKTD?tag=pmme06-21",
       "price": 639.0,
       "was_price": 799.0
+    },
+    {
+      "asin": "B0FWRNB52D",
+      "ts": "2026-12-24T09:30:06+00:00",
+      "discount_percent": 30,
+      "name": "ميزان رقمي من أولتريان مصنوع من الفولاذ",
+      "title": "ميزان رقمي من أولتريان مصنوع من الفولاذ المقاوم للصدأ فضي بسعة 22.0 باوند يقيس بـ جرام و أونصة و رطل",
+      "product_key": [
+        "ميزان",
+        "رقمي",
+        "من",
+        "اولتريان",
+        "مصنوع",
+        "من",
+        "الفولاذ"
+      ],
+      "url": "https://www.amazon.sa/dp/B0FWRNB52D?tag=pmme06-21",
+      "price": 69.99,
+      "was_price": 99.99
     }
   ],
   "last_draft": {
-    "asin": "B0D2HHDKTD",
-    "template": 1,
+    "asin": "B0FWRNB52D",
+    "template": 2,
     "cta": null,
-    "product_type": "HEADPHONES",
-    "discount_percent": 20,
-    "name": "سماعات SHOKZ OpenRun Pro 2 Mini الرياضية",
-    "title": "سماعات SHOKZ OpenRun Pro 2 Mini الرياضية بالتوصيل العظمي، سماعات أذن مفتوحة لاسلكية مع بلوتوث 5.3، ميكروفونات لإلغاء الضوضاء، مقاومة للماء IP55، وقت تشغيل 12 ساعة للجري، شحن سريع USB-C، أسود",
-    "url": "https://www.amazon.sa/dp/B0D2HHDKTD?tag=pmme06-21",
-    "fee_bucket": "electronics_pc_wireless_camera_video_games_giftcard",
-    "fee_rate": 0.02,
-    "estimated_commission": 12.78,
-    "ts": "2026-12-24T09:15:42+00:00",
+    "product_type": "WEIGH_SCALE",
+    "discount_percent": 30,
+    "name": "ميزان رقمي من أولتريان مصنوع من الفولاذ",
+    "title": "ميزان رقمي من أولتريان مصنوع من الفولاذ المقاوم للصدأ فضي بسعة 22.0 باوند يقيس بـ جرام و أونصة و رطل",
+    "url": "https://www.amazon.sa/dp/B0FWRNB52D?tag=pmme06-21",
+    "fee_bucket": "all_other",
+    "fee_rate": 0.08,
+    "estimated_commission": 5.5992,
+    "ts": "2026-12-24T09:30:05+00:00",
     "promo_codes": [
-      "APPX30",
-      "NEW20"
+      "NEW20",
+      "APPX30"
     ],
-    "promo_line": "🎟️ كود إضافي: <b>APPX30</b> (التطبيق، 10% حتى 30 ⃁) و<b>NEW20</b> (للعملاء الجدد، 20% حتى 30 ⃁)",
-    "price": 639.0,
-    "was_price": 799.0
+    "promo_line": "🎟️ كود إضافي: <b>NEW20</b> (للعملاء الجدد، 20% حتى 30 ⃁) و<b>APPX30</b> (التطبيق، 10% حتى 30 ⃁)",
+    "price": 69.99,
+    "was_price": 99.99
   },
-  "last_template": 1,
-  "last_type": "HEADPHONES",
-  "last_fee_bucket": "electronics_pc_wireless_camera_video_games_giftcard"
+  "last_template": 2,
+  "last_type": "WEIGH_SCALE",
+  "last_fee_bucket": "all_other"
 }
