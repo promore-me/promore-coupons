@@ -10166,30 +10166,49 @@
       "url": "https://www.amazon.sa/dp/B0D7DKJ75M?tag=pmme06-21",
       "price": 218.98,
       "was_price": 299.0
+    },
+    {
+      "asin": "B0DWJCK9LZ",
+      "ts": "2026-12-24T13:40:38+00:00",
+      "discount_percent": 21,
+      "name": "سماعات اذن W4 برو من تايم كيتل",
+      "title": "سماعات اذن W4 برو بتقنية الذكاء الاصطناعي من تايم كيتل، ترجمة ثنائية الاتجاه في الوقت الحقيقي بـ 54 لغة و108 لهجة، مكالمات واجتماعات وترجمة فيديو، ملاحظات اجتماعات بالذكاء الاصطناعي، 25 زوج لغة",
+      "product_key": [
+        "سماعات",
+        "اذن",
+        "w4",
+        "برو",
+        "من",
+        "تايم",
+        "كيتل"
+      ],
+      "url": "https://www.amazon.sa/dp/B0DWJCK9LZ?tag=pmme06-21",
+      "price": 1344.0,
+      "was_price": 1699.0
     }
   ],
   "last_draft": {
-    "asin": "B0D7DKJ75M",
-    "template": 1,
+    "asin": "B0DWJCK9LZ",
+    "template": 4,
     "cta": null,
-    "product_type": "POWER_BANK",
-    "discount_percent": 27,
-    "name": "Anker MagGo باور بانك نحيف مغناطيسي",
-    "title": "Anker MagGo باور بانك نحيف مغناطيسي، 10,000 مللي أمبير ساعة، Qi2 15 واط | متوافق مع MagSafe، منفذ USB-C بقدرة 30 واط، تصميم مريح، لسلاسل iPhone 17/16/15/14/13/12 وAirPods، أسود",
-    "url": "https://www.amazon.sa/dp/B0D7DKJ75M?tag=pmme06-21",
+    "product_type": "HEADPHONES",
+    "discount_percent": 21,
+    "name": "سماعات اذن W4 برو من تايم كيتل",
+    "title": "سماعات اذن W4 برو بتقنية الذكاء الاصطناعي من تايم كيتل، ترجمة ثنائية الاتجاه في الوقت الحقيقي بـ 54 لغة و108 لهجة، مكالمات واجتماعات وترجمة فيديو، ملاحظات اجتماعات بالذكاء الاصطناعي، 25 زوج لغة",
+    "url": "https://www.amazon.sa/dp/B0DWJCK9LZ?tag=pmme06-21",
     "fee_bucket": "electronics_pc_wireless_camera_video_games_giftcard",
     "fee_rate": 0.02,
-    "estimated_commission": 4.3796,
-    "ts": "2026-12-24T12:40:05+00:00",
+    "estimated_commission": 26.88,
+    "ts": "2026-12-24T13:40:37+00:00",
     "promo_codes": [
-      "APPX30",
-      "NEW20"
+      "NEW20",
+      "APPX30"
     ],
-    "promo_line": "🎟️ كود إضافي: <b>APPX30</b> (التطبيق، 10% حتى 30 ⃁) و<b>NEW20</b> (للعملاء الجدد، 20% حتى 30 ⃁)",
-    "price": 218.98,
-    "was_price": 299.0
+    "promo_line": "🎟️ كود إضافي: <b>NEW20</b> (للعملاء الجدد، 20% حتى 30 ⃁) و<b>APPX30</b> (التطبيق، 10% حتى 30 ⃁)",
+    "price": 1344.0,
+    "was_price": 1699.0
   },
-  "last_template": 1,
-  "last_type": "POWER_BANK",
+  "last_template": 4,
+  "last_type": "HEADPHONES",
   "last_fee_bucket": "electronics_pc_wireless_camera_video_games_giftcard"
 }
