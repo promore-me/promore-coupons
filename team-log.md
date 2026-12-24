@@ -883,3 +883,4 @@
 2026-12-23 | telegram | كوبون+the-entertainer | https://t.me/promoredotme/3218
 2026-12-23 | telegram | كوبون+toyou | https://t.me/promoredotme/3219
 2026-12-23 | telegram | كوبون+crocs | https://t.me/promoredotme/3220
+2026-12-24 | telegram | كوبون+new-balance | https://t.me/promoredotme/3221

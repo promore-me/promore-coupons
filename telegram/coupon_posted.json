@@ -3936,6 +3936,12 @@
       "posted_at": "2026-12-23T23:55:09+0300",
       "template_id": 3,
       "code": "S90"
+    },
+    {
+      "store_key": "new-balance",
+      "posted_at": "2026-12-24T08:00:09+0300",
+      "template_id": 3,
+      "code": "D1NV"
     }
   ]
 }
