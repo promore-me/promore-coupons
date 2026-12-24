@@ -10185,30 +10185,49 @@
       "url": "https://www.amazon.sa/dp/B0DWJCK9LZ?tag=pmme06-21",
       "price": 1344.0,
       "was_price": 1699.0
+    },
+    {
+      "asin": "B0GVQLB88P",
+      "ts": "2026-12-24T14:55:07+00:00",
+      "discount_percent": 48,
+      "name": "مكنسة كهربائية روبوتية من روبوروك بتفريغ ذاتي",
+      "title": "مكنسة كهربائية روبوتية من روبوروك بتفريغ ذاتي وغسيل بالماء الساخن وتجنب عوائق ذكي للأرضية الصلبة والسجاد تعمل بالبطارية",
+      "product_key": [
+        "مكنسه",
+        "كهرباييه",
+        "روبوتيه",
+        "من",
+        "روبوروك",
+        "بتفريغ",
+        "ذاتي"
+      ],
+      "url": "https://www.amazon.sa/dp/B0GVQLB88P?tag=pmme06-21",
+      "price": 1859.0,
+      "was_price": 3599.0
     }
   ],
   "last_draft": {
-    "asin": "B0DWJCK9LZ",
-    "template": 4,
+    "asin": "B0GVQLB88P",
+    "template": 6,
     "cta": null,
-    "product_type": "HEADPHONES",
-    "discount_percent": 21,
-    "name": "سماعات اذن W4 برو من تايم كيتل",
-    "title": "سماعات اذن W4 برو بتقنية الذكاء الاصطناعي من تايم كيتل، ترجمة ثنائية الاتجاه في الوقت الحقيقي بـ 54 لغة و108 لهجة، مكالمات واجتماعات وترجمة فيديو، ملاحظات اجتماعات بالذكاء الاصطناعي، 25 زوج لغة",
-    "url": "https://www.amazon.sa/dp/B0DWJCK9LZ?tag=pmme06-21",
-    "fee_bucket": "electronics_pc_wireless_camera_video_games_giftcard",
-    "fee_rate": 0.02,
-    "estimated_commission": 26.88,
-    "ts": "2026-12-24T13:40:37+00:00",
+    "product_type": "ROBOTIC_VACUUM_CLEANER",
+    "discount_percent": 48,
+    "name": "مكنسة كهربائية روبوتية من روبوروك بتفريغ ذاتي",
+    "title": "مكنسة كهربائية روبوتية من روبوروك بتفريغ ذاتي وغسيل بالماء الساخن وتجنب عوائق ذكي للأرضية الصلبة والسجاد تعمل بالبطارية",
+    "url": "https://www.amazon.sa/dp/B0GVQLB88P?tag=pmme06-21",
+    "fee_bucket": "home_grocery_outdoor_appliances_pets_toys",
+    "fee_rate": 0.04,
+    "estimated_commission": 74.36,
+    "ts": "2026-12-24T14:55:05+00:00",
     "promo_codes": [
-      "NEW20",
-      "APPX30"
+      "APPX30",
+      "NEW20"
     ],
-    "promo_line": "🎟️ كود إضافي: <b>NEW20</b> (للعملاء الجدد، 20% حتى 30 ⃁) و<b>APPX30</b> (التطبيق، 10% حتى 30 ⃁)",
-    "price": 1344.0,
-    "was_price": 1699.0
+    "promo_line": "🎟️ كود إضافي: <b>APPX30</b> (التطبيق، 10% حتى 30 ⃁) و<b>NEW20</b> (للعملاء الجدد، 20% حتى 30 ⃁)",
+    "price": 1859.0,
+    "was_price": 3599.0
   },
-  "last_template": 4,
-  "last_type": "HEADPHONES",
-  "last_fee_bucket": "electronics_pc_wireless_camera_video_games_giftcard"
+  "last_template": 6,
+  "last_type": "ROBOTIC_VACUUM_CLEANER",
+  "last_fee_bucket": "home_grocery_outdoor_appliances_pets_toys"
 }
