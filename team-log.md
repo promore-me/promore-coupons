@@ -885,3 +885,4 @@
 2026-12-23 | telegram | كوبون+crocs | https://t.me/promoredotme/3220
 2026-12-24 | telegram | كوبون+new-balance | https://t.me/promoredotme/3221
 2026-12-24 | telegram | أمازون | https://t.me/promoredotme/3222
+2026-12-24 | telegram | كوبون+right-bite-ksa | https://t.me/promoredotme/3223
