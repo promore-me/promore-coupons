@@ -13862,6 +13862,18 @@
       "message_id": 3227,
       "event_id": null,
       "ts": "2026-12-24T10:40:05+03:00"
+    },
+    "2026-12-24T11:00": {
+      "kind": "coupon",
+      "role": null,
+      "source": null,
+      "asin": null,
+      "product_id": null,
+      "store_key": "namshi",
+      "code": null,
+      "message_id": 3228,
+      "event_id": null,
+      "ts": "2026-12-24T11:00:05+03:00"
     }
   },
   "campaigns": {
