@@ -10244,30 +10244,50 @@
       "url": "https://www.amazon.sa/dp/B0F4QW53ZQ?tag=pmme06-21",
       "price": 914.0,
       "was_price": 1499.0
+    },
+    {
+      "asin": "B09BR8CCSS",
+      "ts": "2026-12-24T17:55:32+00:00",
+      "discount_percent": 16,
+      "name": "هاي بوي سكوتر كهربائي للبالغين من اس ماكس",
+      "title": "هاي بوي سكوتر كهربائي للبالغين من اس 2 ماكس، مدى طويل 65 كم، محرك 500 واط، سرعة قصوى 30 كم/ساعة، فرامل مزدوجة، تحكم عن طريق التطبيق",
+      "product_key": [
+        "هاي",
+        "بوي",
+        "سكوتر",
+        "كهربايي",
+        "للبالغين",
+        "من",
+        "اس",
+        "ماكس"
+      ],
+      "url": "https://www.amazon.sa/dp/B09BR8CCSS?tag=pmme06-21",
+      "price": 1650.21,
+      "was_price": 1959.99
     }
   ],
   "last_draft": {
-    "asin": "B0F4QW53ZQ",
-    "template": 2,
+    "asin": "B09BR8CCSS",
+    "template": 1,
     "cta": null,
-    "product_type": "CHAIR",
-    "discount_percent": 39,
-    "name": "كرسي ألعاب من إيفوماو للمكتب والألعاب والعمل إرجونومي",
-    "title": "كرسي ألعاب من إيفوماو للمكتب والألعاب والعمل إرجونومي قابل للاستلقاء مع مسند قدم، مصنوع من القماش، باللون الأسود | Pocket spring office chair, 14.5 cm seat, 400 lb capacity, 90°–135° recline, footrest, 3.5-inch adjustable arms.",
-    "url": "https://www.amazon.sa/dp/B0F4QW53ZQ?tag=pmme06-21",
-    "fee_bucket": "furniture_music_office_tools",
-    "fee_rate": 0.05,
-    "estimated_commission": 45.7,
-    "ts": "2026-12-24T17:10:05+00:00",
+    "product_type": "SCOOTER",
+    "discount_percent": 16,
+    "name": "هاي بوي سكوتر كهربائي للبالغين من اس ماكس",
+    "title": "هاي بوي سكوتر كهربائي للبالغين من اس 2 ماكس، مدى طويل 65 كم، محرك 500 واط، سرعة قصوى 30 كم/ساعة، فرامل مزدوجة، تحكم عن طريق التطبيق",
+    "url": "https://www.amazon.sa/dp/B09BR8CCSS?tag=pmme06-21",
+    "fee_bucket": "book_jewelry_watch",
+    "fee_rate": 0.08,
+    "estimated_commission": 132.0168,
+    "ts": "2026-12-24T17:55:31+00:00",
     "promo_codes": [
-      "APPX30",
-      "NEW20"
+      "NEW20",
+      "APPX30"
     ],
-    "promo_line": "🎟️ كود إضافي: <b>APPX30</b> (التطبيق، 10% حتى 30 ⃁) و<b>NEW20</b> (للعملاء الجدد، 20% حتى 30 ⃁)",
-    "price": 914.0,
-    "was_price": 1499.0
+    "promo_line": "🎟️ كود إضافي: <b>NEW20</b> (للعملاء الجدد، 20% حتى 30 ⃁) و<b>APPX30</b> (التطبيق، 10% حتى 30 ⃁)",
+    "price": 1650.21,
+    "was_price": 1959.99
   },
-  "last_template": 2,
-  "last_type": "CHAIR",
-  "last_fee_bucket": "furniture_music_office_tools"
+  "last_template": 1,
+  "last_type": "SCOOTER",
+  "last_fee_bucket": "book_jewelry_watch"
 }
