@@ -13966,6 +13966,18 @@
       "message_id": 3239,
       "event_id": null,
       "ts": "2026-12-24T13:35:05+03:00"
+    },
+    "2026-12-24T14:00": {
+      "kind": "coupon",
+      "role": null,
+      "source": null,
+      "asin": null,
+      "product_id": null,
+      "store_key": "hm",
+      "code": null,
+      "message_id": 3240,
+      "event_id": null,
+      "ts": "2026-12-24T14:00:05+03:00"
     }
   },
   "campaigns": {
