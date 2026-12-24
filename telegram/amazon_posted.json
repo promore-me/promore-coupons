@@ -10046,30 +10046,50 @@
       "url": "https://www.amazon.sa/dp/B0H7S68RZD?tag=pmme06-21",
       "price": 1049.0,
       "was_price": 1499.0
+    },
+    {
+      "asin": "B0GH2JZNJV",
+      "ts": "2026-12-24T08:40:06+00:00",
+      "discount_percent": 22,
+      "name": "CRUA شاشة ألعاب منحنية 24 بوصة 180 هرتز",
+      "title": "CRUA شاشة ألعاب منحنية 24 بوصة 180 هرتز بدقة FHD (1920x1080) | ألوان sRGB 120%، انحناء 2800R، FreeSync، 1 مللي ثانية GTG، ألعاب سلسة، مثالية للرياضات الإلكترونية والمنزل والمكتب",
+      "product_key": [
+        "crua",
+        "شاشه",
+        "العاب",
+        "منحنيه",
+        "24",
+        "بوصه",
+        "180",
+        "هرتز"
+      ],
+      "url": "https://www.amazon.sa/dp/B0GH2JZNJV?tag=pmme06-21",
+      "price": 359.95,
+      "was_price": 459.99
     }
   ],
   "last_draft": {
-    "asin": "B0H7S68RZD",
-    "template": 6,
+    "asin": "B0GH2JZNJV",
+    "template": 3,
     "cta": null,
     "product_type": "MONITOR",
-    "discount_percent": 30,
-    "name": "شاشة الترا فين من إل جي",
-    "title": "شاشة الترا فين موديل LG 27U730B-B.AMI، مقاس 27 بوصة بدقة UHD 4K، فائقة الوضوح، بشاشة IPS، مزودة بمنفذ USB نوع C من إل جي، أسود",
-    "url": "https://www.amazon.sa/dp/B0H7S68RZD?tag=pmme06-21",
+    "discount_percent": 22,
+    "name": "CRUA شاشة ألعاب منحنية 24 بوصة 180 هرتز",
+    "title": "CRUA شاشة ألعاب منحنية 24 بوصة 180 هرتز بدقة FHD (1920x1080) | ألوان sRGB 120%، انحناء 2800R، FreeSync، 1 مللي ثانية GTG، ألعاب سلسة، مثالية للرياضات الإلكترونية والمنزل والمكتب",
+    "url": "https://www.amazon.sa/dp/B0GH2JZNJV?tag=pmme06-21",
     "fee_bucket": "electronics_pc_wireless_camera_video_games_giftcard",
     "fee_rate": 0.02,
-    "estimated_commission": 20.98,
-    "ts": "2026-12-24T08:20:05+00:00",
+    "estimated_commission": 7.199,
+    "ts": "2026-12-24T08:40:05+00:00",
     "promo_codes": [
-      "APPX30",
-      "NEW20"
+      "NEW20",
+      "APPX30"
     ],
-    "promo_line": "🎟️ كود إضافي: <b>APPX30</b> (التطبيق، 10% حتى 30 ⃁) و<b>NEW20</b> (للعملاء الجدد، 20% حتى 30 ⃁)",
-    "price": 1049.0,
-    "was_price": 1499.0
+    "promo_line": "🎟️ كود إضافي: <b>NEW20</b> (للعملاء الجدد، 20% حتى 30 ⃁) و<b>APPX30</b> (التطبيق، 10% حتى 30 ⃁)",
+    "price": 359.95,
+    "was_price": 459.99
   },
-  "last_template": 6,
+  "last_template": 3,
   "last_type": "MONITOR",
   "last_fee_bucket": "electronics_pc_wireless_camera_video_games_giftcard"
 }
