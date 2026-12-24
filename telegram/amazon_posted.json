@@ -9955,30 +9955,49 @@
       "url": "https://www.amazon.sa/dp/B0FXMQWXC1?tag=pmme06-21",
       "price": 399.0,
       "was_price": 469.0
+    },
+    {
+      "asin": "B08XXNQT2Y",
+      "ts": "2026-12-24T05:30:34+00:00",
+      "discount_percent": 38,
+      "name": "كرسي إرجونومي من سيهو للمكتب و الألعاب",
+      "title": "كرسي إرجونومي من سيهو للمكتب و الألعاب و العمل من المنزل بارتفاع قابل للتعديل و مساند ذراع ثلاثية الأبعاد، شبكي، رمادي",
+      "product_key": [
+        "كرسي",
+        "ارجونومي",
+        "من",
+        "سيهو",
+        "للمكتب",
+        "و",
+        "الالعاب"
+      ],
+      "url": "https://www.amazon.sa/dp/B08XXNQT2Y?tag=pmme06-21",
+      "price": 999.89,
+      "was_price": 1599.99
     }
   ],
   "last_draft": {
-    "asin": "B0FXMQWXC1",
-    "template": 6,
+    "asin": "B08XXNQT2Y",
+    "template": 5,
     "cta": null,
-    "product_type": "MONITOR",
-    "discount_percent": 15,
-    "name": "شاشة ألعاب من اسوس",
-    "title": "شاشة ألعاب من اسوس، سلسلة ألعاب تي يو اف 5، مقاس 23.8 بوصة، بدقة FHD (1920 × 1080) وتقنية فاست-اي بي اس مع 240 هرتز وزمن استجابة 0.3 ميلي ثانية وإضاءة ار جي بي 99%، إصدار انفينيارك موديل VG249QM5A-J",
-    "url": "https://www.amazon.sa/dp/B0FXMQWXC1?tag=pmme06-21",
-    "fee_bucket": "electronics_pc_wireless_camera_video_games_giftcard",
-    "fee_rate": 0.02,
-    "estimated_commission": 7.98,
-    "ts": "2026-12-23T18:25:05+00:00",
+    "product_type": "CHAIR",
+    "discount_percent": 38,
+    "name": "كرسي إرجونومي من سيهو للمكتب و الألعاب",
+    "title": "كرسي إرجونومي من سيهو للمكتب و الألعاب و العمل من المنزل بارتفاع قابل للتعديل و مساند ذراع ثلاثية الأبعاد، شبكي، رمادي",
+    "url": "https://www.amazon.sa/dp/B08XXNQT2Y?tag=pmme06-21",
+    "fee_bucket": "furniture_music_office_tools",
+    "fee_rate": 0.05,
+    "estimated_commission": 49.9945,
+    "ts": "2026-12-24T05:30:33+00:00",
     "promo_codes": [
-      "NEW20",
-      "APPX30"
+      "APPX30",
+      "NEW20"
     ],
-    "promo_line": "🎟️ كود إضافي: <b>NEW20</b> (للعملاء الجدد، 20% حتى 30 ⃁) و<b>APPX30</b> (التطبيق، 10% حتى 30 ⃁)",
-    "price": 399.0,
-    "was_price": 469.0
+    "promo_line": "🎟️ كود إضافي: <b>APPX30</b> (التطبيق، 10% حتى 30 ⃁) و<b>NEW20</b> (للعملاء الجدد، 20% حتى 30 ⃁)",
+    "price": 999.89,
+    "was_price": 1599.99
   },
-  "last_template": 6,
-  "last_type": "MONITOR",
-  "last_fee_bucket": "electronics_pc_wireless_camera_video_games_giftcard"
+  "last_template": 5,
+  "last_type": "CHAIR",
+  "last_fee_bucket": "furniture_music_office_tools"
 }
