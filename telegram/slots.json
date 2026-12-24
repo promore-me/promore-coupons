@@ -13850,6 +13850,18 @@
       "message_id": 3226,
       "event_id": null,
       "ts": "2026-12-24T10:20:05+03:00"
+    },
+    "2026-12-24T10:40": {
+      "kind": "amazon",
+      "role": null,
+      "source": null,
+      "asin": "B0G78BTRS7",
+      "product_id": null,
+      "store_key": null,
+      "code": null,
+      "message_id": 3227,
+      "event_id": null,
+      "ts": "2026-12-24T10:40:05+03:00"
     }
   },
   "campaigns": {
