@@ -10148,30 +10148,48 @@
       "asin": "B07G2RCL88",
       "ts": "2026-12-24T12:30:05+03:00",
       "message_id": 3234
+    },
+    {
+      "asin": "B0D7DKJ75M",
+      "ts": "2026-12-24T12:40:06+00:00",
+      "discount_percent": 27,
+      "name": "Anker MagGo باور بانك نحيف مغناطيسي",
+      "title": "Anker MagGo باور بانك نحيف مغناطيسي، 10,000 مللي أمبير ساعة، Qi2 15 واط | متوافق مع MagSafe، منفذ USB-C بقدرة 30 واط، تصميم مريح، لسلاسل iPhone 17/16/15/14/13/12 وAirPods، أسود",
+      "product_key": [
+        "anker",
+        "maggo",
+        "باور",
+        "بانك",
+        "نحيف",
+        "مغناطيسي"
+      ],
+      "url": "https://www.amazon.sa/dp/B0D7DKJ75M?tag=pmme06-21",
+      "price": 218.98,
+      "was_price": 299.0
     }
   ],
   "last_draft": {
-    "asin": "B0FLDTVH9X",
-    "template": 5,
+    "asin": "B0D7DKJ75M",
+    "template": 1,
     "cta": null,
-    "product_type": "ROBOTIC_VACUUM_CLEANER",
-    "discount_percent": 24,
-    "name": "مكنسة كهربائية روبوتية من يوفي بتنظيف ذاتي",
-    "title": "مكنسة كهربائية روبوتية من يوفي بتنظيف ذاتي وتفريغ ذاتي وتعقيم للأرضيات الصلبة والسجاد والبسط تعمل بالبطارية | HydroJet 2.0 Self‑Cleaning Roller Mop, 68-Days Self Emptying, CleanMind AI Navigation, Fragrance Diffuser,99.99% Germ Removal",
-    "url": "https://www.amazon.sa/dp/B0FLDTVH9X?tag=pmme06-21",
-    "fee_bucket": "home_grocery_outdoor_appliances_pets_toys",
-    "fee_rate": 0.04,
-    "estimated_commission": 167.96,
-    "ts": "2026-12-24T11:40:26+00:00",
+    "product_type": "POWER_BANK",
+    "discount_percent": 27,
+    "name": "Anker MagGo باور بانك نحيف مغناطيسي",
+    "title": "Anker MagGo باور بانك نحيف مغناطيسي، 10,000 مللي أمبير ساعة، Qi2 15 واط | متوافق مع MagSafe، منفذ USB-C بقدرة 30 واط، تصميم مريح، لسلاسل iPhone 17/16/15/14/13/12 وAirPods، أسود",
+    "url": "https://www.amazon.sa/dp/B0D7DKJ75M?tag=pmme06-21",
+    "fee_bucket": "electronics_pc_wireless_camera_video_games_giftcard",
+    "fee_rate": 0.02,
+    "estimated_commission": 4.3796,
+    "ts": "2026-12-24T12:40:05+00:00",
     "promo_codes": [
-      "NEW20",
-      "APPX30"
+      "APPX30",
+      "NEW20"
     ],
-    "promo_line": "🎟️ كود إضافي: <b>NEW20</b> (للعملاء الجدد، 20% حتى 30 ⃁) و<b>APPX30</b> (التطبيق، 10% حتى 30 ⃁)",
-    "price": 4199.0,
-    "was_price": 5499.0
+    "promo_line": "🎟️ كود إضافي: <b>APPX30</b> (التطبيق، 10% حتى 30 ⃁) و<b>NEW20</b> (للعملاء الجدد، 20% حتى 30 ⃁)",
+    "price": 218.98,
+    "was_price": 299.0
   },
-  "last_template": 5,
-  "last_type": "ROBOTIC_VACUUM_CLEANER",
-  "last_fee_bucket": "home_grocery_outdoor_appliances_pets_toys"
+  "last_template": 1,
+  "last_type": "POWER_BANK",
+  "last_fee_bucket": "electronics_pc_wireless_camera_video_games_giftcard"
 }
