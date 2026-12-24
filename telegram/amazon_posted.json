@@ -9974,30 +9974,49 @@
       "url": "https://www.amazon.sa/dp/B08XXNQT2Y?tag=pmme06-21",
       "price": 999.89,
       "was_price": 1599.99
+    },
+    {
+      "asin": "B01CZTLHGE",
+      "ts": "2026-12-24T06:20:07+00:00",
+      "discount_percent": 20,
+      "name": "ELEGOO مجموعة UNO R3 الأكثر اكتمالاً للمبتدئين",
+      "title": "ELEGOO مجموعة UNO R3 الأكثر اكتمالاً للمبتدئين، متوافقة مع Arduino IDE | 63 صنفاً، +200 مكون، +30 مشروعاً إرشادياً، دليل PDF، تخزين منظم، تعليم STEM وبناء دوائر DIY",
+      "product_key": [
+        "elegoo",
+        "مجموعه",
+        "uno",
+        "r3",
+        "الاكثر",
+        "اكتمالا",
+        "للمبتديين"
+      ],
+      "url": "https://www.amazon.sa/dp/B01CZTLHGE?tag=pmme06-21",
+      "price": 199.98,
+      "was_price": 249.99
     }
   ],
   "last_draft": {
-    "asin": "B08XXNQT2Y",
-    "template": 5,
+    "asin": "B01CZTLHGE",
+    "template": 3,
     "cta": null,
-    "product_type": "CHAIR",
-    "discount_percent": 38,
-    "name": "كرسي إرجونومي من سيهو للمكتب و الألعاب",
-    "title": "كرسي إرجونومي من سيهو للمكتب و الألعاب و العمل من المنزل بارتفاع قابل للتعديل و مساند ذراع ثلاثية الأبعاد، شبكي، رمادي",
-    "url": "https://www.amazon.sa/dp/B08XXNQT2Y?tag=pmme06-21",
-    "fee_bucket": "furniture_music_office_tools",
-    "fee_rate": 0.05,
-    "estimated_commission": 49.9945,
-    "ts": "2026-12-24T05:30:33+00:00",
+    "product_type": "SCIENCE_FUNDAMENTALS_KIT",
+    "discount_percent": 20,
+    "name": "ELEGOO مجموعة UNO R3 الأكثر اكتمالاً للمبتدئين",
+    "title": "ELEGOO مجموعة UNO R3 الأكثر اكتمالاً للمبتدئين، متوافقة مع Arduino IDE | 63 صنفاً، +200 مكون، +30 مشروعاً إرشادياً، دليل PDF، تخزين منظم، تعليم STEM وبناء دوائر DIY",
+    "url": "https://www.amazon.sa/dp/B01CZTLHGE?tag=pmme06-21",
+    "fee_bucket": "electronics_pc_wireless_camera_video_games_giftcard",
+    "fee_rate": 0.02,
+    "estimated_commission": 3.9996,
+    "ts": "2026-12-24T06:20:05+00:00",
     "promo_codes": [
-      "APPX30",
-      "NEW20"
+      "NEW20",
+      "APPX30"
     ],
-    "promo_line": "🎟️ كود إضافي: <b>APPX30</b> (التطبيق، 10% حتى 30 ⃁) و<b>NEW20</b> (للعملاء الجدد، 20% حتى 30 ⃁)",
-    "price": 999.89,
-    "was_price": 1599.99
+    "promo_line": "🎟️ كود إضافي: <b>NEW20</b> (للعملاء الجدد، 20% حتى 30 ⃁) و<b>APPX30</b> (التطبيق، 10% حتى 30 ⃁)",
+    "price": 199.98,
+    "was_price": 249.99
   },
-  "last_template": 5,
-  "last_type": "CHAIR",
-  "last_fee_bucket": "furniture_music_office_tools"
+  "last_template": 3,
+  "last_type": "SCIENCE_FUNDAMENTALS_KIT",
+  "last_fee_bucket": "electronics_pc_wireless_camera_video_games_giftcard"
 }
