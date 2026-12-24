@@ -930,3 +930,4 @@
 2026-12-24 | telegram | أمازون | https://t.me/promoredotme/3275
 2026-12-24 | telegram | كوبون+raising-canes | https://t.me/promoredotme/3276
 2026-12-24 | telegram | علي+منتج | https://t.me/promoredotme/3277
+2026-12-24 | telegram | أمازون | https://t.me/promoredotme/3278

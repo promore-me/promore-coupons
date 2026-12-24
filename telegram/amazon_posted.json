@@ -10323,30 +10323,50 @@
       "url": "https://www.amazon.sa/dp/B0GWMHSDY4?tag=pmme06-21",
       "price": 948.89,
       "was_price": 1399.0
+    },
+    {
+      "asin": "B0BTYCRJSS",
+      "ts": "2026-12-24T20:55:06+00:00",
+      "discount_percent": 47,
+      "name": "سماعات اذن بلوتوث ساوند كور P20i من انكر",
+      "title": "سماعات اذن بلوتوث ساوند كور P20i من انكر، مشغلات 10 ملم مع سماعات اذن لاسلكية بصوت جهوري كبير، بلوتوث 5.3، وقت تشغيل 30 ساعة، IPX5، 2 ميكروفون لمكالمات واضحة بالذكاء الاصطناعي، 22 معادل صوت مضبوط",
+      "product_key": [
+        "سماعات",
+        "اذن",
+        "بلوتوث",
+        "ساوند",
+        "كور",
+        "p20i",
+        "من",
+        "انكر"
+      ],
+      "url": "https://www.amazon.sa/dp/B0BTYCRJSS?tag=pmme06-21",
+      "price": 52.0,
+      "was_price": 99.0
     }
   ],
   "last_draft": {
-    "asin": "B0GWMHSDY4",
-    "template": 0,
+    "asin": "B0BTYCRJSS",
+    "template": 6,
     "cta": null,
-    "product_type": "CHAIR",
-    "discount_percent": 32,
-    "name": "كرسي تنفيذي من إيفوماو للمكتب و الجيمنج",
-    "title": "كرسي تنفيذي من إيفوماو للمكتب و الجيمنج قابل للاستلقاء مع مسند قدمين و ارتفاع قابل للتعديل، جلد PU و معدن، أسود | Pocket spring office chair, 14.5 cm thick seat, 400 lb capacity, 90°–135° recline, footrest, 8cm adjustable arms.",
-    "url": "https://www.amazon.sa/dp/B0GWMHSDY4?tag=pmme06-21",
-    "fee_bucket": "furniture_music_office_tools",
-    "fee_rate": 0.05,
-    "estimated_commission": 47.4445,
-    "ts": "2026-12-24T20:10:05+00:00",
+    "product_type": "HEADPHONES",
+    "discount_percent": 47,
+    "name": "سماعات اذن بلوتوث ساوند كور P20i من انكر",
+    "title": "سماعات اذن بلوتوث ساوند كور P20i من انكر، مشغلات 10 ملم مع سماعات اذن لاسلكية بصوت جهوري كبير، بلوتوث 5.3، وقت تشغيل 30 ساعة، IPX5، 2 ميكروفون لمكالمات واضحة بالذكاء الاصطناعي، 22 معادل صوت مضبوط",
+    "url": "https://www.amazon.sa/dp/B0BTYCRJSS?tag=pmme06-21",
+    "fee_bucket": "baby_beauty_health_sports_auto",
+    "fee_rate": 0.07,
+    "estimated_commission": 3.64,
+    "ts": "2026-12-24T20:55:05+00:00",
     "promo_codes": [
-      "APPX30",
-      "NEW20"
+      "NEW20",
+      "APPX30"
     ],
-    "promo_line": "🎟️ كود إضافي: <b>APPX30</b> (التطبيق، 10% حتى 30 ⃁) و<b>NEW20</b> (للعملاء الجدد، 20% حتى 30 ⃁)",
-    "price": 948.89,
-    "was_price": 1399.0
+    "promo_line": "🎟️ كود إضافي: <b>NEW20</b> (للعملاء الجدد، 20% حتى 30 ⃁) و<b>APPX30</b> (التطبيق، 10% حتى 30 ⃁)",
+    "price": 52.0,
+    "was_price": 99.0
   },
-  "last_template": 0,
-  "last_type": "CHAIR",
-  "last_fee_bucket": "furniture_music_office_tools"
+  "last_template": 6,
+  "last_type": "HEADPHONES",
+  "last_fee_bucket": "baby_beauty_health_sports_auto"
 }
