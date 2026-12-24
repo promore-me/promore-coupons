@@ -10066,30 +10066,49 @@
       "url": "https://www.amazon.sa/dp/B0GH2JZNJV?tag=pmme06-21",
       "price": 359.95,
       "was_price": 459.99
+    },
+    {
+      "asin": "B0D2HHDKTD",
+      "ts": "2026-12-24T09:15:43+00:00",
+      "discount_percent": 20,
+      "name": "سماعات SHOKZ OpenRun Pro 2 Mini الرياضية",
+      "title": "سماعات SHOKZ OpenRun Pro 2 Mini الرياضية بالتوصيل العظمي، سماعات أذن مفتوحة لاسلكية مع بلوتوث 5.3، ميكروفونات لإلغاء الضوضاء، مقاومة للماء IP55، وقت تشغيل 12 ساعة للجري، شحن سريع USB-C، أسود",
+      "product_key": [
+        "سماعات",
+        "shokz",
+        "openrun",
+        "pro",
+        "2",
+        "mini",
+        "الرياضيه"
+      ],
+      "url": "https://www.amazon.sa/dp/B0D2HHDKTD?tag=pmme06-21",
+      "price": 639.0,
+      "was_price": 799.0
     }
   ],
   "last_draft": {
-    "asin": "B0GH2JZNJV",
-    "template": 3,
+    "asin": "B0D2HHDKTD",
+    "template": 1,
     "cta": null,
-    "product_type": "MONITOR",
-    "discount_percent": 22,
-    "name": "CRUA شاشة ألعاب منحنية 24 بوصة 180 هرتز",
-    "title": "CRUA شاشة ألعاب منحنية 24 بوصة 180 هرتز بدقة FHD (1920x1080) | ألوان sRGB 120%، انحناء 2800R، FreeSync، 1 مللي ثانية GTG، ألعاب سلسة، مثالية للرياضات الإلكترونية والمنزل والمكتب",
-    "url": "https://www.amazon.sa/dp/B0GH2JZNJV?tag=pmme06-21",
+    "product_type": "HEADPHONES",
+    "discount_percent": 20,
+    "name": "سماعات SHOKZ OpenRun Pro 2 Mini الرياضية",
+    "title": "سماعات SHOKZ OpenRun Pro 2 Mini الرياضية بالتوصيل العظمي، سماعات أذن مفتوحة لاسلكية مع بلوتوث 5.3، ميكروفونات لإلغاء الضوضاء، مقاومة للماء IP55، وقت تشغيل 12 ساعة للجري، شحن سريع USB-C، أسود",
+    "url": "https://www.amazon.sa/dp/B0D2HHDKTD?tag=pmme06-21",
     "fee_bucket": "electronics_pc_wireless_camera_video_games_giftcard",
     "fee_rate": 0.02,
-    "estimated_commission": 7.199,
-    "ts": "2026-12-24T08:40:05+00:00",
+    "estimated_commission": 12.78,
+    "ts": "2026-12-24T09:15:42+00:00",
     "promo_codes": [
-      "NEW20",
-      "APPX30"
+      "APPX30",
+      "NEW20"
     ],
-    "promo_line": "🎟️ كود إضافي: <b>NEW20</b> (للعملاء الجدد، 20% حتى 30 ⃁) و<b>APPX30</b> (التطبيق، 10% حتى 30 ⃁)",
-    "price": 359.95,
-    "was_price": 459.99
+    "promo_line": "🎟️ كود إضافي: <b>APPX30</b> (التطبيق، 10% حتى 30 ⃁) و<b>NEW20</b> (للعملاء الجدد، 20% حتى 30 ⃁)",
+    "price": 639.0,
+    "was_price": 799.0
   },
-  "last_template": 3,
-  "last_type": "MONITOR",
+  "last_template": 1,
+  "last_type": "HEADPHONES",
   "last_fee_bucket": "electronics_pc_wireless_camera_video_games_giftcard"
 }
