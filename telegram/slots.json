@@ -14074,6 +14074,18 @@
       "message_id": 3249,
       "event_id": null,
       "ts": "2026-12-24T16:40:05+03:00"
+    },
+    "2026-12-24T17:00": {
+      "kind": "coupon",
+      "role": null,
+      "source": null,
+      "asin": null,
+      "product_id": null,
+      "store_key": "vogacloset",
+      "code": null,
+      "message_id": 3250,
+      "event_id": null,
+      "ts": "2026-12-24T17:00:05+03:00"
     }
   },
   "campaigns": {
