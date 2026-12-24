@@ -906,3 +906,4 @@
 2026-12-24 | telegram | علي+منتج | https://t.me/promoredotme/3245
 2026-12-24 | telegram | أمازون | https://t.me/promoredotme/3246
 2026-12-24 | telegram | كوبون+mothercare | https://t.me/promoredotme/3247
+2026-12-24 | telegram | علي+منتج | https://t.me/promoredotme/3248
