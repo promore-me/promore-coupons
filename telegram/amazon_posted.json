@@ -10126,33 +10126,52 @@
       "was_price": 899.99
     },
     {
+      "asin": "B0FLDTVH9X",
+      "ts": "2026-12-24T11:40:28+00:00",
+      "discount_percent": 24,
+      "name": "مكنسة كهربائية روبوتية من يوفي بتنظيف ذاتي",
+      "title": "مكنسة كهربائية روبوتية من يوفي بتنظيف ذاتي وتفريغ ذاتي وتعقيم للأرضيات الصلبة والسجاد والبسط تعمل بالبطارية | HydroJet 2.0 Self‑Cleaning Roller Mop, 68-Days Self Emptying, CleanMind AI Navigation, Fragrance Diffuser,99.99% Germ Removal",
+      "product_key": [
+        "مكنسه",
+        "كهرباييه",
+        "روبوتيه",
+        "من",
+        "يوفي",
+        "بتنظيف",
+        "ذاتي"
+      ],
+      "url": "https://www.amazon.sa/dp/B0FLDTVH9X?tag=pmme06-21",
+      "price": 4199.0,
+      "was_price": 5499.0
+    },
+    {
       "asin": "B07G2RCL88",
       "ts": "2026-12-24T12:30:05+03:00",
       "message_id": 3234
     }
   ],
   "last_draft": {
-    "asin": "B0FJLQ4GYW",
-    "template": 0,
+    "asin": "B0FLDTVH9X",
+    "template": 5,
     "cta": null,
-    "product_type": "MONITOR",
-    "discount_percent": 27,
-    "name": "Gawfolk شاشة ألعاب 34 بوصة WFHD 120 هرتز",
-    "title": "Gawfolk شاشة ألعاب 34 بوصة WFHD 120 هرتز فائقة العرض 21:9 IPS | 2K 2560 × 1080, sRGB 120%, 350 شمعة/م², FreeSync, HDR, حامل VESA, للترفيه والمكتب والاستخدام المنزلي",
-    "url": "https://www.amazon.sa/dp/B0FJLQ4GYW?tag=pmme06-21",
-    "fee_bucket": "electronics_pc_wireless_camera_video_games_giftcard",
-    "fee_rate": 0.02,
-    "estimated_commission": 13.1598,
-    "ts": "2026-12-24T09:45:05+00:00",
+    "product_type": "ROBOTIC_VACUUM_CLEANER",
+    "discount_percent": 24,
+    "name": "مكنسة كهربائية روبوتية من يوفي بتنظيف ذاتي",
+    "title": "مكنسة كهربائية روبوتية من يوفي بتنظيف ذاتي وتفريغ ذاتي وتعقيم للأرضيات الصلبة والسجاد والبسط تعمل بالبطارية | HydroJet 2.0 Self‑Cleaning Roller Mop, 68-Days Self Emptying, CleanMind AI Navigation, Fragrance Diffuser,99.99% Germ Removal",
+    "url": "https://www.amazon.sa/dp/B0FLDTVH9X?tag=pmme06-21",
+    "fee_bucket": "home_grocery_outdoor_appliances_pets_toys",
+    "fee_rate": 0.04,
+    "estimated_commission": 167.96,
+    "ts": "2026-12-24T11:40:26+00:00",
     "promo_codes": [
-      "APPX30",
-      "NEW20"
+      "NEW20",
+      "APPX30"
     ],
-    "promo_line": "🎟️ كود إضافي: <b>APPX30</b> (التطبيق، 10% حتى 30 ⃁) و<b>NEW20</b> (للعملاء الجدد، 20% حتى 30 ⃁)",
-    "price": 657.99,
-    "was_price": 899.99
+    "promo_line": "🎟️ كود إضافي: <b>NEW20</b> (للعملاء الجدد، 20% حتى 30 ⃁) و<b>APPX30</b> (التطبيق، 10% حتى 30 ⃁)",
+    "price": 4199.0,
+    "was_price": 5499.0
   },
-  "last_template": 0,
-  "last_type": "MONITOR",
-  "last_fee_bucket": "electronics_pc_wireless_camera_video_games_giftcard"
+  "last_template": 5,
+  "last_type": "ROBOTIC_VACUUM_CLEANER",
+  "last_fee_bucket": "home_grocery_outdoor_appliances_pets_toys"
 }
