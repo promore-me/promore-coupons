@@ -914,3 +914,4 @@
 2026-12-24 | telegram | كوبون+sun-and-sand-sports | https://t.me/promoredotme/3253
 2026-12-24 | telegram | علي+منتج | https://t.me/promoredotme/3254
 2026-12-24 | telegram | كوبون+maje | https://t.me/promoredotme/3257
+2026-12-24 | telegram | علي+منتج | https://t.me/promoredotme/3258
