@@ -925,3 +925,4 @@
 2026-12-24 | telegram | علي+منتج | https://t.me/promoredotme/3269
 2026-12-24 | telegram | أمازون | https://t.me/promoredotme/3271
 2026-12-24 | telegram | كوبون+noon | https://t.me/promoredotme/3272
+2026-12-24 | telegram | علي+منتج | https://t.me/promoredotme/3273
