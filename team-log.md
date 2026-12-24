@@ -887,3 +887,4 @@
 2026-12-24 | telegram | أمازون | https://t.me/promoredotme/3222
 2026-12-24 | telegram | كوبون+right-bite-ksa | https://t.me/promoredotme/3223
 2026-12-24 | telegram | أمازون | https://t.me/promoredotme/3224
+2026-12-24 | telegram | كوبون+jeeny | https://t.me/promoredotme/3225
