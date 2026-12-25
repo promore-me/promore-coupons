@@ -14942,6 +14942,18 @@
       "message_id": 3336,
       "event_id": null,
       "ts": "2026-12-26T00:05:05+03:00"
+    },
+    "2026-12-26T00:15": {
+      "kind": "coupon",
+      "role": null,
+      "source": null,
+      "asin": null,
+      "product_id": null,
+      "store_key": "watsons",
+      "code": null,
+      "message_id": 3337,
+      "event_id": null,
+      "ts": "2026-12-26T00:20:05+03:00"
     }
   },
   "campaigns": {

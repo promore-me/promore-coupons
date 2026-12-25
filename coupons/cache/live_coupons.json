@@ -119,20 +119,6 @@
     "campaign_id": 1392
   },
   {
-    "store_name": "Right Bite KSA",
-    "store_key": "right-bite-ksa",
-    "code": "RSA94",
-    "desc": "Get 15% off on eligible meal plans",
-    "terms": "- 15% off on eligible meal plans applicable only on 20, 30 (weight loss), 40 &amp; 60 Duration excludes Lunch Only Plans and 5 Day meal plans.",
-    "countries": [
-      "Saudi Arabia"
-    ],
-    "end_date": "2028-10-30T20:00:00.000Z",
-    "logo": "https://media.go2speed.org/brand/files/dcm/1533/thumbnails_100/1200x630wa.png",
-    "updated_at": "2026-11-22T13:15:04.453Z",
-    "campaign_id": 1393
-  },
-  {
     "store_name": "Under Armour",
     "store_key": "under-armour",
     "code": "BH54",
@@ -503,21 +489,6 @@
     "logo": "https://media.go2speed.org/brand/files/dcm/2000/thumbnails_100/florose_logo.jpg",
     "updated_at": "2026-12-01T13:40:15.011Z",
     "campaign_id": 1640
-  },
-  {
-    "store_name": "Jeeny",
-    "store_key": "jeeny",
-    "code": "AAKW",
-    "desc": "Get Up to 40% Off sitewide",
-    "terms": "-Valid on mobile app only -40% Discount KSA user &amp; 30% Discount for Jordan user -Each new user may avail coupon max 2 time",
-    "countries": [
-      "Jordan",
-      "Saudi Arabia"
-    ],
-    "end_date": null,
-    "logo": "https://media.go2speed.org/brand/files/dcm/1744/thumbnails_100/images (10).png",
-    "updated_at": "2026-11-21T19:07:43.702Z",
-    "campaign_id": 1511
   },
   {
     "store_name": "eZhire",
