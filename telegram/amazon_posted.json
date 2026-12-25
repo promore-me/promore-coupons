@@ -10584,30 +10584,49 @@
       "url": "https://www.amazon.sa/dp/B0D47191F5?tag=pmme06-21",
       "price": 331.5,
       "was_price": 390.0
+    },
+    {
+      "asin": "B0F8QYB5SG",
+      "ts": "2026-12-25T17:00:06+00:00",
+      "discount_percent": 25,
+      "name": "جارمين ساعة ذكية 570 من فوررنر 570",
+      "title": "جارمين ساعة ذكية 570 من فوررنر 570، 47 ملم، نظام تحديد المواقع العالمي | ساعة ذكية متطورة للجري والترياتلون بنظام تحديد المواقع العالمي وشاشة اموليد وميزات التدريب والتعافي",
+      "product_key": [
+        "جارمين",
+        "ساعه",
+        "ذكيه",
+        "570",
+        "من",
+        "فوررنر",
+        "570"
+      ],
+      "url": "https://www.amazon.sa/dp/B0F8QYB5SG?tag=pmme06-21",
+      "price": 1896.75,
+      "was_price": 2529.0
     }
   ],
   "last_draft": {
-    "asin": "B0D47191F5",
-    "template": 6,
+    "asin": "B0F8QYB5SG",
+    "template": 2,
     "cta": null,
-    "product_type": null,
-    "discount_percent": 15,
-    "name": "شنطة ثيا بمقبض علوي للنساء من JW PEI",
-    "title": "شنطة ثيا بمقبض علوي للنساء من JW PEI",
-    "url": "https://www.amazon.sa/dp/B0D47191F5?tag=pmme06-21",
-    "fee_bucket": "luggage_apparel_shoes",
-    "fee_rate": 0.09,
-    "estimated_commission": 29.835,
-    "ts": "2026-12-25T16:45:05+00:00",
+    "product_type": "WEARABLE_COMPUTER",
+    "discount_percent": 25,
+    "name": "جارمين ساعة ذكية 570 من فوررنر 570",
+    "title": "جارمين ساعة ذكية 570 من فوررنر 570، 47 ملم، نظام تحديد المواقع العالمي | ساعة ذكية متطورة للجري والترياتلون بنظام تحديد المواقع العالمي وشاشة اموليد وميزات التدريب والتعافي",
+    "url": "https://www.amazon.sa/dp/B0F8QYB5SG?tag=pmme06-21",
+    "fee_bucket": "baby_beauty_health_sports_auto",
+    "fee_rate": 0.07,
+    "estimated_commission": 132.7725,
+    "ts": "2026-12-25T17:00:05+00:00",
     "promo_codes": [
-      "NEW20",
-      "APPX30"
+      "APPX30",
+      "NEW20"
     ],
-    "promo_line": "🎟️ كود إضافي: <b>NEW20</b> (للعملاء الجدد، 20% حتى 30 ⃁) و<b>APPX30</b> (التطبيق، 10% حتى 30 ⃁)",
-    "price": 331.5,
-    "was_price": 390.0
+    "promo_line": "🎟️ كود إضافي: <b>APPX30</b> (التطبيق، 10% حتى 30 ⃁) و<b>NEW20</b> (للعملاء الجدد، 20% حتى 30 ⃁)",
+    "price": 1896.75,
+    "was_price": 2529.0
   },
-  "last_template": 6,
-  "last_type": "MONITOR",
-  "last_fee_bucket": "luggage_apparel_shoes"
+  "last_template": 2,
+  "last_type": "WEARABLE_COMPUTER",
+  "last_fee_bucket": "baby_beauty_health_sports_auto"
 }
