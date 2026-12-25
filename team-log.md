@@ -967,3 +967,4 @@
 2026-12-25 | telegram | كوبون+muji | https://t.me/promoredotme/3321
 2026-12-25 | telegram | علي+منتج | https://t.me/promoredotme/3322
 2026-12-25 | telegram | أمازون | https://t.me/promoredotme/3323
+2026-12-25 | telegram | أمازون | https://t.me/promoredotme/3324
