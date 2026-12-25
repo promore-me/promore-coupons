@@ -10467,30 +10467,48 @@
       "url": "https://www.amazon.sa/dp/B0BZZFTBT4?tag=pmme06-21",
       "price": 710.43,
       "was_price": 1272.5
+    },
+    {
+      "asin": "B0B6GKHRYZ",
+      "ts": "2026-12-25T12:45:43+00:00",
+      "discount_percent": 47,
+      "name": "كاميرا Ring الداخلية من إشتراك Ring",
+      "title": "كاميرا Ring الداخلية (الجيل الثاني) بالقابس الجديدة كلياً | فيديو فائق الجودة 1080 بيكسل، وغطاء خصوصية، و واي فاي، بديل كاميرات المراقبة CCTV | تجربة مجانية لمدة 30 يومًا من إشتراك Ring",
+      "product_key": [
+        "كاميرا",
+        "ring",
+        "الداخليه",
+        "من",
+        "اشتراك",
+        "ring"
+      ],
+      "url": "https://www.amazon.sa/dp/B0B6GKHRYZ?tag=pmme06-21",
+      "price": 79.0,
+      "was_price": 149.0
     }
   ],
   "last_draft": {
-    "asin": "B0BZZFTBT4",
-    "template": 2,
+    "asin": "B0B6GKHRYZ",
+    "template": 5,
     "cta": null,
-    "product_type": null,
-    "discount_percent": 44,
-    "name": "كاسيو ساعة اديفيس للرجال بنظام ربط للهواتف الذكية",
-    "title": "كاسيو ساعة اديفيس للرجال بنظام ربط للهواتف الذكية تعمل بالطاقة الشمسية وعرض انالوج رقمي ومينا اسود وسوار من الستانلس ستيل ECB-950DB-1ADF, فضي, سوار",
-    "url": "https://www.amazon.sa/dp/B0BZZFTBT4?tag=pmme06-21",
-    "fee_bucket": "book_jewelry_watch",
-    "fee_rate": 0.08,
-    "estimated_commission": 56.8344,
-    "ts": "2026-12-25T12:30:46+00:00",
+    "product_type": "VDO_DEVICES",
+    "discount_percent": 47,
+    "name": "كاميرا Ring الداخلية من إشتراك Ring",
+    "title": "كاميرا Ring الداخلية (الجيل الثاني) بالقابس الجديدة كلياً | فيديو فائق الجودة 1080 بيكسل، وغطاء خصوصية، و واي فاي، بديل كاميرات المراقبة CCTV | تجربة مجانية لمدة 30 يومًا من إشتراك Ring",
+    "url": "https://www.amazon.sa/dp/B0B6GKHRYZ?tag=pmme06-21",
+    "fee_bucket": "electronics_pc_wireless_camera_video_games_giftcard",
+    "fee_rate": 0.02,
+    "estimated_commission": 1.58,
+    "ts": "2026-12-25T12:45:42+00:00",
     "promo_codes": [
-      "NEW20",
-      "APPX30"
+      "APPX30",
+      "NEW20"
     ],
-    "promo_line": "🎟️ كود إضافي: <b>NEW20</b> (للعملاء الجدد، 20% حتى 30 ⃁) و<b>APPX30</b> (التطبيق، 10% حتى 30 ⃁)",
-    "price": 710.43,
-    "was_price": 1272.5
+    "promo_line": "🎟️ كود إضافي: <b>APPX30</b> (التطبيق، 10% حتى 30 ⃁) و<b>NEW20</b> (للعملاء الجدد، 20% حتى 30 ⃁)",
+    "price": 79.0,
+    "was_price": 149.0
   },
-  "last_template": 2,
-  "last_type": "VIDEO_PROJECTOR",
-  "last_fee_bucket": "book_jewelry_watch"
+  "last_template": 5,
+  "last_type": "VDO_DEVICES",
+  "last_fee_bucket": "electronics_pc_wireless_camera_video_games_giftcard"
 }
