@@ -10712,30 +10712,49 @@
       "url": "https://www.amazon.sa/dp/B0HBQP4Q56?tag=pmme06-21",
       "price": 2549.0,
       "was_price": 3855.0
+    },
+    {
+      "asin": "B09RQVJGV5",
+      "ts": "2026-12-25T21:05:06+00:00",
+      "discount_percent": 15,
+      "name": "شاشة اطلاق جولف ابروش R10 من جارمين",
+      "title": "شاشة اطلاق جولف ابروش R10 من جارمين، اوروبا والشرق الاوسط وافريقيا واستراليا ونيوزيلندا، بلاستيك، أسود",
+      "product_key": [
+        "شاشه",
+        "اطلاق",
+        "جولف",
+        "ابروش",
+        "r10",
+        "من",
+        "جارمين"
+      ],
+      "url": "https://www.amazon.sa/dp/B09RQVJGV5?tag=pmme06-21",
+      "price": 2651.15,
+      "was_price": 3119.0
     }
   ],
   "last_draft": {
-    "asin": "B0HBQP4Q56",
-    "template": 0,
+    "asin": "B09RQVJGV5",
+    "template": 5,
     "cta": null,
-    "product_type": "AIR_CONDITIONER",
-    "discount_percent": 34,
-    "name": "يورك مكيف هواء سبليت عالي الجدار من ستيلار",
-    "title": "يورك مكيف هواء سبليت عالي الجدار من ستيلار 25,520 وحدة حرارية بريطانية كحد اقصى (~2.13 طن) مكيف هواء بارد وساخن - تحكم ذكي بالواي فاي",
-    "url": "https://www.amazon.sa/dp/B0HBQP4Q56?tag=pmme06-21",
-    "fee_bucket": "home_grocery_outdoor_appliances_pets_toys",
-    "fee_rate": 0.04,
-    "estimated_commission": 101.96,
-    "ts": "2026-12-25T20:50:26+00:00",
+    "product_type": "GPS_OR_NAVIGATION_SYSTEM",
+    "discount_percent": 15,
+    "name": "شاشة اطلاق جولف ابروش R10 من جارمين",
+    "title": "شاشة اطلاق جولف ابروش R10 من جارمين، اوروبا والشرق الاوسط وافريقيا واستراليا ونيوزيلندا، بلاستيك، أسود",
+    "url": "https://www.amazon.sa/dp/B09RQVJGV5?tag=pmme06-21",
+    "fee_bucket": "baby_beauty_health_sports_auto",
+    "fee_rate": 0.07,
+    "estimated_commission": 185.5805,
+    "ts": "2026-12-25T21:05:05+00:00",
     "promo_codes": [
-      "APPX30",
-      "NEW20"
+      "NEW20",
+      "APPX30"
     ],
-    "promo_line": "🎟️ كود إضافي: <b>APPX30</b> (التطبيق، 10% حتى 30 ⃁) و<b>NEW20</b> (للعملاء الجدد، 20% حتى 30 ⃁)",
-    "price": 2549.0,
-    "was_price": 3855.0
+    "promo_line": "🎟️ كود إضافي: <b>NEW20</b> (للعملاء الجدد، 20% حتى 30 ⃁) و<b>APPX30</b> (التطبيق، 10% حتى 30 ⃁)",
+    "price": 2651.15,
+    "was_price": 3119.0
   },
-  "last_template": 0,
-  "last_type": "AIR_CONDITIONER",
-  "last_fee_bucket": "home_grocery_outdoor_appliances_pets_toys"
+  "last_template": 5,
+  "last_type": "GPS_OR_NAVIGATION_SYSTEM",
+  "last_fee_bucket": "baby_beauty_health_sports_auto"
 }
