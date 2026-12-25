@@ -14894,6 +14894,18 @@
       "message_id": 3332,
       "event_id": null,
       "ts": "2026-12-25T23:05:05+03:00"
+    },
+    "2026-12-25T23:15": {
+      "kind": "coupon",
+      "role": null,
+      "source": null,
+      "asin": null,
+      "product_id": null,
+      "store_key": "noon",
+      "code": null,
+      "message_id": 3333,
+      "event_id": null,
+      "ts": "2026-12-25T23:20:05+03:00"
     }
   },
   "campaigns": {
