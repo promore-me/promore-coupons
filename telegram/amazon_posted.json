@@ -10363,30 +10363,50 @@
       "url": "https://www.amazon.sa/dp/B0FRLZR3SQ?tag=pmme06-21",
       "price": 395.25,
       "was_price": 465.0
+    },
+    {
+      "asin": "B0GCLCWDR4",
+      "ts": "2026-12-25T08:35:06+00:00",
+      "discount_percent": 34,
+      "name": "Aurzen EAZZE D1 MAX جهاز عرض Google TV",
+      "title": "Aurzen EAZZE D1 MAX جهاز عرض Google TV بقدرة 1000 ANSI ودعم 4K وMEMC | صوت Dolby Audio بقدرة 20 واط، 1080p أصلية، HDR10، تركيز وتصحيح تلقائي، زووم، جهاز عرض سينمائي ذكي بـ Wi-Fi وبلوتوث",
+      "product_key": [
+        "aurzen",
+        "eazze",
+        "d1",
+        "max",
+        "جهاز",
+        "عرض",
+        "google",
+        "tv"
+      ],
+      "url": "https://www.amazon.sa/dp/B0GCLCWDR4?tag=pmme06-21",
+      "price": 1327.59,
+      "was_price": 1999.0
     }
   ],
   "last_draft": {
-    "asin": "B0FRLZR3SQ",
-    "template": 2,
+    "asin": "B0GCLCWDR4",
+    "template": 5,
     "cta": null,
-    "product_type": null,
-    "discount_percent": 15,
-    "name": "شنطة كليو شكل صندوق من جيه دبليو بي",
-    "title": "شنطة كليو شكل صندوق بمقبض علوي للنساء من جيه دبليو بي",
-    "url": "https://www.amazon.sa/dp/B0FRLZR3SQ?tag=pmme06-21",
-    "fee_bucket": "luggage_apparel_shoes",
-    "fee_rate": 0.09,
-    "estimated_commission": 35.5725,
-    "ts": "2026-12-25T07:45:44+00:00",
+    "product_type": "VIDEO_PROJECTOR",
+    "discount_percent": 34,
+    "name": "Aurzen EAZZE D1 MAX جهاز عرض Google TV",
+    "title": "Aurzen EAZZE D1 MAX جهاز عرض Google TV بقدرة 1000 ANSI ودعم 4K وMEMC | صوت Dolby Audio بقدرة 20 واط، 1080p أصلية، HDR10، تركيز وتصحيح تلقائي، زووم، جهاز عرض سينمائي ذكي بـ Wi-Fi وبلوتوث",
+    "url": "https://www.amazon.sa/dp/B0GCLCWDR4?tag=pmme06-21",
+    "fee_bucket": "electronics_pc_wireless_camera_video_games_giftcard",
+    "fee_rate": 0.02,
+    "estimated_commission": 26.5518,
+    "ts": "2026-12-25T08:35:05+00:00",
     "promo_codes": [
-      "APPX30",
-      "NEW20"
+      "NEW20",
+      "APPX30"
     ],
-    "promo_line": "🎟️ كود إضافي: <b>APPX30</b> (التطبيق، 10% حتى 30 ⃁) و<b>NEW20</b> (للعملاء الجدد، 20% حتى 30 ⃁)",
-    "price": 395.25,
-    "was_price": 465.0
+    "promo_line": "🎟️ كود إضافي: <b>NEW20</b> (للعملاء الجدد، 20% حتى 30 ⃁) و<b>APPX30</b> (التطبيق، 10% حتى 30 ⃁)",
+    "price": 1327.59,
+    "was_price": 1999.0
   },
-  "last_template": 2,
-  "last_type": "HEADPHONES",
-  "last_fee_bucket": "luggage_apparel_shoes"
+  "last_template": 5,
+  "last_type": "VIDEO_PROJECTOR",
+  "last_fee_bucket": "electronics_pc_wireless_camera_video_games_giftcard"
 }
