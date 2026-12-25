@@ -14650,6 +14650,18 @@
       "message_id": 3309,
       "event_id": null,
       "ts": "2026-12-25T17:35:05+03:00"
+    },
+    "2026-12-25T17:45": {
+      "kind": "amazon",
+      "role": null,
+      "source": null,
+      "asin": "B0D46YLXBG",
+      "product_id": null,
+      "store_key": null,
+      "code": null,
+      "message_id": 3310,
+      "event_id": null,
+      "ts": "2026-12-25T17:50:05+03:00"
     }
   },
   "campaigns": {
