@@ -10504,30 +10504,50 @@
       "url": "https://www.amazon.sa/dp/B0F4QXKWZ9?tag=pmme06-21",
       "price": 914.0,
       "was_price": 1499.0
+    },
+    {
+      "asin": "B0DPHVJWHL",
+      "ts": "2026-12-25T14:35:06+00:00",
+      "discount_percent": 15,
+      "name": "شنطة توت هانا من جيه دبليو بي اي",
+      "title": "شنطة توت هانا متوسطة الحجم للنساء من جيه دبليو بي اي اي",
+      "product_key": [
+        "شنطه",
+        "توت",
+        "هانا",
+        "من",
+        "جيه",
+        "دبليو",
+        "بي",
+        "اي"
+      ],
+      "url": "https://www.amazon.sa/dp/B0DPHVJWHL?tag=pmme06-21",
+      "price": 484.5,
+      "was_price": 570.0
     }
   ],
   "last_draft": {
-    "asin": "B0F4QXKWZ9",
-    "template": 0,
+    "asin": "B0DPHVJWHL",
+    "template": 5,
     "cta": null,
-    "product_type": "CHAIR",
-    "discount_percent": 39,
-    "name": "كرسي ألعاب من إيفوماو للمكتب و الألعاب",
-    "title": "كرسي ألعاب من إيفوماو للمكتب و الألعاب و المكتب المنزلي، مريح و قابل للاستلقاء مع دعم قطني، مصنوع من القماش، رمادي | Pocket spring office chair, 14.5 cm seat, 400 lb capacity, 90°–135° recline, footrest, 3.5-inch adjustable arms.",
-    "url": "https://www.amazon.sa/dp/B0F4QXKWZ9?tag=pmme06-21",
-    "fee_bucket": "furniture_music_office_tools",
-    "fee_rate": 0.05,
-    "estimated_commission": 45.7,
-    "ts": "2026-12-25T13:50:47+00:00",
+    "product_type": null,
+    "discount_percent": 15,
+    "name": "شنطة توت هانا من جيه دبليو بي اي",
+    "title": "شنطة توت هانا متوسطة الحجم للنساء من جيه دبليو بي اي اي",
+    "url": "https://www.amazon.sa/dp/B0DPHVJWHL?tag=pmme06-21",
+    "fee_bucket": "luggage_apparel_shoes",
+    "fee_rate": 0.09,
+    "estimated_commission": 43.605,
+    "ts": "2026-12-25T14:35:05+00:00",
     "promo_codes": [
-      "NEW20",
-      "APPX30"
+      "APPX30",
+      "NEW20"
     ],
-    "promo_line": "🎟️ كود إضافي: <b>NEW20</b> (للعملاء الجدد، 20% حتى 30 ⃁) و<b>APPX30</b> (التطبيق، 10% حتى 30 ⃁)",
-    "price": 914.0,
-    "was_price": 1499.0
+    "promo_line": "🎟️ كود إضافي: <b>APPX30</b> (التطبيق، 10% حتى 30 ⃁) و<b>NEW20</b> (للعملاء الجدد، 20% حتى 30 ⃁)",
+    "price": 484.5,
+    "was_price": 570.0
   },
-  "last_template": 0,
+  "last_template": 5,
   "last_type": "CHAIR",
-  "last_fee_bucket": "furniture_music_office_tools"
+  "last_fee_bucket": "luggage_apparel_shoes"
 }
