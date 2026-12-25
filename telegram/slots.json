@@ -14390,6 +14390,18 @@
       "message_id": 3282,
       "event_id": null,
       "ts": "2026-12-25T10:45:05+03:00"
+    },
+    "2026-12-25T11:00": {
+      "kind": "coupon",
+      "role": null,
+      "source": null,
+      "asin": null,
+      "product_id": null,
+      "store_key": "toyou",
+      "code": null,
+      "message_id": 3283,
+      "event_id": null,
+      "ts": "2026-12-25T11:00:05+03:00"
     }
   },
   "campaigns": {
