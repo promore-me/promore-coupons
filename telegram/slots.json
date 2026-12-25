@@ -14530,6 +14530,18 @@
       "message_id": 3297,
       "event_id": null,
       "ts": "2026-12-25T14:45:05+03:00"
+    },
+    "2026-12-25T15:00": {
+      "kind": "coupon",
+      "role": null,
+      "source": null,
+      "asin": null,
+      "product_id": null,
+      "store_key": "hm",
+      "code": null,
+      "message_id": 3298,
+      "event_id": null,
+      "ts": "2026-12-25T15:00:05+03:00"
     }
   },
   "campaigns": {

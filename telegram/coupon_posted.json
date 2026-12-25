@@ -4062,6 +4062,12 @@
       "posted_at": "2026-12-25T14:00:09+0300",
       "template_id": 3,
       "code": "NM553"
+    },
+    {
+      "store_key": "hm",
+      "posted_at": "2026-12-25T15:00:09+0300",
+      "template_id": 3,
+      "code": "DIP7"
     }
   ]
 }
