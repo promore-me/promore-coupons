@@ -972,3 +972,4 @@
 2026-12-25 | telegram | أمازون | https://t.me/promoredotme/3326
 2026-12-25 | telegram | علي+منتج | https://t.me/promoredotme/3327
 2026-12-25 | telegram | أمازون | https://t.me/promoredotme/3328
+2026-12-25 | telegram | كوبون+metro-brazil | https://t.me/promoredotme/3329
