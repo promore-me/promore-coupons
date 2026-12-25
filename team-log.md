@@ -954,3 +954,4 @@
 2026-12-25 | telegram | علي+منتج | https://t.me/promoredotme/3303
 2026-12-25 | telegram | أمازون | https://t.me/promoredotme/3306
 2026-12-25 | telegram | كوبون+vogacloset | https://t.me/promoredotme/3307
+2026-12-25 | telegram | علي+منتج | https://t.me/promoredotme/3308
