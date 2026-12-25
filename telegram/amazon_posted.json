@@ -10637,30 +10637,50 @@
       "url": "https://www.amazon.sa/dp/B0B1249JDF?tag=pmme06-21",
       "price": 599.0,
       "was_price": 1399.0
+    },
+    {
+      "asin": "B07QNYXDBS",
+      "ts": "2026-12-25T19:05:06+00:00",
+      "discount_percent": 52,
+      "name": "حذاء الجري اير ماكس انفيجور للرجال من نايكي",
+      "title": "حذاء الجري اير ماكس انفيجور للرجال من نايكي",
+      "product_key": [
+        "حذاء",
+        "الجري",
+        "اير",
+        "ماكس",
+        "انفيجور",
+        "للرجال",
+        "من",
+        "نايكي"
+      ],
+      "url": "https://www.amazon.sa/dp/B07QNYXDBS?tag=pmme06-21",
+      "price": 312.55,
+      "was_price": 649.0
     }
   ],
   "last_draft": {
-    "asin": "B0B1249JDF",
-    "template": 3,
+    "asin": "B07QNYXDBS",
+    "template": 5,
     "cta": null,
-    "product_type": "CHAIR",
-    "discount_percent": 57,
-    "name": "كرسي من إيفوماو للمكتب المنزلي",
-    "title": "كرسي من إيفوماو للمكتب المنزلي والألعاب والدراسة والعمل على الكمبيوتر، يدور 360 درجة ويستلقي 135 درجة مع دعم لومبار ومسند للقدم وقاعدة قوية، مصنوع من الجلد الصناعي، باللون البني | Comfortable 60cm wide dual layer cushion 135 recline PU leather desk chair with footrest and lumbar pillow",
-    "url": "https://www.amazon.sa/dp/B0B1249JDF?tag=pmme06-21",
-    "fee_bucket": "furniture_music_office_tools",
-    "fee_rate": 0.05,
-    "estimated_commission": 29.95,
-    "ts": "2026-12-25T18:00:32+00:00",
+    "product_type": null,
+    "discount_percent": 52,
+    "name": "حذاء الجري اير ماكس انفيجور للرجال من نايكي",
+    "title": "حذاء الجري اير ماكس انفيجور للرجال من نايكي",
+    "url": "https://www.amazon.sa/dp/B07QNYXDBS?tag=pmme06-21",
+    "fee_bucket": "luggage_apparel_shoes",
+    "fee_rate": 0.09,
+    "estimated_commission": 28.1295,
+    "ts": "2026-12-25T19:05:05+00:00",
     "promo_codes": [
-      "APPX30",
-      "NEW20"
+      "NEW20",
+      "APPX30"
     ],
-    "promo_line": "🎟️ كود إضافي: <b>APPX30</b> (التطبيق، 10% حتى 30 ⃁) و<b>NEW20</b> (للعملاء الجدد، 20% حتى 30 ⃁)",
-    "price": 599.0,
-    "was_price": 1399.0
+    "promo_line": "🎟️ كود إضافي: <b>NEW20</b> (للعملاء الجدد، 20% حتى 30 ⃁) و<b>APPX30</b> (التطبيق، 10% حتى 30 ⃁)",
+    "price": 312.55,
+    "was_price": 649.0
   },
-  "last_template": 3,
+  "last_template": 5,
   "last_type": "CHAIR",
-  "last_fee_bucket": "furniture_music_office_tools"
+  "last_fee_bucket": "luggage_apparel_shoes"
 }
