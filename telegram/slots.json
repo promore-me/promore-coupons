@@ -14494,6 +14494,18 @@
       "message_id": 3293,
       "event_id": null,
       "ts": "2026-12-25T14:00:05+03:00"
+    },
+    "2026-12-25T14:15": {
+      "kind": "aliexpress",
+      "role": null,
+      "source": null,
+      "asin": null,
+      "product_id": "1005006033240296",
+      "store_key": null,
+      "code": null,
+      "message_id": 3295,
+      "event_id": null,
+      "ts": "2026-12-25T14:15:05+03:00"
     }
   },
   "campaigns": {
