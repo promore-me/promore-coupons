@@ -505,21 +505,6 @@
     "campaign_id": 1640
   },
   {
-    "store_name": "Cartlow",
-    "store_key": "cartlow",
-    "code": "ZZ92",
-    "desc": "Get 15% off sitewide",
-    "terms": "code can be used once per user",
-    "countries": [
-      "Saudi Arabia",
-      "United Arab Emirates"
-    ],
-    "end_date": null,
-    "logo": "https://media.go2speed.org/brand/files/dcm/2001/thumbnails_100/unnamed.jpg",
-    "updated_at": "2026-12-01T13:40:20.561Z",
-    "campaign_id": 1641
-  },
-  {
     "store_name": "Jeeny",
     "store_key": "jeeny",
     "code": "AAKW",
