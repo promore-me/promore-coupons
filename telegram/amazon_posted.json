@@ -10692,30 +10692,50 @@
       "url": "https://www.amazon.sa/dp/B0F8V83QG4?tag=pmme06-21",
       "price": 435.0,
       "was_price": 720.0
+    },
+    {
+      "asin": "B0HBQP4Q56",
+      "ts": "2026-12-25T20:50:27+00:00",
+      "discount_percent": 34,
+      "name": "يورك مكيف هواء سبليت عالي الجدار من ستيلار",
+      "title": "يورك مكيف هواء سبليت عالي الجدار من ستيلار 25,520 وحدة حرارية بريطانية كحد اقصى (~2.13 طن) مكيف هواء بارد وساخن - تحكم ذكي بالواي فاي",
+      "product_key": [
+        "يورك",
+        "مكيف",
+        "هواء",
+        "سبليت",
+        "عالي",
+        "الجدار",
+        "من",
+        "ستيلار"
+      ],
+      "url": "https://www.amazon.sa/dp/B0HBQP4Q56?tag=pmme06-21",
+      "price": 2549.0,
+      "was_price": 3855.0
     }
   ],
   "last_draft": {
-    "asin": "B0F8V83QG4",
-    "template": 2,
+    "asin": "B0HBQP4Q56",
+    "template": 0,
     "cta": null,
-    "product_type": null,
-    "discount_percent": 40,
-    "name": "حذاء جري سولوشن سبيد اف اف من اسيكس",
-    "title": "حذاء جري سولوشن سبيد اف اف 4 للرجال من اسيكس",
-    "url": "https://www.amazon.sa/dp/B0F8V83QG4?tag=pmme06-21",
-    "fee_bucket": "luggage_apparel_shoes",
-    "fee_rate": 0.09,
-    "estimated_commission": 39.15,
-    "ts": "2026-12-25T20:05:41+00:00",
+    "product_type": "AIR_CONDITIONER",
+    "discount_percent": 34,
+    "name": "يورك مكيف هواء سبليت عالي الجدار من ستيلار",
+    "title": "يورك مكيف هواء سبليت عالي الجدار من ستيلار 25,520 وحدة حرارية بريطانية كحد اقصى (~2.13 طن) مكيف هواء بارد وساخن - تحكم ذكي بالواي فاي",
+    "url": "https://www.amazon.sa/dp/B0HBQP4Q56?tag=pmme06-21",
+    "fee_bucket": "home_grocery_outdoor_appliances_pets_toys",
+    "fee_rate": 0.04,
+    "estimated_commission": 101.96,
+    "ts": "2026-12-25T20:50:26+00:00",
     "promo_codes": [
-      "NEW20",
-      "APPX30"
+      "APPX30",
+      "NEW20"
     ],
-    "promo_line": "🎟️ كود إضافي: <b>NEW20</b> (للعملاء الجدد، 20% حتى 30 ⃁) و<b>APPX30</b> (التطبيق، 10% حتى 30 ⃁)",
-    "price": 435.0,
-    "was_price": 720.0
+    "promo_line": "🎟️ كود إضافي: <b>APPX30</b> (التطبيق، 10% حتى 30 ⃁) و<b>NEW20</b> (للعملاء الجدد، 20% حتى 30 ⃁)",
+    "price": 2549.0,
+    "was_price": 3855.0
   },
-  "last_template": 2,
-  "last_type": "MONITOR",
-  "last_fee_bucket": "luggage_apparel_shoes"
+  "last_template": 0,
+  "last_type": "AIR_CONDITIONER",
+  "last_fee_bucket": "home_grocery_outdoor_appliances_pets_toys"
 }
