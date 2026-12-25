@@ -10424,33 +10424,53 @@
       "was_price": 479.0
     },
     {
+      "asin": "B0F4WLN8TH",
+      "ts": "2026-12-25T11:45:43+00:00",
+      "discount_percent": 15,
+      "name": "شنطة يد هولي من جيه دبليو بي اي",
+      "title": "شنطة يد هولي صغيرة مزينة بدلاية معدنية للنساء من جيه دبليو بي اي اي",
+      "product_key": [
+        "شنطه",
+        "يد",
+        "هولي",
+        "من",
+        "جيه",
+        "دبليو",
+        "بي",
+        "اي"
+      ],
+      "url": "https://www.amazon.sa/dp/B0F4WLN8TH?tag=pmme06-21",
+      "price": 395.25,
+      "was_price": 465.0
+    },
+    {
       "asin": "B0979YYXQ2",
       "ts": "2026-12-25T12:30:05+03:00",
       "message_id": 3288
     }
   ],
   "last_draft": {
-    "asin": "B0DVCDVSLG",
-    "template": 1,
+    "asin": "B0F4WLN8TH",
+    "template": 5,
     "cta": null,
     "product_type": null,
-    "discount_percent": 34,
-    "name": "طقم بدلة رياضية للرجال دي اف ACD25 من نايكي",
-    "title": "طقم بدلة رياضية للرجال دي اف ACD25 (عبوة من 1 قطعة)، من نايكي",
-    "url": "https://www.amazon.sa/dp/B0DVCDVSLG?tag=pmme06-21",
-    "fee_bucket": "baby_beauty_health_sports_auto",
-    "fee_rate": 0.07,
-    "estimated_commission": 22.05,
-    "ts": "2026-12-25T11:30:40+00:00",
+    "discount_percent": 15,
+    "name": "شنطة يد هولي من جيه دبليو بي اي",
+    "title": "شنطة يد هولي صغيرة مزينة بدلاية معدنية للنساء من جيه دبليو بي اي اي",
+    "url": "https://www.amazon.sa/dp/B0F4WLN8TH?tag=pmme06-21",
+    "fee_bucket": "luggage_apparel_shoes",
+    "fee_rate": 0.09,
+    "estimated_commission": 35.5725,
+    "ts": "2026-12-25T11:45:41+00:00",
     "promo_codes": [
-      "NEW20",
-      "APPX30"
+      "APPX30",
+      "NEW20"
     ],
-    "promo_line": "🎟️ كود إضافي: <b>NEW20</b> (للعملاء الجدد، 20% حتى 30 ⃁) و<b>APPX30</b> (التطبيق، 10% حتى 30 ⃁)",
-    "price": 315.0,
-    "was_price": 479.0
+    "promo_line": "🎟️ كود إضافي: <b>APPX30</b> (التطبيق، 10% حتى 30 ⃁) و<b>NEW20</b> (للعملاء الجدد، 20% حتى 30 ⃁)",
+    "price": 395.25,
+    "was_price": 465.0
   },
-  "last_template": 1,
+  "last_template": 5,
   "last_type": "VIDEO_PROJECTOR",
-  "last_fee_bucket": "baby_beauty_health_sports_auto"
+  "last_fee_bucket": "luggage_apparel_shoes"
 }
