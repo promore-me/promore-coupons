@@ -942,3 +942,4 @@
 2026-12-25 | telegram | كوبون+right-bite-ksa | https://t.me/promoredotme/3289
 2026-12-25 | telegram | علي+منتج | https://t.me/promoredotme/3291
 2026-12-25 | telegram | أمازون | https://t.me/promoredotme/3292
+2026-12-25 | telegram | كوبون+namshi | https://t.me/promoredotme/3293
