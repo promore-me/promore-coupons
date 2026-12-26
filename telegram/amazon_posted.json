@@ -10892,32 +10892,53 @@
       "price": 599.0
     },
     {
+      "asin": "B0G3X7HX1V",
+      "ts": "2026-12-26T11:50:06+00:00",
+      "discount_percent": 26,
+      "name": "مكنسة كهربائية روبوتية من يوفي بممسحة ذاتية التنظيف",
+      "title": "مكنسة كهربائية روبوتية من يوفي بممسحة ذاتية التنظيف وشفط 15000 باسكال وتجنب عوائق AI لمتعدد الأسطح بالبطارية | Upgraded from X10 Pro, Powerful 15,000 Pa Suction, 5-in-1 Robot Vacuum for Home, Zero-Tangle Design, AI Obstacle Avoidance",
+      "product_key": [
+        "مكنسه",
+        "كهرباييه",
+        "روبوتيه",
+        "من",
+        "يوفي",
+        "بممسحه",
+        "ذاتيه",
+        "التنظيف"
+      ],
+      "url": "https://www.amazon.sa/dp/B0G3X7HX1V?tag=pmme06-21",
+      "price": 1709.0,
+      "was_price": 2299.0
+    },
+    {
       "asin": "B07CH8F17Q",
       "ts": "2026-12-26T12:30:06+03:00",
       "message_id": 3349
     }
   ],
   "last_draft": {
-    "asin": "B0D2HKCMBP",
-    "template": 3,
+    "asin": "B0G3X7HX1V",
+    "template": 4,
     "cta": null,
-    "product_type": "HEADPHONES",
-    "discount_percent": 20,
-    "name": "سماعات SHOKZ OpenRun Pro 2 الرياضية بالتوصيل العظمي",
-    "title": "سماعات SHOKZ OpenRun Pro 2 الرياضية بالتوصيل العظمي، سماعات أذن مفتوحة لاسلكية مع بلوتوث 5.3، ميكروفونات لإلغاء الضوضاء، مقاومة للماء IP55، وقت تشغيل 12 ساعة للجري، شحن سريع USB-C، أسود",
-    "url": "https://www.amazon.sa/dp/B0D2HKCMBP?tag=pmme06-21",
-    "fee_bucket": "baby_beauty_health_sports_auto",
-    "fee_rate": 0.07,
-    "estimated_commission": 41.93,
-    "ts": "2026-12-26T11:35:42+00:00",
+    "product_type": "ROBOTIC_VACUUM_CLEANER",
+    "discount_percent": 26,
+    "name": "مكنسة كهربائية روبوتية من يوفي بممسحة ذاتية التنظيف",
+    "title": "مكنسة كهربائية روبوتية من يوفي بممسحة ذاتية التنظيف وشفط 15000 باسكال وتجنب عوائق AI لمتعدد الأسطح بالبطارية | Upgraded from X10 Pro, Powerful 15,000 Pa Suction, 5-in-1 Robot Vacuum for Home, Zero-Tangle Design, AI Obstacle Avoidance",
+    "url": "https://www.amazon.sa/dp/B0G3X7HX1V?tag=pmme06-21",
+    "fee_bucket": "home_grocery_outdoor_appliances_pets_toys",
+    "fee_rate": 0.04,
+    "estimated_commission": 68.36,
+    "ts": "2026-12-26T11:50:05+00:00",
     "promo_codes": [
-      "NEW20",
-      "APPX30"
+      "APPX30",
+      "NEW20"
     ],
-    "promo_line": "🎟️ كود إضافي: <b>NEW20</b> (للعملاء الجدد، 20% حتى 30 ⃁) و<b>APPX30</b> (التطبيق، 10% حتى 30 ⃁)",
-    "price": 599.0
+    "promo_line": "🎟️ كود إضافي: <b>APPX30</b> (التطبيق، 10% حتى 30 ⃁) و<b>NEW20</b> (للعملاء الجدد، 20% حتى 30 ⃁)",
+    "price": 1709.0,
+    "was_price": 2299.0
   },
-  "last_template": 3,
-  "last_type": "HEADPHONES",
-  "last_fee_bucket": "baby_beauty_health_sports_auto"
+  "last_template": 4,
+  "last_type": "ROBOTIC_VACUUM_CLEANER",
+  "last_fee_bucket": "home_grocery_outdoor_appliances_pets_toys"
 }
