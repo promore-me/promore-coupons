@@ -11184,30 +11184,47 @@
       "url": "https://www.amazon.sa/dp/B0CLWLBYYQ?tag=pmme06-21",
       "price": 315.0,
       "was_price": 448.5
+    },
+    {
+      "asin": "B0G4SL3W21",
+      "ts": "2026-12-26T20:05:06+00:00",
+      "discount_percent": 22,
+      "name": "قارئ كتب إلكترونية Amazon Kindle",
+      "title": "Amazon Kindle (أحدث طراز)، شاشة 6 بوصات، 16 جيجابايت، رمادي غامق | أنحف وأخف وأسرع",
+      "product_key": [
+        "قاري",
+        "كتب",
+        "الكترونيه",
+        "amazon",
+        "kindle"
+      ],
+      "url": "https://www.amazon.sa/dp/B0G4SL3W21?tag=pmme06-21",
+      "price": 569.0,
+      "was_price": 729.0
     }
   ],
   "last_draft": {
-    "asin": "B0CLWLBYYQ",
-    "template": 4,
+    "asin": "B0G4SL3W21",
+    "template": 5,
     "cta": null,
-    "product_type": null,
-    "discount_percent": 30,
-    "name": "أحذية كريست وود™ المقاومة للماء للرجال من كولومبيا",
-    "title": "أحذية كريست وود™ المقاومة للماء للرجال من كولومبيا",
-    "url": "https://www.amazon.sa/dp/B0CLWLBYYQ?tag=pmme06-21",
-    "fee_bucket": "all_other",
-    "fee_rate": 0.08,
-    "estimated_commission": 25.2,
-    "ts": "2026-12-26T19:50:27+00:00",
+    "product_type": "AMAZON_BOOK_READER",
+    "discount_percent": 22,
+    "name": "قارئ كتب إلكترونية Amazon Kindle",
+    "title": "Amazon Kindle (أحدث طراز)، شاشة 6 بوصات، 16 جيجابايت، رمادي غامق | أنحف وأخف وأسرع",
+    "url": "https://www.amazon.sa/dp/B0G4SL3W21?tag=pmme06-21",
+    "fee_bucket": "electronics_pc_wireless_camera_video_games_giftcard",
+    "fee_rate": 0.02,
+    "estimated_commission": 11.38,
+    "ts": "2026-12-26T20:05:05+00:00",
     "promo_codes": [
-      "NEW20",
-      "APPX30"
+      "APPX30",
+      "NEW20"
     ],
-    "promo_line": "🎟️ كود إضافي: <b>NEW20</b> (للعملاء الجدد، 20% حتى 30 ⃁) و<b>APPX30</b> (التطبيق، 10% حتى 30 ⃁)",
-    "price": 315.0,
-    "was_price": 448.5
+    "promo_line": "🎟️ كود إضافي: <b>APPX30</b> (التطبيق، 10% حتى 30 ⃁) و<b>NEW20</b> (للعملاء الجدد، 20% حتى 30 ⃁)",
+    "price": 569.0,
+    "was_price": 729.0
   },
-  "last_template": 4,
-  "last_type": "MONITOR",
-  "last_fee_bucket": "all_other"
+  "last_template": 5,
+  "last_type": "AMAZON_BOOK_READER",
+  "last_fee_bucket": "electronics_pc_wireless_camera_video_games_giftcard"
 }
