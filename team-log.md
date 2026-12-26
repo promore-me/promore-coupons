@@ -991,3 +991,4 @@
 2026-12-26 | telegram | أمازون | https://t.me/promoredotme/3346
 2026-12-26 | telegram | كوبون+toyou | https://t.me/promoredotme/3347
 2026-12-26 | telegram | علي+منتج | https://t.me/promoredotme/3348
+2026-12-26 | telegram | أمازون | https://t.me/promoredotme/3351
