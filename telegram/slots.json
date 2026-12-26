@@ -15382,6 +15382,18 @@
     "2026-12-26T19:00": {
       "kind": "share",
       "ts": "2026-12-26T19:00:05+03:00"
+    },
+    "2026-12-26T19:15": {
+      "kind": "coupon",
+      "role": null,
+      "source": null,
+      "asin": null,
+      "product_id": null,
+      "store_key": "squatwolf",
+      "code": null,
+      "message_id": 3378,
+      "event_id": null,
+      "ts": "2026-12-26T19:15:05+03:00"
     }
   },
   "campaigns": {
