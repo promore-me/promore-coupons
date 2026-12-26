@@ -10770,30 +10770,52 @@
       "url": "https://www.amazon.sa/dp/B0F66PLGWG?tag=pmme06-21",
       "price": 849.0,
       "was_price": 999.0
+    },
+    {
+      "asin": "B0FW2CV9L3",
+      "ts": "2026-12-26T08:20:07+00:00",
+      "discount_percent": 40,
+      "name": "أحذية جري للرجال كويستار 4 بتقنية كلاود فوم من اديداس",
+      "title": "أحذية جري للرجال كويستار 4 بتقنية كلاود فوم بلس، أحذية منخفضة (غير مخصصة لكرة القدم) من اديداس",
+      "product_key": [
+        "احذيه",
+        "جري",
+        "للرجال",
+        "كويستار",
+        "4",
+        "بتقنيه",
+        "كلاود",
+        "فوم",
+        "من",
+        "اديداس"
+      ],
+      "url": "https://www.amazon.sa/dp/B0FW2CV9L3?tag=pmme06-21",
+      "price": 275.0,
+      "was_price": 459.0
     }
   ],
   "last_draft": {
-    "asin": "B0F66PLGWG",
-    "template": 5,
+    "asin": "B0FW2CV9L3",
+    "template": 1,
     "cta": null,
-    "product_type": "POWER_BANK",
-    "discount_percent": 15,
-    "name": "انكر باور بانك برايم من اتش بي",
-    "title": "انكر باور بانك برايم مع قاعدة شحن، شاحن محمول بـ3 منافذ 26,250mAh مع مخرج 300 واط، شحن ثنائي الاتجاه، معتمد من الطيران، تحكم عن طريق التطبيق، لماك بوك برو، اتش بي/ديل/لينوفو، ايفون، سامسونج، هواوي",
-    "url": "https://www.amazon.sa/dp/B0F66PLGWG?tag=pmme06-21",
-    "fee_bucket": "electronics_pc_wireless_camera_video_games_giftcard",
-    "fee_rate": 0.02,
-    "estimated_commission": 16.98,
-    "ts": "2026-12-26T07:40:42+00:00",
+    "product_type": null,
+    "discount_percent": 40,
+    "name": "أحذية جري للرجال كويستار 4 بتقنية كلاود فوم من اديداس",
+    "title": "أحذية جري للرجال كويستار 4 بتقنية كلاود فوم بلس، أحذية منخفضة (غير مخصصة لكرة القدم) من اديداس",
+    "url": "https://www.amazon.sa/dp/B0FW2CV9L3?tag=pmme06-21",
+    "fee_bucket": "book_jewelry_watch",
+    "fee_rate": 0.08,
+    "estimated_commission": 22.0,
+    "ts": "2026-12-26T08:20:05+00:00",
     "promo_codes": [
-      "NEW20",
-      "APPX30"
+      "APPX30",
+      "NEW20"
     ],
-    "promo_line": "🎟️ كود إضافي: <b>NEW20</b> (للعملاء الجدد، 20% حتى 30 ⃁) و<b>APPX30</b> (التطبيق، 10% حتى 30 ⃁)",
-    "price": 849.0,
-    "was_price": 999.0
+    "promo_line": "🎟️ كود إضافي: <b>APPX30</b> (التطبيق، 10% حتى 30 ⃁) و<b>NEW20</b> (للعملاء الجدد، 20% حتى 30 ⃁)",
+    "price": 275.0,
+    "was_price": 459.0
   },
-  "last_template": 5,
+  "last_template": 1,
   "last_type": "POWER_BANK",
-  "last_fee_bucket": "electronics_pc_wireless_camera_video_games_giftcard"
+  "last_fee_bucket": "book_jewelry_watch"
 }
