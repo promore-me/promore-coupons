@@ -1028,3 +1028,4 @@
 2026-12-26 | telegram | علي+منتج | https://t.me/promoredotme/3389
 2026-12-26 | telegram | أمازون | https://t.me/promoredotme/3390
 2026-12-26 | telegram | كوبون+metro-brazil | https://t.me/promoredotme/3391
+2026-12-26 | telegram | علي+منتج | https://t.me/promoredotme/3392
