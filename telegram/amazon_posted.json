@@ -11077,30 +11077,52 @@
       "url": "https://www.amazon.sa/dp/B0G2Y6XWNR?tag=pmme06-21",
       "price": 426.55,
       "was_price": 599.0
+    },
+    {
+      "asin": "B0H6TZ4VLB",
+      "ts": "2026-12-26T17:00:06+00:00",
+      "discount_percent": 32,
+      "name": "جهاز مشي كهربي 4 في 1 للاستخدام المنزلي من فوساي",
+      "title": "جهاز مشي كهربي 4 في 1 للاستخدام المنزلي بسرعة تصل إلى 10 كم/ساعة، يدعم ضبط الميل حتى 9% مع شاشة ليد كاملة و12 برنامج تدريب متقطع عالي الكثافة من فوساي - محرك عديم المسفرات 2.5 حصان، يتحمل حتى 150 كجم.",
+      "product_key": [
+        "جهاز",
+        "مشي",
+        "كهربي",
+        "4",
+        "في",
+        "1",
+        "للاستخدام",
+        "المنزلي",
+        "من",
+        "فوساي"
+      ],
+      "url": "https://www.amazon.sa/dp/B0H6TZ4VLB?tag=pmme06-21",
+      "price": 819.99,
+      "was_price": 1199.99
     }
   ],
   "last_draft": {
-    "asin": "B0G2Y6XWNR",
-    "template": 3,
+    "asin": "B0H6TZ4VLB",
+    "template": 1,
     "cta": null,
-    "product_type": null,
-    "discount_percent": 29,
-    "name": "حذاء اير جوردان سكاي لاين من نايكي",
-    "title": "حذاء اير جوردان سكاي لاين برقبة منخفضة ورباط للرجال من نايكي، بلون بيج (SAIL) وبني (FAUNA BROWN) وبني فاتح (LT OREWOOD BRN) ورمادي (MUSLIN-G)، مقاس 48 EU",
-    "url": "https://www.amazon.sa/dp/B0G2Y6XWNR?tag=pmme06-21",
-    "fee_bucket": "luggage_apparel_shoes",
-    "fee_rate": 0.09,
-    "estimated_commission": 38.3895,
-    "ts": "2026-12-26T16:45:05+00:00",
+    "product_type": "TREADMILL",
+    "discount_percent": 32,
+    "name": "جهاز مشي كهربي 4 في 1 للاستخدام المنزلي من فوساي",
+    "title": "جهاز مشي كهربي 4 في 1 للاستخدام المنزلي بسرعة تصل إلى 10 كم/ساعة، يدعم ضبط الميل حتى 9% مع شاشة ليد كاملة و12 برنامج تدريب متقطع عالي الكثافة من فوساي - محرك عديم المسفرات 2.5 حصان، يتحمل حتى 150 كجم.",
+    "url": "https://www.amazon.sa/dp/B0H6TZ4VLB?tag=pmme06-21",
+    "fee_bucket": "baby_beauty_health_sports_auto",
+    "fee_rate": 0.07,
+    "estimated_commission": 57.3993,
+    "ts": "2026-12-26T17:00:05+00:00",
     "promo_codes": [
-      "APPX30",
-      "NEW20"
+      "NEW20",
+      "APPX30"
     ],
-    "promo_line": "🎟️ كود إضافي: <b>APPX30</b> (التطبيق، 10% حتى 30 ⃁) و<b>NEW20</b> (للعملاء الجدد، 20% حتى 30 ⃁)",
-    "price": 426.55,
-    "was_price": 599.0
+    "promo_line": "🎟️ كود إضافي: <b>NEW20</b> (للعملاء الجدد، 20% حتى 30 ⃁) و<b>APPX30</b> (التطبيق، 10% حتى 30 ⃁)",
+    "price": 819.99,
+    "was_price": 1199.99
   },
-  "last_template": 3,
-  "last_type": "CHAIR",
-  "last_fee_bucket": "luggage_apparel_shoes"
+  "last_template": 1,
+  "last_type": "TREADMILL",
+  "last_fee_bucket": "baby_beauty_health_sports_auto"
 }
