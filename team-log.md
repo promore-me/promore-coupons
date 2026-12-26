@@ -1021,3 +1021,4 @@
 2026-12-26 | telegram | أمازون | https://t.me/promoredotme/3381
 2026-12-26 | telegram | كوبون+ubuy | https://t.me/promoredotme/3382
 2026-12-26 | telegram | علي+منتج | https://t.me/promoredotme/3383
+2026-12-26 | telegram | أمازون | https://t.me/promoredotme/3384
