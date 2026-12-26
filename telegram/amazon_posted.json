@@ -10792,30 +10792,50 @@
       "url": "https://www.amazon.sa/dp/B0FW2CV9L3?tag=pmme06-21",
       "price": 275.0,
       "was_price": 459.0
+    },
+    {
+      "asin": "B0DPHSYNL4",
+      "ts": "2026-12-26T08:40:06+00:00",
+      "discount_percent": 36,
+      "name": "حذاء ريفولوشن 8 للجري على الطرقات من نايكي",
+      "title": "حذاء ريفولوشن 8 للجري على الطرقات للرجال من نايكي",
+      "product_key": [
+        "حذاء",
+        "ريفولوشن",
+        "8",
+        "للجري",
+        "علي",
+        "الطرقات",
+        "من",
+        "نايكي"
+      ],
+      "url": "https://www.amazon.sa/dp/B0DPHSYNL4?tag=pmme06-21",
+      "price": 257.21,
+      "was_price": 399.0
     }
   ],
   "last_draft": {
-    "asin": "B0FW2CV9L3",
-    "template": 1,
+    "asin": "B0DPHSYNL4",
+    "template": 2,
     "cta": null,
     "product_type": null,
-    "discount_percent": 40,
-    "name": "أحذية جري للرجال كويستار 4 بتقنية كلاود فوم من اديداس",
-    "title": "أحذية جري للرجال كويستار 4 بتقنية كلاود فوم بلس، أحذية منخفضة (غير مخصصة لكرة القدم) من اديداس",
-    "url": "https://www.amazon.sa/dp/B0FW2CV9L3?tag=pmme06-21",
-    "fee_bucket": "book_jewelry_watch",
-    "fee_rate": 0.08,
-    "estimated_commission": 22.0,
-    "ts": "2026-12-26T08:20:05+00:00",
+    "discount_percent": 36,
+    "name": "حذاء ريفولوشن 8 للجري على الطرقات من نايكي",
+    "title": "حذاء ريفولوشن 8 للجري على الطرقات للرجال من نايكي",
+    "url": "https://www.amazon.sa/dp/B0DPHSYNL4?tag=pmme06-21",
+    "fee_bucket": "luggage_apparel_shoes",
+    "fee_rate": 0.09,
+    "estimated_commission": 23.1489,
+    "ts": "2026-12-26T08:40:05+00:00",
     "promo_codes": [
-      "APPX30",
-      "NEW20"
+      "NEW20",
+      "APPX30"
     ],
-    "promo_line": "🎟️ كود إضافي: <b>APPX30</b> (التطبيق، 10% حتى 30 ⃁) و<b>NEW20</b> (للعملاء الجدد، 20% حتى 30 ⃁)",
-    "price": 275.0,
-    "was_price": 459.0
+    "promo_line": "🎟️ كود إضافي: <b>NEW20</b> (للعملاء الجدد، 20% حتى 30 ⃁) و<b>APPX30</b> (التطبيق، 10% حتى 30 ⃁)",
+    "price": 257.21,
+    "was_price": 399.0
   },
-  "last_template": 1,
+  "last_template": 2,
   "last_type": "POWER_BANK",
-  "last_fee_bucket": "book_jewelry_watch"
+  "last_fee_bucket": "luggage_apparel_shoes"
 }

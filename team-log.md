@@ -988,3 +988,4 @@
 2026-12-26 | telegram | أمازون | https://t.me/promoredotme/3343
 2026-12-26 | telegram | كوبون+crocs | https://t.me/promoredotme/3344
 2026-12-26 | telegram | أمازون | https://t.me/promoredotme/3345
+2026-12-26 | telegram | أمازون | https://t.me/promoredotme/3346
