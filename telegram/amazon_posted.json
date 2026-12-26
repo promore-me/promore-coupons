@@ -10873,33 +10873,51 @@
       "was_price": 1399.0
     },
     {
+      "asin": "B0D2HKCMBP",
+      "ts": "2026-12-26T11:35:43+00:00",
+      "discount_percent": 20,
+      "name": "سماعات SHOKZ OpenRun Pro 2 الرياضية بالتوصيل العظمي",
+      "title": "سماعات SHOKZ OpenRun Pro 2 الرياضية بالتوصيل العظمي، سماعات أذن مفتوحة لاسلكية مع بلوتوث 5.3، ميكروفونات لإلغاء الضوضاء، مقاومة للماء IP55، وقت تشغيل 12 ساعة للجري، شحن سريع USB-C، أسود",
+      "product_key": [
+        "سماعات",
+        "shokz",
+        "openrun",
+        "pro",
+        "2",
+        "الرياضيه",
+        "بالتوصيل",
+        "العظمي"
+      ],
+      "url": "https://www.amazon.sa/dp/B0D2HKCMBP?tag=pmme06-21",
+      "price": 599.0
+    },
+    {
       "asin": "B07CH8F17Q",
       "ts": "2026-12-26T12:30:06+03:00",
       "message_id": 3349
     }
   ],
   "last_draft": {
-    "asin": "B0GWP4WBYM",
-    "template": 1,
+    "asin": "B0D2HKCMBP",
+    "template": 3,
     "cta": null,
-    "product_type": "CHAIR",
-    "discount_percent": 36,
-    "name": "كرسي تنفيذي من إيفوماو للمكتب و الألعاب",
-    "title": "كرسي تنفيذي من إيفوماو للمكتب و الألعاب و المكتب المنزلي قابل للاستلقاء مع مسند قدمين و ارتفاع قابل للتعديل من جلد PU أبيض | Pocket spring office chair, 14.5 cm seat, 400 lb capacity, 90°–135° recline, footrest, 3.5-inch adjustable arms.",
-    "url": "https://www.amazon.sa/dp/B0GWP4WBYM?tag=pmme06-21",
-    "fee_bucket": "furniture_music_office_tools",
-    "fee_rate": 0.05,
-    "estimated_commission": 44.9,
-    "ts": "2026-12-26T10:50:05+00:00",
+    "product_type": "HEADPHONES",
+    "discount_percent": 20,
+    "name": "سماعات SHOKZ OpenRun Pro 2 الرياضية بالتوصيل العظمي",
+    "title": "سماعات SHOKZ OpenRun Pro 2 الرياضية بالتوصيل العظمي، سماعات أذن مفتوحة لاسلكية مع بلوتوث 5.3، ميكروفونات لإلغاء الضوضاء، مقاومة للماء IP55، وقت تشغيل 12 ساعة للجري، شحن سريع USB-C، أسود",
+    "url": "https://www.amazon.sa/dp/B0D2HKCMBP?tag=pmme06-21",
+    "fee_bucket": "baby_beauty_health_sports_auto",
+    "fee_rate": 0.07,
+    "estimated_commission": 41.93,
+    "ts": "2026-12-26T11:35:42+00:00",
     "promo_codes": [
-      "APPX30",
-      "NEW20"
+      "NEW20",
+      "APPX30"
     ],
-    "promo_line": "🎟️ كود إضافي: <b>APPX30</b> (التطبيق، 10% حتى 30 ⃁) و<b>NEW20</b> (للعملاء الجدد، 20% حتى 30 ⃁)",
-    "price": 898.0,
-    "was_price": 1399.0
+    "promo_line": "🎟️ كود إضافي: <b>NEW20</b> (للعملاء الجدد، 20% حتى 30 ⃁) و<b>APPX30</b> (التطبيق، 10% حتى 30 ⃁)",
+    "price": 599.0
   },
-  "last_template": 1,
-  "last_type": "CHAIR",
-  "last_fee_bucket": "furniture_music_office_tools"
+  "last_template": 3,
+  "last_type": "HEADPHONES",
+  "last_fee_bucket": "baby_beauty_health_sports_auto"
 }
