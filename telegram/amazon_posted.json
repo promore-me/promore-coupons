@@ -11241,30 +11241,49 @@
       "url": "https://www.amazon.sa/dp/B0D4726XBN?tag=pmme06-21",
       "price": 323.0,
       "was_price": 380.0
+    },
+    {
+      "asin": "B0DWFQ21HN",
+      "ts": "2026-12-26T21:35:54+00:00",
+      "discount_percent": 20,
+      "name": "شنطة كتف اريا للنساء من JW PEI",
+      "title": "شنطة كتف اريا للنساء من JW PEI",
+      "product_key": [
+        "شنطه",
+        "كتف",
+        "اريا",
+        "للنساء",
+        "من",
+        "jw",
+        "pei"
+      ],
+      "url": "https://www.amazon.sa/dp/B0DWFQ21HN?tag=pmme06-21",
+      "price": 508.0,
+      "was_price": 635.0
     }
   ],
   "last_draft": {
-    "asin": "B0D4726XBN",
-    "template": 3,
+    "asin": "B0DWFQ21HN",
+    "template": 0,
     "cta": null,
     "product_type": null,
-    "discount_percent": 15,
-    "name": "شنطة كتف اديسين من جيه دبليو بي اي",
-    "title": "شنطة كتف اديسين للنساء من جيه دبليو بي اي اي",
-    "url": "https://www.amazon.sa/dp/B0D4726XBN?tag=pmme06-21",
+    "discount_percent": 20,
+    "name": "شنطة كتف اريا للنساء من JW PEI",
+    "title": "شنطة كتف اريا للنساء من JW PEI",
+    "url": "https://www.amazon.sa/dp/B0DWFQ21HN?tag=pmme06-21",
     "fee_bucket": "luggage_apparel_shoes",
     "fee_rate": 0.09,
-    "estimated_commission": 29.07,
-    "ts": "2026-12-26T21:05:05+00:00",
+    "estimated_commission": 45.72,
+    "ts": "2026-12-26T21:35:52+00:00",
     "promo_codes": [
-      "APPX30",
-      "NEW20"
+      "NEW20",
+      "APPX30"
     ],
-    "promo_line": "🎟️ كود إضافي: <b>APPX30</b> (التطبيق، 10% حتى 30 ⃁) و<b>NEW20</b> (للعملاء الجدد، 20% حتى 30 ⃁)",
-    "price": 323.0,
-    "was_price": 380.0
+    "promo_line": "🎟️ كود إضافي: <b>NEW20</b> (للعملاء الجدد، 20% حتى 30 ⃁) و<b>APPX30</b> (التطبيق، 10% حتى 30 ⃁)",
+    "price": 508.0,
+    "was_price": 635.0
   },
-  "last_template": 3,
+  "last_template": 0,
   "last_type": "AMAZON_BOOK_READER",
   "last_fee_bucket": "luggage_apparel_shoes"
 }
