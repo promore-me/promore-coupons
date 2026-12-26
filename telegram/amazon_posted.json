@@ -11221,30 +11221,50 @@
       "url": "https://www.amazon.sa/dp/B0BRTVWYYS?tag=pmme06-21",
       "price": 643.1,
       "was_price": 1088.0
+    },
+    {
+      "asin": "B0D4726XBN",
+      "ts": "2026-12-26T21:05:06+00:00",
+      "discount_percent": 15,
+      "name": "شنطة كتف اديسين من جيه دبليو بي اي",
+      "title": "شنطة كتف اديسين للنساء من جيه دبليو بي اي اي",
+      "product_key": [
+        "شنطه",
+        "كتف",
+        "اديسين",
+        "من",
+        "جيه",
+        "دبليو",
+        "بي",
+        "اي"
+      ],
+      "url": "https://www.amazon.sa/dp/B0D4726XBN?tag=pmme06-21",
+      "price": 323.0,
+      "was_price": 380.0
     }
   ],
   "last_draft": {
-    "asin": "B0BRTVWYYS",
-    "template": 4,
+    "asin": "B0D4726XBN",
+    "template": 3,
     "cta": null,
     "product_type": null,
-    "discount_percent": 41,
-    "name": "ساعة سيكو بروسبكس أنالوج بسوار من النايلون للرجال",
-    "title": "ساعة سيكو بروسبكس أنالوج بسوار من النايلون للرجال، مينا أزرق SRPG15J1، لون أزرق",
-    "url": "https://www.amazon.sa/dp/B0BRTVWYYS?tag=pmme06-21",
-    "fee_bucket": "book_jewelry_watch",
-    "fee_rate": 0.08,
-    "estimated_commission": 51.448,
-    "ts": "2026-12-26T20:50:05+00:00",
+    "discount_percent": 15,
+    "name": "شنطة كتف اديسين من جيه دبليو بي اي",
+    "title": "شنطة كتف اديسين للنساء من جيه دبليو بي اي اي",
+    "url": "https://www.amazon.sa/dp/B0D4726XBN?tag=pmme06-21",
+    "fee_bucket": "luggage_apparel_shoes",
+    "fee_rate": 0.09,
+    "estimated_commission": 29.07,
+    "ts": "2026-12-26T21:05:05+00:00",
     "promo_codes": [
-      "NEW20",
-      "APPX30"
+      "APPX30",
+      "NEW20"
     ],
-    "promo_line": "🎟️ كود إضافي: <b>NEW20</b> (للعملاء الجدد، 20% حتى 30 ⃁) و<b>APPX30</b> (التطبيق، 10% حتى 30 ⃁)",
-    "price": 643.1,
-    "was_price": 1088.0
+    "promo_line": "🎟️ كود إضافي: <b>APPX30</b> (التطبيق، 10% حتى 30 ⃁) و<b>NEW20</b> (للعملاء الجدد، 20% حتى 30 ⃁)",
+    "price": 323.0,
+    "was_price": 380.0
   },
-  "last_template": 4,
+  "last_template": 3,
   "last_type": "AMAZON_BOOK_READER",
-  "last_fee_bucket": "book_jewelry_watch"
+  "last_fee_bucket": "luggage_apparel_shoes"
 }
