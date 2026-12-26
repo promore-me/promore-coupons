@@ -10854,33 +10854,52 @@
       "was_price": 729.0
     },
     {
+      "asin": "B0GWP4WBYM",
+      "ts": "2026-12-26T10:50:06+00:00",
+      "discount_percent": 36,
+      "name": "كرسي تنفيذي من إيفوماو للمكتب و الألعاب",
+      "title": "كرسي تنفيذي من إيفوماو للمكتب و الألعاب و المكتب المنزلي قابل للاستلقاء مع مسند قدمين و ارتفاع قابل للتعديل من جلد PU أبيض | Pocket spring office chair, 14.5 cm seat, 400 lb capacity, 90°–135° recline, footrest, 3.5-inch adjustable arms.",
+      "product_key": [
+        "كرسي",
+        "تنفيذي",
+        "من",
+        "ايفوماو",
+        "للمكتب",
+        "و",
+        "الالعاب"
+      ],
+      "url": "https://www.amazon.sa/dp/B0GWP4WBYM?tag=pmme06-21",
+      "price": 898.0,
+      "was_price": 1399.0
+    },
+    {
       "asin": "B07CH8F17Q",
       "ts": "2026-12-26T12:30:06+03:00",
       "message_id": 3349
     }
   ],
   "last_draft": {
-    "asin": "B0BZWZJ7KJ",
-    "template": 0,
+    "asin": "B0GWP4WBYM",
+    "template": 1,
     "cta": null,
-    "product_type": null,
-    "discount_percent": 30,
-    "name": "حذاء رياضي تشارجد فالسيتز ميد من اندر ارمور",
-    "title": "حذاء رياضي تشارجد فالسيتز ميد اوت دور للرجال من اندر ارمور",
-    "url": "https://www.amazon.sa/dp/B0BZWZJ7KJ?tag=pmme06-21",
-    "fee_bucket": "luggage_apparel_shoes",
-    "fee_rate": 0.09,
-    "estimated_commission": 45.909,
-    "ts": "2026-12-26T10:35:05+00:00",
+    "product_type": "CHAIR",
+    "discount_percent": 36,
+    "name": "كرسي تنفيذي من إيفوماو للمكتب و الألعاب",
+    "title": "كرسي تنفيذي من إيفوماو للمكتب و الألعاب و المكتب المنزلي قابل للاستلقاء مع مسند قدمين و ارتفاع قابل للتعديل من جلد PU أبيض | Pocket spring office chair, 14.5 cm seat, 400 lb capacity, 90°–135° recline, footrest, 3.5-inch adjustable arms.",
+    "url": "https://www.amazon.sa/dp/B0GWP4WBYM?tag=pmme06-21",
+    "fee_bucket": "furniture_music_office_tools",
+    "fee_rate": 0.05,
+    "estimated_commission": 44.9,
+    "ts": "2026-12-26T10:50:05+00:00",
     "promo_codes": [
-      "NEW20",
-      "APPX30"
+      "APPX30",
+      "NEW20"
     ],
-    "promo_line": "🎟️ كود إضافي: <b>NEW20</b> (للعملاء الجدد، 20% حتى 30 ⃁) و<b>APPX30</b> (التطبيق، 10% حتى 30 ⃁)",
-    "price": 510.1,
-    "was_price": 729.0
+    "promo_line": "🎟️ كود إضافي: <b>APPX30</b> (التطبيق، 10% حتى 30 ⃁) و<b>NEW20</b> (للعملاء الجدد، 20% حتى 30 ⃁)",
+    "price": 898.0,
+    "was_price": 1399.0
   },
-  "last_template": 0,
-  "last_type": "POWER_BANK",
-  "last_fee_bucket": "luggage_apparel_shoes"
+  "last_template": 1,
+  "last_type": "CHAIR",
+  "last_fee_bucket": "furniture_music_office_tools"
 }
