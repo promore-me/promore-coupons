@@ -983,3 +983,4 @@
 2026-12-26 | telegram | كوبون+watsons | https://t.me/promoredotme/3337
 2026-12-26 | telegram | علي+منتج | https://t.me/promoredotme/3338
 2026-12-26 | telegram | أمازون | https://t.me/promoredotme/3339
+2026-12-26 | telegram | كوبون+maje | https://t.me/promoredotme/3341
