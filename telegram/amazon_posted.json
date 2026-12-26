@@ -10751,30 +10751,49 @@
       "url": "https://www.amazon.sa/dp/B0D6383L4B?tag=pmme06-21",
       "price": 96.95,
       "was_price": 169.99
+    },
+    {
+      "asin": "B0F66PLGWG",
+      "ts": "2026-12-26T07:40:43+00:00",
+      "discount_percent": 15,
+      "name": "انكر باور بانك برايم من اتش بي",
+      "title": "انكر باور بانك برايم مع قاعدة شحن، شاحن محمول بـ3 منافذ 26,250mAh مع مخرج 300 واط، شحن ثنائي الاتجاه، معتمد من الطيران، تحكم عن طريق التطبيق، لماك بوك برو، اتش بي/ديل/لينوفو، ايفون، سامسونج، هواوي",
+      "product_key": [
+        "انكر",
+        "باور",
+        "بانك",
+        "برايم",
+        "من",
+        "اتش",
+        "بي"
+      ],
+      "url": "https://www.amazon.sa/dp/B0F66PLGWG?tag=pmme06-21",
+      "price": 849.0,
+      "was_price": 999.0
     }
   ],
   "last_draft": {
-    "asin": "B0D6383L4B",
-    "template": 6,
+    "asin": "B0F66PLGWG",
+    "template": 5,
     "cta": null,
-    "product_type": null,
-    "discount_percent": 43,
-    "name": "تيشيرت رياضي رجالي سريع الجفاف للتمارين من زوفلاي",
-    "title": "تيشيرت رياضي رجالي سريع الجفاف للتمارين الرياضية وصالة الألعاب الرياضية برقبة دائرية ضيقة وأكمام قصيرة من زوفلاي - من 3 قطع",
-    "url": "https://www.amazon.sa/dp/B0D6383L4B?tag=pmme06-21",
-    "fee_bucket": "baby_beauty_health_sports_auto",
-    "fee_rate": 0.07,
-    "estimated_commission": 6.7865,
-    "ts": "2026-12-25T21:50:05+00:00",
+    "product_type": "POWER_BANK",
+    "discount_percent": 15,
+    "name": "انكر باور بانك برايم من اتش بي",
+    "title": "انكر باور بانك برايم مع قاعدة شحن، شاحن محمول بـ3 منافذ 26,250mAh مع مخرج 300 واط، شحن ثنائي الاتجاه، معتمد من الطيران، تحكم عن طريق التطبيق، لماك بوك برو، اتش بي/ديل/لينوفو، ايفون، سامسونج، هواوي",
+    "url": "https://www.amazon.sa/dp/B0F66PLGWG?tag=pmme06-21",
+    "fee_bucket": "electronics_pc_wireless_camera_video_games_giftcard",
+    "fee_rate": 0.02,
+    "estimated_commission": 16.98,
+    "ts": "2026-12-26T07:40:42+00:00",
     "promo_codes": [
-      "APPX30",
-      "NEW20"
+      "NEW20",
+      "APPX30"
     ],
-    "promo_line": "🎟️ كود إضافي: <b>APPX30</b> (التطبيق، 10% حتى 30 ⃁) و<b>NEW20</b> (للعملاء الجدد، 20% حتى 30 ⃁)",
-    "price": 96.95,
-    "was_price": 169.99
+    "promo_line": "🎟️ كود إضافي: <b>NEW20</b> (للعملاء الجدد، 20% حتى 30 ⃁) و<b>APPX30</b> (التطبيق، 10% حتى 30 ⃁)",
+    "price": 849.0,
+    "was_price": 999.0
   },
-  "last_template": 6,
-  "last_type": "GPS_OR_NAVIGATION_SYSTEM",
-  "last_fee_bucket": "baby_beauty_health_sports_auto"
+  "last_template": 5,
+  "last_type": "POWER_BANK",
+  "last_fee_bucket": "electronics_pc_wireless_camera_video_games_giftcard"
 }
