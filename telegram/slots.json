@@ -15050,6 +15050,18 @@
       "message_id": 3346,
       "event_id": null,
       "ts": "2026-12-26T11:40:05+03:00"
+    },
+    "2026-12-26T12:00": {
+      "kind": "coupon",
+      "role": null,
+      "source": null,
+      "asin": null,
+      "product_id": null,
+      "store_key": "toyou",
+      "code": null,
+      "message_id": 3347,
+      "event_id": null,
+      "ts": "2026-12-26T12:00:05+03:00"
     }
   },
   "campaigns": {
