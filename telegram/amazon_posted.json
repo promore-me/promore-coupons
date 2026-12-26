@@ -10834,33 +10834,53 @@
       "was_price": 279.0
     },
     {
+      "asin": "B0BZWZJ7KJ",
+      "ts": "2026-12-26T10:35:06+00:00",
+      "discount_percent": 30,
+      "name": "حذاء رياضي تشارجد فالسيتز ميد من اندر ارمور",
+      "title": "حذاء رياضي تشارجد فالسيتز ميد اوت دور للرجال من اندر ارمور",
+      "product_key": [
+        "حذاء",
+        "رياضي",
+        "تشارجد",
+        "فالسيتز",
+        "ميد",
+        "من",
+        "اندر",
+        "ارمور"
+      ],
+      "url": "https://www.amazon.sa/dp/B0BZWZJ7KJ?tag=pmme06-21",
+      "price": 510.1,
+      "was_price": 729.0
+    },
+    {
       "asin": "B07CH8F17Q",
       "ts": "2026-12-26T12:30:06+03:00",
       "message_id": 3349
     }
   ],
   "last_draft": {
-    "asin": "B0DVC6VHSP",
-    "template": 5,
+    "asin": "B0BZWZJ7KJ",
+    "template": 0,
     "cta": null,
     "product_type": null,
-    "discount_percent": 44,
-    "name": "شورت قصير من كلوب الومني مصنوع من قماش",
-    "title": "شورت قصير من كلوب الومني مصنوع من قماش فليس تيري تصميم رياضي مريح للرجال من نايكي",
-    "url": "https://www.amazon.sa/dp/B0DVC6VHSP?tag=pmme06-21",
-    "fee_bucket": "baby_beauty_health_sports_auto",
-    "fee_rate": 0.07,
-    "estimated_commission": 10.9732,
-    "ts": "2026-12-26T09:50:41+00:00",
+    "discount_percent": 30,
+    "name": "حذاء رياضي تشارجد فالسيتز ميد من اندر ارمور",
+    "title": "حذاء رياضي تشارجد فالسيتز ميد اوت دور للرجال من اندر ارمور",
+    "url": "https://www.amazon.sa/dp/B0BZWZJ7KJ?tag=pmme06-21",
+    "fee_bucket": "luggage_apparel_shoes",
+    "fee_rate": 0.09,
+    "estimated_commission": 45.909,
+    "ts": "2026-12-26T10:35:05+00:00",
     "promo_codes": [
-      "APPX30",
-      "NEW20"
+      "NEW20",
+      "APPX30"
     ],
-    "promo_line": "🎟️ كود إضافي: <b>APPX30</b> (التطبيق، 10% حتى 30 ⃁) و<b>NEW20</b> (للعملاء الجدد، 20% حتى 30 ⃁)",
-    "price": 156.76,
-    "was_price": 279.0
+    "promo_line": "🎟️ كود إضافي: <b>NEW20</b> (للعملاء الجدد، 20% حتى 30 ⃁) و<b>APPX30</b> (التطبيق، 10% حتى 30 ⃁)",
+    "price": 510.1,
+    "was_price": 729.0
   },
-  "last_template": 5,
+  "last_template": 0,
   "last_type": "POWER_BANK",
-  "last_fee_bucket": "baby_beauty_health_sports_auto"
+  "last_fee_bucket": "luggage_apparel_shoes"
 }
