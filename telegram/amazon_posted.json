@@ -11164,30 +11164,50 @@
       "url": "https://www.amazon.sa/dp/B0FT31TZWH?tag=pmme06-21",
       "price": 278.87,
       "was_price": 399.0
+    },
+    {
+      "asin": "B0CLWLBYYQ",
+      "ts": "2026-12-26T19:50:28+00:00",
+      "discount_percent": 30,
+      "name": "أحذية كريست وود™ المقاومة للماء للرجال من كولومبيا",
+      "title": "أحذية كريست وود™ المقاومة للماء للرجال من كولومبيا",
+      "product_key": [
+        "احذيه",
+        "كريست",
+        "ودtm",
+        "المقاومه",
+        "للماء",
+        "للرجال",
+        "من",
+        "كولومبيا"
+      ],
+      "url": "https://www.amazon.sa/dp/B0CLWLBYYQ?tag=pmme06-21",
+      "price": 315.0,
+      "was_price": 448.5
     }
   ],
   "last_draft": {
-    "asin": "B0FT31TZWH",
-    "template": 0,
+    "asin": "B0CLWLBYYQ",
+    "template": 4,
     "cta": null,
     "product_type": null,
     "discount_percent": 30,
-    "name": "حذاء ركض رانفالكون 6 ATR كلاود من اديداس",
-    "title": "حذاء ركض رانفالكون 6 ATR كلاود فوم برقبة منخفضة غير مخصص لكرة القدم للرجال من اديداس",
-    "url": "https://www.amazon.sa/dp/B0FT31TZWH?tag=pmme06-21",
-    "fee_bucket": "luggage_apparel_shoes",
-    "fee_rate": 0.09,
-    "estimated_commission": 25.0983,
-    "ts": "2026-12-26T19:05:05+00:00",
+    "name": "أحذية كريست وود™ المقاومة للماء للرجال من كولومبيا",
+    "title": "أحذية كريست وود™ المقاومة للماء للرجال من كولومبيا",
+    "url": "https://www.amazon.sa/dp/B0CLWLBYYQ?tag=pmme06-21",
+    "fee_bucket": "all_other",
+    "fee_rate": 0.08,
+    "estimated_commission": 25.2,
+    "ts": "2026-12-26T19:50:27+00:00",
     "promo_codes": [
-      "APPX30",
-      "NEW20"
+      "NEW20",
+      "APPX30"
     ],
-    "promo_line": "🎟️ كود إضافي: <b>APPX30</b> (التطبيق، 10% حتى 30 ⃁) و<b>NEW20</b> (للعملاء الجدد، 20% حتى 30 ⃁)",
-    "price": 278.87,
-    "was_price": 399.0
+    "promo_line": "🎟️ كود إضافي: <b>NEW20</b> (للعملاء الجدد، 20% حتى 30 ⃁) و<b>APPX30</b> (التطبيق، 10% حتى 30 ⃁)",
+    "price": 315.0,
+    "was_price": 448.5
   },
-  "last_template": 0,
+  "last_template": 4,
   "last_type": "MONITOR",
-  "last_fee_bucket": "luggage_apparel_shoes"
+  "last_fee_bucket": "all_other"
 }
