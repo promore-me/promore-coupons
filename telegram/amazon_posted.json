@@ -11121,30 +11121,53 @@
       "url": "https://www.amazon.sa/dp/B0DZ27KXB4?tag=pmme06-21",
       "price": 558.0,
       "was_price": 1299.0
+    },
+    {
+      "asin": "B0GF9GP9B7",
+      "ts": "2026-12-26T18:05:06+00:00",
+      "discount_percent": 40,
+      "name": "شاشة تي يو اف للألعاب سلسلة 5 VG279QM5A-J من اسوس",
+      "title": "شاشة تي يو اف للألعاب سلسلة 5 VG279QM5A-J، 27 بوصة FHD (1920 × 1080) IPS سريع، 240 Hz، 0.3 مللي ثانية، AMD فري سينك بريميوم، انفيديا جي سينك، شاشة سوداء - إصدار ارارك من اسوس",
+      "product_key": [
+        "شاشه",
+        "تي",
+        "يو",
+        "اف",
+        "للالعاب",
+        "سلسله",
+        "5",
+        "vg279qm5a",
+        "j",
+        "من",
+        "اسوس"
+      ],
+      "url": "https://www.amazon.sa/dp/B0GF9GP9B7?tag=pmme06-21",
+      "price": 499.0,
+      "was_price": 825.0
     }
   ],
   "last_draft": {
-    "asin": "B0DZ27KXB4",
-    "template": 5,
+    "asin": "B0GF9GP9B7",
+    "template": 1,
     "cta": null,
-    "product_type": "FOOD_MIXER",
-    "discount_percent": 57,
-    "name": "كينوود خلاط قائم للمطبخ من هوم بيك بقدرة 1400 واط",
-    "title": "كينوود خلاط قائم للمطبخ من هوم بيك بقدرة 1400 واط ووعاء ستيل مصقول سعة 5 لتر ومضرب على شكل حرف K وخطاف عجين وواقي من الرذاذ وسرعة متغيرة وتصميم صغير KHH01.000SI، فضي",
-    "url": "https://www.amazon.sa/dp/B0DZ27KXB4?tag=pmme06-21",
-    "fee_bucket": "home_grocery_outdoor_appliances_pets_toys",
-    "fee_rate": 0.04,
-    "estimated_commission": 22.32,
-    "ts": "2026-12-26T17:50:42+00:00",
+    "product_type": "MONITOR",
+    "discount_percent": 40,
+    "name": "شاشة تي يو اف للألعاب سلسلة 5 VG279QM5A-J من اسوس",
+    "title": "شاشة تي يو اف للألعاب سلسلة 5 VG279QM5A-J، 27 بوصة FHD (1920 × 1080) IPS سريع، 240 Hz، 0.3 مللي ثانية، AMD فري سينك بريميوم، انفيديا جي سينك، شاشة سوداء - إصدار ارارك من اسوس",
+    "url": "https://www.amazon.sa/dp/B0GF9GP9B7?tag=pmme06-21",
+    "fee_bucket": "electronics_pc_wireless_camera_video_games_giftcard",
+    "fee_rate": 0.02,
+    "estimated_commission": 9.98,
+    "ts": "2026-12-26T18:05:05+00:00",
     "promo_codes": [
-      "APPX30",
-      "NEW20"
+      "NEW20",
+      "APPX30"
     ],
-    "promo_line": "🎟️ كود إضافي: <b>APPX30</b> (التطبيق، 10% حتى 30 ⃁) و<b>NEW20</b> (للعملاء الجدد، 20% حتى 30 ⃁)",
-    "price": 558.0,
-    "was_price": 1299.0
+    "promo_line": "🎟️ كود إضافي: <b>NEW20</b> (للعملاء الجدد، 20% حتى 30 ⃁) و<b>APPX30</b> (التطبيق، 10% حتى 30 ⃁)",
+    "price": 499.0,
+    "was_price": 825.0
   },
-  "last_template": 5,
-  "last_type": "FOOD_MIXER",
-  "last_fee_bucket": "home_grocery_outdoor_appliances_pets_toys"
+  "last_template": 1,
+  "last_type": "MONITOR",
+  "last_fee_bucket": "electronics_pc_wireless_camera_video_games_giftcard"
 }
