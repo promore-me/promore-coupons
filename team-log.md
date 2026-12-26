@@ -986,3 +986,4 @@
 2026-12-26 | telegram | كوبون+maje | https://t.me/promoredotme/3341
 2026-12-26 | telegram | علي+منتج | https://t.me/promoredotme/3342
 2026-12-26 | telegram | أمازون | https://t.me/promoredotme/3343
+2026-12-26 | telegram | كوبون+crocs | https://t.me/promoredotme/3344
