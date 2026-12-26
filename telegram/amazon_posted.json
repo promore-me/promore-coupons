@@ -10997,30 +10997,50 @@
       "url": "https://www.amazon.sa/dp/B0F2B122XW?tag=pmme06-21",
       "price": 1249.0,
       "was_price": 1699.0
+    },
+    {
+      "asin": "B0DXFB6FZV",
+      "ts": "2026-12-26T14:35:06+00:00",
+      "discount_percent": 15,
+      "name": "حقيبة كتف هارلي للنساء من جيه دبليو باي",
+      "title": "حقيبة كتف هارلي للنساء من جيه دبليو باي",
+      "product_key": [
+        "حقيبه",
+        "كتف",
+        "هارلي",
+        "للنساء",
+        "من",
+        "جيه",
+        "دبليو",
+        "باي"
+      ],
+      "url": "https://www.amazon.sa/dp/B0DXFB6FZV?tag=pmme06-21",
+      "price": 539.75,
+      "was_price": 635.0
     }
   ],
   "last_draft": {
-    "asin": "B0F2B122XW",
-    "template": 6,
+    "asin": "B0DXFB6FZV",
+    "template": 2,
     "cta": null,
-    "product_type": "SPEAKERS",
-    "discount_percent": 26,
-    "name": "مكبر صوت بلوتوث محمول من جي بي ال من انكور",
-    "title": "مكبر صوت بلوتوث محمول بارتي بوكس انكور 2 مع ميكروفون لاسلكي وتقنية ايه اي بوست وبطارية تدوم 15 ساعة وأضواء ديناميكية واوراكاست وإدخال كاريوكي وجيتار ومقاوم للرذاذ IPX4 JBLPBENCORE2UK من جي بي ال",
-    "url": "https://www.amazon.sa/dp/B0F2B122XW?tag=pmme06-21",
-    "fee_bucket": "electronics_pc_wireless_camera_video_games_giftcard",
-    "fee_rate": 0.02,
-    "estimated_commission": 24.98,
-    "ts": "2026-12-26T13:50:05+00:00",
+    "product_type": null,
+    "discount_percent": 15,
+    "name": "حقيبة كتف هارلي للنساء من جيه دبليو باي",
+    "title": "حقيبة كتف هارلي للنساء من جيه دبليو باي",
+    "url": "https://www.amazon.sa/dp/B0DXFB6FZV?tag=pmme06-21",
+    "fee_bucket": "luggage_apparel_shoes",
+    "fee_rate": 0.09,
+    "estimated_commission": 48.5775,
+    "ts": "2026-12-26T14:35:05+00:00",
     "promo_codes": [
-      "APPX30",
-      "NEW20"
+      "NEW20",
+      "APPX30"
     ],
-    "promo_line": "🎟️ كود إضافي: <b>APPX30</b> (التطبيق، 10% حتى 30 ⃁) و<b>NEW20</b> (للعملاء الجدد، 20% حتى 30 ⃁)",
-    "price": 1249.0,
-    "was_price": 1699.0
+    "promo_line": "🎟️ كود إضافي: <b>NEW20</b> (للعملاء الجدد، 20% حتى 30 ⃁) و<b>APPX30</b> (التطبيق، 10% حتى 30 ⃁)",
+    "price": 539.75,
+    "was_price": 635.0
   },
-  "last_template": 6,
+  "last_template": 2,
   "last_type": "SPEAKERS",
-  "last_fee_bucket": "electronics_pc_wireless_camera_video_games_giftcard"
+  "last_fee_bucket": "luggage_apparel_shoes"
 }
