@@ -1035,3 +1035,4 @@
 2026-12-26 | telegram | علي+منتج | https://t.me/promoredotme/3396
 2026-12-26 | telegram | أمازون | https://t.me/promoredotme/3397
 2026-12-27 | telegram | أمازون | https://t.me/promoredotme/3398
+2026-12-27 | telegram | كوبون+fashion-sa | https://t.me/promoredotme/3399

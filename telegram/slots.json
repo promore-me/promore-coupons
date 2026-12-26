@@ -15614,6 +15614,18 @@
       "message_id": 3398,
       "event_id": null,
       "ts": "2026-12-27T00:05:05+03:00"
+    },
+    "2026-12-27T00:15": {
+      "kind": "coupon",
+      "role": null,
+      "source": null,
+      "asin": null,
+      "product_id": null,
+      "store_key": "fashion-sa",
+      "code": null,
+      "message_id": 3399,
+      "event_id": null,
+      "ts": "2026-12-27T00:20:05+03:00"
     }
   },
   "campaigns": {
