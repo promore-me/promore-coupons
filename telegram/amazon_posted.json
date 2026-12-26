@@ -11058,30 +11058,49 @@
       "url": "https://www.amazon.sa/dp/B0FT7K5KC2?tag=pmme06-21",
       "price": 467.5,
       "was_price": 550.0
+    },
+    {
+      "asin": "B0G2Y6XWNR",
+      "ts": "2026-12-26T16:45:07+00:00",
+      "discount_percent": 29,
+      "name": "حذاء اير جوردان سكاي لاين من نايكي",
+      "title": "حذاء اير جوردان سكاي لاين برقبة منخفضة ورباط للرجال من نايكي، بلون بيج (SAIL) وبني (FAUNA BROWN) وبني فاتح (LT OREWOOD BRN) ورمادي (MUSLIN-G)، مقاس 48 EU",
+      "product_key": [
+        "حذاء",
+        "اير",
+        "جوردان",
+        "سكاي",
+        "لاين",
+        "من",
+        "نايكي"
+      ],
+      "url": "https://www.amazon.sa/dp/B0G2Y6XWNR?tag=pmme06-21",
+      "price": 426.55,
+      "was_price": 599.0
     }
   ],
   "last_draft": {
-    "asin": "B0FT7K5KC2",
-    "template": 6,
+    "asin": "B0G2Y6XWNR",
+    "template": 3,
     "cta": null,
     "product_type": null,
-    "discount_percent": 15,
-    "name": "شنطة باكيت يارا منسوجة من جيه دبليو باي",
-    "title": "شنطة باكيت يارا منسوجة يدويا للنساء من جيه دبليو باي",
-    "url": "https://www.amazon.sa/dp/B0FT7K5KC2?tag=pmme06-21",
+    "discount_percent": 29,
+    "name": "حذاء اير جوردان سكاي لاين من نايكي",
+    "title": "حذاء اير جوردان سكاي لاين برقبة منخفضة ورباط للرجال من نايكي، بلون بيج (SAIL) وبني (FAUNA BROWN) وبني فاتح (LT OREWOOD BRN) ورمادي (MUSLIN-G)، مقاس 48 EU",
+    "url": "https://www.amazon.sa/dp/B0G2Y6XWNR?tag=pmme06-21",
     "fee_bucket": "luggage_apparel_shoes",
     "fee_rate": 0.09,
-    "estimated_commission": 42.075,
-    "ts": "2026-12-26T15:50:27+00:00",
+    "estimated_commission": 38.3895,
+    "ts": "2026-12-26T16:45:05+00:00",
     "promo_codes": [
-      "NEW20",
-      "APPX30"
+      "APPX30",
+      "NEW20"
     ],
-    "promo_line": "🎟️ كود إضافي: <b>NEW20</b> (للعملاء الجدد، 20% حتى 30 ⃁) و<b>APPX30</b> (التطبيق، 10% حتى 30 ⃁)",
-    "price": 467.5,
-    "was_price": 550.0
+    "promo_line": "🎟️ كود إضافي: <b>APPX30</b> (التطبيق، 10% حتى 30 ⃁) و<b>NEW20</b> (للعملاء الجدد، 20% حتى 30 ⃁)",
+    "price": 426.55,
+    "was_price": 599.0
   },
-  "last_template": 6,
+  "last_template": 3,
   "last_type": "CHAIR",
   "last_fee_bucket": "luggage_apparel_shoes"
 }
