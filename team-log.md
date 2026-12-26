@@ -1011,3 +1011,4 @@
 2026-12-26 | telegram | كوبون+right-bite-ksa | https://t.me/promoredotme/3369
 2026-12-26 | telegram | علي+منتج | https://t.me/promoredotme/3370
 2026-12-26 | telegram | أمازون | https://t.me/promoredotme/3371
+2026-12-26 | telegram | أمازون | https://t.me/promoredotme/3372
