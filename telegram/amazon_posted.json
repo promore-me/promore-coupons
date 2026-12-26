@@ -11144,30 +11144,50 @@
       "url": "https://www.amazon.sa/dp/B0GF9GP9B7?tag=pmme06-21",
       "price": 499.0,
       "was_price": 825.0
+    },
+    {
+      "asin": "B0FT31TZWH",
+      "ts": "2026-12-26T19:05:06+00:00",
+      "discount_percent": 30,
+      "name": "حذاء ركض رانفالكون 6 ATR كلاود من اديداس",
+      "title": "حذاء ركض رانفالكون 6 ATR كلاود فوم برقبة منخفضة غير مخصص لكرة القدم للرجال من اديداس",
+      "product_key": [
+        "حذاء",
+        "ركض",
+        "رانفالكون",
+        "6",
+        "atr",
+        "كلاود",
+        "من",
+        "اديداس"
+      ],
+      "url": "https://www.amazon.sa/dp/B0FT31TZWH?tag=pmme06-21",
+      "price": 278.87,
+      "was_price": 399.0
     }
   ],
   "last_draft": {
-    "asin": "B0GF9GP9B7",
-    "template": 1,
+    "asin": "B0FT31TZWH",
+    "template": 0,
     "cta": null,
-    "product_type": "MONITOR",
-    "discount_percent": 40,
-    "name": "شاشة تي يو اف للألعاب سلسلة 5 VG279QM5A-J من اسوس",
-    "title": "شاشة تي يو اف للألعاب سلسلة 5 VG279QM5A-J، 27 بوصة FHD (1920 × 1080) IPS سريع، 240 Hz، 0.3 مللي ثانية، AMD فري سينك بريميوم، انفيديا جي سينك، شاشة سوداء - إصدار ارارك من اسوس",
-    "url": "https://www.amazon.sa/dp/B0GF9GP9B7?tag=pmme06-21",
-    "fee_bucket": "electronics_pc_wireless_camera_video_games_giftcard",
-    "fee_rate": 0.02,
-    "estimated_commission": 9.98,
-    "ts": "2026-12-26T18:05:05+00:00",
+    "product_type": null,
+    "discount_percent": 30,
+    "name": "حذاء ركض رانفالكون 6 ATR كلاود من اديداس",
+    "title": "حذاء ركض رانفالكون 6 ATR كلاود فوم برقبة منخفضة غير مخصص لكرة القدم للرجال من اديداس",
+    "url": "https://www.amazon.sa/dp/B0FT31TZWH?tag=pmme06-21",
+    "fee_bucket": "luggage_apparel_shoes",
+    "fee_rate": 0.09,
+    "estimated_commission": 25.0983,
+    "ts": "2026-12-26T19:05:05+00:00",
     "promo_codes": [
-      "NEW20",
-      "APPX30"
+      "APPX30",
+      "NEW20"
     ],
-    "promo_line": "🎟️ كود إضافي: <b>NEW20</b> (للعملاء الجدد، 20% حتى 30 ⃁) و<b>APPX30</b> (التطبيق، 10% حتى 30 ⃁)",
-    "price": 499.0,
-    "was_price": 825.0
+    "promo_line": "🎟️ كود إضافي: <b>APPX30</b> (التطبيق، 10% حتى 30 ⃁) و<b>NEW20</b> (للعملاء الجدد، 20% حتى 30 ⃁)",
+    "price": 278.87,
+    "was_price": 399.0
   },
-  "last_template": 1,
+  "last_template": 0,
   "last_type": "MONITOR",
-  "last_fee_bucket": "electronics_pc_wireless_camera_video_games_giftcard"
+  "last_fee_bucket": "luggage_apparel_shoes"
 }
