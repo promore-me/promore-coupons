@@ -4236,6 +4236,12 @@
       "posted_at": "2026-12-27T11:00:09+0300",
       "template_id": 3,
       "code": "MA9"
+    },
+    {
+      "store_key": "mothercare",
+      "posted_at": "2026-12-27T12:00:09+0300",
+      "template_id": 3,
+      "code": "DWCPI"
     }
   ]
 }
