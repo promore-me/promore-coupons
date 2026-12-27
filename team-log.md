@@ -1046,3 +1046,4 @@
 2026-12-27 | telegram | كوبون+yola | https://t.me/promoredotme/3407
 2026-12-27 | telegram | علي+منتج | https://t.me/promoredotme/3408
 2026-12-27 | telegram | أمازون | https://t.me/promoredotme/3409
+2026-12-27 | telegram | كوبون+maje | https://t.me/promoredotme/3410
