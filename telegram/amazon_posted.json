@@ -11471,30 +11471,52 @@
       "url": "https://www.amazon.sa/dp/B0BRSK43B1?tag=pmme06-21",
       "price": 695.0,
       "was_price": 922.14
+    },
+    {
+      "asin": "B0H8WN5JC4",
+      "ts": "2026-12-27T14:45:06+00:00",
+      "discount_percent": 32,
+      "name": "نظارات راينيو جي تي ماكس للواقع المعزز من B&O",
+      "title": "نظارات راينيو جي تي ماكس للواقع المعزز/الافتراضي، شاشة مايكرو أو إل إي دي | دولبي فيجن، 1200 نيت، شريحة مزدوجة، صوت من B&O، لآيفون 17/16/15، أندرويد، ماك/الكمبيوتر، سويتش، PS5، ستيم ديك، L(IPD>67 ملم)",
+      "product_key": [
+        "نظارات",
+        "راينيو",
+        "جي",
+        "تي",
+        "ماكس",
+        "للواقع",
+        "المعزز",
+        "من",
+        "b",
+        "o"
+      ],
+      "url": "https://www.amazon.sa/dp/B0H8WN5JC4?tag=pmme06-21",
+      "price": 1699.15,
+      "was_price": 2499.0
     }
   ],
   "last_draft": {
-    "asin": "B0BRSK43B1",
-    "template": 5,
+    "asin": "B0H8WN5JC4",
+    "template": 6,
     "cta": null,
-    "product_type": null,
-    "discount_percent": 25,
-    "name": "حذاء تومي فوياجر للنساء",
-    "title": "حذاء تومي فوياجر للنساء",
-    "url": "https://www.amazon.sa/dp/B0BRSK43B1?tag=pmme06-21",
-    "fee_bucket": "luggage_apparel_shoes",
-    "fee_rate": 0.09,
-    "estimated_commission": 62.55,
-    "ts": "2026-12-27T14:30:05+00:00",
+    "product_type": "VIRTUAL_REALITY_HEADSET",
+    "discount_percent": 32,
+    "name": "نظارات راينيو جي تي ماكس للواقع المعزز من B&O",
+    "title": "نظارات راينيو جي تي ماكس للواقع المعزز/الافتراضي، شاشة مايكرو أو إل إي دي | دولبي فيجن، 1200 نيت، شريحة مزدوجة، صوت من B&O، لآيفون 17/16/15، أندرويد، ماك/الكمبيوتر، سويتش، PS5، ستيم ديك، L(IPD>67 ملم)",
+    "url": "https://www.amazon.sa/dp/B0H8WN5JC4?tag=pmme06-21",
+    "fee_bucket": "electronics_pc_wireless_camera_video_games_giftcard",
+    "fee_rate": 0.02,
+    "estimated_commission": 33.983,
+    "ts": "2026-12-27T14:45:05+00:00",
     "promo_codes": [
-      "APPX30",
-      "NEW20"
+      "NEW20",
+      "APPX30"
     ],
-    "promo_line": "🎟️ كود إضافي: <b>APPX30</b> (التطبيق، 10% حتى 30 ⃁) و<b>NEW20</b> (للعملاء الجدد، 20% حتى 30 ⃁)",
-    "price": 695.0,
-    "was_price": 922.14
+    "promo_line": "🎟️ كود إضافي: <b>NEW20</b> (للعملاء الجدد، 20% حتى 30 ⃁) و<b>APPX30</b> (التطبيق، 10% حتى 30 ⃁)",
+    "price": 1699.15,
+    "was_price": 2499.0
   },
-  "last_template": 5,
-  "last_type": "ROBOTIC_VACUUM_CLEANER",
-  "last_fee_bucket": "luggage_apparel_shoes"
+  "last_template": 6,
+  "last_type": "VIRTUAL_REALITY_HEADSET",
+  "last_fee_bucket": "electronics_pc_wireless_camera_video_games_giftcard"
 }
