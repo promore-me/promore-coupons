@@ -11376,33 +11376,54 @@
       "was_price": 630.43
     },
     {
+      "asin": "B0CCT7XDCB",
+      "ts": "2026-12-27T10:45:07+00:00",
+      "discount_percent": 28,
+      "name": "حذاء جو رن كونسيستنت 2.0 حريمي من سكيتشرز",
+      "title": "حذاء جو رن كونسيستنت 2.0 حريمي من سكيتشرز، رمادي، 37.5",
+      "product_key": [
+        "حذاء",
+        "جو",
+        "رن",
+        "كونسيستنت",
+        "2",
+        "0",
+        "حريمي",
+        "من",
+        "سكيتشرز"
+      ],
+      "url": "https://www.amazon.sa/dp/B0CCT7XDCB?tag=pmme06-21",
+      "price": 208.05,
+      "was_price": 290.0
+    },
+    {
       "asin": "B0DHSBBV6R",
       "ts": "2026-12-27T12:30:05+03:00",
       "message_id": 3416
     }
   ],
   "last_draft": {
-    "asin": "B0G44WZGM2",
-    "template": 0,
+    "asin": "B0CCT7XDCB",
+    "template": 2,
     "cta": null,
     "product_type": null,
-    "discount_percent": 31,
-    "name": "حذاء نوفابلاست 6 الرياضي للنساء من اسيكس",
-    "title": "حذاء نوفابلاست 6 الرياضي للنساء من اسيكس",
-    "url": "https://www.amazon.sa/dp/B0G44WZGM2?tag=pmme06-21",
+    "discount_percent": 28,
+    "name": "حذاء جو رن كونسيستنت 2.0 حريمي من سكيتشرز",
+    "title": "حذاء جو رن كونسيستنت 2.0 حريمي من سكيتشرز، رمادي، 37.5",
+    "url": "https://www.amazon.sa/dp/B0CCT7XDCB?tag=pmme06-21",
     "fee_bucket": "luggage_apparel_shoes",
     "fee_rate": 0.09,
-    "estimated_commission": 39.285,
-    "ts": "2026-12-27T10:30:26+00:00",
+    "estimated_commission": 18.7245,
+    "ts": "2026-12-27T10:45:05+00:00",
     "promo_codes": [
-      "NEW20",
-      "APPX30"
+      "APPX30",
+      "NEW20"
     ],
-    "promo_line": "🎟️ كود إضافي: <b>NEW20</b> (للعملاء الجدد، 20% حتى 30 ⃁) و<b>APPX30</b> (التطبيق، 10% حتى 30 ⃁)",
-    "price": 436.5,
-    "was_price": 630.43
+    "promo_line": "🎟️ كود إضافي: <b>APPX30</b> (التطبيق، 10% حتى 30 ⃁) و<b>NEW20</b> (للعملاء الجدد، 20% حتى 30 ⃁)",
+    "price": 208.05,
+    "was_price": 290.0
   },
-  "last_template": 0,
+  "last_template": 2,
   "last_type": "MONITOR",
   "last_fee_bucket": "luggage_apparel_shoes"
 }
