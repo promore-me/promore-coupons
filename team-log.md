@@ -1079,3 +1079,4 @@
 2026-12-27 | telegram | أمازون | https://t.me/promoredotme/3445
 2026-12-27 | telegram | أمازون | https://t.me/promoredotme/3446
 2026-12-27 | telegram | علي+منتج | https://t.me/promoredotme/3447
+2026-12-27 | telegram | أمازون | https://t.me/promoredotme/3448
