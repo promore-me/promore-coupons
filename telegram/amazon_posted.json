@@ -11455,30 +11455,46 @@
       "url": "https://www.amazon.sa/dp/B0F4WL1YKB?tag=pmme06-21",
       "price": 1848.99,
       "was_price": 4799.0
+    },
+    {
+      "asin": "B0BRSK43B1",
+      "ts": "2026-12-27T14:30:06+00:00",
+      "discount_percent": 25,
+      "name": "حذاء تومي فوياجر للنساء",
+      "title": "حذاء تومي فوياجر للنساء",
+      "product_key": [
+        "حذاء",
+        "تومي",
+        "فوياجر",
+        "للنساء"
+      ],
+      "url": "https://www.amazon.sa/dp/B0BRSK43B1?tag=pmme06-21",
+      "price": 695.0,
+      "was_price": 922.14
     }
   ],
   "last_draft": {
-    "asin": "B0F4WL1YKB",
-    "template": 4,
+    "asin": "B0BRSK43B1",
+    "template": 5,
     "cta": null,
-    "product_type": "ROBOTIC_VACUUM_CLEANER",
-    "discount_percent": 61,
-    "name": "مكنسة كهربائية روبوتية من إيكوفاكس",
-    "title": "مكنسة كهربائية روبوتية من إيكوفاكس بشفط 15000 باسكال و زيرو تانجل 2.0 و كاميرا فيديو مباشر للسجاد تعمل بالبطارية",
-    "url": "https://www.amazon.sa/dp/B0F4WL1YKB?tag=pmme06-21",
-    "fee_bucket": "home_grocery_outdoor_appliances_pets_toys",
-    "fee_rate": 0.04,
-    "estimated_commission": 73.9596,
-    "ts": "2026-12-27T13:40:26+00:00",
+    "product_type": null,
+    "discount_percent": 25,
+    "name": "حذاء تومي فوياجر للنساء",
+    "title": "حذاء تومي فوياجر للنساء",
+    "url": "https://www.amazon.sa/dp/B0BRSK43B1?tag=pmme06-21",
+    "fee_bucket": "luggage_apparel_shoes",
+    "fee_rate": 0.09,
+    "estimated_commission": 62.55,
+    "ts": "2026-12-27T14:30:05+00:00",
     "promo_codes": [
-      "NEW20",
-      "APPX30"
+      "APPX30",
+      "NEW20"
     ],
-    "promo_line": "🎟️ كود إضافي: <b>NEW20</b> (للعملاء الجدد، 20% حتى 30 ⃁) و<b>APPX30</b> (التطبيق، 10% حتى 30 ⃁)",
-    "price": 1848.99,
-    "was_price": 4799.0
+    "promo_line": "🎟️ كود إضافي: <b>APPX30</b> (التطبيق، 10% حتى 30 ⃁) و<b>NEW20</b> (للعملاء الجدد، 20% حتى 30 ⃁)",
+    "price": 695.0,
+    "was_price": 922.14
   },
-  "last_template": 4,
+  "last_template": 5,
   "last_type": "ROBOTIC_VACUUM_CLEANER",
-  "last_fee_bucket": "home_grocery_outdoor_appliances_pets_toys"
+  "last_fee_bucket": "luggage_apparel_shoes"
 }
