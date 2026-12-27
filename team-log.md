@@ -1041,3 +1041,4 @@
 2026-12-27 | telegram | كوبون+muji | https://t.me/promoredotme/3402
 2026-12-27 | telegram | علي+منتج | https://t.me/promoredotme/3403
 2026-12-27 | telegram | كوبون+noon | https://t.me/promoredotme/3404
+2026-12-27 | telegram | علي+منتج | https://t.me/promoredotme/3405
