@@ -15710,6 +15710,18 @@
       "message_id": 3406,
       "event_id": null,
       "ts": "2026-12-27T09:40:05+03:00"
+    },
+    "2026-12-27T10:00": {
+      "kind": "coupon",
+      "role": null,
+      "source": null,
+      "asin": null,
+      "product_id": null,
+      "store_key": "yola",
+      "code": null,
+      "message_id": 3407,
+      "event_id": null,
+      "ts": "2026-12-27T10:00:05+03:00"
     }
   },
   "campaigns": {
