@@ -11438,30 +11438,47 @@
       "url": "https://www.amazon.sa/dp/B0CH3BHJS4?tag=pmme06-21",
       "price": 61.99,
       "was_price": 89.99
+    },
+    {
+      "asin": "B0F4WL1YKB",
+      "ts": "2026-12-27T13:40:28+00:00",
+      "discount_percent": 61,
+      "name": "مكنسة كهربائية روبوتية من إيكوفاكس",
+      "title": "مكنسة كهربائية روبوتية من إيكوفاكس بشفط 15000 باسكال و زيرو تانجل 2.0 و كاميرا فيديو مباشر للسجاد تعمل بالبطارية",
+      "product_key": [
+        "مكنسه",
+        "كهرباييه",
+        "روبوتيه",
+        "من",
+        "ايكوفاكس"
+      ],
+      "url": "https://www.amazon.sa/dp/B0F4WL1YKB?tag=pmme06-21",
+      "price": 1848.99,
+      "was_price": 4799.0
     }
   ],
   "last_draft": {
-    "asin": "B0CH3BHJS4",
-    "template": 5,
+    "asin": "B0F4WL1YKB",
+    "template": 4,
     "cta": null,
-    "product_type": null,
-    "discount_percent": 31,
-    "name": "أداة تلبيس أحذية طويلة للغاية من زوميك",
-    "title": "أداة تلبيس أحذية طويلة للغاية ومعدنية بطول 72 سم - عصا مساعدة بمقبض طويل لارتداء الأحذية للرجال والنساء وكبار السن والأطفال من زوميك | Stainless Steel Shoe Helper Stick, Long Handled Shoe Spoon, Wear Shoes Tool for Boots, Home Use, Protect Shoes Heel",
-    "url": "https://www.amazon.sa/dp/B0CH3BHJS4?tag=pmme06-21",
-    "fee_bucket": "luggage_apparel_shoes",
-    "fee_rate": 0.09,
-    "estimated_commission": 5.5791,
-    "ts": "2026-12-27T12:40:41+00:00",
+    "product_type": "ROBOTIC_VACUUM_CLEANER",
+    "discount_percent": 61,
+    "name": "مكنسة كهربائية روبوتية من إيكوفاكس",
+    "title": "مكنسة كهربائية روبوتية من إيكوفاكس بشفط 15000 باسكال و زيرو تانجل 2.0 و كاميرا فيديو مباشر للسجاد تعمل بالبطارية",
+    "url": "https://www.amazon.sa/dp/B0F4WL1YKB?tag=pmme06-21",
+    "fee_bucket": "home_grocery_outdoor_appliances_pets_toys",
+    "fee_rate": 0.04,
+    "estimated_commission": 73.9596,
+    "ts": "2026-12-27T13:40:26+00:00",
     "promo_codes": [
-      "APPX30",
-      "NEW20"
+      "NEW20",
+      "APPX30"
     ],
-    "promo_line": "🎟️ كود إضافي: <b>APPX30</b> (التطبيق، 10% حتى 30 ⃁) و<b>NEW20</b> (للعملاء الجدد، 20% حتى 30 ⃁)",
-    "price": 61.99,
-    "was_price": 89.99
+    "promo_line": "🎟️ كود إضافي: <b>NEW20</b> (للعملاء الجدد، 20% حتى 30 ⃁) و<b>APPX30</b> (التطبيق، 10% حتى 30 ⃁)",
+    "price": 1848.99,
+    "was_price": 4799.0
   },
-  "last_template": 5,
-  "last_type": "COFFEE_MAKER",
-  "last_fee_bucket": "luggage_apparel_shoes"
+  "last_template": 4,
+  "last_type": "ROBOTIC_VACUUM_CLEANER",
+  "last_fee_bucket": "home_grocery_outdoor_appliances_pets_toys"
 }
