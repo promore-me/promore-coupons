@@ -11644,30 +11644,49 @@
       "url": "https://www.amazon.sa/dp/B0CP26R28G?tag=pmme06-21",
       "price": 98.99,
       "was_price": 129.99
+    },
+    {
+      "asin": "B0BKWN6MYN",
+      "ts": "2026-12-27T19:30:45+00:00",
+      "discount_percent": 46,
+      "name": "بوس حذاء رياضي للرجال من جوناه_ران_sdtx 10252308",
+      "title": "بوس حذاء رياضي للرجال من جوناه_ران_sdtx 10252308 01",
+      "product_key": [
+        "بوس",
+        "حذاء",
+        "رياضي",
+        "للرجال",
+        "من",
+        "جوناه_ران_sdtx",
+        "10252308"
+      ],
+      "url": "https://www.amazon.sa/dp/B0BKWN6MYN?tag=pmme06-21",
+      "price": 598.5,
+      "was_price": 1100.0
     }
   ],
   "last_draft": {
-    "asin": "B0CP26R28G",
-    "template": 1,
+    "asin": "B0BKWN6MYN",
+    "template": 6,
     "cta": null,
     "product_type": null,
-    "discount_percent": 24,
-    "name": "قميص رسمي ستريتش كاجوال بقصة ضيقة من كوفاندي",
-    "title": "قميص رسمي ستريتش كاجوال بقصة ضيقة بدون تجاعيد وأكمام طويلة وياقة مثبتة بأزرار للرجال من كوفاندي",
-    "url": "https://www.amazon.sa/dp/B0CP26R28G?tag=pmme06-21",
-    "fee_bucket": "electronics_pc_wireless_camera_video_games_giftcard",
-    "fee_rate": 0.02,
-    "estimated_commission": 1.9798,
-    "ts": "2026-12-27T19:15:41+00:00",
+    "discount_percent": 46,
+    "name": "بوس حذاء رياضي للرجال من جوناه_ران_sdtx 10252308",
+    "title": "بوس حذاء رياضي للرجال من جوناه_ران_sdtx 10252308 01",
+    "url": "https://www.amazon.sa/dp/B0BKWN6MYN?tag=pmme06-21",
+    "fee_bucket": "luggage_apparel_shoes",
+    "fee_rate": 0.09,
+    "estimated_commission": 53.865,
+    "ts": "2026-12-27T19:30:43+00:00",
     "promo_codes": [
-      "NEW20",
-      "APPX30"
+      "APPX30",
+      "NEW20"
     ],
-    "promo_line": "🎟️ كود إضافي: <b>NEW20</b> (للعملاء الجدد، 20% حتى 30 ⃁) و<b>APPX30</b> (التطبيق، 10% حتى 30 ⃁)",
-    "price": 98.99,
-    "was_price": 129.99
+    "promo_line": "🎟️ كود إضافي: <b>APPX30</b> (التطبيق، 10% حتى 30 ⃁) و<b>NEW20</b> (للعملاء الجدد، 20% حتى 30 ⃁)",
+    "price": 598.5,
+    "was_price": 1100.0
   },
-  "last_template": 1,
+  "last_template": 6,
   "last_type": "MONITOR",
-  "last_fee_bucket": "electronics_pc_wireless_camera_video_games_giftcard"
+  "last_fee_bucket": "luggage_apparel_shoes"
 }
