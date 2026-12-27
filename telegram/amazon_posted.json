@@ -11604,30 +11604,50 @@
       "url": "https://www.amazon.sa/dp/B0DSCQK4XD?tag=pmme06-21",
       "price": 589.0,
       "was_price": 829.0
+    },
+    {
+      "asin": "B0D79PBF93",
+      "ts": "2026-12-27T18:15:08+00:00",
+      "discount_percent": 39,
+      "name": "حذاء رياضي جل-كومولوس 27 للرجال من اسيكس",
+      "title": "حذاء رياضي جل-كومولوس 27 للرجال من اسيكس",
+      "product_key": [
+        "حذاء",
+        "رياضي",
+        "جل",
+        "كومولوس",
+        "27",
+        "للرجال",
+        "من",
+        "اسيكس"
+      ],
+      "url": "https://www.amazon.sa/dp/B0D79PBF93?tag=pmme06-21",
+      "price": 417.05,
+      "was_price": 685.0
     }
   ],
   "last_draft": {
-    "asin": "B0DSCQK4XD",
-    "template": 1,
+    "asin": "B0D79PBF93",
+    "template": 0,
     "cta": null,
     "product_type": null,
-    "discount_percent": 29,
-    "name": "نايك حذاء ميكون 10 للرجال",
-    "title": "نايك حذاء ميكون 10 للرجال | أحذية تدريب كروس",
-    "url": "https://www.amazon.sa/dp/B0DSCQK4XD?tag=pmme06-21",
+    "discount_percent": 39,
+    "name": "حذاء رياضي جل-كومولوس 27 للرجال من اسيكس",
+    "title": "حذاء رياضي جل-كومولوس 27 للرجال من اسيكس",
+    "url": "https://www.amazon.sa/dp/B0D79PBF93?tag=pmme06-21",
     "fee_bucket": "luggage_apparel_shoes",
     "fee_rate": 0.09,
-    "estimated_commission": 53.01,
-    "ts": "2026-12-27T17:45:07+00:00",
+    "estimated_commission": 37.5345,
+    "ts": "2026-12-27T18:15:07+00:00",
     "promo_codes": [
-      "NEW20",
-      "APPX30"
+      "APPX30",
+      "NEW20"
     ],
-    "promo_line": "🎟️ كود إضافي: <b>NEW20</b> (للعملاء الجدد، 20% حتى 30 ⃁) و<b>APPX30</b> (التطبيق، 10% حتى 30 ⃁)",
-    "price": 589.0,
-    "was_price": 829.0
+    "promo_line": "🎟️ كود إضافي: <b>APPX30</b> (التطبيق، 10% حتى 30 ⃁) و<b>NEW20</b> (للعملاء الجدد، 20% حتى 30 ⃁)",
+    "price": 417.05,
+    "was_price": 685.0
   },
-  "last_template": 1,
+  "last_template": 0,
   "last_type": "MONITOR",
   "last_fee_bucket": "luggage_apparel_shoes"
 }
