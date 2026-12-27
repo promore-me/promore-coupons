@@ -11419,30 +11419,49 @@
       "asin": "B0DHSBBV6R",
       "ts": "2026-12-27T12:30:05+03:00",
       "message_id": 3416
+    },
+    {
+      "asin": "B0CH3BHJS4",
+      "ts": "2026-12-27T12:40:42+00:00",
+      "discount_percent": 31,
+      "name": "أداة تلبيس أحذية طويلة للغاية من زوميك",
+      "title": "أداة تلبيس أحذية طويلة للغاية ومعدنية بطول 72 سم - عصا مساعدة بمقبض طويل لارتداء الأحذية للرجال والنساء وكبار السن والأطفال من زوميك | Stainless Steel Shoe Helper Stick, Long Handled Shoe Spoon, Wear Shoes Tool for Boots, Home Use, Protect Shoes Heel",
+      "product_key": [
+        "اداه",
+        "تلبيس",
+        "احذيه",
+        "طويله",
+        "للغايه",
+        "من",
+        "زوميك"
+      ],
+      "url": "https://www.amazon.sa/dp/B0CH3BHJS4?tag=pmme06-21",
+      "price": 61.99,
+      "was_price": 89.99
     }
   ],
   "last_draft": {
-    "asin": "B0CNP2ZQNW",
-    "template": 3,
+    "asin": "B0CH3BHJS4",
+    "template": 5,
     "cta": null,
-    "product_type": "COFFEE_MAKER",
-    "discount_percent": 19,
-    "name": "هيبريو مطحنة اسبريسو جي 5 بجرعة واحدة",
-    "title": "هيبريو مطحنة اسبريسو جي 5 بجرعة واحدة مع نتوءات مخروطية، كوب جرعات مغناطيسي، هيكل معدني، تعديل سرعة مزدوجة، اعدادات طحن دقيقة 36 خطوة - لاواني الاسبريسو والموكا والقهوة بالتنقيط",
-    "url": "https://www.amazon.sa/dp/B0CNP2ZQNW?tag=pmme06-21",
-    "fee_bucket": "home_grocery_outdoor_appliances_pets_toys",
-    "fee_rate": 0.04,
-    "estimated_commission": 21.0236,
-    "ts": "2026-12-27T11:40:05+00:00",
+    "product_type": null,
+    "discount_percent": 31,
+    "name": "أداة تلبيس أحذية طويلة للغاية من زوميك",
+    "title": "أداة تلبيس أحذية طويلة للغاية ومعدنية بطول 72 سم - عصا مساعدة بمقبض طويل لارتداء الأحذية للرجال والنساء وكبار السن والأطفال من زوميك | Stainless Steel Shoe Helper Stick, Long Handled Shoe Spoon, Wear Shoes Tool for Boots, Home Use, Protect Shoes Heel",
+    "url": "https://www.amazon.sa/dp/B0CH3BHJS4?tag=pmme06-21",
+    "fee_bucket": "luggage_apparel_shoes",
+    "fee_rate": 0.09,
+    "estimated_commission": 5.5791,
+    "ts": "2026-12-27T12:40:41+00:00",
     "promo_codes": [
-      "NEW20",
-      "APPX30"
+      "APPX30",
+      "NEW20"
     ],
-    "promo_line": "🎟️ كود إضافي: <b>NEW20</b> (للعملاء الجدد، 20% حتى 30 ⃁) و<b>APPX30</b> (التطبيق، 10% حتى 30 ⃁)",
-    "price": 525.59,
-    "was_price": 650.99
+    "promo_line": "🎟️ كود إضافي: <b>APPX30</b> (التطبيق، 10% حتى 30 ⃁) و<b>NEW20</b> (للعملاء الجدد، 20% حتى 30 ⃁)",
+    "price": 61.99,
+    "was_price": 89.99
   },
-  "last_template": 3,
+  "last_template": 5,
   "last_type": "COFFEE_MAKER",
-  "last_fee_bucket": "home_grocery_outdoor_appliances_pets_toys"
+  "last_fee_bucket": "luggage_apparel_shoes"
 }
