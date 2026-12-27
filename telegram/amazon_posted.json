@@ -11683,30 +11683,46 @@
       "url": "https://www.amazon.sa/dp/B0D8N1R785?tag=pmme06-21",
       "price": 513.52,
       "was_price": 795.0
+    },
+    {
+      "asin": "B009F72YUI",
+      "ts": "2026-12-27T20:15:45+00:00",
+      "discount_percent": 66,
+      "name": "كيو في العناية بالبشرة",
+      "title": "كيو في العناية بالبشرة 100 غرام",
+      "product_key": [
+        "كيو",
+        "في",
+        "العنايه",
+        "بالبشره"
+      ],
+      "url": "https://www.amazon.sa/dp/B009F72YUI?tag=pmme06-21",
+      "price": 29.0,
+      "was_price": 86.25
     }
   ],
   "last_draft": {
-    "asin": "B0D8N1R785",
-    "template": 5,
+    "asin": "B009F72YUI",
+    "template": 3,
     "cta": null,
-    "product_type": null,
-    "discount_percent": 35,
-    "name": "حذاء رياضي جراند برو لوكس من كول هان",
-    "title": "حذاء رياضي جراند برو لوكس سهل الارتداء للرجال من كول هان | أحذية كاجوال",
-    "url": "https://www.amazon.sa/dp/B0D8N1R785?tag=pmme06-21",
-    "fee_bucket": "electronics_pc_wireless_camera_video_games_giftcard",
-    "fee_rate": 0.02,
-    "estimated_commission": 10.2704,
-    "ts": "2026-12-27T20:00:44+00:00",
+    "product_type": "SKIN_MOISTURIZER",
+    "discount_percent": 66,
+    "name": "كيو في العناية بالبشرة",
+    "title": "كيو في العناية بالبشرة 100 غرام",
+    "url": "https://www.amazon.sa/dp/B009F72YUI?tag=pmme06-21",
+    "fee_bucket": "baby_beauty_health_sports_auto",
+    "fee_rate": 0.07,
+    "estimated_commission": 2.03,
+    "ts": "2026-12-27T20:15:44+00:00",
     "promo_codes": [
-      "NEW20",
-      "APPX30"
+      "APPX30",
+      "NEW20"
     ],
-    "promo_line": "🎟️ كود إضافي: <b>NEW20</b> (للعملاء الجدد، 20% حتى 30 ⃁) و<b>APPX30</b> (التطبيق، 10% حتى 30 ⃁)",
-    "price": 513.52,
-    "was_price": 795.0
+    "promo_line": "🎟️ كود إضافي: <b>APPX30</b> (التطبيق، 10% حتى 30 ⃁) و<b>NEW20</b> (للعملاء الجدد، 20% حتى 30 ⃁)",
+    "price": 29.0,
+    "was_price": 86.25
   },
-  "last_template": 5,
-  "last_type": "MONITOR",
-  "last_fee_bucket": "electronics_pc_wireless_camera_video_games_giftcard"
+  "last_template": 3,
+  "last_type": "SKIN_MOISTURIZER",
+  "last_fee_bucket": "baby_beauty_health_sports_auto"
 }
