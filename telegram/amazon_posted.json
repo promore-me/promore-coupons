@@ -11663,30 +11663,50 @@
       "url": "https://www.amazon.sa/dp/B0BKWN6MYN?tag=pmme06-21",
       "price": 598.5,
       "was_price": 1100.0
+    },
+    {
+      "asin": "B0D8N1R785",
+      "ts": "2026-12-27T20:00:46+00:00",
+      "discount_percent": 35,
+      "name": "حذاء رياضي جراند برو لوكس من كول هان",
+      "title": "حذاء رياضي جراند برو لوكس سهل الارتداء للرجال من كول هان | أحذية كاجوال",
+      "product_key": [
+        "حذاء",
+        "رياضي",
+        "جراند",
+        "برو",
+        "لوكس",
+        "من",
+        "كول",
+        "هان"
+      ],
+      "url": "https://www.amazon.sa/dp/B0D8N1R785?tag=pmme06-21",
+      "price": 513.52,
+      "was_price": 795.0
     }
   ],
   "last_draft": {
-    "asin": "B0BKWN6MYN",
-    "template": 6,
+    "asin": "B0D8N1R785",
+    "template": 5,
     "cta": null,
     "product_type": null,
-    "discount_percent": 46,
-    "name": "بوس حذاء رياضي للرجال من جوناه_ران_sdtx 10252308",
-    "title": "بوس حذاء رياضي للرجال من جوناه_ران_sdtx 10252308 01",
-    "url": "https://www.amazon.sa/dp/B0BKWN6MYN?tag=pmme06-21",
-    "fee_bucket": "luggage_apparel_shoes",
-    "fee_rate": 0.09,
-    "estimated_commission": 53.865,
-    "ts": "2026-12-27T19:30:43+00:00",
+    "discount_percent": 35,
+    "name": "حذاء رياضي جراند برو لوكس من كول هان",
+    "title": "حذاء رياضي جراند برو لوكس سهل الارتداء للرجال من كول هان | أحذية كاجوال",
+    "url": "https://www.amazon.sa/dp/B0D8N1R785?tag=pmme06-21",
+    "fee_bucket": "electronics_pc_wireless_camera_video_games_giftcard",
+    "fee_rate": 0.02,
+    "estimated_commission": 10.2704,
+    "ts": "2026-12-27T20:00:44+00:00",
     "promo_codes": [
-      "APPX30",
-      "NEW20"
+      "NEW20",
+      "APPX30"
     ],
-    "promo_line": "🎟️ كود إضافي: <b>APPX30</b> (التطبيق، 10% حتى 30 ⃁) و<b>NEW20</b> (للعملاء الجدد، 20% حتى 30 ⃁)",
-    "price": 598.5,
-    "was_price": 1100.0
+    "promo_line": "🎟️ كود إضافي: <b>NEW20</b> (للعملاء الجدد، 20% حتى 30 ⃁) و<b>APPX30</b> (التطبيق، 10% حتى 30 ⃁)",
+    "price": 513.52,
+    "was_price": 795.0
   },
-  "last_template": 6,
+  "last_template": 5,
   "last_type": "MONITOR",
-  "last_fee_bucket": "luggage_apparel_shoes"
+  "last_fee_bucket": "electronics_pc_wireless_camera_video_games_giftcard"
 }
