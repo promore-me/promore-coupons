@@ -15874,6 +15874,18 @@
       "message_id": 3421,
       "event_id": null,
       "ts": "2026-12-27T13:45:05+03:00"
+    },
+    "2026-12-27T14:00": {
+      "kind": "coupon",
+      "role": null,
+      "source": null,
+      "asin": null,
+      "product_id": null,
+      "store_key": "crocs",
+      "code": null,
+      "message_id": 3422,
+      "event_id": null,
+      "ts": "2026-12-27T14:00:05+03:00"
     }
   },
   "campaigns": {
