@@ -15806,6 +15806,18 @@
       "message_id": 3414,
       "event_id": null,
       "ts": "2026-12-27T12:15:05+03:00"
+    },
+    "2026-12-27T12:30": {
+      "kind": "amazon",
+      "role": null,
+      "source": null,
+      "asin": "B0FP152SJW",
+      "product_id": null,
+      "store_key": null,
+      "code": null,
+      "message_id": 3415,
+      "event_id": null,
+      "ts": "2026-12-27T12:30:05+03:00"
     }
   },
   "campaigns": {
