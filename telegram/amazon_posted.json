@@ -11260,30 +11260,48 @@
       "url": "https://www.amazon.sa/dp/B0DWFQ21HN?tag=pmme06-21",
       "price": 508.0,
       "was_price": 635.0
+    },
+    {
+      "asin": "B0GPRCPD4C",
+      "ts": "2026-12-27T06:40:28+00:00",
+      "discount_percent": 46,
+      "name": "نايك حذاء داون شيفتر 14 للرجال",
+      "title": "نايك حذاء داون شيفتر 14 للرجال",
+      "product_key": [
+        "نايك",
+        "حذاء",
+        "داون",
+        "شيفتر",
+        "14",
+        "للرجال"
+      ],
+      "url": "https://www.amazon.sa/dp/B0GPRCPD4C?tag=pmme06-21",
+      "price": 230.0,
+      "was_price": 429.0
     }
   ],
   "last_draft": {
-    "asin": "B0DWFQ21HN",
-    "template": 0,
+    "asin": "B0GPRCPD4C",
+    "template": 2,
     "cta": null,
     "product_type": null,
-    "discount_percent": 20,
-    "name": "شنطة كتف اريا للنساء من JW PEI",
-    "title": "شنطة كتف اريا للنساء من JW PEI",
-    "url": "https://www.amazon.sa/dp/B0DWFQ21HN?tag=pmme06-21",
+    "discount_percent": 46,
+    "name": "نايك حذاء داون شيفتر 14 للرجال",
+    "title": "نايك حذاء داون شيفتر 14 للرجال",
+    "url": "https://www.amazon.sa/dp/B0GPRCPD4C?tag=pmme06-21",
     "fee_bucket": "luggage_apparel_shoes",
     "fee_rate": 0.09,
-    "estimated_commission": 45.72,
-    "ts": "2026-12-26T21:35:52+00:00",
+    "estimated_commission": 20.7,
+    "ts": "2026-12-27T06:40:27+00:00",
     "promo_codes": [
-      "NEW20",
-      "APPX30"
+      "APPX30",
+      "NEW20"
     ],
-    "promo_line": "🎟️ كود إضافي: <b>NEW20</b> (للعملاء الجدد، 20% حتى 30 ⃁) و<b>APPX30</b> (التطبيق، 10% حتى 30 ⃁)",
-    "price": 508.0,
-    "was_price": 635.0
+    "promo_line": "🎟️ كود إضافي: <b>APPX30</b> (التطبيق، 10% حتى 30 ⃁) و<b>NEW20</b> (للعملاء الجدد، 20% حتى 30 ⃁)",
+    "price": 230.0,
+    "was_price": 429.0
   },
-  "last_template": 0,
+  "last_template": 2,
   "last_type": "AMAZON_BOOK_READER",
   "last_fee_bucket": "luggage_apparel_shoes"
 }
