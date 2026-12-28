@@ -16746,6 +16746,18 @@
       "message_id": 3503,
       "event_id": null,
       "ts": "2026-12-28T19:15:05+03:00"
+    },
+    "2026-12-28T19:30": {
+      "kind": "coupon",
+      "role": null,
+      "source": null,
+      "asin": null,
+      "product_id": null,
+      "store_key": "vogacloset",
+      "code": "FRB",
+      "message_id": 3504,
+      "event_id": null,
+      "ts": "2026-12-28T19:30:05+03:00"
     }
   },
   "campaigns": {
