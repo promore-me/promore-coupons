@@ -12091,30 +12091,50 @@
       "url": "https://www.amazon.sa/dp/B0DWFNM77Z?tag=pmme06-21",
       "price": 539.75,
       "was_price": 635.0
+    },
+    {
+      "asin": "B0D47191F5",
+      "ts": "2026-12-28T17:45:09+00:00",
+      "discount_percent": 15,
+      "name": "شنطة ثيا بمقبض علوي للنساء من JW PEI",
+      "title": "شنطة ثيا بمقبض علوي للنساء من JW PEI",
+      "product_key": [
+        "شنطه",
+        "ثيا",
+        "بمقبض",
+        "علوي",
+        "للنساء",
+        "من",
+        "jw",
+        "pei"
+      ],
+      "url": "https://www.amazon.sa/dp/B0D47191F5?tag=pmme06-21",
+      "price": 331.5,
+      "was_price": 390.0
     }
   ],
   "last_draft": {
-    "asin": "B0DWFNM77Z",
-    "template": 6,
+    "asin": "B0D47191F5",
+    "template": 0,
     "cta": null,
     "product_type": null,
     "discount_percent": 15,
-    "name": "شنطة يد توت من جيه دبليو بي اي",
-    "title": "شنطة يد توت ايلورا منسوجة للنساء من جيه دبليو بي اي آي.",
-    "url": "https://www.amazon.sa/dp/B0DWFNM77Z?tag=pmme06-21",
+    "name": "شنطة ثيا بمقبض علوي للنساء من JW PEI",
+    "title": "شنطة ثيا بمقبض علوي للنساء من JW PEI",
+    "url": "https://www.amazon.sa/dp/B0D47191F5?tag=pmme06-21",
     "fee_bucket": "luggage_apparel_shoes",
     "fee_rate": 0.09,
-    "estimated_commission": 48.5775,
-    "ts": "2026-12-28T17:15:05+00:00",
+    "estimated_commission": 29.835,
+    "ts": "2026-12-28T17:45:08+00:00",
     "promo_codes": [
-      "APPX30",
-      "NEW20"
+      "NEW20",
+      "APPX30"
     ],
-    "promo_line": "🎟️ كود إضافي: <b>APPX30</b> (التطبيق، 10% حتى 30 ⃁) و<b>NEW20</b> (للعملاء الجدد، 20% حتى 30 ⃁)",
-    "price": 539.75,
-    "was_price": 635.0
+    "promo_line": "🎟️ كود إضافي: <b>NEW20</b> (للعملاء الجدد، 20% حتى 30 ⃁) و<b>APPX30</b> (التطبيق، 10% حتى 30 ⃁)",
+    "price": 331.5,
+    "was_price": 390.0
   },
-  "last_template": 6,
+  "last_template": 0,
   "last_type": "CHAIR",
   "last_fee_bucket": "luggage_apparel_shoes"
 }
