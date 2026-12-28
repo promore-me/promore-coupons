@@ -11859,30 +11859,49 @@
       "url": "https://www.amazon.sa/dp/B0F4QW53ZQ?tag=pmme06-21",
       "price": 914.0,
       "was_price": 1499.0
+    },
+    {
+      "asin": "B0D77N24DN",
+      "ts": "2026-12-28T10:35:07+00:00",
+      "discount_percent": 49,
+      "name": "ساعة Strike من بوس للرجال بحركة كوارتز",
+      "title": "ساعة Strike من بوس للرجال بحركة كوارتز وثلاثة عقارب وسوار من ستانلس ستيل",
+      "product_key": [
+        "ساعه",
+        "strike",
+        "من",
+        "بوس",
+        "للرجال",
+        "بحركه",
+        "كوارتز"
+      ],
+      "url": "https://www.amazon.sa/dp/B0D77N24DN?tag=pmme06-21",
+      "price": 629.85,
+      "was_price": 1230.0
     }
   ],
   "last_draft": {
-    "asin": "B0F4QW53ZQ",
-    "template": 3,
+    "asin": "B0D77N24DN",
+    "template": 4,
     "cta": null,
-    "product_type": "CHAIR",
-    "discount_percent": 39,
-    "name": "كرسي ألعاب من إيفوماو للمكتب والألعاب والعمل إرجونومي",
-    "title": "كرسي ألعاب من إيفوماو للمكتب والألعاب والعمل إرجونومي قابل للاستلقاء مع مسند قدم، مصنوع من القماش، باللون الأسود | Pocket spring office chair, 14.5 cm seat, 400 lb capacity, 90°–135° recline, footrest, 3.5-inch adjustable arms.",
-    "url": "https://www.amazon.sa/dp/B0F4QW53ZQ?tag=pmme06-21",
-    "fee_bucket": "furniture_music_office_tools",
-    "fee_rate": 0.05,
-    "estimated_commission": 45.7,
-    "ts": "2026-12-28T09:50:07+00:00",
+    "product_type": null,
+    "discount_percent": 49,
+    "name": "ساعة Strike من بوس للرجال بحركة كوارتز",
+    "title": "ساعة Strike من بوس للرجال بحركة كوارتز وثلاثة عقارب وسوار من ستانلس ستيل",
+    "url": "https://www.amazon.sa/dp/B0D77N24DN?tag=pmme06-21",
+    "fee_bucket": "book_jewelry_watch",
+    "fee_rate": 0.08,
+    "estimated_commission": 50.388,
+    "ts": "2026-12-28T10:35:05+00:00",
     "promo_codes": [
-      "APPX30",
-      "NEW20"
+      "NEW20",
+      "APPX30"
     ],
-    "promo_line": "🎟️ كود إضافي: <b>APPX30</b> (التطبيق، 10% حتى 30 ⃁) و<b>NEW20</b> (للعملاء الجدد، 20% حتى 30 ⃁)",
-    "price": 914.0,
-    "was_price": 1499.0
+    "promo_line": "🎟️ كود إضافي: <b>NEW20</b> (للعملاء الجدد، 20% حتى 30 ⃁) و<b>APPX30</b> (التطبيق، 10% حتى 30 ⃁)",
+    "price": 629.85,
+    "was_price": 1230.0
   },
-  "last_template": 3,
+  "last_template": 4,
   "last_type": "CHAIR",
-  "last_fee_bucket": "furniture_music_office_tools"
+  "last_fee_bucket": "book_jewelry_watch"
 }
