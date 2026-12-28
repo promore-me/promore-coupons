@@ -11955,30 +11955,50 @@
       "url": "https://www.amazon.sa/dp/B0CTWWQNBD?tag=pmme06-21",
       "price": 67.99,
       "was_price": 93.99
+    },
+    {
+      "asin": "B09SHCVRQM",
+      "ts": "2026-12-28T14:00:44+00:00",
+      "discount_percent": 15,
+      "name": "شنطة كتف ليلي من جيه دبليو بي اي",
+      "title": "شنطة كتف ليلي للنساء من جيه دبليو بي اي اي",
+      "product_key": [
+        "شنطه",
+        "كتف",
+        "ليلي",
+        "من",
+        "جيه",
+        "دبليو",
+        "بي",
+        "اي"
+      ],
+      "url": "https://www.amazon.sa/dp/B09SHCVRQM?tag=pmme06-21",
+      "price": 249.9,
+      "was_price": 294.0
     }
   ],
   "last_draft": {
-    "asin": "B0CTWWQNBD",
-    "template": 3,
+    "asin": "B09SHCVRQM",
+    "template": 0,
     "cta": null,
     "product_type": null,
-    "discount_percent": 28,
-    "name": "محول قابس السفر العالمي من تيسان",
-    "title": "محول قابس السفر العالمي من تيسان مع 2 USB A و3 USB C للاتحاد الاوروبي | International Travel Adapter for EU, UK, USA, AU, Power Socket Charger for Multi Countries(Type C, G, A, I)",
-    "url": "https://www.amazon.sa/dp/B0CTWWQNBD?tag=pmme06-21",
-    "fee_bucket": "all_other",
-    "fee_rate": 0.08,
-    "estimated_commission": 5.4392,
-    "ts": "2026-12-28T13:00:42+00:00",
+    "discount_percent": 15,
+    "name": "شنطة كتف ليلي من جيه دبليو بي اي",
+    "title": "شنطة كتف ليلي للنساء من جيه دبليو بي اي اي",
+    "url": "https://www.amazon.sa/dp/B09SHCVRQM?tag=pmme06-21",
+    "fee_bucket": "luggage_apparel_shoes",
+    "fee_rate": 0.09,
+    "estimated_commission": 22.491,
+    "ts": "2026-12-28T14:00:43+00:00",
     "promo_codes": [
-      "NEW20",
-      "APPX30"
+      "APPX30",
+      "NEW20"
     ],
-    "promo_line": "🎟️ كود إضافي: <b>NEW20</b> (للعملاء الجدد، 20% حتى 30 ⃁) و<b>APPX30</b> (التطبيق، 10% حتى 30 ⃁)",
-    "price": 67.99,
-    "was_price": 93.99
+    "promo_line": "🎟️ كود إضافي: <b>APPX30</b> (التطبيق، 10% حتى 30 ⃁) و<b>NEW20</b> (للعملاء الجدد، 20% حتى 30 ⃁)",
+    "price": 249.9,
+    "was_price": 294.0
   },
-  "last_template": 3,
+  "last_template": 0,
   "last_type": "WEARABLE_COMPUTER",
-  "last_fee_bucket": "all_other"
+  "last_fee_bucket": "luggage_apparel_shoes"
 }
