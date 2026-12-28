@@ -16894,6 +16894,18 @@
       "message_id": 3519,
       "event_id": null,
       "ts": "2026-12-28T22:30:05+03:00"
+    },
+    "2026-12-28T22:45": {
+      "kind": "amazon",
+      "role": null,
+      "source": null,
+      "asin": "B0F4QXKWZ9",
+      "product_id": null,
+      "store_key": null,
+      "code": null,
+      "message_id": 3520,
+      "event_id": null,
+      "ts": "2026-12-28T22:45:05+03:00"
     }
   },
   "campaigns": {
