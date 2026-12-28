@@ -16658,6 +16658,18 @@
       "message_id": 3495,
       "event_id": null,
       "ts": "2026-12-28T17:15:05+03:00"
+    },
+    "2026-12-28T17:30": {
+      "kind": "coupon",
+      "role": null,
+      "source": null,
+      "asin": null,
+      "product_id": null,
+      "store_key": "namshi",
+      "code": "NM553",
+      "message_id": 3496,
+      "event_id": null,
+      "ts": "2026-12-28T17:30:05+03:00"
     }
   },
   "campaigns": {
