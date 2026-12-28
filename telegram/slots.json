@@ -16394,6 +16394,18 @@
       "message_id": 3470,
       "event_id": null,
       "ts": "2026-12-28T10:40:05+03:00"
+    },
+    "2026-12-28T11:00": {
+      "kind": "aliexpress",
+      "role": null,
+      "source": null,
+      "asin": null,
+      "product_id": "1005007956125217",
+      "store_key": null,
+      "code": null,
+      "message_id": 3471,
+      "event_id": null,
+      "ts": "2026-12-28T11:00:05+03:00"
     }
   },
   "campaigns": {
