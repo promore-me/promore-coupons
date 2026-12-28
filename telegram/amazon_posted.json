@@ -11699,30 +11699,50 @@
       "url": "https://www.amazon.sa/dp/B009F72YUI?tag=pmme06-21",
       "price": 29.0,
       "was_price": 86.25
+    },
+    {
+      "asin": "B0DYDRNNVX",
+      "ts": "2026-12-28T05:30:46+00:00",
+      "discount_percent": 45,
+      "name": "حذاء فيرتو برقبة طويلة للرجال من ذا نورث",
+      "title": "حذاء فيرتو برقبة طويلة للرجال من ذا نورث فيس",
+      "product_key": [
+        "حذاء",
+        "فيرتو",
+        "برقبه",
+        "طويله",
+        "للرجال",
+        "من",
+        "ذا",
+        "نورث"
+      ],
+      "url": "https://www.amazon.sa/dp/B0DYDRNNVX?tag=pmme06-21",
+      "price": 606.77,
+      "was_price": 1099.4
     }
   ],
   "last_draft": {
-    "asin": "B009F72YUI",
-    "template": 3,
+    "asin": "B0DYDRNNVX",
+    "template": 0,
     "cta": null,
-    "product_type": "SKIN_MOISTURIZER",
-    "discount_percent": 66,
-    "name": "كيو في العناية بالبشرة",
-    "title": "كيو في العناية بالبشرة 100 غرام",
-    "url": "https://www.amazon.sa/dp/B009F72YUI?tag=pmme06-21",
-    "fee_bucket": "baby_beauty_health_sports_auto",
-    "fee_rate": 0.07,
-    "estimated_commission": 2.03,
-    "ts": "2026-12-27T20:15:44+00:00",
+    "product_type": null,
+    "discount_percent": 45,
+    "name": "حذاء فيرتو برقبة طويلة للرجال من ذا نورث",
+    "title": "حذاء فيرتو برقبة طويلة للرجال من ذا نورث فيس",
+    "url": "https://www.amazon.sa/dp/B0DYDRNNVX?tag=pmme06-21",
+    "fee_bucket": "luggage_apparel_shoes",
+    "fee_rate": 0.09,
+    "estimated_commission": 54.6093,
+    "ts": "2026-12-28T05:30:45+00:00",
     "promo_codes": [
-      "APPX30",
-      "NEW20"
+      "NEW20",
+      "APPX30"
     ],
-    "promo_line": "🎟️ كود إضافي: <b>APPX30</b> (التطبيق، 10% حتى 30 ⃁) و<b>NEW20</b> (للعملاء الجدد، 20% حتى 30 ⃁)",
-    "price": 29.0,
-    "was_price": 86.25
+    "promo_line": "🎟️ كود إضافي: <b>NEW20</b> (للعملاء الجدد، 20% حتى 30 ⃁) و<b>APPX30</b> (التطبيق، 10% حتى 30 ⃁)",
+    "price": 606.77,
+    "was_price": 1099.4
   },
-  "last_template": 3,
+  "last_template": 0,
   "last_type": "SKIN_MOISTURIZER",
-  "last_fee_bucket": "baby_beauty_health_sports_auto"
+  "last_fee_bucket": "luggage_apparel_shoes"
 }
