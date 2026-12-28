@@ -12034,30 +12034,48 @@
       "url": "https://www.amazon.sa/dp/B0D9ZP71J2?tag=pmme06-21",
       "price": 516.0,
       "was_price": 775.0
+    },
+    {
+      "asin": "B0CMRXGRYP",
+      "ts": "2026-12-28T16:15:29+00:00",
+      "discount_percent": 34,
+      "name": "كولومبيا جاكيت هيفينلي بغطاء للرأس للنساء",
+      "title": "كولومبيا جاكيت هيفينلي بغطاء للرأس للنساء",
+      "product_key": [
+        "كولومبيا",
+        "جاكيت",
+        "هيفينلي",
+        "بغطاء",
+        "للراس",
+        "للنساء"
+      ],
+      "url": "https://www.amazon.sa/dp/B0CMRXGRYP?tag=pmme06-21",
+      "price": 329.0,
+      "was_price": 499.0
     }
   ],
   "last_draft": {
-    "asin": "B0D9ZP71J2",
-    "template": 5,
+    "asin": "B0CMRXGRYP",
+    "template": 0,
     "cta": null,
     "product_type": null,
-    "discount_percent": 33,
-    "name": "نظارة شمسية بيضاوية للنساء Rb3749 من راي-بان",
-    "title": "نظارة شمسية بيضاوية للنساء Rb3749 من راي-بان",
-    "url": "https://www.amazon.sa/dp/B0D9ZP71J2?tag=pmme06-21",
-    "fee_bucket": "all_other",
-    "fee_rate": 0.08,
-    "estimated_commission": 41.28,
-    "ts": "2026-12-28T15:15:05+00:00",
+    "discount_percent": 34,
+    "name": "كولومبيا جاكيت هيفينلي بغطاء للرأس للنساء",
+    "title": "كولومبيا جاكيت هيفينلي بغطاء للرأس للنساء",
+    "url": "https://www.amazon.sa/dp/B0CMRXGRYP?tag=pmme06-21",
+    "fee_bucket": "luggage_apparel_shoes",
+    "fee_rate": 0.09,
+    "estimated_commission": 29.61,
+    "ts": "2026-12-28T16:15:28+00:00",
     "promo_codes": [
-      "NEW20",
-      "APPX30"
+      "APPX30",
+      "NEW20"
     ],
-    "promo_line": "🎟️ كود إضافي: <b>NEW20</b> (للعملاء الجدد، 20% حتى 30 ⃁) و<b>APPX30</b> (التطبيق، 10% حتى 30 ⃁)",
-    "price": 516.0,
-    "was_price": 775.0
+    "promo_line": "🎟️ كود إضافي: <b>APPX30</b> (التطبيق، 10% حتى 30 ⃁) و<b>NEW20</b> (للعملاء الجدد، 20% حتى 30 ⃁)",
+    "price": 329.0,
+    "was_price": 499.0
   },
-  "last_template": 5,
+  "last_template": 0,
   "last_type": "CHAIR",
-  "last_fee_bucket": "all_other"
+  "last_fee_bucket": "luggage_apparel_shoes"
 }
