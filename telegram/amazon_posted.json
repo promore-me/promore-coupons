@@ -11782,30 +11782,49 @@
       "url": "https://www.amazon.sa/dp/B0CH9XR3G4?tag=pmme06-21",
       "price": 569.96,
       "was_price": 699.99
+    },
+    {
+      "asin": "B0D5GVXQW6",
+      "ts": "2026-12-28T08:20:09+00:00",
+      "discount_percent": 32,
+      "name": "حذاء رياضي نوفابلاست 5 للرجال من اسيكس",
+      "title": "حذاء رياضي نوفابلاست 5 للرجال من اسيكس",
+      "product_key": [
+        "حذاء",
+        "رياضي",
+        "نوفابلاست",
+        "5",
+        "للرجال",
+        "من",
+        "اسيكس"
+      ],
+      "url": "https://www.amazon.sa/dp/B0D5GVXQW6?tag=pmme06-21",
+      "price": 462.38,
+      "was_price": 685.0
     }
   ],
   "last_draft": {
-    "asin": "B0CH9XR3G4",
-    "template": 3,
+    "asin": "B0D5GVXQW6",
+    "template": 0,
     "cta": null,
-    "product_type": "MONITOR",
-    "discount_percent": 19,
-    "name": "شاشة ARZOPA المحمولة 16 بوصة 2.5K QHD IPS من Xbox",
-    "title": "شاشة ARZOPA المحمولة 16 بوصة 2.5K QHD IPS، بدقة 2560x1600، Z1RC | حامل مدمج، USB-C، mini HDMI، عناية بالعين، شاشة ثانية خارجية لـ Mac، لابتوب، هاتف، PS4/5، Xbox، Switch",
-    "url": "https://www.amazon.sa/dp/B0CH9XR3G4?tag=pmme06-21",
-    "fee_bucket": "electronics_pc_wireless_camera_video_games_giftcard",
-    "fee_rate": 0.02,
-    "estimated_commission": 11.3992,
-    "ts": "2026-12-28T07:40:07+00:00",
+    "product_type": null,
+    "discount_percent": 32,
+    "name": "حذاء رياضي نوفابلاست 5 للرجال من اسيكس",
+    "title": "حذاء رياضي نوفابلاست 5 للرجال من اسيكس",
+    "url": "https://www.amazon.sa/dp/B0D5GVXQW6?tag=pmme06-21",
+    "fee_bucket": "luggage_apparel_shoes",
+    "fee_rate": 0.09,
+    "estimated_commission": 41.6142,
+    "ts": "2026-12-28T08:20:07+00:00",
     "promo_codes": [
-      "APPX30",
-      "NEW20"
+      "NEW20",
+      "APPX30"
     ],
-    "promo_line": "🎟️ كود إضافي: <b>APPX30</b> (التطبيق، 10% حتى 30 ⃁) و<b>NEW20</b> (للعملاء الجدد، 20% حتى 30 ⃁)",
-    "price": 569.96,
-    "was_price": 699.99
+    "promo_line": "🎟️ كود إضافي: <b>NEW20</b> (للعملاء الجدد، 20% حتى 30 ⃁) و<b>APPX30</b> (التطبيق، 10% حتى 30 ⃁)",
+    "price": 462.38,
+    "was_price": 685.0
   },
-  "last_template": 3,
+  "last_template": 0,
   "last_type": "MONITOR",
-  "last_fee_bucket": "electronics_pc_wireless_camera_video_games_giftcard"
+  "last_fee_bucket": "luggage_apparel_shoes"
 }
