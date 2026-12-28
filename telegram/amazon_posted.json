@@ -11739,30 +11739,50 @@
       "url": "https://www.amazon.sa/dp/B0DDXCWMRK?tag=pmme06-21",
       "price": 699.0,
       "was_price": 829.0
+    },
+    {
+      "asin": "B0FWBHBL9D",
+      "ts": "2026-12-28T07:20:31+00:00",
+      "discount_percent": 33,
+      "name": "اديداس حذاء لايت بليز ايفو اس ال للرجال",
+      "title": "اديداس حذاء لايت بليز ايفو اس ال للرجال - منخفض (غير مخصص لكرة القدم)",
+      "product_key": [
+        "اديداس",
+        "حذاء",
+        "لايت",
+        "بليز",
+        "ايفو",
+        "اس",
+        "ال",
+        "للرجال"
+      ],
+      "url": "https://www.amazon.sa/dp/B0FWBHBL9D?tag=pmme06-21",
+      "price": 440.33,
+      "was_price": 659.0
     }
   ],
   "last_draft": {
-    "asin": "B0DDXCWMRK",
-    "template": 1,
+    "asin": "B0FWBHBL9D",
+    "template": 2,
     "cta": null,
-    "product_type": "SECURITY_CAMERA",
-    "discount_percent": 16,
-    "name": "جهاز مراقبة الأطفال E21 من يوفي بكاميرا 4K",
-    "title": "جهاز مراقبة الأطفال E21 من يوفي بكاميرا 4K، اتصال مختلط بواي فاي وبدون واي فاي، تحكم عبر التطبيق والشاشة، رؤية ليلية فائقة الوضوح، خاصية الميل، تكبير 8 مرات، كاميرا ببطارية مدمجة، ANR، تنبيهات ذكية | No Wi-Fi Needed, Pan-Tilt, 8× Zoom, Night Vision, Two-Way Audio, Built-in Battery, Cry Detection, No Subscription Fee",
-    "url": "https://www.amazon.sa/dp/B0DDXCWMRK?tag=pmme06-21",
-    "fee_bucket": "electronics_pc_wireless_camera_video_games_giftcard",
-    "fee_rate": 0.02,
-    "estimated_commission": 13.98,
-    "ts": "2026-12-28T06:40:05+00:00",
+    "product_type": null,
+    "discount_percent": 33,
+    "name": "اديداس حذاء لايت بليز ايفو اس ال للرجال",
+    "title": "اديداس حذاء لايت بليز ايفو اس ال للرجال - منخفض (غير مخصص لكرة القدم)",
+    "url": "https://www.amazon.sa/dp/B0FWBHBL9D?tag=pmme06-21",
+    "fee_bucket": "luggage_apparel_shoes",
+    "fee_rate": 0.09,
+    "estimated_commission": 39.6297,
+    "ts": "2026-12-28T07:20:30+00:00",
     "promo_codes": [
-      "APPX30",
-      "NEW20"
+      "NEW20",
+      "APPX30"
     ],
-    "promo_line": "🎟️ كود إضافي: <b>APPX30</b> (التطبيق، 10% حتى 30 ⃁) و<b>NEW20</b> (للعملاء الجدد، 20% حتى 30 ⃁)",
-    "price": 699.0,
-    "was_price": 829.0
+    "promo_line": "🎟️ كود إضافي: <b>NEW20</b> (للعملاء الجدد، 20% حتى 30 ⃁) و<b>APPX30</b> (التطبيق، 10% حتى 30 ⃁)",
+    "price": 440.33,
+    "was_price": 659.0
   },
-  "last_template": 1,
+  "last_template": 2,
   "last_type": "SECURITY_CAMERA",
-  "last_fee_bucket": "electronics_pc_wireless_camera_video_games_giftcard"
+  "last_fee_bucket": "luggage_apparel_shoes"
 }
