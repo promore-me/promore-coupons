@@ -11801,30 +11801,51 @@
       "url": "https://www.amazon.sa/dp/B0D5GVXQW6?tag=pmme06-21",
       "price": 462.38,
       "was_price": 685.0
+    },
+    {
+      "asin": "B0CPJSNBQR",
+      "ts": "2026-12-28T09:05:31+00:00",
+      "discount_percent": 37,
+      "name": "حذاء رياضي اونو-سوتيد اون اير للرجال من سكيتشرز",
+      "title": "حذاء رياضي اونو-سوتيد اون اير للرجال من سكيتشرز",
+      "product_key": [
+        "حذاء",
+        "رياضي",
+        "اونو",
+        "سوتيد",
+        "اون",
+        "اير",
+        "للرجال",
+        "من",
+        "سكيتشرز"
+      ],
+      "url": "https://www.amazon.sa/dp/B0CPJSNBQR?tag=pmme06-21",
+      "price": 261.25,
+      "was_price": 414.0
     }
   ],
   "last_draft": {
-    "asin": "B0D5GVXQW6",
-    "template": 0,
+    "asin": "B0CPJSNBQR",
+    "template": 2,
     "cta": null,
     "product_type": null,
-    "discount_percent": 32,
-    "name": "حذاء رياضي نوفابلاست 5 للرجال من اسيكس",
-    "title": "حذاء رياضي نوفابلاست 5 للرجال من اسيكس",
-    "url": "https://www.amazon.sa/dp/B0D5GVXQW6?tag=pmme06-21",
+    "discount_percent": 37,
+    "name": "حذاء رياضي اونو-سوتيد اون اير للرجال من سكيتشرز",
+    "title": "حذاء رياضي اونو-سوتيد اون اير للرجال من سكيتشرز",
+    "url": "https://www.amazon.sa/dp/B0CPJSNBQR?tag=pmme06-21",
     "fee_bucket": "luggage_apparel_shoes",
     "fee_rate": 0.09,
-    "estimated_commission": 41.6142,
-    "ts": "2026-12-28T08:20:07+00:00",
+    "estimated_commission": 23.5125,
+    "ts": "2026-12-28T09:05:29+00:00",
     "promo_codes": [
-      "NEW20",
-      "APPX30"
+      "APPX30",
+      "NEW20"
     ],
-    "promo_line": "🎟️ كود إضافي: <b>NEW20</b> (للعملاء الجدد، 20% حتى 30 ⃁) و<b>APPX30</b> (التطبيق، 10% حتى 30 ⃁)",
-    "price": 462.38,
-    "was_price": 685.0
+    "promo_line": "🎟️ كود إضافي: <b>APPX30</b> (التطبيق، 10% حتى 30 ⃁) و<b>NEW20</b> (للعملاء الجدد، 20% حتى 30 ⃁)",
+    "price": 261.25,
+    "was_price": 414.0
   },
-  "last_template": 0,
+  "last_template": 2,
   "last_type": "MONITOR",
   "last_fee_bucket": "luggage_apparel_shoes"
 }
