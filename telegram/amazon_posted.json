@@ -11994,30 +11994,50 @@
       "url": "https://www.amazon.sa/dp/B0C5RHJRQS?tag=pmme06-21",
       "price": 699.96,
       "was_price": 1209.99
+    },
+    {
+      "asin": "B0DPHVJWHL",
+      "ts": "2026-12-28T15:00:06+00:00",
+      "discount_percent": 15,
+      "name": "شنطة توت هانا من جيه دبليو بي اي",
+      "title": "شنطة توت هانا متوسطة الحجم للنساء من جيه دبليو بي اي اي",
+      "product_key": [
+        "شنطه",
+        "توت",
+        "هانا",
+        "من",
+        "جيه",
+        "دبليو",
+        "بي",
+        "اي"
+      ],
+      "url": "https://www.amazon.sa/dp/B0DPHVJWHL?tag=pmme06-21",
+      "price": 484.5,
+      "was_price": 570.0
     }
   ],
   "last_draft": {
-    "asin": "B0C5RHJRQS",
-    "template": 1,
+    "asin": "B0DPHVJWHL",
+    "template": 0,
     "cta": null,
-    "product_type": "CHAIR",
-    "discount_percent": 42,
-    "name": "كرسي جيمنج من سيهو للمكتب و الألعاب",
-    "title": "كرسي جيمنج من سيهو للمكتب و الألعاب و الدراسة بمسند رأس قابل للتعديل و دعم قطني، مصنوع من الشبكي، باللون الأسود",
-    "url": "https://www.amazon.sa/dp/B0C5RHJRQS?tag=pmme06-21",
-    "fee_bucket": "furniture_music_office_tools",
-    "fee_rate": 0.05,
-    "estimated_commission": 34.998,
-    "ts": "2026-12-28T14:15:06+00:00",
+    "product_type": null,
+    "discount_percent": 15,
+    "name": "شنطة توت هانا من جيه دبليو بي اي",
+    "title": "شنطة توت هانا متوسطة الحجم للنساء من جيه دبليو بي اي اي",
+    "url": "https://www.amazon.sa/dp/B0DPHVJWHL?tag=pmme06-21",
+    "fee_bucket": "luggage_apparel_shoes",
+    "fee_rate": 0.09,
+    "estimated_commission": 43.605,
+    "ts": "2026-12-28T15:00:05+00:00",
     "promo_codes": [
-      "NEW20",
-      "APPX30"
+      "APPX30",
+      "NEW20"
     ],
-    "promo_line": "🎟️ كود إضافي: <b>NEW20</b> (للعملاء الجدد، 20% حتى 30 ⃁) و<b>APPX30</b> (التطبيق، 10% حتى 30 ⃁)",
-    "price": 699.96,
-    "was_price": 1209.99
+    "promo_line": "🎟️ كود إضافي: <b>APPX30</b> (التطبيق، 10% حتى 30 ⃁) و<b>NEW20</b> (للعملاء الجدد، 20% حتى 30 ⃁)",
+    "price": 484.5,
+    "was_price": 570.0
   },
-  "last_template": 1,
+  "last_template": 0,
   "last_type": "CHAIR",
-  "last_fee_bucket": "furniture_music_office_tools"
+  "last_fee_bucket": "luggage_apparel_shoes"
 }
