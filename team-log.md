@@ -1111,3 +1111,4 @@
 2026-12-28 | telegram | كوبون+toyou | https://t.me/promoredotme/3479
 2026-12-28 | telegram | علي+منتج | https://t.me/promoredotme/3480
 2026-12-28 | telegram | أمازون | https://t.me/promoredotme/3481
+2026-12-28 | telegram | أمازون | https://t.me/promoredotme/3482

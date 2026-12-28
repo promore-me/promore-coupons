@@ -11878,30 +11878,50 @@
       "url": "https://www.amazon.sa/dp/B0D77N24DN?tag=pmme06-21",
       "price": 629.85,
       "was_price": 1230.0
+    },
+    {
+      "asin": "B0F8QY6GPR",
+      "ts": "2026-12-28T10:50:45+00:00",
+      "discount_percent": 15,
+      "name": "جارمين ساعة ذكية 570 42 ملم من فوررنر",
+      "title": "جارمين ساعة ذكية 570 42 ملم من فوررنر بنظام تحديد المواقع العالمي المتطور | نظام تحديد المواقع بلس متعدد النطاقات، تخزين الموسيقى 8 جيجابايت، نظام تحديد المواقع حتى 18 ساعة، ساتيك حتى 14 ساعة، 5 ايه تي",
+      "product_key": [
+        "جارمين",
+        "ساعه",
+        "ذكيه",
+        "570",
+        "42",
+        "ملم",
+        "من",
+        "فوررنر"
+      ],
+      "url": "https://www.amazon.sa/dp/B0F8QY6GPR?tag=pmme06-21",
+      "price": 2149.65,
+      "was_price": 2529.0
     }
   ],
   "last_draft": {
-    "asin": "B0D77N24DN",
-    "template": 4,
+    "asin": "B0F8QY6GPR",
+    "template": 2,
     "cta": null,
-    "product_type": null,
-    "discount_percent": 49,
-    "name": "ساعة Strike من بوس للرجال بحركة كوارتز",
-    "title": "ساعة Strike من بوس للرجال بحركة كوارتز وثلاثة عقارب وسوار من ستانلس ستيل",
-    "url": "https://www.amazon.sa/dp/B0D77N24DN?tag=pmme06-21",
-    "fee_bucket": "book_jewelry_watch",
-    "fee_rate": 0.08,
-    "estimated_commission": 50.388,
-    "ts": "2026-12-28T10:35:05+00:00",
+    "product_type": "WEARABLE_COMPUTER",
+    "discount_percent": 15,
+    "name": "جارمين ساعة ذكية 570 42 ملم من فوررنر",
+    "title": "جارمين ساعة ذكية 570 42 ملم من فوررنر بنظام تحديد المواقع العالمي المتطور | نظام تحديد المواقع بلس متعدد النطاقات، تخزين الموسيقى 8 جيجابايت، نظام تحديد المواقع حتى 18 ساعة، ساتيك حتى 14 ساعة، 5 ايه تي",
+    "url": "https://www.amazon.sa/dp/B0F8QY6GPR?tag=pmme06-21",
+    "fee_bucket": "baby_beauty_health_sports_auto",
+    "fee_rate": 0.07,
+    "estimated_commission": 150.4755,
+    "ts": "2026-12-28T10:50:44+00:00",
     "promo_codes": [
-      "NEW20",
-      "APPX30"
+      "APPX30",
+      "NEW20"
     ],
-    "promo_line": "🎟️ كود إضافي: <b>NEW20</b> (للعملاء الجدد، 20% حتى 30 ⃁) و<b>APPX30</b> (التطبيق، 10% حتى 30 ⃁)",
-    "price": 629.85,
-    "was_price": 1230.0
+    "promo_line": "🎟️ كود إضافي: <b>APPX30</b> (التطبيق، 10% حتى 30 ⃁) و<b>NEW20</b> (للعملاء الجدد، 20% حتى 30 ⃁)",
+    "price": 2149.65,
+    "was_price": 2529.0
   },
-  "last_template": 4,
-  "last_type": "CHAIR",
-  "last_fee_bucket": "book_jewelry_watch"
+  "last_template": 2,
+  "last_type": "WEARABLE_COMPUTER",
+  "last_fee_bucket": "baby_beauty_health_sports_auto"
 }
