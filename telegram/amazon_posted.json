@@ -12071,30 +12071,50 @@
       "url": "https://www.amazon.sa/dp/B07KTQDFQ1?tag=pmme06-21",
       "price": 435.77,
       "was_price": 885.0
+    },
+    {
+      "asin": "B0DWFNM77Z",
+      "ts": "2026-12-28T17:15:07+00:00",
+      "discount_percent": 15,
+      "name": "شنطة يد توت من جيه دبليو بي اي",
+      "title": "شنطة يد توت ايلورا منسوجة للنساء من جيه دبليو بي اي آي.",
+      "product_key": [
+        "شنطه",
+        "يد",
+        "توت",
+        "من",
+        "جيه",
+        "دبليو",
+        "بي",
+        "اي"
+      ],
+      "url": "https://www.amazon.sa/dp/B0DWFNM77Z?tag=pmme06-21",
+      "price": 539.75,
+      "was_price": 635.0
     }
   ],
   "last_draft": {
-    "asin": "B07KTQDFQ1",
-    "template": 2,
+    "asin": "B0DWFNM77Z",
+    "template": 6,
     "cta": null,
     "product_type": null,
-    "discount_percent": 51,
-    "name": "ساعة ذكية Tommy Hilfiger DANIEL Men Watch",
-    "title": "Tommy Hilfiger DANIEL Men Watch, Analog",
-    "url": "https://www.amazon.sa/dp/B07KTQDFQ1?tag=pmme06-21",
-    "fee_bucket": "book_jewelry_watch",
-    "fee_rate": 0.08,
-    "estimated_commission": 34.8616,
-    "ts": "2026-12-28T17:00:05+00:00",
+    "discount_percent": 15,
+    "name": "شنطة يد توت من جيه دبليو بي اي",
+    "title": "شنطة يد توت ايلورا منسوجة للنساء من جيه دبليو بي اي آي.",
+    "url": "https://www.amazon.sa/dp/B0DWFNM77Z?tag=pmme06-21",
+    "fee_bucket": "luggage_apparel_shoes",
+    "fee_rate": 0.09,
+    "estimated_commission": 48.5775,
+    "ts": "2026-12-28T17:15:05+00:00",
     "promo_codes": [
-      "NEW20",
-      "APPX30"
+      "APPX30",
+      "NEW20"
     ],
-    "promo_line": "🎟️ كود إضافي: <b>NEW20</b> (للعملاء الجدد، 20% حتى 30 ⃁) و<b>APPX30</b> (التطبيق، 10% حتى 30 ⃁)",
-    "price": 435.77,
-    "was_price": 885.0
+    "promo_line": "🎟️ كود إضافي: <b>APPX30</b> (التطبيق، 10% حتى 30 ⃁) و<b>NEW20</b> (للعملاء الجدد، 20% حتى 30 ⃁)",
+    "price": 539.75,
+    "was_price": 635.0
   },
-  "last_template": 2,
+  "last_template": 6,
   "last_type": "CHAIR",
-  "last_fee_bucket": "book_jewelry_watch"
+  "last_fee_bucket": "luggage_apparel_shoes"
 }
