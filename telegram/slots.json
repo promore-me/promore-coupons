@@ -16598,6 +16598,18 @@
       "message_id": 3490,
       "event_id": null,
       "ts": "2026-12-28T15:40:05+03:00"
+    },
+    "2026-12-28T16:00": {
+      "kind": "amazon",
+      "role": null,
+      "source": null,
+      "asin": "B0CTWWQNBD",
+      "product_id": null,
+      "store_key": null,
+      "code": null,
+      "message_id": 3491,
+      "event_id": null,
+      "ts": "2026-12-28T16:00:05+03:00"
     }
   },
   "campaigns": {

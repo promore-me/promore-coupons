@@ -1118,3 +1118,4 @@
 2026-12-28 | telegram | أمازون | https://t.me/promoredotme/3487
 2026-12-28 | telegram | كوبون+jeeny | https://t.me/promoredotme/3489
 2026-12-28 | telegram | علي+منتج | https://t.me/promoredotme/3490
+2026-12-28 | telegram | أمازون | https://t.me/promoredotme/3491
