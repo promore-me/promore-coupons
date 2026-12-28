@@ -16610,6 +16610,18 @@
       "message_id": 3491,
       "event_id": null,
       "ts": "2026-12-28T16:00:05+03:00"
+    },
+    "2026-12-28T16:20": {
+      "kind": "coupon",
+      "role": null,
+      "source": null,
+      "asin": null,
+      "product_id": null,
+      "store_key": "hm",
+      "code": "DWMX",
+      "message_id": 3492,
+      "event_id": null,
+      "ts": "2026-12-28T16:20:05+03:00"
     }
   },
   "campaigns": {
