@@ -12542,30 +12542,49 @@
       "url": "https://www.amazon.sa/dp/B0G3X7HX1V?tag=pmme06-21",
       "price": 1709.0,
       "was_price": 2299.0
+    },
+    {
+      "asin": "B0B127CVGF",
+      "ts": "2026-12-29T15:15:29+00:00",
+      "discount_percent": 38,
+      "name": "كرسي تنفيذي من إيفوماو للمكتب و الألعاب",
+      "title": "كرسي تنفيذي من إيفوماو للمكتب و الألعاب و العمل بارتفاع قابل للتعديل و دعم قطني و مسند قدم، مصنوع من الجلد و المعدن، رمادي | Comfortable 60cm wide dual layer cushion 135 recline PU leather desk chair with footrest and lumbar pillow",
+      "product_key": [
+        "كرسي",
+        "تنفيذي",
+        "من",
+        "ايفوماو",
+        "للمكتب",
+        "و",
+        "الالعاب"
+      ],
+      "url": "https://www.amazon.sa/dp/B0B127CVGF?tag=pmme06-21",
+      "price": 868.99,
+      "was_price": 1399.0
     }
   ],
   "last_draft": {
-    "asin": "B0G3X7HX1V",
-    "template": 1,
+    "asin": "B0B127CVGF",
+    "template": 6,
     "cta": null,
-    "product_type": "ROBOTIC_VACUUM_CLEANER",
-    "discount_percent": 26,
-    "name": "مكنسة كهربائية روبوتية من يوفي بممسحة ذاتية التنظيف",
-    "title": "مكنسة كهربائية روبوتية من يوفي بممسحة ذاتية التنظيف وشفط 15000 باسكال وتجنب عوائق AI لمتعدد الأسطح بالبطارية | Upgraded from X10 Pro, Powerful 15,000 Pa Suction, 5-in-1 Robot Vacuum for Home, Zero-Tangle Design, AI Obstacle Avoidance",
-    "url": "https://www.amazon.sa/dp/B0G3X7HX1V?tag=pmme06-21",
-    "fee_bucket": "home_grocery_outdoor_appliances_pets_toys",
-    "fee_rate": 0.04,
-    "estimated_commission": 68.36,
-    "ts": "2026-12-29T14:45:05+00:00",
+    "product_type": "CHAIR",
+    "discount_percent": 38,
+    "name": "كرسي تنفيذي من إيفوماو للمكتب و الألعاب",
+    "title": "كرسي تنفيذي من إيفوماو للمكتب و الألعاب و العمل بارتفاع قابل للتعديل و دعم قطني و مسند قدم، مصنوع من الجلد و المعدن، رمادي | Comfortable 60cm wide dual layer cushion 135 recline PU leather desk chair with footrest and lumbar pillow",
+    "url": "https://www.amazon.sa/dp/B0B127CVGF?tag=pmme06-21",
+    "fee_bucket": "furniture_music_office_tools",
+    "fee_rate": 0.05,
+    "estimated_commission": 43.4495,
+    "ts": "2026-12-29T15:15:27+00:00",
     "promo_codes": [
-      "NEW20",
-      "APPX30"
+      "APPX30",
+      "NEW20"
     ],
-    "promo_line": "🎟️ كود إضافي: <b>NEW20</b> (للعملاء الجدد، 20% حتى 30 ⃁) و<b>APPX30</b> (التطبيق، 10% حتى 30 ⃁)",
-    "price": 1709.0,
-    "was_price": 2299.0
+    "promo_line": "🎟️ كود إضافي: <b>APPX30</b> (التطبيق، 10% حتى 30 ⃁) و<b>NEW20</b> (للعملاء الجدد، 20% حتى 30 ⃁)",
+    "price": 868.99,
+    "was_price": 1399.0
   },
-  "last_template": 1,
-  "last_type": "ROBOTIC_VACUUM_CLEANER",
-  "last_fee_bucket": "home_grocery_outdoor_appliances_pets_toys"
+  "last_template": 6,
+  "last_type": "CHAIR",
+  "last_fee_bucket": "furniture_music_office_tools"
 }
