@@ -12262,30 +12262,50 @@
       "url": "https://www.amazon.sa/dp/B0D639P1DR?tag=pmme06-21",
       "price": 96.95,
       "was_price": 169.99
+    },
+    {
+      "asin": "B0845NPY1T",
+      "ts": "2026-12-29T07:40:09+00:00",
+      "discount_percent": 46,
+      "name": "حذاء رياضي شبكي ريكس 8 تي من نايكي",
+      "title": "حذاء رياضي شبكي ريكس 8 تي ار للرجال من نايكي",
+      "product_key": [
+        "حذاء",
+        "رياضي",
+        "شبكي",
+        "ريكس",
+        "8",
+        "تي",
+        "من",
+        "نايكي"
+      ],
+      "url": "https://www.amazon.sa/dp/B0845NPY1T?tag=pmme06-21",
+      "price": 312.08,
+      "was_price": 579.0
     }
   ],
   "last_draft": {
-    "asin": "B0D639P1DR",
-    "template": 1,
+    "asin": "B0845NPY1T",
+    "template": 6,
     "cta": null,
     "product_type": null,
-    "discount_percent": 43,
-    "name": "تيشيرت رياضي رجالي سريع الجفاف للتمارين من زوفلاي",
-    "title": "تيشيرت رياضي رجالي سريع الجفاف للتمارين الرياضية وصالة الألعاب الرياضية برقبة دائرية ضيقة وأكمام قصيرة من زوفلاي - من 3 قطع",
-    "url": "https://www.amazon.sa/dp/B0D639P1DR?tag=pmme06-21",
-    "fee_bucket": "baby_beauty_health_sports_auto",
-    "fee_rate": 0.07,
-    "estimated_commission": 6.7865,
-    "ts": "2026-12-29T07:20:05+00:00",
+    "discount_percent": 46,
+    "name": "حذاء رياضي شبكي ريكس 8 تي من نايكي",
+    "title": "حذاء رياضي شبكي ريكس 8 تي ار للرجال من نايكي",
+    "url": "https://www.amazon.sa/dp/B0845NPY1T?tag=pmme06-21",
+    "fee_bucket": "luggage_apparel_shoes",
+    "fee_rate": 0.09,
+    "estimated_commission": 28.0872,
+    "ts": "2026-12-29T07:40:07+00:00",
     "promo_codes": [
-      "NEW20",
-      "APPX30"
+      "APPX30",
+      "NEW20"
     ],
-    "promo_line": "🎟️ كود إضافي: <b>NEW20</b> (للعملاء الجدد، 20% حتى 30 ⃁) و<b>APPX30</b> (التطبيق، 10% حتى 30 ⃁)",
-    "price": 96.95,
-    "was_price": 169.99
+    "promo_line": "🎟️ كود إضافي: <b>APPX30</b> (التطبيق، 10% حتى 30 ⃁) و<b>NEW20</b> (للعملاء الجدد، 20% حتى 30 ⃁)",
+    "price": 312.08,
+    "was_price": 579.0
   },
-  "last_template": 1,
+  "last_template": 6,
   "last_type": "POWER_BANK",
-  "last_fee_bucket": "baby_beauty_health_sports_auto"
+  "last_fee_bucket": "luggage_apparel_shoes"
 }
