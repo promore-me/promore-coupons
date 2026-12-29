@@ -17290,6 +17290,18 @@
       "message_id": 3555,
       "event_id": null,
       "ts": "2026-12-29T16:40:05+03:00"
+    },
+    "2026-12-29T17:00": {
+      "kind": "coupon",
+      "role": null,
+      "source": null,
+      "asin": null,
+      "product_id": null,
+      "store_key": "hm",
+      "code": "DIP7",
+      "message_id": 3556,
+      "event_id": null,
+      "ts": "2026-12-29T17:00:05+03:00"
     }
   },
   "campaigns": {
