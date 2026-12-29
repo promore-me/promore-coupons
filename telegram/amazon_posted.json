@@ -12618,30 +12618,48 @@
       "url": "https://www.amazon.sa/dp/B0F8TVTNZY?tag=pmme06-21",
       "price": 527.25,
       "was_price": 750.0
+    },
+    {
+      "asin": "B0GL333TFF",
+      "ts": "2026-12-29T16:45:08+00:00",
+      "discount_percent": 65,
+      "name": "طقم حقائب سفر من نيو ترافل",
+      "title": "طقم حقائب سفر من نيو ترافل، 4 قطع، لون رمادي، مصنوع من ABS، خفيف الوزن ومقاوم للصدمات مع عجلات دوارة 360 درجة وحقيبة تجميل",
+      "product_key": [
+        "طقم",
+        "حقايب",
+        "سفر",
+        "من",
+        "نيو",
+        "ترافل"
+      ],
+      "url": "https://www.amazon.sa/dp/B0GL333TFF?tag=pmme06-21",
+      "price": 279.0,
+      "was_price": 799.0
     }
   ],
   "last_draft": {
-    "asin": "B0F8TVTNZY",
-    "template": 0,
+    "asin": "B0GL333TFF",
+    "template": 2,
     "cta": null,
     "product_type": null,
-    "discount_percent": 30,
-    "name": "حذاء رياضي جل ريزولوشن اكس للرجال من اسيكس",
-    "title": "حذاء رياضي جل ريزولوشن اكس للرجال من اسيكس",
-    "url": "https://www.amazon.sa/dp/B0F8TVTNZY?tag=pmme06-21",
+    "discount_percent": 65,
+    "name": "طقم حقائب سفر من نيو ترافل",
+    "title": "طقم حقائب سفر من نيو ترافل، 4 قطع، لون رمادي، مصنوع من ABS، خفيف الوزن ومقاوم للصدمات مع عجلات دوارة 360 درجة وحقيبة تجميل",
+    "url": "https://www.amazon.sa/dp/B0GL333TFF?tag=pmme06-21",
     "fee_bucket": "luggage_apparel_shoes",
     "fee_rate": 0.09,
-    "estimated_commission": 47.4525,
-    "ts": "2026-12-29T16:30:05+00:00",
+    "estimated_commission": 25.11,
+    "ts": "2026-12-29T16:45:06+00:00",
     "promo_codes": [
-      "NEW20",
-      "APPX30"
+      "APPX30",
+      "NEW20"
     ],
-    "promo_line": "🎟️ كود إضافي: <b>NEW20</b> (للعملاء الجدد، 20% حتى 30 ⃁) و<b>APPX30</b> (التطبيق، 10% حتى 30 ⃁)",
-    "price": 527.25,
-    "was_price": 750.0
+    "promo_line": "🎟️ كود إضافي: <b>APPX30</b> (التطبيق، 10% حتى 30 ⃁) و<b>NEW20</b> (للعملاء الجدد، 20% حتى 30 ⃁)",
+    "price": 279.0,
+    "was_price": 799.0
   },
-  "last_template": 0,
+  "last_template": 2,
   "last_type": "CHAIR",
   "last_fee_bucket": "luggage_apparel_shoes"
 }
