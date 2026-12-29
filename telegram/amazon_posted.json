@@ -12344,30 +12344,50 @@
       "url": "https://www.amazon.sa/dp/B00AK7SSOS?tag=pmme06-21",
       "price": 549.0,
       "was_price": 990.0
+    },
+    {
+      "asin": "B09GTRVJQM",
+      "ts": "2026-12-29T09:30:09+00:00",
+      "discount_percent": 34,
+      "name": "منقي الهواء كور ميني من ليفويت لغرفة النوم",
+      "title": "منقي الهواء كور ميني من ليفويت لغرفة النوم مناسب كمنظف غرف صغير مع فلتر هيبا واسفنجة عطرية للحساسية والغبار والرائحة ووبر الحيوانات الاليفة والدخان في المكتب وعلى سطح الطاولة بـ3 سرعات رياح، ابيض",
+      "product_key": [
+        "منقي",
+        "الهواء",
+        "كور",
+        "ميني",
+        "من",
+        "ليفويت",
+        "لغرفه",
+        "النوم"
+      ],
+      "url": "https://www.amazon.sa/dp/B09GTRVJQM?tag=pmme06-21",
+      "price": 198.0,
+      "was_price": 299.0
     }
   ],
   "last_draft": {
-    "asin": "B00AK7SSOS",
-    "template": 3,
+    "asin": "B09GTRVJQM",
+    "template": 5,
     "cta": null,
-    "product_type": "WATCH",
-    "discount_percent": 45,
-    "name": "ساعة ميجا تشيف مصنوعة من الفولاذ المقاوم للصدأ من ديزل",
-    "title": "ساعة ميجا تشيف مصنوعة من الفولاذ المقاوم للصدأ بحركة أنالوج أو رقمية للرجال من ديزل",
-    "url": "https://www.amazon.sa/dp/B00AK7SSOS?tag=pmme06-21",
-    "fee_bucket": "book_jewelry_watch",
-    "fee_rate": 0.08,
-    "estimated_commission": 43.92,
-    "ts": "2026-12-29T09:15:07+00:00",
+    "product_type": "AIR_PURIFIER",
+    "discount_percent": 34,
+    "name": "منقي الهواء كور ميني من ليفويت لغرفة النوم",
+    "title": "منقي الهواء كور ميني من ليفويت لغرفة النوم مناسب كمنظف غرف صغير مع فلتر هيبا واسفنجة عطرية للحساسية والغبار والرائحة ووبر الحيوانات الاليفة والدخان في المكتب وعلى سطح الطاولة بـ3 سرعات رياح، ابيض",
+    "url": "https://www.amazon.sa/dp/B09GTRVJQM?tag=pmme06-21",
+    "fee_bucket": "home_grocery_outdoor_appliances_pets_toys",
+    "fee_rate": 0.04,
+    "estimated_commission": 7.92,
+    "ts": "2026-12-29T09:30:07+00:00",
     "promo_codes": [
-      "NEW20",
-      "APPX30"
+      "APPX30",
+      "NEW20"
     ],
-    "promo_line": "🎟️ كود إضافي: <b>NEW20</b> (للعملاء الجدد، 20% حتى 30 ⃁) و<b>APPX30</b> (التطبيق، 10% حتى 30 ⃁)",
-    "price": 549.0,
-    "was_price": 990.0
+    "promo_line": "🎟️ كود إضافي: <b>APPX30</b> (التطبيق، 10% حتى 30 ⃁) و<b>NEW20</b> (للعملاء الجدد، 20% حتى 30 ⃁)",
+    "price": 198.0,
+    "was_price": 299.0
   },
-  "last_template": 3,
-  "last_type": "WATCH",
-  "last_fee_bucket": "book_jewelry_watch"
+  "last_template": 5,
+  "last_type": "AIR_PURIFIER",
+  "last_fee_bucket": "home_grocery_outdoor_appliances_pets_toys"
 }
