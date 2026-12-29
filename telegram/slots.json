@@ -17598,6 +17598,18 @@
       "message_id": 3586,
       "event_id": null,
       "ts": "2026-12-29T23:30:05+03:00"
+    },
+    "2026-12-29T23:45": {
+      "kind": "coupon",
+      "role": null,
+      "source": null,
+      "asin": null,
+      "product_id": null,
+      "store_key": "under-armour",
+      "code": "BH54",
+      "message_id": 3587,
+      "event_id": null,
+      "ts": "2026-12-29T23:45:05+03:00"
     }
   },
   "campaigns": {
