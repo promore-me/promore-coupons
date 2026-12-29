@@ -12421,33 +12421,53 @@
       "was_price": 890.0
     },
     {
+      "asin": "B0FZDB49FV",
+      "ts": "2026-12-29T12:00:30+00:00",
+      "discount_percent": 30,
+      "name": "جاكيت دلتا ريدج™ Ii مبطن للرجال من كولومبيا",
+      "title": "جاكيت دلتا ريدج™ Ii مبطن للرجال من كولومبيا (عبوة من قطعة واحدة)",
+      "product_key": [
+        "جاكيت",
+        "دلتا",
+        "ريدجtm",
+        "ii",
+        "مبطن",
+        "للرجال",
+        "من",
+        "كولومبيا"
+      ],
+      "url": "https://www.amazon.sa/dp/B0FZDB49FV?tag=pmme06-21",
+      "price": 419.0,
+      "was_price": 599.0
+    },
+    {
       "asin": "B0BRGWCMHM",
       "ts": "2026-12-29T12:30:04+03:00",
       "message_id": 3539
     }
   ],
   "last_draft": {
-    "asin": "B098NLL3L4",
-    "template": 1,
+    "asin": "B0FZDB49FV",
+    "template": 2,
     "cta": null,
     "product_type": null,
-    "discount_percent": 40,
-    "name": "اون حذاء الجري كلاود 5 للنساء",
-    "title": "اون حذاء الجري كلاود 5 للنساء",
-    "url": "https://www.amazon.sa/dp/B098NLL3L4?tag=pmme06-21",
+    "discount_percent": 30,
+    "name": "جاكيت دلتا ريدج™ Ii مبطن للرجال من كولومبيا",
+    "title": "جاكيت دلتا ريدج™ Ii مبطن للرجال من كولومبيا (عبوة من قطعة واحدة)",
+    "url": "https://www.amazon.sa/dp/B0FZDB49FV?tag=pmme06-21",
     "fee_bucket": "luggage_apparel_shoes",
     "fee_rate": 0.09,
-    "estimated_commission": 47.8422,
-    "ts": "2026-12-29T11:00:05+00:00",
+    "estimated_commission": 37.71,
+    "ts": "2026-12-29T12:00:28+00:00",
     "promo_codes": [
-      "NEW20",
-      "APPX30"
+      "APPX30",
+      "NEW20"
     ],
-    "promo_line": "🎟️ كود إضافي: <b>NEW20</b> (للعملاء الجدد، 20% حتى 30 ⃁) و<b>APPX30</b> (التطبيق، 10% حتى 30 ⃁)",
-    "price": 531.58,
-    "was_price": 890.0
+    "promo_line": "🎟️ كود إضافي: <b>APPX30</b> (التطبيق، 10% حتى 30 ⃁) و<b>NEW20</b> (للعملاء الجدد، 20% حتى 30 ⃁)",
+    "price": 419.0,
+    "was_price": 599.0
   },
-  "last_template": 1,
+  "last_template": 2,
   "last_type": "CHAIR",
   "last_fee_bucket": "luggage_apparel_shoes"
 }
