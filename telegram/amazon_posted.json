@@ -12441,33 +12441,51 @@
       "was_price": 599.0
     },
     {
+      "asin": "B0H1M6LF8N",
+      "ts": "2026-12-29T12:20:09+00:00",
+      "discount_percent": 31,
+      "name": "SIHOO B100 SE كرسي مكتب مريح",
+      "title": "SIHOO B100 SE كرسي مكتب مريح، كرسي مكتب شبكي بظهر عالٍ | دعم تكيفي للفقرات القطنية, مسند رأس قابل للتعديل, مساند ذراع 2D قابلة للطي, إمالة 140 درجة, رافعة غاز فئة 4, حمولة 136 كجم",
+      "product_key": [
+        "sihoo",
+        "b100",
+        "se",
+        "كرسي",
+        "مكتب",
+        "مريح"
+      ],
+      "url": "https://www.amazon.sa/dp/B0H1M6LF8N?tag=pmme06-21",
+      "price": 759.98,
+      "was_price": 1099.99
+    },
+    {
       "asin": "B0BRGWCMHM",
       "ts": "2026-12-29T12:30:04+03:00",
       "message_id": 3539
     }
   ],
   "last_draft": {
-    "asin": "B0FZDB49FV",
-    "template": 2,
+    "asin": "B0H1M6LF8N",
+    "template": 1,
     "cta": null,
-    "product_type": null,
-    "discount_percent": 30,
-    "name": "جاكيت دلتا ريدج™ Ii مبطن للرجال من كولومبيا",
-    "title": "جاكيت دلتا ريدج™ Ii مبطن للرجال من كولومبيا (عبوة من قطعة واحدة)",
-    "url": "https://www.amazon.sa/dp/B0FZDB49FV?tag=pmme06-21",
-    "fee_bucket": "luggage_apparel_shoes",
-    "fee_rate": 0.09,
-    "estimated_commission": 37.71,
-    "ts": "2026-12-29T12:00:28+00:00",
+    "product_type": "CHAIR",
+    "discount_percent": 31,
+    "name": "SIHOO B100 SE كرسي مكتب مريح",
+    "title": "SIHOO B100 SE كرسي مكتب مريح، كرسي مكتب شبكي بظهر عالٍ | دعم تكيفي للفقرات القطنية, مسند رأس قابل للتعديل, مساند ذراع 2D قابلة للطي, إمالة 140 درجة, رافعة غاز فئة 4, حمولة 136 كجم",
+    "url": "https://www.amazon.sa/dp/B0H1M6LF8N?tag=pmme06-21",
+    "fee_bucket": "furniture_music_office_tools",
+    "fee_rate": 0.05,
+    "estimated_commission": 37.999,
+    "ts": "2026-12-29T12:20:08+00:00",
     "promo_codes": [
-      "APPX30",
-      "NEW20"
+      "NEW20",
+      "APPX30"
     ],
-    "promo_line": "🎟️ كود إضافي: <b>APPX30</b> (التطبيق، 10% حتى 30 ⃁) و<b>NEW20</b> (للعملاء الجدد، 20% حتى 30 ⃁)",
-    "price": 419.0,
-    "was_price": 599.0
+    "promo_line": "🎟️ كود إضافي: <b>NEW20</b> (للعملاء الجدد، 20% حتى 30 ⃁) و<b>APPX30</b> (التطبيق، 10% حتى 30 ⃁)",
+    "price": 759.98,
+    "was_price": 1099.99
   },
-  "last_template": 2,
+  "last_template": 1,
   "last_type": "CHAIR",
-  "last_fee_bucket": "luggage_apparel_shoes"
+  "last_fee_bucket": "furniture_music_office_tools"
 }
