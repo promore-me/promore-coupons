@@ -17146,6 +17146,18 @@
       "message_id": 3541,
       "event_id": null,
       "ts": "2026-12-29T13:00:05+03:00"
+    },
+    "2026-12-29T13:15": {
+      "kind": "coupon",
+      "role": null,
+      "source": null,
+      "asin": null,
+      "product_id": null,
+      "store_key": "toyou",
+      "code": "G152",
+      "message_id": 3544,
+      "event_id": null,
+      "ts": "2026-12-29T13:15:05+03:00"
     }
   },
   "campaigns": {
