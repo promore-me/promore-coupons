@@ -1184,3 +1184,4 @@
 2026-12-29 | telegram | أمازون | https://t.me/promoredotme/3562
 2026-12-29 | telegram | أمازون | https://t.me/promoredotme/3563
 2026-12-29 | telegram | أمازون | https://t.me/promoredotme/3565
+2026-12-29 | telegram | كوبون+new-balance | https://t.me/promoredotme/3567
