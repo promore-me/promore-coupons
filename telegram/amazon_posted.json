@@ -12636,30 +12636,50 @@
       "url": "https://www.amazon.sa/dp/B0GL333TFF?tag=pmme06-21",
       "price": 279.0,
       "was_price": 799.0
+    },
+    {
+      "asin": "B0DF594VWZ",
+      "ts": "2026-12-29T17:00:30+00:00",
+      "discount_percent": 47,
+      "name": "ساعة بيكر بعرض أنالوج للرجال من تومي هيلفيجر",
+      "title": "ساعة بيكر بعرض أنالوج للرجال من تومي هيلفيجر",
+      "product_key": [
+        "ساعه",
+        "بيكر",
+        "بعرض",
+        "انالوج",
+        "للرجال",
+        "من",
+        "تومي",
+        "هيلفيجر"
+      ],
+      "url": "https://www.amazon.sa/dp/B0DF594VWZ?tag=pmme06-21",
+      "price": 441.14,
+      "was_price": 840.0
     }
   ],
   "last_draft": {
-    "asin": "B0GL333TFF",
-    "template": 2,
+    "asin": "B0DF594VWZ",
+    "template": 0,
     "cta": null,
     "product_type": null,
-    "discount_percent": 65,
-    "name": "طقم حقائب سفر من نيو ترافل",
-    "title": "طقم حقائب سفر من نيو ترافل، 4 قطع، لون رمادي، مصنوع من ABS، خفيف الوزن ومقاوم للصدمات مع عجلات دوارة 360 درجة وحقيبة تجميل",
-    "url": "https://www.amazon.sa/dp/B0GL333TFF?tag=pmme06-21",
-    "fee_bucket": "luggage_apparel_shoes",
-    "fee_rate": 0.09,
-    "estimated_commission": 25.11,
-    "ts": "2026-12-29T16:45:06+00:00",
+    "discount_percent": 47,
+    "name": "ساعة بيكر بعرض أنالوج للرجال من تومي هيلفيجر",
+    "title": "ساعة بيكر بعرض أنالوج للرجال من تومي هيلفيجر",
+    "url": "https://www.amazon.sa/dp/B0DF594VWZ?tag=pmme06-21",
+    "fee_bucket": "book_jewelry_watch",
+    "fee_rate": 0.08,
+    "estimated_commission": 35.2912,
+    "ts": "2026-12-29T17:00:28+00:00",
     "promo_codes": [
-      "APPX30",
-      "NEW20"
+      "NEW20",
+      "APPX30"
     ],
-    "promo_line": "🎟️ كود إضافي: <b>APPX30</b> (التطبيق، 10% حتى 30 ⃁) و<b>NEW20</b> (للعملاء الجدد، 20% حتى 30 ⃁)",
-    "price": 279.0,
-    "was_price": 799.0
+    "promo_line": "🎟️ كود إضافي: <b>NEW20</b> (للعملاء الجدد، 20% حتى 30 ⃁) و<b>APPX30</b> (التطبيق، 10% حتى 30 ⃁)",
+    "price": 441.14,
+    "was_price": 840.0
   },
-  "last_template": 2,
+  "last_template": 0,
   "last_type": "CHAIR",
-  "last_fee_bucket": "luggage_apparel_shoes"
+  "last_fee_bucket": "book_jewelry_watch"
 }
