@@ -12242,30 +12242,50 @@
       "url": "https://www.amazon.sa/dp/B07XKVZC9K?tag=pmme06-21",
       "price": 425.0,
       "was_price": 635.0
+    },
+    {
+      "asin": "B0D639P1DR",
+      "ts": "2026-12-29T07:20:06+00:00",
+      "discount_percent": 43,
+      "name": "تيشيرت رياضي رجالي سريع الجفاف للتمارين من زوفلاي",
+      "title": "تيشيرت رياضي رجالي سريع الجفاف للتمارين الرياضية وصالة الألعاب الرياضية برقبة دائرية ضيقة وأكمام قصيرة من زوفلاي - من 3 قطع",
+      "product_key": [
+        "تيشيرت",
+        "رياضي",
+        "رجالي",
+        "سريع",
+        "الجفاف",
+        "للتمارين",
+        "من",
+        "زوفلاي"
+      ],
+      "url": "https://www.amazon.sa/dp/B0D639P1DR?tag=pmme06-21",
+      "price": 96.95,
+      "was_price": 169.99
     }
   ],
   "last_draft": {
-    "asin": "B07XKVZC9K",
-    "template": 6,
+    "asin": "B0D639P1DR",
+    "template": 1,
     "cta": null,
     "product_type": null,
-    "discount_percent": 33,
-    "name": "نظارة شمسية للرجال من اوكلي",
-    "title": "نظارة شمسية للرجال من اوكلي (قطعة واحدة) طراز 0OO9448",
-    "url": "https://www.amazon.sa/dp/B07XKVZC9K?tag=pmme06-21",
-    "fee_bucket": "all_other",
-    "fee_rate": 0.08,
-    "estimated_commission": 34.0,
-    "ts": "2026-12-29T06:20:29+00:00",
+    "discount_percent": 43,
+    "name": "تيشيرت رياضي رجالي سريع الجفاف للتمارين من زوفلاي",
+    "title": "تيشيرت رياضي رجالي سريع الجفاف للتمارين الرياضية وصالة الألعاب الرياضية برقبة دائرية ضيقة وأكمام قصيرة من زوفلاي - من 3 قطع",
+    "url": "https://www.amazon.sa/dp/B0D639P1DR?tag=pmme06-21",
+    "fee_bucket": "baby_beauty_health_sports_auto",
+    "fee_rate": 0.07,
+    "estimated_commission": 6.7865,
+    "ts": "2026-12-29T07:20:05+00:00",
     "promo_codes": [
-      "APPX30",
-      "NEW20"
+      "NEW20",
+      "APPX30"
     ],
-    "promo_line": "🎟️ كود إضافي: <b>APPX30</b> (التطبيق، 10% حتى 30 ⃁) و<b>NEW20</b> (للعملاء الجدد، 20% حتى 30 ⃁)",
-    "price": 425.0,
-    "was_price": 635.0
+    "promo_line": "🎟️ كود إضافي: <b>NEW20</b> (للعملاء الجدد، 20% حتى 30 ⃁) و<b>APPX30</b> (التطبيق، 10% حتى 30 ⃁)",
+    "price": 96.95,
+    "was_price": 169.99
   },
-  "last_template": 6,
+  "last_template": 1,
   "last_type": "POWER_BANK",
-  "last_fee_bucket": "all_other"
+  "last_fee_bucket": "baby_beauty_health_sports_auto"
 }
