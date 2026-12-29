@@ -12696,30 +12696,48 @@
       "url": "https://www.amazon.sa/dp/B0CLQY7B6D?tag=pmme06-21",
       "price": 279.0,
       "was_price": 399.0
+    },
+    {
+      "asin": "B0FY85NCHR",
+      "ts": "2026-12-29T18:30:09+00:00",
+      "discount_percent": 36,
+      "name": "حذاء رياضي رجالي من نيو بالانس",
+      "title": "حذاء رياضي رجالي من نيو بالانس, رمادي",
+      "product_key": [
+        "حذاء",
+        "رياضي",
+        "رجالي",
+        "من",
+        "نيو",
+        "بالانس"
+      ],
+      "url": "https://www.amazon.sa/dp/B0FY85NCHR?tag=pmme06-21",
+      "price": 389.0,
+      "was_price": 605.0
     }
   ],
   "last_draft": {
-    "asin": "B0CLQY7B6D",
-    "template": 3,
+    "asin": "B0FY85NCHR",
+    "template": 6,
     "cta": null,
     "product_type": null,
-    "discount_percent": 30,
-    "name": "جاكيت سوفت شيل رجالي أسندر من كولومبيا",
-    "title": "جاكيت سوفت شيل رجالي أسندر، من كولومبيا",
-    "url": "https://www.amazon.sa/dp/B0CLQY7B6D?tag=pmme06-21",
+    "discount_percent": 36,
+    "name": "حذاء رياضي رجالي من نيو بالانس",
+    "title": "حذاء رياضي رجالي من نيو بالانس, رمادي",
+    "url": "https://www.amazon.sa/dp/B0FY85NCHR?tag=pmme06-21",
     "fee_bucket": "luggage_apparel_shoes",
     "fee_rate": 0.09,
-    "estimated_commission": 25.11,
-    "ts": "2026-12-29T18:00:05+00:00",
+    "estimated_commission": 35.01,
+    "ts": "2026-12-29T18:30:08+00:00",
     "promo_codes": [
-      "NEW20",
-      "APPX30"
+      "APPX30",
+      "NEW20"
     ],
-    "promo_line": "🎟️ كود إضافي: <b>NEW20</b> (للعملاء الجدد، 20% حتى 30 ⃁) و<b>APPX30</b> (التطبيق، 10% حتى 30 ⃁)",
-    "price": 279.0,
-    "was_price": 399.0
+    "promo_line": "🎟️ كود إضافي: <b>APPX30</b> (التطبيق، 10% حتى 30 ⃁) و<b>NEW20</b> (للعملاء الجدد، 20% حتى 30 ⃁)",
+    "price": 389.0,
+    "was_price": 605.0
   },
-  "last_template": 3,
+  "last_template": 6,
   "last_type": "CHAIR",
   "last_fee_bucket": "luggage_apparel_shoes"
 }
