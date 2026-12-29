@@ -12714,30 +12714,49 @@
       "url": "https://www.amazon.sa/dp/B0FY85NCHR?tag=pmme06-21",
       "price": 389.0,
       "was_price": 605.0
+    },
+    {
+      "asin": "B0DRW8Z5HT",
+      "ts": "2026-12-29T19:30:07+00:00",
+      "discount_percent": 33,
+      "name": "نظارة شمسية زوري مربعة من راي بان",
+      "title": "نظارة شمسية زوري مربعة من راي بان، Rb4455",
+      "product_key": [
+        "نظاره",
+        "شمسيه",
+        "زوري",
+        "مربعه",
+        "من",
+        "راي",
+        "بان"
+      ],
+      "url": "https://www.amazon.sa/dp/B0DRW8Z5HT?tag=pmme06-21",
+      "price": 409.0,
+      "was_price": 615.0
     }
   ],
   "last_draft": {
-    "asin": "B0FY85NCHR",
-    "template": 6,
+    "asin": "B0DRW8Z5HT",
+    "template": 2,
     "cta": null,
     "product_type": null,
-    "discount_percent": 36,
-    "name": "حذاء رياضي رجالي من نيو بالانس",
-    "title": "حذاء رياضي رجالي من نيو بالانس, رمادي",
-    "url": "https://www.amazon.sa/dp/B0FY85NCHR?tag=pmme06-21",
-    "fee_bucket": "luggage_apparel_shoes",
-    "fee_rate": 0.09,
-    "estimated_commission": 35.01,
-    "ts": "2026-12-29T18:30:08+00:00",
+    "discount_percent": 33,
+    "name": "نظارة شمسية زوري مربعة من راي بان",
+    "title": "نظارة شمسية زوري مربعة من راي بان، Rb4455",
+    "url": "https://www.amazon.sa/dp/B0DRW8Z5HT?tag=pmme06-21",
+    "fee_bucket": "all_other",
+    "fee_rate": 0.08,
+    "estimated_commission": 32.72,
+    "ts": "2026-12-29T19:30:06+00:00",
     "promo_codes": [
-      "APPX30",
-      "NEW20"
+      "NEW20",
+      "APPX30"
     ],
-    "promo_line": "🎟️ كود إضافي: <b>APPX30</b> (التطبيق، 10% حتى 30 ⃁) و<b>NEW20</b> (للعملاء الجدد، 20% حتى 30 ⃁)",
-    "price": 389.0,
-    "was_price": 605.0
+    "promo_line": "🎟️ كود إضافي: <b>NEW20</b> (للعملاء الجدد، 20% حتى 30 ⃁) و<b>APPX30</b> (التطبيق، 10% حتى 30 ⃁)",
+    "price": 409.0,
+    "was_price": 615.0
   },
-  "last_template": 6,
+  "last_template": 2,
   "last_type": "CHAIR",
-  "last_fee_bucket": "luggage_apparel_shoes"
+  "last_fee_bucket": "all_other"
 }
