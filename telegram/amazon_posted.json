@@ -12656,30 +12656,51 @@
       "url": "https://www.amazon.sa/dp/B0DF594VWZ?tag=pmme06-21",
       "price": 441.14,
       "was_price": 840.0
+    },
+    {
+      "asin": "B0G6ZSSFYY",
+      "ts": "2026-12-29T17:45:06+00:00",
+      "discount_percent": 37,
+      "name": "كرسي مكتب كبير وطويل من القماش للمكتب المنزلي من ايفوماو",
+      "title": "كرسي مكتب كبير وطويل من القماش للمكتب المنزلي من ايفوماو، ازرق/رمادي | وسادة زنبركية مريحة للجيب، مقعد بسمك 5.7 انش، مسند قدم قابل للإمالة لإعداد ألعاب الكمبيوتر",
+      "product_key": [
+        "كرسي",
+        "مكتب",
+        "طويل",
+        "من",
+        "القماش",
+        "للمكتب",
+        "المنزلي",
+        "من",
+        "ايفوماو"
+      ],
+      "url": "https://www.amazon.sa/dp/B0G6ZSSFYY?tag=pmme06-21",
+      "price": 948.99,
+      "was_price": 1499.0
     }
   ],
   "last_draft": {
-    "asin": "B0DF594VWZ",
-    "template": 0,
+    "asin": "B0G6ZSSFYY",
+    "template": 1,
     "cta": null,
-    "product_type": null,
-    "discount_percent": 47,
-    "name": "ساعة بيكر بعرض أنالوج للرجال من تومي هيلفيجر",
-    "title": "ساعة بيكر بعرض أنالوج للرجال من تومي هيلفيجر",
-    "url": "https://www.amazon.sa/dp/B0DF594VWZ?tag=pmme06-21",
-    "fee_bucket": "book_jewelry_watch",
-    "fee_rate": 0.08,
-    "estimated_commission": 35.2912,
-    "ts": "2026-12-29T17:00:28+00:00",
+    "product_type": "CHAIR",
+    "discount_percent": 37,
+    "name": "كرسي مكتب كبير وطويل من القماش للمكتب المنزلي من ايفوماو",
+    "title": "كرسي مكتب كبير وطويل من القماش للمكتب المنزلي من ايفوماو، ازرق/رمادي | وسادة زنبركية مريحة للجيب، مقعد بسمك 5.7 انش، مسند قدم قابل للإمالة لإعداد ألعاب الكمبيوتر",
+    "url": "https://www.amazon.sa/dp/B0G6ZSSFYY?tag=pmme06-21",
+    "fee_bucket": "furniture_music_office_tools",
+    "fee_rate": 0.05,
+    "estimated_commission": 47.4495,
+    "ts": "2026-12-29T17:45:05+00:00",
     "promo_codes": [
-      "NEW20",
-      "APPX30"
+      "APPX30",
+      "NEW20"
     ],
-    "promo_line": "🎟️ كود إضافي: <b>NEW20</b> (للعملاء الجدد، 20% حتى 30 ⃁) و<b>APPX30</b> (التطبيق، 10% حتى 30 ⃁)",
-    "price": 441.14,
-    "was_price": 840.0
+    "promo_line": "🎟️ كود إضافي: <b>APPX30</b> (التطبيق، 10% حتى 30 ⃁) و<b>NEW20</b> (للعملاء الجدد، 20% حتى 30 ⃁)",
+    "price": 948.99,
+    "was_price": 1499.0
   },
-  "last_template": 0,
+  "last_template": 1,
   "last_type": "CHAIR",
-  "last_fee_bucket": "book_jewelry_watch"
+  "last_fee_bucket": "furniture_music_office_tools"
 }
