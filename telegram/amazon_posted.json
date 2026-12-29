@@ -12733,30 +12733,47 @@
       "url": "https://www.amazon.sa/dp/B0DRW8Z5HT?tag=pmme06-21",
       "price": 409.0,
       "was_price": 615.0
+    },
+    {
+      "asin": "B0F38JDDFF",
+      "ts": "2026-12-29T20:00:07+00:00",
+      "discount_percent": 35,
+      "name": "فرشاة حرارية من ويف توك",
+      "title": "فرشاة حرارية من ويف توك، فرشاة دائرية ساخنة 1.5 انش للحصول على مظهر انفجار، جهد مزدوج، سيراميك تورمالين، تقنية الايونات السالبة، 5 اعدادات للحرارة لجميع انواع الشعر، اضرار أقل للحرارة، زهري",
+      "product_key": [
+        "فرشاه",
+        "حراريه",
+        "من",
+        "ويف",
+        "توك"
+      ],
+      "url": "https://www.amazon.sa/dp/B0F38JDDFF?tag=pmme06-21",
+      "price": 182.97,
+      "was_price": 279.99
     }
   ],
   "last_draft": {
-    "asin": "B0DRW8Z5HT",
-    "template": 2,
+    "asin": "B0F38JDDFF",
+    "template": 5,
     "cta": null,
-    "product_type": null,
-    "discount_percent": 33,
-    "name": "نظارة شمسية زوري مربعة من راي بان",
-    "title": "نظارة شمسية زوري مربعة من راي بان، Rb4455",
-    "url": "https://www.amazon.sa/dp/B0DRW8Z5HT?tag=pmme06-21",
-    "fee_bucket": "all_other",
-    "fee_rate": 0.08,
-    "estimated_commission": 32.72,
-    "ts": "2026-12-29T19:30:06+00:00",
+    "product_type": "HAIR_BRUSH",
+    "discount_percent": 35,
+    "name": "فرشاة حرارية من ويف توك",
+    "title": "فرشاة حرارية من ويف توك، فرشاة دائرية ساخنة 1.5 انش للحصول على مظهر انفجار، جهد مزدوج، سيراميك تورمالين، تقنية الايونات السالبة، 5 اعدادات للحرارة لجميع انواع الشعر، اضرار أقل للحرارة، زهري",
+    "url": "https://www.amazon.sa/dp/B0F38JDDFF?tag=pmme06-21",
+    "fee_bucket": "baby_beauty_health_sports_auto",
+    "fee_rate": 0.07,
+    "estimated_commission": 12.8079,
+    "ts": "2026-12-29T20:00:05+00:00",
     "promo_codes": [
-      "NEW20",
-      "APPX30"
+      "APPX30",
+      "NEW20"
     ],
-    "promo_line": "🎟️ كود إضافي: <b>NEW20</b> (للعملاء الجدد، 20% حتى 30 ⃁) و<b>APPX30</b> (التطبيق، 10% حتى 30 ⃁)",
-    "price": 409.0,
-    "was_price": 615.0
+    "promo_line": "🎟️ كود إضافي: <b>APPX30</b> (التطبيق، 10% حتى 30 ⃁) و<b>NEW20</b> (للعملاء الجدد، 20% حتى 30 ⃁)",
+    "price": 182.97,
+    "was_price": 279.99
   },
-  "last_template": 2,
-  "last_type": "CHAIR",
-  "last_fee_bucket": "all_other"
+  "last_template": 5,
+  "last_type": "HAIR_BRUSH",
+  "last_fee_bucket": "baby_beauty_health_sports_auto"
 }
