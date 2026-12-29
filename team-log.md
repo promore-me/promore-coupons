@@ -1188,3 +1188,4 @@
 2026-12-29 | telegram | أمازون | https://t.me/promoredotme/3568
 2026-12-29 | telegram | أمازون | https://t.me/promoredotme/3569
 2026-12-29 | telegram | أمازون | https://t.me/promoredotme/3570
+2026-12-29 | telegram | كوبون+vogacloset | https://t.me/promoredotme/3571
