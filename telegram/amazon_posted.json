@@ -12578,30 +12578,50 @@
       "url": "https://www.amazon.sa/dp/B012R0UNAW?tag=pmme06-21",
       "price": 1109.0,
       "was_price": 2065.0
+    },
+    {
+      "asin": "B0DXFB6FZV",
+      "ts": "2026-12-29T15:45:07+00:00",
+      "discount_percent": 15,
+      "name": "حقيبة كتف هارلي للنساء من جيه دبليو باي",
+      "title": "حقيبة كتف هارلي للنساء من جيه دبليو باي",
+      "product_key": [
+        "حقيبه",
+        "كتف",
+        "هارلي",
+        "للنساء",
+        "من",
+        "جيه",
+        "دبليو",
+        "باي"
+      ],
+      "url": "https://www.amazon.sa/dp/B0DXFB6FZV?tag=pmme06-21",
+      "price": 539.75,
+      "was_price": 635.0
     }
   ],
   "last_draft": {
-    "asin": "B012R0UNAW",
-    "template": 0,
+    "asin": "B0DXFB6FZV",
+    "template": 1,
     "cta": null,
     "product_type": null,
-    "discount_percent": 46,
-    "name": "ساعة للنساء من امبوريو ارماني",
-    "title": "ساعة للنساء مقاس 32 ملم بحركة كوارتز بعقربين وسوار من الفولاذ المقاوم للصدأ بلونين من امبوريو ارماني",
-    "url": "https://www.amazon.sa/dp/B012R0UNAW?tag=pmme06-21",
-    "fee_bucket": "book_jewelry_watch",
-    "fee_rate": 0.08,
-    "estimated_commission": 88.72,
-    "ts": "2026-12-29T15:30:05+00:00",
+    "discount_percent": 15,
+    "name": "حقيبة كتف هارلي للنساء من جيه دبليو باي",
+    "title": "حقيبة كتف هارلي للنساء من جيه دبليو باي",
+    "url": "https://www.amazon.sa/dp/B0DXFB6FZV?tag=pmme06-21",
+    "fee_bucket": "luggage_apparel_shoes",
+    "fee_rate": 0.09,
+    "estimated_commission": 48.5775,
+    "ts": "2026-12-29T15:45:05+00:00",
     "promo_codes": [
-      "NEW20",
-      "APPX30"
+      "APPX30",
+      "NEW20"
     ],
-    "promo_line": "🎟️ كود إضافي: <b>NEW20</b> (للعملاء الجدد، 20% حتى 30 ⃁) و<b>APPX30</b> (التطبيق، 10% حتى 30 ⃁)",
-    "price": 1109.0,
-    "was_price": 2065.0
+    "promo_line": "🎟️ كود إضافي: <b>APPX30</b> (التطبيق، 10% حتى 30 ⃁) و<b>NEW20</b> (للعملاء الجدد، 20% حتى 30 ⃁)",
+    "price": 539.75,
+    "was_price": 635.0
   },
-  "last_template": 0,
+  "last_template": 1,
   "last_type": "CHAIR",
-  "last_fee_bucket": "book_jewelry_watch"
+  "last_fee_bucket": "luggage_apparel_shoes"
 }
