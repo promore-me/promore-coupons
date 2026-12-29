@@ -12502,30 +12502,50 @@
       "url": "https://www.amazon.sa/dp/B0F4WLN8TH?tag=pmme06-21",
       "price": 395.25,
       "was_price": 465.0
+    },
+    {
+      "asin": "B0CX4XD68W",
+      "ts": "2026-12-29T14:30:06+00:00",
+      "discount_percent": 37,
+      "name": "حذاء فيلاتو الباين للمشي من ذا نورث فيس",
+      "title": "حذاء فيلاتو الباين للمشي مسافات طويلة بتقنية جور تكس للرجال من ذا نورث فيس",
+      "product_key": [
+        "حذاء",
+        "فيلاتو",
+        "الباين",
+        "للمشي",
+        "من",
+        "ذا",
+        "نورث",
+        "فيس"
+      ],
+      "url": "https://www.amazon.sa/dp/B0CX4XD68W?tag=pmme06-21",
+      "price": 618.21,
+      "was_price": 984.4
     }
   ],
   "last_draft": {
-    "asin": "B0F4WLN8TH",
-    "template": 0,
+    "asin": "B0CX4XD68W",
+    "template": 5,
     "cta": null,
     "product_type": null,
-    "discount_percent": 15,
-    "name": "شنطة يد هولي من جيه دبليو بي اي",
-    "title": "شنطة يد هولي صغيرة مزينة بدلاية معدنية للنساء من جيه دبليو بي اي اي",
-    "url": "https://www.amazon.sa/dp/B0F4WLN8TH?tag=pmme06-21",
+    "discount_percent": 37,
+    "name": "حذاء فيلاتو الباين للمشي من ذا نورث فيس",
+    "title": "حذاء فيلاتو الباين للمشي مسافات طويلة بتقنية جور تكس للرجال من ذا نورث فيس",
+    "url": "https://www.amazon.sa/dp/B0CX4XD68W?tag=pmme06-21",
     "fee_bucket": "luggage_apparel_shoes",
     "fee_rate": 0.09,
-    "estimated_commission": 35.5725,
-    "ts": "2026-12-29T13:40:28+00:00",
+    "estimated_commission": 55.6389,
+    "ts": "2026-12-29T14:30:05+00:00",
     "promo_codes": [
-      "NEW20",
-      "APPX30"
+      "APPX30",
+      "NEW20"
     ],
-    "promo_line": "🎟️ كود إضافي: <b>NEW20</b> (للعملاء الجدد، 20% حتى 30 ⃁) و<b>APPX30</b> (التطبيق، 10% حتى 30 ⃁)",
-    "price": 395.25,
-    "was_price": 465.0
+    "promo_line": "🎟️ كود إضافي: <b>APPX30</b> (التطبيق، 10% حتى 30 ⃁) و<b>NEW20</b> (للعملاء الجدد، 20% حتى 30 ⃁)",
+    "price": 618.21,
+    "was_price": 984.4
   },
-  "last_template": 0,
+  "last_template": 5,
   "last_type": "CHAIR",
   "last_fee_bucket": "luggage_apparel_shoes"
 }
