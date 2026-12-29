@@ -12206,30 +12206,49 @@
       "url": "https://www.amazon.sa/dp/B0FMYH929S?tag=pmme06-21",
       "price": 349.7,
       "was_price": 529.0
+    },
+    {
+      "asin": "B0CZ9LH53B",
+      "ts": "2026-12-29T05:30:45+00:00",
+      "discount_percent": 44,
+      "name": "انكر باور بانك من زولو من سامسونج",
+      "title": "انكر باور بانك من زولو، شاحن محمول عالي السرعة 20,000mAh 30 واط مع كيبل USB-C مدمج، حزمة بطارية لايفون 17/16/15، سامسونج S25/S24/S23، ايباد، ايربودز، هواوي، هونر والمزيد (اسود)",
+      "product_key": [
+        "انكر",
+        "باور",
+        "بانك",
+        "من",
+        "زولو",
+        "من",
+        "سامسونج"
+      ],
+      "url": "https://www.amazon.sa/dp/B0CZ9LH53B?tag=pmme06-21",
+      "price": 138.98,
+      "was_price": 249.0
     }
   ],
   "last_draft": {
-    "asin": "B0FMYH929S",
-    "template": 4,
+    "asin": "B0CZ9LH53B",
+    "template": 5,
     "cta": null,
-    "product_type": null,
-    "discount_percent": 34,
-    "name": "نايك حذاء M نايك REAX 8 TR شبكي",
-    "title": "نايك حذاء M نايك REAX 8 TR شبكي برباط للرجال - اسود/فضي ميتاليك - رصاصي - رمادي داكن، 8",
-    "url": "https://www.amazon.sa/dp/B0FMYH929S?tag=pmme06-21",
-    "fee_bucket": "luggage_apparel_shoes",
-    "fee_rate": 0.09,
-    "estimated_commission": 31.473,
-    "ts": "2026-12-28T20:15:08+00:00",
+    "product_type": "POWER_BANK",
+    "discount_percent": 44,
+    "name": "انكر باور بانك من زولو من سامسونج",
+    "title": "انكر باور بانك من زولو، شاحن محمول عالي السرعة 20,000mAh 30 واط مع كيبل USB-C مدمج، حزمة بطارية لايفون 17/16/15، سامسونج S25/S24/S23، ايباد، ايربودز، هواوي، هونر والمزيد (اسود)",
+    "url": "https://www.amazon.sa/dp/B0CZ9LH53B?tag=pmme06-21",
+    "fee_bucket": "electronics_pc_wireless_camera_video_games_giftcard",
+    "fee_rate": 0.02,
+    "estimated_commission": 2.7796,
+    "ts": "2026-12-29T05:30:44+00:00",
     "promo_codes": [
-      "APPX30",
-      "NEW20"
+      "NEW20",
+      "APPX30"
     ],
-    "promo_line": "🎟️ كود إضافي: <b>APPX30</b> (التطبيق، 10% حتى 30 ⃁) و<b>NEW20</b> (للعملاء الجدد، 20% حتى 30 ⃁)",
-    "price": 349.7,
-    "was_price": 529.0
+    "promo_line": "🎟️ كود إضافي: <b>NEW20</b> (للعملاء الجدد، 20% حتى 30 ⃁) و<b>APPX30</b> (التطبيق، 10% حتى 30 ⃁)",
+    "price": 138.98,
+    "was_price": 249.0
   },
-  "last_template": 4,
-  "last_type": "CHAIR",
-  "last_fee_bucket": "luggage_apparel_shoes"
+  "last_template": 5,
+  "last_type": "POWER_BANK",
+  "last_fee_bucket": "electronics_pc_wireless_camera_video_games_giftcard"
 }
