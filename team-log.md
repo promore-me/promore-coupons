@@ -1201,3 +1201,4 @@
 2026-12-29 | telegram | علي+منتج | https://t.me/promoredotme/3583
 2026-12-29 | telegram | أمازون | https://t.me/promoredotme/3584
 2026-12-29 | telegram | أمازون | https://t.me/promoredotme/3585
+2026-12-29 | telegram | أمازون | https://t.me/promoredotme/3586
