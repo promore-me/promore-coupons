@@ -580,33 +580,5 @@
     "logo": "https://media.go2speed.org/brand/files/dcm/2032/thumbnails_100/raising-canes-logo.jpg",
     "updated_at": "2026-11-21T19:06:01.394Z",
     "campaign_id": 1656
-  },
-  {
-    "store_name": "Kanaa",
-    "store_key": "kanaa",
-    "code": "AFFN18",
-    "desc": "5% off up to SAR 50 for New Users Only",
-    "terms": "5% off up to SAR 50 for New Users Only",
-    "countries": [
-      "Saudi Arabia"
-    ],
-    "end_date": null,
-    "logo": "https://media.go2speed.org/brand/files/dcm/2042/thumbnails_100/Kanaa-logo.jpeg",
-    "updated_at": "2026-12-01T13:39:53.148Z",
-    "campaign_id": 1661
-  },
-  {
-    "store_name": "Kanaa",
-    "store_key": "kanaa",
-    "code": "AFF04",
-    "desc": "15% off sitewide for all users",
-    "terms": "Get 15% off sitewide",
-    "countries": [
-      "Saudi Arabia"
-    ],
-    "end_date": null,
-    "logo": "https://media.go2speed.org/brand/files/dcm/2043/thumbnails_100/Kanaa-logo.jpeg",
-    "updated_at": "2026-12-01T13:39:58.877Z",
-    "campaign_id": 1662
   }
 ]
