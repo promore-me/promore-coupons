@@ -13560,30 +13560,50 @@
       "url": "https://www.amazon.sa/dp/B0FWB4HCBG?tag=pmme06-21",
       "price": 672.36,
       "was_price": 899.0
+    },
+    {
+      "asin": "B0DDNHF7BB",
+      "ts": "2026-12-30T20:45:09+00:00",
+      "discount_percent": 54,
+      "name": "شنطة يد ساتشيل دارينا بجيب مزدوج من جيس",
+      "title": "شنطة يد ساتشيل دارينا بجيب مزدوج من جيس",
+      "product_key": [
+        "شنطه",
+        "يد",
+        "ساتشيل",
+        "دارينا",
+        "بجيب",
+        "مزدوج",
+        "من",
+        "جيس"
+      ],
+      "url": "https://www.amazon.sa/dp/B0DDNHF7BB?tag=pmme06-21",
+      "price": 333.0,
+      "was_price": 721.0
     }
   ],
   "last_draft": {
-    "asin": "B0FWB4HCBG",
-    "template": 1,
+    "asin": "B0DDNHF7BB",
+    "template": 4,
     "cta": null,
     "product_type": null,
-    "discount_percent": 25,
-    "name": "حذاء تنس باركيد 14 رياضي للرجال من اديداس",
-    "title": "حذاء تنس باركيد 14 رياضي للرجال من اديداس",
-    "url": "https://www.amazon.sa/dp/B0FWB4HCBG?tag=pmme06-21",
+    "discount_percent": 54,
+    "name": "شنطة يد ساتشيل دارينا بجيب مزدوج من جيس",
+    "title": "شنطة يد ساتشيل دارينا بجيب مزدوج من جيس",
+    "url": "https://www.amazon.sa/dp/B0DDNHF7BB?tag=pmme06-21",
     "fee_bucket": "luggage_apparel_shoes",
     "fee_rate": 0.09,
-    "estimated_commission": 60.5124,
-    "ts": "2026-12-30T20:30:08+00:00",
+    "estimated_commission": 29.97,
+    "ts": "2026-12-30T20:45:07+00:00",
     "promo_codes": [
-      "APPX30",
-      "NEW20"
+      "NEW20",
+      "APPX30"
     ],
-    "promo_line": "🎟️ كود إضافي: <b>APPX30</b> (التطبيق، 10% حتى 30 ⃁) و<b>NEW20</b> (للعملاء الجدد، 20% حتى 30 ⃁)",
-    "price": 672.36,
-    "was_price": 899.0
+    "promo_line": "🎟️ كود إضافي: <b>NEW20</b> (للعملاء الجدد، 20% حتى 30 ⃁) و<b>APPX30</b> (التطبيق، 10% حتى 30 ⃁)",
+    "price": 333.0,
+    "was_price": 721.0
   },
-  "last_template": 1,
+  "last_template": 4,
   "last_type": "MONITOR",
   "last_fee_bucket": "luggage_apparel_shoes"
 }
