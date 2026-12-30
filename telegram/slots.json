@@ -17834,6 +17834,18 @@
       "message_id": 3606,
       "event_id": null,
       "ts": "2026-12-30T13:50:05+03:00"
+    },
+    "2026-12-30T14:00": {
+      "kind": "amazon",
+      "role": null,
+      "source": null,
+      "asin": "B01BZOKLOO",
+      "product_id": null,
+      "store_key": null,
+      "code": null,
+      "message_id": 3607,
+      "event_id": null,
+      "ts": "2026-12-30T14:05:05+03:00"
     }
   },
   "campaigns": {
