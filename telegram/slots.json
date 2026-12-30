@@ -18178,6 +18178,18 @@
       "message_id": 3640,
       "event_id": null,
       "ts": "2026-12-30T22:00:05+03:00"
+    },
+    "2026-12-30T22:15": {
+      "kind": "coupon",
+      "role": null,
+      "source": null,
+      "asin": null,
+      "product_id": null,
+      "store_key": "sun-and-sand-sports",
+      "code": "GFD40",
+      "message_id": 3641,
+      "event_id": null,
+      "ts": "2026-12-30T22:15:05+03:00"
     }
   },
   "campaigns": {
