@@ -1251,3 +1251,4 @@
 2026-12-30 | telegram | أمازون | https://t.me/promoredotme/3639
 2026-12-30 | telegram | أمازون | https://t.me/promoredotme/3640
 2026-12-30 | telegram | كوبون+sun-and-sand-sports | https://t.me/promoredotme/3641
+2026-12-30 | telegram | أمازون | https://t.me/promoredotme/3643
