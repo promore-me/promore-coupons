@@ -13060,33 +13060,50 @@
       "was_price": 219.0
     },
     {
+      "asin": "B0FF4FKVX8",
+      "ts": "2026-12-30T11:20:09+00:00",
+      "discount_percent": 48,
+      "name": "لوحة تمارين اهتزاز من ميراش",
+      "title": "لوحة تمارين اهتزاز من ميراش، جهاز تمرين قوي وهادئ لتمرين الجسم بالكامل لتشكيل الجسم، تحكم تلقائي أو يدوي في السرعة، مكبر صوت بلوتوث مدمج",
+      "product_key": [
+        "لوحه",
+        "تمارين",
+        "اهتزاز",
+        "من",
+        "ميراش"
+      ],
+      "url": "https://www.amazon.sa/dp/B0FF4FKVX8?tag=pmme06-21",
+      "price": 367.0,
+      "was_price": 699.99
+    },
+    {
       "asin": "B08NW14HS8",
       "ts": "2026-12-30T12:30:03+03:00",
       "message_id": 3601
     }
   ],
   "last_draft": {
-    "asin": "B01BZOKLOO",
-    "template": 4,
+    "asin": "B0FF4FKVX8",
+    "template": 1,
     "cta": null,
-    "product_type": "MASSAGER",
-    "discount_percent": 22,
-    "name": "وسادة تدليك من نيكتيك",
-    "title": "وسادة تدليك من نيكتيك، لون أسود، طراز LMS-801، مع حرارة وإيقاف تلقائي وتحكم بالسرعة، تقنية تدليك شياتسو",
-    "url": "https://www.amazon.sa/dp/B01BZOKLOO?tag=pmme06-21",
+    "product_type": "EXERCISE_MACHINE",
+    "discount_percent": 48,
+    "name": "لوحة تمارين اهتزاز من ميراش",
+    "title": "لوحة تمارين اهتزاز من ميراش، جهاز تمرين قوي وهادئ لتمرين الجسم بالكامل لتشكيل الجسم، تحكم تلقائي أو يدوي في السرعة، مكبر صوت بلوتوث مدمج",
+    "url": "https://www.amazon.sa/dp/B0FF4FKVX8?tag=pmme06-21",
     "fee_bucket": "baby_beauty_health_sports_auto",
     "fee_rate": 0.07,
-    "estimated_commission": 11.8979,
-    "ts": "2026-12-30T11:05:05+00:00",
+    "estimated_commission": 25.69,
+    "ts": "2026-12-30T11:20:07+00:00",
     "promo_codes": [
-      "APPX30",
-      "NEW20"
+      "NEW20",
+      "APPX30"
     ],
-    "promo_line": "🎟️ كود إضافي: <b>APPX30</b> (التطبيق، 10% حتى 30 ⃁) و<b>NEW20</b> (للعملاء الجدد، 20% حتى 30 ⃁)",
-    "price": 169.97,
-    "was_price": 219.0
+    "promo_line": "🎟️ كود إضافي: <b>NEW20</b> (للعملاء الجدد، 20% حتى 30 ⃁) و<b>APPX30</b> (التطبيق، 10% حتى 30 ⃁)",
+    "price": 367.0,
+    "was_price": 699.99
   },
-  "last_template": 4,
-  "last_type": "MASSAGER",
+  "last_template": 1,
+  "last_type": "EXERCISE_MACHINE",
   "last_fee_bucket": "baby_beauty_health_sports_auto"
 }
