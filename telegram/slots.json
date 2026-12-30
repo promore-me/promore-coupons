@@ -18002,6 +18002,18 @@
       "message_id": 3622,
       "event_id": null,
       "ts": "2026-12-30T18:00:05+03:00"
+    },
+    "2026-12-30T18:15": {
+      "kind": "coupon",
+      "role": null,
+      "source": null,
+      "asin": null,
+      "product_id": null,
+      "store_key": "namshi",
+      "code": "NM553",
+      "message_id": 3623,
+      "event_id": null,
+      "ts": "2026-12-30T18:15:05+03:00"
     }
   },
   "campaigns": {
