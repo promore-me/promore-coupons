@@ -13160,30 +13160,49 @@
       "url": "https://www.amazon.sa/dp/B0DKJPMYW8?tag=pmme06-21",
       "price": 358.7,
       "was_price": 422.0
+    },
+    {
+      "asin": "B0GWMHSDY4",
+      "ts": "2026-12-30T13:40:07+00:00",
+      "discount_percent": 32,
+      "name": "كرسي تنفيذي من إيفوماو للمكتب و الجيمنج",
+      "title": "كرسي تنفيذي من إيفوماو للمكتب و الجيمنج قابل للاستلقاء مع مسند قدمين و ارتفاع قابل للتعديل، جلد PU و معدن، أسود | Pocket spring office chair, 14.5 cm thick seat, 400 lb capacity, 90°–135° recline, footrest, 8cm adjustable arms.",
+      "product_key": [
+        "كرسي",
+        "تنفيذي",
+        "من",
+        "ايفوماو",
+        "للمكتب",
+        "و",
+        "الجيمنج"
+      ],
+      "url": "https://www.amazon.sa/dp/B0GWMHSDY4?tag=pmme06-21",
+      "price": 948.89,
+      "was_price": 1399.0
     }
   ],
   "last_draft": {
-    "asin": "B0DKJPMYW8",
-    "template": 2,
+    "asin": "B0GWMHSDY4",
+    "template": 4,
     "cta": null,
-    "product_type": null,
-    "discount_percent": 15,
-    "name": "شنطة يد لوشيا من جيه دبليو بي اي",
-    "title": "شنطة يد لوشيا كلاسيكية للنساء من جيه دبليو بي اي اي",
-    "url": "https://www.amazon.sa/dp/B0DKJPMYW8?tag=pmme06-21",
-    "fee_bucket": "luggage_apparel_shoes",
-    "fee_rate": 0.09,
-    "estimated_commission": 32.283,
-    "ts": "2026-12-30T13:20:05+00:00",
+    "product_type": "CHAIR",
+    "discount_percent": 32,
+    "name": "كرسي تنفيذي من إيفوماو للمكتب و الجيمنج",
+    "title": "كرسي تنفيذي من إيفوماو للمكتب و الجيمنج قابل للاستلقاء مع مسند قدمين و ارتفاع قابل للتعديل، جلد PU و معدن، أسود | Pocket spring office chair, 14.5 cm thick seat, 400 lb capacity, 90°–135° recline, footrest, 8cm adjustable arms.",
+    "url": "https://www.amazon.sa/dp/B0GWMHSDY4?tag=pmme06-21",
+    "fee_bucket": "furniture_music_office_tools",
+    "fee_rate": 0.05,
+    "estimated_commission": 47.4445,
+    "ts": "2026-12-30T13:40:05+00:00",
     "promo_codes": [
-      "NEW20",
-      "APPX30"
+      "APPX30",
+      "NEW20"
     ],
-    "promo_line": "🎟️ كود إضافي: <b>NEW20</b> (للعملاء الجدد، 20% حتى 30 ⃁) و<b>APPX30</b> (التطبيق، 10% حتى 30 ⃁)",
-    "price": 358.7,
-    "was_price": 422.0
+    "promo_line": "🎟️ كود إضافي: <b>APPX30</b> (التطبيق، 10% حتى 30 ⃁) و<b>NEW20</b> (للعملاء الجدد، 20% حتى 30 ⃁)",
+    "price": 948.89,
+    "was_price": 1399.0
   },
-  "last_template": 2,
-  "last_type": "MONITOR",
-  "last_fee_bucket": "luggage_apparel_shoes"
+  "last_template": 4,
+  "last_type": "CHAIR",
+  "last_fee_bucket": "furniture_music_office_tools"
 }
