@@ -12947,30 +12947,46 @@
       "url": "https://www.amazon.sa/dp/B0FJLQ4GYW?tag=pmme06-21",
       "price": 657.99,
       "was_price": 899.99
+    },
+    {
+      "asin": "B0DC8S8HB6",
+      "ts": "2026-12-30T08:40:09+00:00",
+      "discount_percent": 40,
+      "name": "نظارة شمسية من راي",
+      "title": "نظارة شمسية طراز RJ9551S، نظارة مربعة للأطفال من راي بان",
+      "product_key": [
+        "نظاره",
+        "شمسيه",
+        "من",
+        "راي"
+      ],
+      "url": "https://www.amazon.sa/dp/B0DC8S8HB6?tag=pmme06-21",
+      "price": 229.0,
+      "was_price": 380.0
     }
   ],
   "last_draft": {
-    "asin": "B0FJLQ4GYW",
-    "template": 1,
+    "asin": "B0DC8S8HB6",
+    "template": 0,
     "cta": null,
-    "product_type": "MONITOR",
-    "discount_percent": 27,
-    "name": "Gawfolk شاشة ألعاب 34 بوصة WFHD 120 هرتز",
-    "title": "Gawfolk شاشة ألعاب 34 بوصة WFHD 120 هرتز فائقة العرض 21:9 IPS | 2K 2560 × 1080, sRGB 120%, 350 شمعة/م², FreeSync, HDR, حامل VESA, للترفيه والمكتب والاستخدام المنزلي",
-    "url": "https://www.amazon.sa/dp/B0FJLQ4GYW?tag=pmme06-21",
-    "fee_bucket": "electronics_pc_wireless_camera_video_games_giftcard",
-    "fee_rate": 0.02,
-    "estimated_commission": 13.1598,
-    "ts": "2026-12-30T08:20:07+00:00",
+    "product_type": null,
+    "discount_percent": 40,
+    "name": "نظارة شمسية من راي",
+    "title": "نظارة شمسية طراز RJ9551S، نظارة مربعة للأطفال من راي بان",
+    "url": "https://www.amazon.sa/dp/B0DC8S8HB6?tag=pmme06-21",
+    "fee_bucket": "all_other",
+    "fee_rate": 0.08,
+    "estimated_commission": 18.32,
+    "ts": "2026-12-30T08:40:08+00:00",
     "promo_codes": [
-      "APPX30",
-      "NEW20"
+      "NEW20",
+      "APPX30"
     ],
-    "promo_line": "🎟️ كود إضافي: <b>APPX30</b> (التطبيق، 10% حتى 30 ⃁) و<b>NEW20</b> (للعملاء الجدد، 20% حتى 30 ⃁)",
-    "price": 657.99,
-    "was_price": 899.99
+    "promo_line": "🎟️ كود إضافي: <b>NEW20</b> (للعملاء الجدد، 20% حتى 30 ⃁) و<b>APPX30</b> (التطبيق، 10% حتى 30 ⃁)",
+    "price": 229.0,
+    "was_price": 380.0
   },
-  "last_template": 1,
+  "last_template": 0,
   "last_type": "MONITOR",
-  "last_fee_bucket": "electronics_pc_wireless_camera_video_games_giftcard"
+  "last_fee_bucket": "all_other"
 }
