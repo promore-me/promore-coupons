@@ -13390,30 +13390,50 @@
       "url": "https://www.amazon.sa/dp/B0D3CXH9VX?tag=pmme06-21",
       "price": 203.08,
       "was_price": 344.0
+    },
+    {
+      "asin": "B0D91JXFQF",
+      "ts": "2026-12-30T18:00:07+00:00",
+      "discount_percent": 15,
+      "name": "حقيبة كتف هارلي من جيه دبليو بي اي",
+      "title": "حقيبة كتف هارلي للنساء من جيه دبليو بي اي اي",
+      "product_key": [
+        "حقيبه",
+        "كتف",
+        "هارلي",
+        "من",
+        "جيه",
+        "دبليو",
+        "بي",
+        "اي"
+      ],
+      "url": "https://www.amazon.sa/dp/B0D91JXFQF?tag=pmme06-21",
+      "price": 323.0,
+      "was_price": 380.0
     }
   ],
   "last_draft": {
-    "asin": "B0D3CXH9VX",
-    "template": 5,
+    "asin": "B0D91JXFQF",
+    "template": 1,
     "cta": null,
     "product_type": null,
-    "discount_percent": 41,
-    "name": "شنطة هوليداي من اميركان توريستر",
-    "title": "شنطة هوليداي من اميركان توريستر، بعجلات دوارة ناعمة مع قفل معتمد من إدارة ان النقل، بلون أسود، مقاس M 68 سم",
-    "url": "https://www.amazon.sa/dp/B0D3CXH9VX?tag=pmme06-21",
+    "discount_percent": 15,
+    "name": "حقيبة كتف هارلي من جيه دبليو بي اي",
+    "title": "حقيبة كتف هارلي للنساء من جيه دبليو بي اي اي",
+    "url": "https://www.amazon.sa/dp/B0D91JXFQF?tag=pmme06-21",
     "fee_bucket": "luggage_apparel_shoes",
     "fee_rate": 0.09,
-    "estimated_commission": 18.2772,
-    "ts": "2026-12-30T17:45:05+00:00",
+    "estimated_commission": 29.07,
+    "ts": "2026-12-30T18:00:05+00:00",
     "promo_codes": [
-      "NEW20",
-      "APPX30"
+      "APPX30",
+      "NEW20"
     ],
-    "promo_line": "🎟️ كود إضافي: <b>NEW20</b> (للعملاء الجدد، 20% حتى 30 ⃁) و<b>APPX30</b> (التطبيق، 10% حتى 30 ⃁)",
-    "price": 203.08,
-    "was_price": 344.0
+    "promo_line": "🎟️ كود إضافي: <b>APPX30</b> (التطبيق، 10% حتى 30 ⃁) و<b>NEW20</b> (للعملاء الجدد، 20% حتى 30 ⃁)",
+    "price": 323.0,
+    "was_price": 380.0
   },
-  "last_template": 5,
+  "last_template": 1,
   "last_type": "ROBOTIC_VACUUM_CLEANER",
   "last_fee_bucket": "luggage_apparel_shoes"
 }
