@@ -13410,30 +13410,50 @@
       "url": "https://www.amazon.sa/dp/B0D91JXFQF?tag=pmme06-21",
       "price": 323.0,
       "was_price": 380.0
+    },
+    {
+      "asin": "B0FQHGF8MF",
+      "ts": "2026-12-30T18:15:06+00:00",
+      "discount_percent": 15,
+      "name": "حقيبة كتف من جي دبليو بي اي اي",
+      "title": "حقيبة كتف جايلا صغيرة مزينة بدلاية معدنية للنساء من جي دبليو بي اي اي",
+      "product_key": [
+        "حقيبه",
+        "كتف",
+        "من",
+        "جي",
+        "دبليو",
+        "بي",
+        "اي",
+        "اي"
+      ],
+      "url": "https://www.amazon.sa/dp/B0FQHGF8MF?tag=pmme06-21",
+      "price": 467.5,
+      "was_price": 550.0
     }
   ],
   "last_draft": {
-    "asin": "B0D91JXFQF",
-    "template": 1,
+    "asin": "B0FQHGF8MF",
+    "template": 4,
     "cta": null,
     "product_type": null,
     "discount_percent": 15,
-    "name": "حقيبة كتف هارلي من جيه دبليو بي اي",
-    "title": "حقيبة كتف هارلي للنساء من جيه دبليو بي اي اي",
-    "url": "https://www.amazon.sa/dp/B0D91JXFQF?tag=pmme06-21",
+    "name": "حقيبة كتف من جي دبليو بي اي اي",
+    "title": "حقيبة كتف جايلا صغيرة مزينة بدلاية معدنية للنساء من جي دبليو بي اي اي",
+    "url": "https://www.amazon.sa/dp/B0FQHGF8MF?tag=pmme06-21",
     "fee_bucket": "luggage_apparel_shoes",
     "fee_rate": 0.09,
-    "estimated_commission": 29.07,
-    "ts": "2026-12-30T18:00:05+00:00",
+    "estimated_commission": 42.075,
+    "ts": "2026-12-30T18:15:05+00:00",
     "promo_codes": [
-      "APPX30",
-      "NEW20"
+      "NEW20",
+      "APPX30"
     ],
-    "promo_line": "🎟️ كود إضافي: <b>APPX30</b> (التطبيق، 10% حتى 30 ⃁) و<b>NEW20</b> (للعملاء الجدد، 20% حتى 30 ⃁)",
-    "price": 323.0,
-    "was_price": 380.0
+    "promo_line": "🎟️ كود إضافي: <b>NEW20</b> (للعملاء الجدد، 20% حتى 30 ⃁) و<b>APPX30</b> (التطبيق، 10% حتى 30 ⃁)",
+    "price": 467.5,
+    "was_price": 550.0
   },
-  "last_template": 1,
+  "last_template": 4,
   "last_type": "ROBOTIC_VACUUM_CLEANER",
   "last_fee_bucket": "luggage_apparel_shoes"
 }
