@@ -13097,33 +13097,52 @@
       "was_price": 3199.0
     },
     {
+      "asin": "B0FDQLGX12",
+      "ts": "2026-12-30T12:20:06+00:00",
+      "discount_percent": 15,
+      "name": "حقيبة كايلا من جيه دبليو بي اي",
+      "title": "حقيبة كايلا بمقبض علوي للنساء من جيه دبليو بي اي اي",
+      "product_key": [
+        "حقيبه",
+        "كايلا",
+        "من",
+        "جيه",
+        "دبليو",
+        "بي",
+        "اي"
+      ],
+      "url": "https://www.amazon.sa/dp/B0FDQLGX12?tag=pmme06-21",
+      "price": 395.25,
+      "was_price": 465.0
+    },
+    {
       "asin": "B08NW14HS8",
       "ts": "2026-12-30T12:30:03+03:00",
       "message_id": 3601
     }
   ],
   "last_draft": {
-    "asin": "B0F7HTBWTY",
-    "template": 2,
+    "asin": "B0FDQLGX12",
+    "template": 5,
     "cta": null,
-    "product_type": "SPEAKERS",
-    "discount_percent": 22,
-    "name": "JBL PartyBox 520 مكبر صوت حفلات بلوتوث لاسلكي",
-    "title": "JBL PartyBox 520 مكبر صوت حفلات بلوتوث لاسلكي، تشغيل 15 ساعة، أسود | 400 واط RMS، عرض ضوئي ديناميكي، مقاوم لرذاذ الماء IPX4، Auracast لمكبرات صوت متعددة، AI Sound Boost، مدخل ميكروفون",
-    "url": "https://www.amazon.sa/dp/B0F7HTBWTY?tag=pmme06-21",
-    "fee_bucket": "electronics_pc_wireless_camera_video_games_giftcard",
-    "fee_rate": 0.02,
-    "estimated_commission": 49.8,
-    "ts": "2026-12-30T12:00:05+00:00",
+    "product_type": null,
+    "discount_percent": 15,
+    "name": "حقيبة كايلا من جيه دبليو بي اي",
+    "title": "حقيبة كايلا بمقبض علوي للنساء من جيه دبليو بي اي اي",
+    "url": "https://www.amazon.sa/dp/B0FDQLGX12?tag=pmme06-21",
+    "fee_bucket": "luggage_apparel_shoes",
+    "fee_rate": 0.09,
+    "estimated_commission": 35.5725,
+    "ts": "2026-12-30T12:20:05+00:00",
     "promo_codes": [
-      "APPX30",
-      "NEW20"
+      "NEW20",
+      "APPX30"
     ],
-    "promo_line": "🎟️ كود إضافي: <b>APPX30</b> (التطبيق، 10% حتى 30 ⃁) و<b>NEW20</b> (للعملاء الجدد، 20% حتى 30 ⃁)",
-    "price": 2490.0,
-    "was_price": 3199.0
+    "promo_line": "🎟️ كود إضافي: <b>NEW20</b> (للعملاء الجدد، 20% حتى 30 ⃁) و<b>APPX30</b> (التطبيق، 10% حتى 30 ⃁)",
+    "price": 395.25,
+    "was_price": 465.0
   },
-  "last_template": 2,
+  "last_template": 5,
   "last_type": "SPEAKERS",
-  "last_fee_bucket": "electronics_pc_wireless_camera_video_games_giftcard"
+  "last_fee_bucket": "luggage_apparel_shoes"
 }
