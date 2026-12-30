@@ -13540,30 +13540,50 @@
       "url": "https://www.amazon.sa/dp/B0FXMQWXC1?tag=pmme06-21",
       "price": 399.0,
       "was_price": 469.0
+    },
+    {
+      "asin": "B0FWB4HCBG",
+      "ts": "2026-12-30T20:30:09+00:00",
+      "discount_percent": 25,
+      "name": "حذاء تنس باركيد 14 رياضي للرجال من اديداس",
+      "title": "حذاء تنس باركيد 14 رياضي للرجال من اديداس",
+      "product_key": [
+        "حذاء",
+        "تنس",
+        "باركيد",
+        "14",
+        "رياضي",
+        "للرجال",
+        "من",
+        "اديداس"
+      ],
+      "url": "https://www.amazon.sa/dp/B0FWB4HCBG?tag=pmme06-21",
+      "price": 672.36,
+      "was_price": 899.0
     }
   ],
   "last_draft": {
-    "asin": "B0FXMQWXC1",
-    "template": 3,
+    "asin": "B0FWB4HCBG",
+    "template": 1,
     "cta": null,
-    "product_type": "MONITOR",
-    "discount_percent": 15,
-    "name": "شاشة ألعاب من اسوس",
-    "title": "شاشة ألعاب من اسوس، سلسلة ألعاب تي يو اف 5، مقاس 23.8 بوصة، بدقة FHD (1920 × 1080) وتقنية فاست-اي بي اس مع 240 هرتز وزمن استجابة 0.3 ميلي ثانية وإضاءة ار جي بي 99%، إصدار انفينيارك موديل VG249QM5A-J",
-    "url": "https://www.amazon.sa/dp/B0FXMQWXC1?tag=pmme06-21",
-    "fee_bucket": "electronics_pc_wireless_camera_video_games_giftcard",
-    "fee_rate": 0.02,
-    "estimated_commission": 7.98,
-    "ts": "2026-12-30T20:15:35+00:00",
+    "product_type": null,
+    "discount_percent": 25,
+    "name": "حذاء تنس باركيد 14 رياضي للرجال من اديداس",
+    "title": "حذاء تنس باركيد 14 رياضي للرجال من اديداس",
+    "url": "https://www.amazon.sa/dp/B0FWB4HCBG?tag=pmme06-21",
+    "fee_bucket": "luggage_apparel_shoes",
+    "fee_rate": 0.09,
+    "estimated_commission": 60.5124,
+    "ts": "2026-12-30T20:30:08+00:00",
     "promo_codes": [
-      "NEW20",
-      "APPX30"
+      "APPX30",
+      "NEW20"
     ],
-    "promo_line": "🎟️ كود إضافي: <b>NEW20</b> (للعملاء الجدد، 20% حتى 30 ⃁) و<b>APPX30</b> (التطبيق، 10% حتى 30 ⃁)",
-    "price": 399.0,
-    "was_price": 469.0
+    "promo_line": "🎟️ كود إضافي: <b>APPX30</b> (التطبيق، 10% حتى 30 ⃁) و<b>NEW20</b> (للعملاء الجدد، 20% حتى 30 ⃁)",
+    "price": 672.36,
+    "was_price": 899.0
   },
-  "last_template": 3,
+  "last_template": 1,
   "last_type": "MONITOR",
-  "last_fee_bucket": "electronics_pc_wireless_camera_video_games_giftcard"
+  "last_fee_bucket": "luggage_apparel_shoes"
 }
