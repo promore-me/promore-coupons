@@ -56,23 +56,6 @@
     "campaign_id": 1150
   },
   {
-    "store_name": "Maje",
-    "store_key": "maje",
-    "code": "MA9",
-    "desc": "Get 15% Off on Full Price Items",
-    "terms": "- 15% off on full price items - Code does not work on discounted items",
-    "countries": [
-      "Kuwait",
-      "Qatar",
-      "Saudi Arabia",
-      "United Arab Emirates"
-    ],
-    "end_date": "2026-12-30T20:00:00.000Z",
-    "logo": "https://media.go2speed.org/brand/files/dcm/1486/thumbnails_100/Maje.png",
-    "updated_at": "2026-10-18T07:05:20.487Z",
-    "campaign_id": 1351
-  },
-  {
     "store_name": "Mothercare",
     "store_key": "mothercare",
     "code": "DWCPI",
@@ -146,21 +129,6 @@
     "logo": "https://media.go2speed.org/brand/files/dcm/1436/thumbnails_100/Under_Armour-Logo.wine.png",
     "updated_at": "2026-09-11T06:09:57.744Z",
     "campaign_id": 1320
-  },
-  {
-    "store_name": "Watsons",
-    "store_key": "watsons",
-    "code": "WA93",
-    "desc": "Get 10% Off Sitewide",
-    "terms": "- Flat 10% discount - Valid on orders above AED 150 - Offer valid only on full priced items - Offer cannot be combined with any other discount - Offer can be used once per customer",
-    "countries": [
-      "Saudi Arabia",
-      "United Arab Emirates"
-    ],
-    "end_date": "2026-12-30T20:00:00.000Z",
-    "logo": "https://media.go2speed.org/brand/files/dcm/1309/thumbnails_100/watsons logo.png",
-    "updated_at": "2026-09-30T14:28:32.132Z",
-    "campaign_id": 1203
   },
   {
     "store_name": "Noon UAE KSA",
