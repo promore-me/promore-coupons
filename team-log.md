@@ -1210,3 +1210,4 @@
 2026-12-30 | telegram | أمازون | https://t.me/promoredotme/3592
 2026-12-30 | telegram | كوبون+noon | https://t.me/promoredotme/3593
 2026-12-30 | telegram | أمازون | https://t.me/promoredotme/3594
+2026-12-30 | telegram | أمازون | https://t.me/promoredotme/3595
