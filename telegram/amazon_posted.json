@@ -12811,30 +12811,49 @@
       "url": "https://www.amazon.sa/dp/B0H6XPV5GY?tag=pmme06-21",
       "price": 1709.0,
       "was_price": 2299.0
+    },
+    {
+      "asin": "B0G4HVBRSN",
+      "ts": "2026-12-30T06:00:09+00:00",
+      "discount_percent": 43,
+      "name": "نايك حذاء رياضي نايك Structure 26 للرجال",
+      "title": "نايك حذاء رياضي نايك Structure 26 للرجال",
+      "product_key": [
+        "نايك",
+        "حذاء",
+        "رياضي",
+        "نايك",
+        "structure",
+        "26",
+        "للرجال"
+      ],
+      "url": "https://www.amazon.sa/dp/B0G4HVBRSN?tag=pmme06-21",
+      "price": 486.5,
+      "was_price": 849.0
     }
   ],
   "last_draft": {
-    "asin": "B0H6XPV5GY",
-    "template": 4,
+    "asin": "B0G4HVBRSN",
+    "template": 0,
     "cta": null,
-    "product_type": "ROBOTIC_VACUUM_CLEANER",
-    "discount_percent": 26,
-    "name": "مكنسة كهربائية روبوتية C28 اومني من يوفي",
-    "title": "مكنسة كهربائية روبوتية C28 اومني مع ممسحة دوارة ذاتية التنظيف هيدروجيت بشفط قوي 15000 باسكال، مكنسة روبوت 5 في 1 للمنزل بتصميم بدون تشابك وتجنب العوائق بالذكاء الاصطناعي من يوفي، ابيض",
-    "url": "https://www.amazon.sa/dp/B0H6XPV5GY?tag=pmme06-21",
-    "fee_bucket": "home_grocery_outdoor_appliances_pets_toys",
-    "fee_rate": 0.04,
-    "estimated_commission": 68.36,
-    "ts": "2026-12-30T05:30:45+00:00",
+    "product_type": "SHOES",
+    "discount_percent": 43,
+    "name": "نايك حذاء رياضي نايك Structure 26 للرجال",
+    "title": "نايك حذاء رياضي نايك Structure 26 للرجال",
+    "url": "https://www.amazon.sa/dp/B0G4HVBRSN?tag=pmme06-21",
+    "fee_bucket": "luggage_apparel_shoes",
+    "fee_rate": 0.09,
+    "estimated_commission": 43.785,
+    "ts": "2026-12-30T06:00:08+00:00",
     "promo_codes": [
-      "NEW20",
-      "APPX30"
+      "APPX30",
+      "NEW20"
     ],
-    "promo_line": "🎟️ كود إضافي: <b>NEW20</b> (للعملاء الجدد، 20% حتى 30 ⃁) و<b>APPX30</b> (التطبيق، 10% حتى 30 ⃁)",
-    "price": 1709.0,
-    "was_price": 2299.0
+    "promo_line": "🎟️ كود إضافي: <b>APPX30</b> (التطبيق، 10% حتى 30 ⃁) و<b>NEW20</b> (للعملاء الجدد، 20% حتى 30 ⃁)",
+    "price": 486.5,
+    "was_price": 849.0
   },
-  "last_template": 4,
-  "last_type": "ROBOTIC_VACUUM_CLEANER",
-  "last_fee_bucket": "home_grocery_outdoor_appliances_pets_toys"
+  "last_template": 0,
+  "last_type": "SHOES",
+  "last_fee_bucket": "luggage_apparel_shoes"
 }
