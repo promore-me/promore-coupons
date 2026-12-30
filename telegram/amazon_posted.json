@@ -13260,30 +13260,48 @@
       "url": "https://www.amazon.sa/dp/B0F2SP1WQZ?tag=pmme06-21",
       "price": 263.23,
       "was_price": 348.0
+    },
+    {
+      "asin": "B0G2QL8D25",
+      "ts": "2026-12-30T15:30:06+00:00",
+      "discount_percent": 32,
+      "name": "حذاء كويست 7 من نايكي للرجال",
+      "title": "حذاء كويست 7 من نايكي للرجال",
+      "product_key": [
+        "حذاء",
+        "كويست",
+        "7",
+        "من",
+        "نايكي",
+        "للرجال"
+      ],
+      "url": "https://www.amazon.sa/dp/B0G2QL8D25?tag=pmme06-21",
+      "price": 360.05,
+      "was_price": 529.0
     }
   ],
   "last_draft": {
-    "asin": "B0F2SP1WQZ",
-    "template": 4,
+    "asin": "B0G2QL8D25",
+    "template": 3,
     "cta": null,
     "product_type": null,
-    "discount_percent": 24,
-    "name": "شنطة سفر بجوانب صلبة من امريكان توريستر",
-    "title": "شنطة سفر بجوانب صلبة وجهاز تتبع من امريكان توريستر، مقاس لارج 78 سم، لون أزرق",
-    "url": "https://www.amazon.sa/dp/B0F2SP1WQZ?tag=pmme06-21",
+    "discount_percent": 32,
+    "name": "حذاء كويست 7 من نايكي للرجال",
+    "title": "حذاء كويست 7 من نايكي للرجال",
+    "url": "https://www.amazon.sa/dp/B0G2QL8D25?tag=pmme06-21",
     "fee_bucket": "luggage_apparel_shoes",
     "fee_rate": 0.09,
-    "estimated_commission": 23.6907,
-    "ts": "2026-12-30T15:00:05+00:00",
+    "estimated_commission": 32.4045,
+    "ts": "2026-12-30T15:30:05+00:00",
     "promo_codes": [
-      "APPX30",
-      "NEW20"
+      "NEW20",
+      "APPX30"
     ],
-    "promo_line": "🎟️ كود إضافي: <b>APPX30</b> (التطبيق، 10% حتى 30 ⃁) و<b>NEW20</b> (للعملاء الجدد، 20% حتى 30 ⃁)",
-    "price": 263.23,
-    "was_price": 348.0
+    "promo_line": "🎟️ كود إضافي: <b>NEW20</b> (للعملاء الجدد، 20% حتى 30 ⃁) و<b>APPX30</b> (التطبيق، 10% حتى 30 ⃁)",
+    "price": 360.05,
+    "was_price": 529.0
   },
-  "last_template": 4,
+  "last_template": 3,
   "last_type": "ROBOTIC_VACUUM_CLEANER",
   "last_fee_bucket": "luggage_apparel_shoes"
 }
