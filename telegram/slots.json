@@ -17670,6 +17670,18 @@
       "message_id": 3592,
       "event_id": null,
       "ts": "2026-12-30T09:40:05+03:00"
+    },
+    "2026-12-30T10:00": {
+      "kind": "coupon",
+      "role": null,
+      "source": null,
+      "asin": null,
+      "product_id": null,
+      "store_key": "noon",
+      "code": "NDX13",
+      "message_id": 3593,
+      "event_id": null,
+      "ts": "2026-12-30T10:00:05+03:00"
     }
   },
   "campaigns": {
