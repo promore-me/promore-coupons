@@ -12830,30 +12830,50 @@
       "url": "https://www.amazon.sa/dp/B0G4HVBRSN?tag=pmme06-21",
       "price": 486.5,
       "was_price": 849.0
+    },
+    {
+      "asin": "B0FR4WWBSB",
+      "ts": "2026-12-30T06:20:08+00:00",
+      "discount_percent": 24,
+      "name": "جيجابايت شاشة العاب MO27Q2A 27 انش QD-OLED",
+      "title": "جيجابايت شاشة العاب MO27Q2A 27 انش QD-OLED، 2K QHD 1440p، 280Hz، 0.03 مللي ثانية، HDR400 ترو بلاك، فري سينك، متوافقة مع جي سينك، تقنية الذكاء الاصطناعي اوليد، شاشة العاب",
+      "product_key": [
+        "جيجابايت",
+        "شاشه",
+        "العاب",
+        "mo27q2a",
+        "27",
+        "انش",
+        "qd",
+        "oled"
+      ],
+      "url": "https://www.amazon.sa/dp/B0FR4WWBSB?tag=pmme06-21",
+      "price": 1749.0,
+      "was_price": 2299.0
     }
   ],
   "last_draft": {
-    "asin": "B0G4HVBRSN",
-    "template": 0,
+    "asin": "B0FR4WWBSB",
+    "template": 5,
     "cta": null,
-    "product_type": "SHOES",
-    "discount_percent": 43,
-    "name": "نايك حذاء رياضي نايك Structure 26 للرجال",
-    "title": "نايك حذاء رياضي نايك Structure 26 للرجال",
-    "url": "https://www.amazon.sa/dp/B0G4HVBRSN?tag=pmme06-21",
-    "fee_bucket": "luggage_apparel_shoes",
-    "fee_rate": 0.09,
-    "estimated_commission": 43.785,
-    "ts": "2026-12-30T06:00:08+00:00",
+    "product_type": "MONITOR",
+    "discount_percent": 24,
+    "name": "جيجابايت شاشة العاب MO27Q2A 27 انش QD-OLED",
+    "title": "جيجابايت شاشة العاب MO27Q2A 27 انش QD-OLED، 2K QHD 1440p، 280Hz، 0.03 مللي ثانية، HDR400 ترو بلاك، فري سينك، متوافقة مع جي سينك، تقنية الذكاء الاصطناعي اوليد، شاشة العاب",
+    "url": "https://www.amazon.sa/dp/B0FR4WWBSB?tag=pmme06-21",
+    "fee_bucket": "electronics_pc_wireless_camera_video_games_giftcard",
+    "fee_rate": 0.02,
+    "estimated_commission": 34.98,
+    "ts": "2026-12-30T06:20:07+00:00",
     "promo_codes": [
-      "APPX30",
-      "NEW20"
+      "NEW20",
+      "APPX30"
     ],
-    "promo_line": "🎟️ كود إضافي: <b>APPX30</b> (التطبيق، 10% حتى 30 ⃁) و<b>NEW20</b> (للعملاء الجدد، 20% حتى 30 ⃁)",
-    "price": 486.5,
-    "was_price": 849.0
+    "promo_line": "🎟️ كود إضافي: <b>NEW20</b> (للعملاء الجدد، 20% حتى 30 ⃁) و<b>APPX30</b> (التطبيق، 10% حتى 30 ⃁)",
+    "price": 1749.0,
+    "was_price": 2299.0
   },
-  "last_template": 0,
-  "last_type": "SHOES",
-  "last_fee_bucket": "luggage_apparel_shoes"
+  "last_template": 5,
+  "last_type": "MONITOR",
+  "last_fee_bucket": "electronics_pc_wireless_camera_video_games_giftcard"
 }
