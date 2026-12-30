@@ -12869,30 +12869,50 @@
       "url": "https://www.amazon.sa/dp/B0H6XSZS2P?tag=pmme06-21",
       "price": 609.98,
       "was_price": 939.99
+    },
+    {
+      "asin": "B0CN33HBYX",
+      "ts": "2026-12-30T07:20:29+00:00",
+      "discount_percent": 28,
+      "name": "حذاء المشي لمسافات طويلة كونوس تي من كولومبيا",
+      "title": "حذاء المشي لمسافات طويلة كونوس تي ار اس للرجال من كولومبيا",
+      "product_key": [
+        "حذاء",
+        "المشي",
+        "لمسافات",
+        "طويله",
+        "كونوس",
+        "تي",
+        "من",
+        "كولومبيا"
+      ],
+      "url": "https://www.amazon.sa/dp/B0CN33HBYX?tag=pmme06-21",
+      "price": 343.05,
+      "was_price": 477.0
     }
   ],
   "last_draft": {
-    "asin": "B0H6XSZS2P",
-    "template": 6,
+    "asin": "B0CN33HBYX",
+    "template": 2,
     "cta": null,
-    "product_type": "CHAIR",
-    "discount_percent": 35,
-    "name": "كرسي مكتب ايرجون M102 Pro من سيهو",
-    "title": "كرسي مكتب ايرجون M102 Pro من سيهو - مزود بدعم ديناميكي ثلاثي الأبعاد لأسفل | كرسي مكتب بشبكة جيدة التهوية، مع مقعد ناعم عالي المرونة وإمالة بزاوية حتى 130° ومساند ذراعين ثنائية الأبعاد قابلة للطي لأعلى",
-    "url": "https://www.amazon.sa/dp/B0H6XSZS2P?tag=pmme06-21",
-    "fee_bucket": "furniture_music_office_tools",
-    "fee_rate": 0.05,
-    "estimated_commission": 30.499,
-    "ts": "2026-12-30T06:40:07+00:00",
+    "product_type": null,
+    "discount_percent": 28,
+    "name": "حذاء المشي لمسافات طويلة كونوس تي من كولومبيا",
+    "title": "حذاء المشي لمسافات طويلة كونوس تي ار اس للرجال من كولومبيا",
+    "url": "https://www.amazon.sa/dp/B0CN33HBYX?tag=pmme06-21",
+    "fee_bucket": "luggage_apparel_shoes",
+    "fee_rate": 0.09,
+    "estimated_commission": 30.8745,
+    "ts": "2026-12-30T07:20:27+00:00",
     "promo_codes": [
-      "APPX30",
-      "NEW20"
+      "NEW20",
+      "APPX30"
     ],
-    "promo_line": "🎟️ كود إضافي: <b>APPX30</b> (التطبيق، 10% حتى 30 ⃁) و<b>NEW20</b> (للعملاء الجدد، 20% حتى 30 ⃁)",
-    "price": 609.98,
-    "was_price": 939.99
+    "promo_line": "🎟️ كود إضافي: <b>NEW20</b> (للعملاء الجدد، 20% حتى 30 ⃁) و<b>APPX30</b> (التطبيق، 10% حتى 30 ⃁)",
+    "price": 343.05,
+    "was_price": 477.0
   },
-  "last_template": 6,
+  "last_template": 2,
   "last_type": "CHAIR",
-  "last_fee_bucket": "furniture_music_office_tools"
+  "last_fee_bucket": "luggage_apparel_shoes"
 }
