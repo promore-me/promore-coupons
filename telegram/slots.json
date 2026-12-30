@@ -17858,6 +17858,18 @@
       "message_id": 3608,
       "event_id": null,
       "ts": "2026-12-30T14:20:05+03:00"
+    },
+    "2026-12-30T14:40": {
+      "kind": "coupon",
+      "role": null,
+      "source": null,
+      "asin": null,
+      "product_id": null,
+      "store_key": "crocs",
+      "code": "S90",
+      "message_id": 3609,
+      "event_id": null,
+      "ts": "2026-12-30T14:40:05+03:00"
     }
   },
   "campaigns": {
