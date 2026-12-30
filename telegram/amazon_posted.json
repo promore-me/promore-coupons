@@ -13505,30 +13505,49 @@
       "url": "https://www.amazon.sa/dp/B0HC7B1LQ6?tag=pmme06-21",
       "price": 2299.0,
       "was_price": 2699.0
+    },
+    {
+      "asin": "B0046S8K90",
+      "ts": "2026-12-30T20:00:06+00:00",
+      "discount_percent": 39,
+      "name": "نظارة شمسية للرجال 0RB3445 من راي-بان",
+      "title": "نظارة شمسية للرجال 0RB3445 من راي-بان (عبوة من 1 قطعة)",
+      "product_key": [
+        "نظاره",
+        "شمسيه",
+        "للرجال",
+        "0rb3445",
+        "من",
+        "راي",
+        "بان"
+      ],
+      "url": "https://www.amazon.sa/dp/B0046S8K90?tag=pmme06-21",
+      "price": 413.0,
+      "was_price": 680.0
     }
   ],
   "last_draft": {
-    "asin": "B0HC7B1LQ6",
-    "template": 6,
+    "asin": "B0046S8K90",
+    "template": 4,
     "cta": null,
-    "product_type": "ROBOTIC_VACUUM_CLEANER",
-    "discount_percent": 15,
-    "name": "مكنسة روبوت يوفي اومني C30 من انكر",
-    "title": "مكنسة روبوت يوفي اومني C30 من انكر، قوة شفط 35000 باسكال، موب ماستر 2.0 | ترشيح ايروتيربو متعدد الأعاصير، تنظيف من مرة واحدة، فرشاة مانعة للتشابك، محطة 6 في 1، iPath 2.0",
-    "url": "https://www.amazon.sa/dp/B0HC7B1LQ6?tag=pmme06-21",
-    "fee_bucket": "home_grocery_outdoor_appliances_pets_toys",
-    "fee_rate": 0.04,
-    "estimated_commission": 91.96,
-    "ts": "2026-12-30T19:45:05+00:00",
+    "product_type": null,
+    "discount_percent": 39,
+    "name": "نظارة شمسية للرجال 0RB3445 من راي-بان",
+    "title": "نظارة شمسية للرجال 0RB3445 من راي-بان (عبوة من 1 قطعة)",
+    "url": "https://www.amazon.sa/dp/B0046S8K90?tag=pmme06-21",
+    "fee_bucket": "all_other",
+    "fee_rate": 0.08,
+    "estimated_commission": 33.04,
+    "ts": "2026-12-30T20:00:05+00:00",
     "promo_codes": [
-      "NEW20",
-      "APPX30"
+      "APPX30",
+      "NEW20"
     ],
-    "promo_line": "🎟️ كود إضافي: <b>NEW20</b> (للعملاء الجدد، 20% حتى 30 ⃁) و<b>APPX30</b> (التطبيق، 10% حتى 30 ⃁)",
-    "price": 2299.0,
-    "was_price": 2699.0
+    "promo_line": "🎟️ كود إضافي: <b>APPX30</b> (التطبيق، 10% حتى 30 ⃁) و<b>NEW20</b> (للعملاء الجدد، 20% حتى 30 ⃁)",
+    "price": 413.0,
+    "was_price": 680.0
   },
-  "last_template": 6,
+  "last_template": 4,
   "last_type": "ROBOTIC_VACUUM_CLEANER",
-  "last_fee_bucket": "home_grocery_outdoor_appliances_pets_toys"
+  "last_fee_bucket": "all_other"
 }

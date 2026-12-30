@@ -18214,6 +18214,18 @@
       "message_id": 3644,
       "event_id": null,
       "ts": "2026-12-30T22:45:05+03:00"
+    },
+    "2026-12-30T23:00": {
+      "kind": "amazon",
+      "role": null,
+      "source": null,
+      "asin": "B0046S8K90",
+      "product_id": null,
+      "store_key": null,
+      "code": null,
+      "message_id": 3645,
+      "event_id": null,
+      "ts": "2026-12-30T23:00:05+03:00"
     }
   },
   "campaigns": {
