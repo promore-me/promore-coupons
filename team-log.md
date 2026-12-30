@@ -1249,3 +1249,4 @@
 2026-12-30 | telegram | أمازون | https://t.me/promoredotme/3637
 2026-12-30 | telegram | أمازون | https://t.me/promoredotme/3638
 2026-12-30 | telegram | أمازون | https://t.me/promoredotme/3639
+2026-12-30 | telegram | أمازون | https://t.me/promoredotme/3640

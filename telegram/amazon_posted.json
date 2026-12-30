@@ -13445,30 +13445,52 @@
       "url": "https://www.amazon.sa/dp/B0G819R2Q2?tag=pmme06-21",
       "price": 358.99,
       "was_price": 559.99
+    },
+    {
+      "asin": "B093L8TWLW",
+      "ts": "2026-12-30T19:00:10+00:00",
+      "discount_percent": 28,
+      "name": "ساعة ايدي فيس ECB-20CL-1ADF بنظام توصيل من كاسيو",
+      "title": "ساعة ايدي فيس ECB-20CL-1ADF بنظام توصيل بلوتوث تناظرية ورقمية من كاسيو",
+      "product_key": [
+        "ساعه",
+        "ايدي",
+        "فيس",
+        "ecb",
+        "20cl",
+        "1adf",
+        "بنظام",
+        "توصيل",
+        "من",
+        "كاسيو"
+      ],
+      "url": "https://www.amazon.sa/dp/B093L8TWLW?tag=pmme06-21",
+      "price": 689.0,
+      "was_price": 960.0
     }
   ],
   "last_draft": {
-    "asin": "B0G819R2Q2",
-    "template": 3,
+    "asin": "B093L8TWLW",
+    "template": 5,
     "cta": null,
-    "product_type": "MONITOR",
-    "discount_percent": 36,
-    "name": "Gawfolk شاشة ألعاب",
-    "title": "Gawfolk شاشة ألعاب مقاس 24.5 بوصة 300 هرتز، مسطحة FHD 1080p | 1 مللي ثانية GTG, FreeSync, 280 cd/m², 100% sRGB, HDMI وDisplayPort, للرياضات الإلكترونية والمنزل والمكتب",
-    "url": "https://www.amazon.sa/dp/B0G819R2Q2?tag=pmme06-21",
-    "fee_bucket": "electronics_pc_wireless_camera_video_games_giftcard",
-    "fee_rate": 0.02,
-    "estimated_commission": 7.1798,
-    "ts": "2026-12-30T18:30:33+00:00",
+    "product_type": null,
+    "discount_percent": 28,
+    "name": "ساعة ايدي فيس ECB-20CL-1ADF بنظام توصيل من كاسيو",
+    "title": "ساعة ايدي فيس ECB-20CL-1ADF بنظام توصيل بلوتوث تناظرية ورقمية من كاسيو",
+    "url": "https://www.amazon.sa/dp/B093L8TWLW?tag=pmme06-21",
+    "fee_bucket": "book_jewelry_watch",
+    "fee_rate": 0.08,
+    "estimated_commission": 55.12,
+    "ts": "2026-12-30T19:00:09+00:00",
     "promo_codes": [
-      "APPX30",
-      "NEW20"
+      "NEW20",
+      "APPX30"
     ],
-    "promo_line": "🎟️ كود إضافي: <b>APPX30</b> (التطبيق، 10% حتى 30 ⃁) و<b>NEW20</b> (للعملاء الجدد، 20% حتى 30 ⃁)",
-    "price": 358.99,
-    "was_price": 559.99
+    "promo_line": "🎟️ كود إضافي: <b>NEW20</b> (للعملاء الجدد، 20% حتى 30 ⃁) و<b>APPX30</b> (التطبيق، 10% حتى 30 ⃁)",
+    "price": 689.0,
+    "was_price": 960.0
   },
-  "last_template": 3,
+  "last_template": 5,
   "last_type": "MONITOR",
-  "last_fee_bucket": "electronics_pc_wireless_camera_video_games_giftcard"
+  "last_fee_bucket": "book_jewelry_watch"
 }

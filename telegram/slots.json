@@ -18166,6 +18166,18 @@
     "2026-12-30T21:45": {
       "kind": "digest",
       "ts": "2026-12-30T21:45:04+03:00"
+    },
+    "2026-12-30T22:00": {
+      "kind": "amazon",
+      "role": null,
+      "source": null,
+      "asin": "B093L8TWLW",
+      "product_id": null,
+      "store_key": null,
+      "code": null,
+      "message_id": 3640,
+      "event_id": null,
+      "ts": "2026-12-30T22:00:05+03:00"
     }
   },
   "campaigns": {
