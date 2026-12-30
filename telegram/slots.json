@@ -18042,6 +18042,18 @@
     "2026-12-30T19:00": {
       "kind": "share",
       "ts": "2026-12-30T19:00:04+03:00"
+    },
+    "2026-12-30T19:15": {
+      "kind": "amazon",
+      "role": null,
+      "source": null,
+      "asin": "B0B9BN2JG5",
+      "product_id": null,
+      "store_key": null,
+      "code": null,
+      "message_id": 3628,
+      "event_id": null,
+      "ts": "2026-12-30T19:15:05+03:00"
     }
   },
   "campaigns": {

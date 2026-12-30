@@ -13297,30 +13297,50 @@
       "url": "https://www.amazon.sa/dp/B0GVQLB88P?tag=pmme06-21",
       "price": 1859.0,
       "was_price": 3599.0
+    },
+    {
+      "asin": "B0B9BN2JG5",
+      "ts": "2026-12-30T16:15:10+00:00",
+      "discount_percent": 21,
+      "name": "حذاء المشي جو ووك فليكس سهل من سكيتشرز",
+      "title": "حذاء المشي جو ووك فليكس سهل الارتداء بدون استخدام اليدين للرجال من سكيتشرز",
+      "product_key": [
+        "حذاء",
+        "المشي",
+        "جو",
+        "ووك",
+        "فليكس",
+        "سهل",
+        "من",
+        "سكيتشرز"
+      ],
+      "url": "https://www.amazon.sa/dp/B0B9BN2JG5?tag=pmme06-21",
+      "price": 312.09,
+      "was_price": 393.0
     }
   ],
   "last_draft": {
-    "asin": "B0GVQLB88P",
-    "template": 0,
+    "asin": "B0B9BN2JG5",
+    "template": 2,
     "cta": null,
-    "product_type": "ROBOTIC_VACUUM_CLEANER",
-    "discount_percent": 48,
-    "name": "مكنسة كهربائية روبوتية من روبوروك بتفريغ ذاتي",
-    "title": "مكنسة كهربائية روبوتية من روبوروك بتفريغ ذاتي وغسيل بالماء الساخن وتجنب عوائق ذكي للأرضية الصلبة والسجاد تعمل بالبطارية",
-    "url": "https://www.amazon.sa/dp/B0GVQLB88P?tag=pmme06-21",
-    "fee_bucket": "home_grocery_outdoor_appliances_pets_toys",
-    "fee_rate": 0.04,
-    "estimated_commission": 74.36,
-    "ts": "2026-12-30T15:45:05+00:00",
+    "product_type": null,
+    "discount_percent": 21,
+    "name": "حذاء المشي جو ووك فليكس سهل من سكيتشرز",
+    "title": "حذاء المشي جو ووك فليكس سهل الارتداء بدون استخدام اليدين للرجال من سكيتشرز",
+    "url": "https://www.amazon.sa/dp/B0B9BN2JG5?tag=pmme06-21",
+    "fee_bucket": "luggage_apparel_shoes",
+    "fee_rate": 0.09,
+    "estimated_commission": 28.0881,
+    "ts": "2026-12-30T16:15:08+00:00",
     "promo_codes": [
-      "APPX30",
-      "NEW20"
+      "NEW20",
+      "APPX30"
     ],
-    "promo_line": "🎟️ كود إضافي: <b>APPX30</b> (التطبيق، 10% حتى 30 ⃁) و<b>NEW20</b> (للعملاء الجدد، 20% حتى 30 ⃁)",
-    "price": 1859.0,
-    "was_price": 3599.0
+    "promo_line": "🎟️ كود إضافي: <b>NEW20</b> (للعملاء الجدد، 20% حتى 30 ⃁) و<b>APPX30</b> (التطبيق، 10% حتى 30 ⃁)",
+    "price": 312.09,
+    "was_price": 393.0
   },
-  "last_template": 0,
+  "last_template": 2,
   "last_type": "ROBOTIC_VACUUM_CLEANER",
-  "last_fee_bucket": "home_grocery_outdoor_appliances_pets_toys"
+  "last_fee_bucket": "luggage_apparel_shoes"
 }
