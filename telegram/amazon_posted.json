@@ -13317,30 +13317,50 @@
       "url": "https://www.amazon.sa/dp/B0B9BN2JG5?tag=pmme06-21",
       "price": 312.09,
       "was_price": 393.0
+    },
+    {
+      "asin": "B0BZWZF5WP",
+      "ts": "2026-12-30T16:45:43+00:00",
+      "discount_percent": 38,
+      "name": "حذاء تكتيكي وعسكري تشارجد فالسيتز من اندر ارمور",
+      "title": "حذاء تكتيكي وعسكري تشارجد فالسيتز من اندر ارمور للرجال، اصطناعي",
+      "product_key": [
+        "حذاء",
+        "تكتيكي",
+        "عسكري",
+        "تشارجد",
+        "فالسيتز",
+        "من",
+        "اندر",
+        "ارمور"
+      ],
+      "url": "https://www.amazon.sa/dp/B0BZWZF5WP?tag=pmme06-21",
+      "price": 455.05,
+      "was_price": 729.0
     }
   ],
   "last_draft": {
-    "asin": "B0B9BN2JG5",
-    "template": 2,
+    "asin": "B0BZWZF5WP",
+    "template": 5,
     "cta": null,
     "product_type": null,
-    "discount_percent": 21,
-    "name": "حذاء المشي جو ووك فليكس سهل من سكيتشرز",
-    "title": "حذاء المشي جو ووك فليكس سهل الارتداء بدون استخدام اليدين للرجال من سكيتشرز",
-    "url": "https://www.amazon.sa/dp/B0B9BN2JG5?tag=pmme06-21",
+    "discount_percent": 38,
+    "name": "حذاء تكتيكي وعسكري تشارجد فالسيتز من اندر ارمور",
+    "title": "حذاء تكتيكي وعسكري تشارجد فالسيتز من اندر ارمور للرجال، اصطناعي",
+    "url": "https://www.amazon.sa/dp/B0BZWZF5WP?tag=pmme06-21",
     "fee_bucket": "luggage_apparel_shoes",
     "fee_rate": 0.09,
-    "estimated_commission": 28.0881,
-    "ts": "2026-12-30T16:15:08+00:00",
+    "estimated_commission": 40.9545,
+    "ts": "2026-12-30T16:45:42+00:00",
     "promo_codes": [
-      "NEW20",
-      "APPX30"
+      "APPX30",
+      "NEW20"
     ],
-    "promo_line": "🎟️ كود إضافي: <b>NEW20</b> (للعملاء الجدد، 20% حتى 30 ⃁) و<b>APPX30</b> (التطبيق، 10% حتى 30 ⃁)",
-    "price": 312.09,
-    "was_price": 393.0
+    "promo_line": "🎟️ كود إضافي: <b>APPX30</b> (التطبيق، 10% حتى 30 ⃁) و<b>NEW20</b> (للعملاء الجدد، 20% حتى 30 ⃁)",
+    "price": 455.05,
+    "was_price": 729.0
   },
-  "last_template": 2,
+  "last_template": 5,
   "last_type": "ROBOTIC_VACUUM_CLEANER",
   "last_fee_bucket": "luggage_apparel_shoes"
 }
