@@ -18054,6 +18054,18 @@
       "message_id": 3628,
       "event_id": null,
       "ts": "2026-12-30T19:15:05+03:00"
+    },
+    "2026-12-30T19:30": {
+      "kind": "coupon",
+      "role": null,
+      "source": null,
+      "asin": null,
+      "product_id": null,
+      "store_key": "new-balance",
+      "code": "D1NV",
+      "message_id": 3629,
+      "event_id": null,
+      "ts": "2026-12-30T19:30:05+03:00"
     }
   },
   "campaigns": {
