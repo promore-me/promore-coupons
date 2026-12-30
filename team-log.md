@@ -1232,3 +1232,4 @@
 2026-12-30 | telegram | أمازون | https://t.me/promoredotme/3616
 2026-12-30 | telegram | أمازون | https://t.me/promoredotme/3617
 2026-12-30 | telegram | كوبون+hm | https://t.me/promoredotme/3619
+2026-12-30 | telegram | أمازون | https://t.me/promoredotme/3620

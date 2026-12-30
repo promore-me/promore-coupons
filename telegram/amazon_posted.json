@@ -13199,30 +13199,52 @@
       "url": "https://www.amazon.sa/dp/B0CFHMHDHQ?tag=pmme06-21",
       "price": 269.0,
       "was_price": 389.0
+    },
+    {
+      "asin": "B0B4KGDQG2",
+      "ts": "2026-12-30T14:30:48+00:00",
+      "discount_percent": 39,
+      "name": "ساعة يد جي-شوك بنظام عرض انالوج-رقمي من كاسيو",
+      "title": "ساعة يد جي-شوك بنظام عرض انالوج-رقمي بسوار للرجال من كاسيو، أسود",
+      "product_key": [
+        "ساعه",
+        "يد",
+        "جي",
+        "شوك",
+        "بنظام",
+        "عرض",
+        "انالوج",
+        "رقمي",
+        "من",
+        "كاسيو"
+      ],
+      "url": "https://www.amazon.sa/dp/B0B4KGDQG2?tag=pmme06-21",
+      "price": 639.0,
+      "was_price": 1040.0
     }
   ],
   "last_draft": {
-    "asin": "B0CFHMHDHQ",
-    "template": 5,
+    "asin": "B0B4KGDQG2",
+    "template": 6,
     "cta": null,
     "product_type": null,
-    "discount_percent": 31,
-    "name": "شنطة ظهر للأعمال طاردة للماء من اركتيك هانتر",
-    "title": "شنطة ظهر للأعمال طاردة للماء ومقاومة للخدش مع شنطة يومية متعددة الجيوب للسفر من اركتيك هانتر، مقاس 15.6 بوصة، موديل B00492",
-    "url": "https://www.amazon.sa/dp/B0CFHMHDHQ?tag=pmme06-21",
-    "fee_bucket": "luggage_apparel_shoes",
-    "fee_rate": 0.09,
-    "estimated_commission": 24.21,
-    "ts": "2026-12-30T14:00:08+00:00",
+    "discount_percent": 39,
+    "name": "ساعة يد جي-شوك بنظام عرض انالوج-رقمي من كاسيو",
+    "title": "ساعة يد جي-شوك بنظام عرض انالوج-رقمي بسوار للرجال من كاسيو، أسود",
+    "url": "https://www.amazon.sa/dp/B0B4KGDQG2?tag=pmme06-21",
+    "fee_bucket": "book_jewelry_watch",
+    "fee_rate": 0.08,
+    "estimated_commission": 51.12,
+    "ts": "2026-12-30T14:30:46+00:00",
     "promo_codes": [
-      "NEW20",
-      "APPX30"
+      "APPX30",
+      "NEW20"
     ],
-    "promo_line": "🎟️ كود إضافي: <b>NEW20</b> (للعملاء الجدد، 20% حتى 30 ⃁) و<b>APPX30</b> (التطبيق، 10% حتى 30 ⃁)",
-    "price": 269.0,
-    "was_price": 389.0
+    "promo_line": "🎟️ كود إضافي: <b>APPX30</b> (التطبيق، 10% حتى 30 ⃁) و<b>NEW20</b> (للعملاء الجدد، 20% حتى 30 ⃁)",
+    "price": 639.0,
+    "was_price": 1040.0
   },
-  "last_template": 5,
+  "last_template": 6,
   "last_type": "CHAIR",
-  "last_fee_bucket": "luggage_apparel_shoes"
+  "last_fee_bucket": "book_jewelry_watch"
 }
