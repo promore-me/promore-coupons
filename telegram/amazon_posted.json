@@ -13354,30 +13354,49 @@
       "url": "https://www.amazon.sa/dp/B0F4WL1YKB?tag=pmme06-21",
       "price": 1848.99,
       "was_price": 4799.0
+    },
+    {
+      "asin": "B078GQJ8HY",
+      "ts": "2026-12-30T17:15:06+00:00",
+      "discount_percent": 57,
+      "name": "ساعة يد جي -شوك ستيل من كاسيو",
+      "title": "ساعة يد جي -شوك ستيل بتصميم متين تعمل بالطاقة الشمسية وانالوج ومينا سوداء وسوار راتنج للرجال من كاسيو",
+      "product_key": [
+        "ساعه",
+        "يد",
+        "جي",
+        "شوك",
+        "ستيل",
+        "من",
+        "كاسيو"
+      ],
+      "url": "https://www.amazon.sa/dp/B078GQJ8HY?tag=pmme06-21",
+      "price": 1029.0,
+      "was_price": 2412.5
     }
   ],
   "last_draft": {
-    "asin": "B0F4WL1YKB",
-    "template": 2,
+    "asin": "B078GQJ8HY",
+    "template": 6,
     "cta": null,
-    "product_type": "ROBOTIC_VACUUM_CLEANER",
-    "discount_percent": 61,
-    "name": "مكنسة كهربائية روبوتية من إيكوفاكس",
-    "title": "مكنسة كهربائية روبوتية من إيكوفاكس بشفط 15000 باسكال و زيرو تانجل 2.0 و كاميرا فيديو مباشر للسجاد تعمل بالبطارية",
-    "url": "https://www.amazon.sa/dp/B0F4WL1YKB?tag=pmme06-21",
-    "fee_bucket": "home_grocery_outdoor_appliances_pets_toys",
-    "fee_rate": 0.04,
-    "estimated_commission": 73.9596,
-    "ts": "2026-12-30T17:00:05+00:00",
+    "product_type": null,
+    "discount_percent": 57,
+    "name": "ساعة يد جي -شوك ستيل من كاسيو",
+    "title": "ساعة يد جي -شوك ستيل بتصميم متين تعمل بالطاقة الشمسية وانالوج ومينا سوداء وسوار راتنج للرجال من كاسيو",
+    "url": "https://www.amazon.sa/dp/B078GQJ8HY?tag=pmme06-21",
+    "fee_bucket": "book_jewelry_watch",
+    "fee_rate": 0.08,
+    "estimated_commission": 82.32,
+    "ts": "2026-12-30T17:15:05+00:00",
     "promo_codes": [
-      "NEW20",
-      "APPX30"
+      "APPX30",
+      "NEW20"
     ],
-    "promo_line": "🎟️ كود إضافي: <b>NEW20</b> (للعملاء الجدد، 20% حتى 30 ⃁) و<b>APPX30</b> (التطبيق، 10% حتى 30 ⃁)",
-    "price": 1848.99,
-    "was_price": 4799.0
+    "promo_line": "🎟️ كود إضافي: <b>APPX30</b> (التطبيق، 10% حتى 30 ⃁) و<b>NEW20</b> (للعملاء الجدد، 20% حتى 30 ⃁)",
+    "price": 1029.0,
+    "was_price": 2412.5
   },
-  "last_template": 2,
+  "last_template": 6,
   "last_type": "ROBOTIC_VACUUM_CLEANER",
-  "last_fee_bucket": "home_grocery_outdoor_appliances_pets_toys"
+  "last_fee_bucket": "book_jewelry_watch"
 }
