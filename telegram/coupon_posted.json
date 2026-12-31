@@ -4518,6 +4518,12 @@
       "posted_at": "2026-12-31T18:45:09+0300",
       "template_id": 3,
       "code": "NM553"
+    },
+    {
+      "store_key": "new-balance",
+      "posted_at": "2026-12-31T19:50:09+0300",
+      "template_id": 3,
+      "code": "D1NV"
     }
   ]
 }

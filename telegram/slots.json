@@ -18678,6 +18678,18 @@
       "message_id": 3688,
       "event_id": null,
       "ts": "2026-12-31T19:35:05+03:00"
+    },
+    "2026-12-31T19:45": {
+      "kind": "coupon",
+      "role": null,
+      "source": null,
+      "asin": null,
+      "product_id": null,
+      "store_key": "new-balance",
+      "code": "D1NV",
+      "message_id": 3689,
+      "event_id": null,
+      "ts": "2026-12-31T19:50:05+03:00"
     }
   },
   "campaigns": {
