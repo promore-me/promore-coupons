@@ -18334,6 +18334,18 @@
       "message_id": 3655,
       "event_id": null,
       "ts": "2026-12-31T10:00:04+03:00"
+    },
+    "2026-12-31T10:20": {
+      "kind": "coupon",
+      "role": null,
+      "source": null,
+      "asin": null,
+      "product_id": null,
+      "store_key": "noon",
+      "code": "NDC50",
+      "message_id": 3656,
+      "event_id": null,
+      "ts": "2026-12-31T10:20:05+03:00"
     }
   },
   "campaigns": {
