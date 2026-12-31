@@ -13934,30 +13934,52 @@
       "url": "https://www.amazon.sa/dp/B0F4QXKWZ9?tag=pmme06-21",
       "price": 914.0,
       "was_price": 1499.0
+    },
+    {
+      "asin": "B0F2B122XW",
+      "ts": "2026-12-31T20:50:30+00:00",
+      "discount_percent": 26,
+      "name": "مكبر صوت بلوتوث محمول من جي بي ال من انكور",
+      "title": "مكبر صوت بلوتوث محمول بارتي بوكس انكور 2 مع ميكروفون لاسلكي وتقنية ايه اي بوست وبطارية تدوم 15 ساعة وأضواء ديناميكية واوراكاست وإدخال كاريوكي وجيتار ومقاوم للرذاذ IPX4 JBLPBENCORE2UK من جي بي ال",
+      "product_key": [
+        "مكبر",
+        "صوت",
+        "بلوتوث",
+        "محمول",
+        "من",
+        "جي",
+        "بي",
+        "ال",
+        "من",
+        "انكور"
+      ],
+      "url": "https://www.amazon.sa/dp/B0F2B122XW?tag=pmme06-21",
+      "price": 1249.0,
+      "was_price": 1699.0
     }
   ],
   "last_draft": {
-    "asin": "B0F4QXKWZ9",
-    "template": 0,
+    "asin": "B0F2B122XW",
+    "template": 4,
     "cta": null,
-    "product_type": "CHAIR",
-    "discount_percent": 39,
-    "name": "كرسي ألعاب من إيفوماو للمكتب و الألعاب",
-    "title": "كرسي ألعاب من إيفوماو للمكتب و الألعاب و المكتب المنزلي، مريح و قابل للاستلقاء مع دعم قطني، مصنوع من القماش، رمادي | Pocket spring office chair, 14.5 cm seat, 400 lb capacity, 90°–135° recline, footrest, 3.5-inch adjustable arms.",
-    "url": "https://www.amazon.sa/dp/B0F4QXKWZ9?tag=pmme06-21",
-    "fee_bucket": "furniture_music_office_tools",
-    "fee_rate": 0.05,
-    "estimated_commission": 45.7,
-    "ts": "2026-12-31T20:00:05+00:00",
+    "product_type": "SPEAKERS",
+    "discount_percent": 26,
+    "name": "مكبر صوت بلوتوث محمول من جي بي ال من انكور",
+    "title": "مكبر صوت بلوتوث محمول بارتي بوكس انكور 2 مع ميكروفون لاسلكي وتقنية ايه اي بوست وبطارية تدوم 15 ساعة وأضواء ديناميكية واوراكاست وإدخال كاريوكي وجيتار ومقاوم للرذاذ IPX4 JBLPBENCORE2UK من جي بي ال",
+    "url": "https://www.amazon.sa/dp/B0F2B122XW?tag=pmme06-21",
+    "fee_bucket": "electronics_pc_wireless_camera_video_games_giftcard",
+    "fee_rate": 0.02,
+    "estimated_commission": 24.98,
+    "ts": "2026-12-31T20:50:29+00:00",
     "promo_codes": [
-      "NEW20",
-      "APPX30"
+      "APPX30",
+      "NEW20"
     ],
-    "promo_line": "🎟️ كود إضافي: <b>NEW20</b> (للعملاء الجدد، 20% حتى 30 ⃁) و<b>APPX30</b> (التطبيق، 10% حتى 30 ⃁)",
-    "price": 914.0,
-    "was_price": 1499.0
+    "promo_line": "🎟️ كود إضافي: <b>APPX30</b> (التطبيق، 10% حتى 30 ⃁) و<b>NEW20</b> (للعملاء الجدد، 20% حتى 30 ⃁)",
+    "price": 1249.0,
+    "was_price": 1699.0
   },
-  "last_template": 0,
-  "last_type": "CHAIR",
-  "last_fee_bucket": "furniture_music_office_tools"
+  "last_template": 4,
+  "last_type": "SPEAKERS",
+  "last_fee_bucket": "electronics_pc_wireless_camera_video_games_giftcard"
 }
