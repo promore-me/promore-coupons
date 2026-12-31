@@ -18510,6 +18510,18 @@
       "message_id": 3672,
       "event_id": null,
       "ts": "2026-12-31T15:20:05+03:00"
+    },
+    "2026-12-31T15:40": {
+      "kind": "coupon",
+      "role": null,
+      "source": null,
+      "asin": null,
+      "product_id": null,
+      "store_key": "crocs",
+      "code": "S90",
+      "message_id": 3673,
+      "event_id": null,
+      "ts": "2026-12-31T15:40:05+03:00"
     }
   },
   "campaigns": {
