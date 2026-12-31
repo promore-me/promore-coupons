@@ -13600,30 +13600,48 @@
       "url": "https://www.amazon.sa/dp/B0F32JV6WG?tag=pmme06-21",
       "price": 251.98,
       "was_price": 349.99
+    },
+    {
+      "asin": "B0FG7ZX6WM",
+      "ts": "2026-12-31T06:40:09+00:00",
+      "discount_percent": 18,
+      "name": "EZVIZ Y3000FVP PLUS قفل باب ذكي",
+      "title": "EZVIZ Y3000FVP PLUS قفل باب ذكي، تعرف على أوردة الكف والوجه 3D | كاميرا 1080p، رؤية ليلية، بصمة، رمز مرور، تطبيق ومفتاح، إنذار ضد العبث، تخزين 8 جيجابايت، واي فاي مدمج",
+      "product_key": [
+        "ezviz",
+        "y3000fvp",
+        "plus",
+        "قفل",
+        "باب",
+        "ذكي"
+      ],
+      "url": "https://www.amazon.sa/dp/B0FG7ZX6WM?tag=pmme06-21",
+      "price": 1399.99,
+      "was_price": 1699.99
     }
   ],
   "last_draft": {
-    "asin": "B0F32JV6WG",
-    "template": 1,
+    "asin": "B0FG7ZX6WM",
+    "template": 5,
     "cta": null,
-    "product_type": "HAIR_IRON",
-    "discount_percent": 28,
-    "name": "فرشاة فرد الشعر بالبخار برو من ويفي توك",
-    "title": "فرشاة فرد الشعر بالبخار برو 3 في 1 من ويفي توك، فرشاة فرد الشعر ستيملاين برو 3 في 1 للشعر المجعد، نتائج صالونات تجميل سريعة مع ضرر أقل، مضادة للتجعد وتغذية الشعر، جهد مزدوج، ابيض",
-    "url": "https://www.amazon.sa/dp/B0F32JV6WG?tag=pmme06-21",
-    "fee_bucket": "baby_beauty_health_sports_auto",
-    "fee_rate": 0.07,
-    "estimated_commission": 17.6386,
-    "ts": "2026-12-31T06:00:29+00:00",
+    "product_type": "SECURITY_CAMERA",
+    "discount_percent": 18,
+    "name": "EZVIZ Y3000FVP PLUS قفل باب ذكي",
+    "title": "EZVIZ Y3000FVP PLUS قفل باب ذكي، تعرف على أوردة الكف والوجه 3D | كاميرا 1080p، رؤية ليلية، بصمة، رمز مرور، تطبيق ومفتاح، إنذار ضد العبث، تخزين 8 جيجابايت، واي فاي مدمج",
+    "url": "https://www.amazon.sa/dp/B0FG7ZX6WM?tag=pmme06-21",
+    "fee_bucket": "electronics_pc_wireless_camera_video_games_giftcard",
+    "fee_rate": 0.02,
+    "estimated_commission": 27.9998,
+    "ts": "2026-12-31T06:40:07+00:00",
     "promo_codes": [
-      "APPX30",
-      "NEW20"
+      "NEW20",
+      "APPX30"
     ],
-    "promo_line": "🎟️ كود إضافي: <b>APPX30</b> (التطبيق، 10% حتى 30 ⃁) و<b>NEW20</b> (للعملاء الجدد، 20% حتى 30 ⃁)",
-    "price": 251.98,
-    "was_price": 349.99
+    "promo_line": "🎟️ كود إضافي: <b>NEW20</b> (للعملاء الجدد، 20% حتى 30 ⃁) و<b>APPX30</b> (التطبيق، 10% حتى 30 ⃁)",
+    "price": 1399.99,
+    "was_price": 1699.99
   },
-  "last_template": 1,
-  "last_type": "HAIR_IRON",
-  "last_fee_bucket": "baby_beauty_health_sports_auto"
+  "last_template": 5,
+  "last_type": "SECURITY_CAMERA",
+  "last_fee_bucket": "electronics_pc_wireless_camera_video_games_giftcard"
 }
