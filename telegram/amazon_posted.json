@@ -13721,33 +13721,53 @@
       "was_price": 1299.0
     },
     {
+      "asin": "B08BBYG117",
+      "ts": "2026-12-31T12:20:09+00:00",
+      "discount_percent": 36,
+      "name": "كرسي حديث من سيهو للمكتب والألعاب بمسند رأس",
+      "title": "كرسي حديث من سيهو للمكتب والألعاب بمسند رأس قابل للتعديل ودعم قطني، مصنوع من الشبك والألومنيوم، باللون الأسود المات",
+      "product_key": [
+        "كرسي",
+        "حديث",
+        "من",
+        "سيهو",
+        "للمكتب",
+        "الالعاب",
+        "بمسند",
+        "راس"
+      ],
+      "url": "https://www.amazon.sa/dp/B08BBYG117?tag=pmme06-21",
+      "price": 899.97,
+      "was_price": 1409.99
+    },
+    {
       "asin": "B0FVXJVKSM",
       "ts": "2026-12-31T12:30:03+03:00",
       "message_id": 3660
     }
   ],
   "last_draft": {
-    "asin": "B0DZ27KXB4",
-    "template": 1,
+    "asin": "B08BBYG117",
+    "template": 5,
     "cta": null,
-    "product_type": "FOOD_MIXER",
-    "discount_percent": 57,
-    "name": "كينوود خلاط قائم للمطبخ من هوم بيك بقدرة 1400 واط",
-    "title": "كينوود خلاط قائم للمطبخ من هوم بيك بقدرة 1400 واط ووعاء ستيل مصقول سعة 5 لتر ومضرب على شكل حرف K وخطاف عجين وواقي من الرذاذ وسرعة متغيرة وتصميم صغير KHH01.000SI، فضي",
-    "url": "https://www.amazon.sa/dp/B0DZ27KXB4?tag=pmme06-21",
-    "fee_bucket": "home_grocery_outdoor_appliances_pets_toys",
-    "fee_rate": 0.04,
-    "estimated_commission": 22.32,
-    "ts": "2026-12-31T11:20:28+00:00",
+    "product_type": "CHAIR",
+    "discount_percent": 36,
+    "name": "كرسي حديث من سيهو للمكتب والألعاب بمسند رأس",
+    "title": "كرسي حديث من سيهو للمكتب والألعاب بمسند رأس قابل للتعديل ودعم قطني، مصنوع من الشبك والألومنيوم، باللون الأسود المات",
+    "url": "https://www.amazon.sa/dp/B08BBYG117?tag=pmme06-21",
+    "fee_bucket": "furniture_music_office_tools",
+    "fee_rate": 0.05,
+    "estimated_commission": 44.9985,
+    "ts": "2026-12-31T12:20:05+00:00",
     "promo_codes": [
-      "APPX30",
-      "NEW20"
+      "NEW20",
+      "APPX30"
     ],
-    "promo_line": "🎟️ كود إضافي: <b>APPX30</b> (التطبيق، 10% حتى 30 ⃁) و<b>NEW20</b> (للعملاء الجدد، 20% حتى 30 ⃁)",
-    "price": 558.0,
-    "was_price": 1299.0
+    "promo_line": "🎟️ كود إضافي: <b>NEW20</b> (للعملاء الجدد، 20% حتى 30 ⃁) و<b>APPX30</b> (التطبيق، 10% حتى 30 ⃁)",
+    "price": 899.97,
+    "was_price": 1409.99
   },
-  "last_template": 1,
-  "last_type": "FOOD_MIXER",
-  "last_fee_bucket": "home_grocery_outdoor_appliances_pets_toys"
+  "last_template": 5,
+  "last_type": "CHAIR",
+  "last_fee_bucket": "furniture_music_office_tools"
 }
