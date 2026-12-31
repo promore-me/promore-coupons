@@ -13763,30 +13763,50 @@
       "url": "https://www.amazon.sa/dp/B0DR8WHJQ8?tag=pmme06-21",
       "price": 2699.0,
       "was_price": 3999.0
+    },
+    {
+      "asin": "B0FQBQWWDP",
+      "ts": "2026-12-31T14:15:07+00:00",
+      "discount_percent": 34,
+      "name": "شاشة العاب 27 انش 4K 60Hz من جاوفولك",
+      "title": "شاشة العاب 27 انش 4K 60Hz IPS من جاوفولك | شاشة UHD (3840x2160P) 300 شمعة لكل متر مربع 100% sRGB فري سينك HDR10 مناسبة للترفيه والعمل المكتبي والفيديو وإنتاج الصور",
+      "product_key": [
+        "شاشه",
+        "العاب",
+        "27",
+        "انش",
+        "4k",
+        "60hz",
+        "من",
+        "جاوفولك"
+      ],
+      "url": "https://www.amazon.sa/dp/B0FQBQWWDP?tag=pmme06-21",
+      "price": 498.99,
+      "was_price": 759.99
     }
   ],
   "last_draft": {
-    "asin": "B0DR8WHJQ8",
-    "template": 0,
+    "asin": "B0FQBQWWDP",
+    "template": 2,
     "cta": null,
-    "product_type": "ROBOTIC_VACUUM_CLEANER",
-    "discount_percent": 33,
-    "name": "مكنسة كهربائية روبوتية من يوفي بنظام هيدروجيت",
-    "title": "مكنسة كهربائية روبوتية من يوفي بنظام هيدروجيت وشفط 20000 باسكال وفك تشابك تلقائي للأرضيات الصلبة والسجاد والخشب والبلاط تعمل بالبطارية | 20,000 Pa Turbo Suction, Spot Cleaner, HydroJet System, Tangle-Free, Corner-to-Edge Cleaning, All-In-One Station",
-    "url": "https://www.amazon.sa/dp/B0DR8WHJQ8?tag=pmme06-21",
-    "fee_bucket": "home_grocery_outdoor_appliances_pets_toys",
-    "fee_rate": 0.04,
-    "estimated_commission": 107.96,
-    "ts": "2026-12-31T13:20:42+00:00",
+    "product_type": "MONITOR",
+    "discount_percent": 34,
+    "name": "شاشة العاب 27 انش 4K 60Hz من جاوفولك",
+    "title": "شاشة العاب 27 انش 4K 60Hz IPS من جاوفولك | شاشة UHD (3840x2160P) 300 شمعة لكل متر مربع 100% sRGB فري سينك HDR10 مناسبة للترفيه والعمل المكتبي والفيديو وإنتاج الصور",
+    "url": "https://www.amazon.sa/dp/B0FQBQWWDP?tag=pmme06-21",
+    "fee_bucket": "electronics_pc_wireless_camera_video_games_giftcard",
+    "fee_rate": 0.02,
+    "estimated_commission": 9.9798,
+    "ts": "2026-12-31T14:15:05+00:00",
     "promo_codes": [
-      "APPX30",
-      "NEW20"
+      "NEW20",
+      "APPX30"
     ],
-    "promo_line": "🎟️ كود إضافي: <b>APPX30</b> (التطبيق، 10% حتى 30 ⃁) و<b>NEW20</b> (للعملاء الجدد، 20% حتى 30 ⃁)",
-    "price": 2699.0,
-    "was_price": 3999.0
+    "promo_line": "🎟️ كود إضافي: <b>NEW20</b> (للعملاء الجدد، 20% حتى 30 ⃁) و<b>APPX30</b> (التطبيق، 10% حتى 30 ⃁)",
+    "price": 498.99,
+    "was_price": 759.99
   },
-  "last_template": 0,
-  "last_type": "ROBOTIC_VACUUM_CLEANER",
-  "last_fee_bucket": "home_grocery_outdoor_appliances_pets_toys"
+  "last_template": 2,
+  "last_type": "MONITOR",
+  "last_fee_bucket": "electronics_pc_wireless_camera_video_games_giftcard"
 }
