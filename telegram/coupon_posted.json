@@ -4482,6 +4482,12 @@
       "posted_at": "2026-12-31T10:20:09+0300",
       "template_id": 3,
       "code": "NDC50"
+    },
+    {
+      "store_key": "toyou",
+      "posted_at": "2026-12-31T13:30:09+0300",
+      "template_id": 3,
+      "code": "G152"
     }
   ]
 }
