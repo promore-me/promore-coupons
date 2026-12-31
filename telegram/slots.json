@@ -18546,6 +18546,18 @@
       "message_id": 3675,
       "event_id": null,
       "ts": "2026-12-31T16:20:05+03:00"
+    },
+    "2026-12-31T16:40": {
+      "kind": "coupon",
+      "role": null,
+      "source": null,
+      "asin": null,
+      "product_id": null,
+      "store_key": "jeeny",
+      "code": "AAK5",
+      "message_id": 3676,
+      "event_id": null,
+      "ts": "2026-12-31T16:40:05+03:00"
     }
   },
   "campaigns": {
