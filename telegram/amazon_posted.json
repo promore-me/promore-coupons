@@ -13744,30 +13744,49 @@
       "asin": "B0FVXJVKSM",
       "ts": "2026-12-31T12:30:03+03:00",
       "message_id": 3660
+    },
+    {
+      "asin": "B0DR8WHJQ8",
+      "ts": "2026-12-31T13:20:43+00:00",
+      "discount_percent": 33,
+      "name": "مكنسة كهربائية روبوتية من يوفي بنظام هيدروجيت",
+      "title": "مكنسة كهربائية روبوتية من يوفي بنظام هيدروجيت وشفط 20000 باسكال وفك تشابك تلقائي للأرضيات الصلبة والسجاد والخشب والبلاط تعمل بالبطارية | 20,000 Pa Turbo Suction, Spot Cleaner, HydroJet System, Tangle-Free, Corner-to-Edge Cleaning, All-In-One Station",
+      "product_key": [
+        "مكنسه",
+        "كهرباييه",
+        "روبوتيه",
+        "من",
+        "يوفي",
+        "بنظام",
+        "هيدروجيت"
+      ],
+      "url": "https://www.amazon.sa/dp/B0DR8WHJQ8?tag=pmme06-21",
+      "price": 2699.0,
+      "was_price": 3999.0
     }
   ],
   "last_draft": {
-    "asin": "B08BBYG117",
-    "template": 5,
+    "asin": "B0DR8WHJQ8",
+    "template": 0,
     "cta": null,
-    "product_type": "CHAIR",
-    "discount_percent": 36,
-    "name": "كرسي حديث من سيهو للمكتب والألعاب بمسند رأس",
-    "title": "كرسي حديث من سيهو للمكتب والألعاب بمسند رأس قابل للتعديل ودعم قطني، مصنوع من الشبك والألومنيوم، باللون الأسود المات",
-    "url": "https://www.amazon.sa/dp/B08BBYG117?tag=pmme06-21",
-    "fee_bucket": "furniture_music_office_tools",
-    "fee_rate": 0.05,
-    "estimated_commission": 44.9985,
-    "ts": "2026-12-31T12:20:05+00:00",
+    "product_type": "ROBOTIC_VACUUM_CLEANER",
+    "discount_percent": 33,
+    "name": "مكنسة كهربائية روبوتية من يوفي بنظام هيدروجيت",
+    "title": "مكنسة كهربائية روبوتية من يوفي بنظام هيدروجيت وشفط 20000 باسكال وفك تشابك تلقائي للأرضيات الصلبة والسجاد والخشب والبلاط تعمل بالبطارية | 20,000 Pa Turbo Suction, Spot Cleaner, HydroJet System, Tangle-Free, Corner-to-Edge Cleaning, All-In-One Station",
+    "url": "https://www.amazon.sa/dp/B0DR8WHJQ8?tag=pmme06-21",
+    "fee_bucket": "home_grocery_outdoor_appliances_pets_toys",
+    "fee_rate": 0.04,
+    "estimated_commission": 107.96,
+    "ts": "2026-12-31T13:20:42+00:00",
     "promo_codes": [
-      "NEW20",
-      "APPX30"
+      "APPX30",
+      "NEW20"
     ],
-    "promo_line": "🎟️ كود إضافي: <b>NEW20</b> (للعملاء الجدد، 20% حتى 30 ⃁) و<b>APPX30</b> (التطبيق، 10% حتى 30 ⃁)",
-    "price": 899.97,
-    "was_price": 1409.99
+    "promo_line": "🎟️ كود إضافي: <b>APPX30</b> (التطبيق، 10% حتى 30 ⃁) و<b>NEW20</b> (للعملاء الجدد، 20% حتى 30 ⃁)",
+    "price": 2699.0,
+    "was_price": 3999.0
   },
-  "last_template": 5,
-  "last_type": "CHAIR",
-  "last_fee_bucket": "furniture_music_office_tools"
+  "last_template": 0,
+  "last_type": "ROBOTIC_VACUUM_CLEANER",
+  "last_fee_bucket": "home_grocery_outdoor_appliances_pets_toys"
 }
