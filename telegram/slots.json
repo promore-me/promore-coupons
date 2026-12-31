@@ -18778,6 +18778,18 @@
       "message_id": 3698,
       "event_id": null,
       "ts": "2026-12-31T21:55:06+03:00"
+    },
+    "2026-12-31T22:15": {
+      "kind": "amazon",
+      "role": null,
+      "source": null,
+      "asin": "B0BWYBQT86",
+      "product_id": null,
+      "store_key": null,
+      "code": null,
+      "message_id": 3699,
+      "event_id": null,
+      "ts": "2026-12-31T22:15:05+03:00"
     }
   },
   "campaigns": {
