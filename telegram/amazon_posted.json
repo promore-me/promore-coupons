@@ -13783,30 +13783,47 @@
       "url": "https://www.amazon.sa/dp/B0FQBQWWDP?tag=pmme06-21",
       "price": 498.99,
       "was_price": 759.99
+    },
+    {
+      "asin": "B0FFJ86K7W",
+      "ts": "2026-12-31T15:10:28+00:00",
+      "discount_percent": 15,
+      "name": "ساعة كواتيكس 8 من جارمين",
+      "title": "ساعة كواتيكس 8، 47 ملم، ساعة ذكية بحرية بتقنية تحديد المواقع، شاشة اموليد ساطعة وأدوات تحكم في مخططات الرسم البياني مع مصباح يدوي مدمج وميزات صحية وعافية على مدار الساعة طوال أيام الأسبوع من جارمين®",
+      "product_key": [
+        "ساعه",
+        "كواتيكس",
+        "8",
+        "من",
+        "جارمين"
+      ],
+      "url": "https://www.amazon.sa/dp/B0FFJ86K7W?tag=pmme06-21",
+      "price": 4444.65,
+      "was_price": 5229.0
     }
   ],
   "last_draft": {
-    "asin": "B0FQBQWWDP",
-    "template": 2,
+    "asin": "B0FFJ86K7W",
+    "template": 6,
     "cta": null,
-    "product_type": "MONITOR",
-    "discount_percent": 34,
-    "name": "شاشة العاب 27 انش 4K 60Hz من جاوفولك",
-    "title": "شاشة العاب 27 انش 4K 60Hz IPS من جاوفولك | شاشة UHD (3840x2160P) 300 شمعة لكل متر مربع 100% sRGB فري سينك HDR10 مناسبة للترفيه والعمل المكتبي والفيديو وإنتاج الصور",
-    "url": "https://www.amazon.sa/dp/B0FQBQWWDP?tag=pmme06-21",
-    "fee_bucket": "electronics_pc_wireless_camera_video_games_giftcard",
-    "fee_rate": 0.02,
-    "estimated_commission": 9.9798,
-    "ts": "2026-12-31T14:15:05+00:00",
+    "product_type": "WEARABLE_COMPUTER",
+    "discount_percent": 15,
+    "name": "ساعة كواتيكس 8 من جارمين",
+    "title": "ساعة كواتيكس 8، 47 ملم، ساعة ذكية بحرية بتقنية تحديد المواقع، شاشة اموليد ساطعة وأدوات تحكم في مخططات الرسم البياني مع مصباح يدوي مدمج وميزات صحية وعافية على مدار الساعة طوال أيام الأسبوع من جارمين®",
+    "url": "https://www.amazon.sa/dp/B0FFJ86K7W?tag=pmme06-21",
+    "fee_bucket": "baby_beauty_health_sports_auto",
+    "fee_rate": 0.07,
+    "estimated_commission": 311.1255,
+    "ts": "2026-12-31T15:10:26+00:00",
     "promo_codes": [
-      "NEW20",
-      "APPX30"
+      "APPX30",
+      "NEW20"
     ],
-    "promo_line": "🎟️ كود إضافي: <b>NEW20</b> (للعملاء الجدد، 20% حتى 30 ⃁) و<b>APPX30</b> (التطبيق، 10% حتى 30 ⃁)",
-    "price": 498.99,
-    "was_price": 759.99
+    "promo_line": "🎟️ كود إضافي: <b>APPX30</b> (التطبيق، 10% حتى 30 ⃁) و<b>NEW20</b> (للعملاء الجدد، 20% حتى 30 ⃁)",
+    "price": 4444.65,
+    "was_price": 5229.0
   },
-  "last_template": 2,
-  "last_type": "MONITOR",
-  "last_fee_bucket": "electronics_pc_wireless_camera_video_games_giftcard"
+  "last_template": 6,
+  "last_type": "WEARABLE_COMPUTER",
+  "last_fee_bucket": "baby_beauty_health_sports_auto"
 }
