@@ -13580,30 +13580,50 @@
       "url": "https://www.amazon.sa/dp/B0DDNHF7BB?tag=pmme06-21",
       "price": 333.0,
       "was_price": 721.0
+    },
+    {
+      "asin": "B0F32JV6WG",
+      "ts": "2026-12-31T06:00:30+00:00",
+      "discount_percent": 28,
+      "name": "فرشاة فرد الشعر بالبخار برو من ويفي توك",
+      "title": "فرشاة فرد الشعر بالبخار برو 3 في 1 من ويفي توك، فرشاة فرد الشعر ستيملاين برو 3 في 1 للشعر المجعد، نتائج صالونات تجميل سريعة مع ضرر أقل، مضادة للتجعد وتغذية الشعر، جهد مزدوج، ابيض",
+      "product_key": [
+        "فرشاه",
+        "فرد",
+        "الشعر",
+        "بالبخار",
+        "برو",
+        "من",
+        "يفي",
+        "توك"
+      ],
+      "url": "https://www.amazon.sa/dp/B0F32JV6WG?tag=pmme06-21",
+      "price": 251.98,
+      "was_price": 349.99
     }
   ],
   "last_draft": {
-    "asin": "B0DDNHF7BB",
-    "template": 4,
+    "asin": "B0F32JV6WG",
+    "template": 1,
     "cta": null,
-    "product_type": null,
-    "discount_percent": 54,
-    "name": "شنطة يد ساتشيل دارينا بجيب مزدوج من جيس",
-    "title": "شنطة يد ساتشيل دارينا بجيب مزدوج من جيس",
-    "url": "https://www.amazon.sa/dp/B0DDNHF7BB?tag=pmme06-21",
-    "fee_bucket": "luggage_apparel_shoes",
-    "fee_rate": 0.09,
-    "estimated_commission": 29.97,
-    "ts": "2026-12-30T20:45:07+00:00",
+    "product_type": "HAIR_IRON",
+    "discount_percent": 28,
+    "name": "فرشاة فرد الشعر بالبخار برو من ويفي توك",
+    "title": "فرشاة فرد الشعر بالبخار برو 3 في 1 من ويفي توك، فرشاة فرد الشعر ستيملاين برو 3 في 1 للشعر المجعد، نتائج صالونات تجميل سريعة مع ضرر أقل، مضادة للتجعد وتغذية الشعر، جهد مزدوج، ابيض",
+    "url": "https://www.amazon.sa/dp/B0F32JV6WG?tag=pmme06-21",
+    "fee_bucket": "baby_beauty_health_sports_auto",
+    "fee_rate": 0.07,
+    "estimated_commission": 17.6386,
+    "ts": "2026-12-31T06:00:29+00:00",
     "promo_codes": [
-      "NEW20",
-      "APPX30"
+      "APPX30",
+      "NEW20"
     ],
-    "promo_line": "🎟️ كود إضافي: <b>NEW20</b> (للعملاء الجدد، 20% حتى 30 ⃁) و<b>APPX30</b> (التطبيق، 10% حتى 30 ⃁)",
-    "price": 333.0,
-    "was_price": 721.0
+    "promo_line": "🎟️ كود إضافي: <b>APPX30</b> (التطبيق، 10% حتى 30 ⃁) و<b>NEW20</b> (للعملاء الجدد، 20% حتى 30 ⃁)",
+    "price": 251.98,
+    "was_price": 349.99
   },
-  "last_template": 4,
-  "last_type": "MONITOR",
-  "last_fee_bucket": "luggage_apparel_shoes"
+  "last_template": 1,
+  "last_type": "HAIR_IRON",
+  "last_fee_bucket": "baby_beauty_health_sports_auto"
 }
