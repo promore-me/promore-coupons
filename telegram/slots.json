@@ -18370,6 +18370,18 @@
       "message_id": 3658,
       "event_id": null,
       "ts": "2026-12-31T11:25:05+03:00"
+    },
+    "2026-12-31T12:00": {
+      "kind": "aliexpress",
+      "role": null,
+      "source": null,
+      "asin": null,
+      "product_id": "1005007038374788",
+      "store_key": null,
+      "code": null,
+      "message_id": 3659,
+      "event_id": null,
+      "ts": "2026-12-31T12:10:05+03:00"
     }
   },
   "campaigns": {

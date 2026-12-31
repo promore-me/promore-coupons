@@ -1266,3 +1266,4 @@
 2026-12-31 | telegram | كوبون+noon | https://t.me/promoredotme/3656
 2026-12-31 | telegram | علي+منتج | https://t.me/promoredotme/3657
 2026-12-31 | telegram | علي+منتج | https://t.me/promoredotme/3658
+2026-12-31 | telegram | علي+منتج | https://t.me/promoredotme/3659
