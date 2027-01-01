@@ -1350,3 +1350,4 @@
 2027-01-01 | telegram | أمازون | https://t.me/promoredotme/3759
 2027-01-01 | telegram | أمازون | https://t.me/promoredotme/3760
 2027-01-01 | telegram | علي+منتج | https://t.me/promoredotme/3761
+2027-01-02 | telegram | أمازون | https://t.me/promoredotme/3762
