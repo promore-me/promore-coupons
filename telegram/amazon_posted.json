@@ -14014,33 +14014,54 @@
       "was_price": 1799.0
     },
     {
+      "asin": "B07BYXHYLY",
+      "ts": "2027-01-01T11:35:06+00:00",
+      "discount_percent": 16,
+      "name": "ماكينة خبز برو من الفولاذ المقاوم للصدأ من كيه اس",
+      "title": "ماكينة خبز برو من الفولاذ المقاوم للصدأ من كيه بي اس، 17 وظيفة قابلة للبرمجة، موزع للفواكه والمكسرات، مقلاة سيراميك غير لاصقة، لوحة تحكم رقمية باللمس، 3 أحجام للرغيف، 3 ألوان للقشرة، سعة 90 جم | Upgraded Stainless Steel Bread Machine, Ceramic Pan, Automatic Nut Dispenser, Touch Panel, Gluten-Free, Sourdough, 15H Timer",
+      "product_key": [
+        "ماكينه",
+        "خبز",
+        "برو",
+        "من",
+        "الفولاذ",
+        "المقاوم",
+        "للصدا",
+        "من",
+        "كيه",
+        "اس"
+      ],
+      "url": "https://www.amazon.sa/dp/B07BYXHYLY?tag=pmme06-21",
+      "price": 584.97,
+      "was_price": 699.99
+    },
+    {
       "asin": "B07P8B4GCL",
       "ts": "2027-01-01T12:30:03+03:00",
       "message_id": 3715
     }
   ],
   "last_draft": {
-    "asin": "B0D9W9T1WB",
-    "template": 3,
+    "asin": "B07BYXHYLY",
+    "template": 4,
     "cta": null,
-    "product_type": "ROBOTIC_VACUUM_CLEANER",
-    "discount_percent": 33,
-    "name": "مكنسة كهربائية روبوتية من يوفي بتفريغ تلقائي",
-    "title": "مكنسة كهربائية روبوتية من يوفي بتفريغ تلقائي وشفط 7000 باسكال وتصميم نحيف للأرضية الصلبة والسجاد تعمل بالبطارية | 60 Days Self Emptying, Auto Mop Washing& Drying, Anti-Tangle for Pet Hair, Liftable Mop, Powerful Suction, Carpet Detection",
-    "url": "https://www.amazon.sa/dp/B0D9W9T1WB?tag=pmme06-21",
+    "product_type": "BREAD_MAKING_MACHINE",
+    "discount_percent": 16,
+    "name": "ماكينة خبز برو من الفولاذ المقاوم للصدأ من كيه اس",
+    "title": "ماكينة خبز برو من الفولاذ المقاوم للصدأ من كيه بي اس، 17 وظيفة قابلة للبرمجة، موزع للفواكه والمكسرات، مقلاة سيراميك غير لاصقة، لوحة تحكم رقمية باللمس، 3 أحجام للرغيف، 3 ألوان للقشرة، سعة 90 جم | Upgraded Stainless Steel Bread Machine, Ceramic Pan, Automatic Nut Dispenser, Touch Panel, Gluten-Free, Sourdough, 15H Timer",
+    "url": "https://www.amazon.sa/dp/B07BYXHYLY?tag=pmme06-21",
     "fee_bucket": "home_grocery_outdoor_appliances_pets_toys",
     "fee_rate": 0.04,
-    "estimated_commission": 47.96,
-    "ts": "2027-01-01T11:05:43+00:00",
+    "estimated_commission": 23.3988,
+    "ts": "2027-01-01T11:35:05+00:00",
     "promo_codes": [
-      "NEW20",
-      "APPX30"
+      "SUPER20"
     ],
-    "promo_line": "🎟️ كود إضافي: <b>NEW20</b> (للعملاء الجدد، 20% حتى 30 ⃁) و<b>APPX30</b> (التطبيق، 10% حتى 30 ⃁)",
-    "price": 1199.0,
-    "was_price": 1799.0
+    "promo_line": "🎟️ كود إضافي: <b>SUPER20</b> (برايم: 20% حتى 75 ⃁ على المستلزمات اليومية)",
+    "price": 584.97,
+    "was_price": 699.99
   },
-  "last_template": 3,
-  "last_type": "ROBOTIC_VACUUM_CLEANER",
+  "last_template": 4,
+  "last_type": "BREAD_MAKING_MACHINE",
   "last_fee_bucket": "home_grocery_outdoor_appliances_pets_toys"
 }
