@@ -1334,3 +1334,4 @@
 2027-01-01 | telegram | أمازون | https://t.me/promoredotme/3737
 2027-01-01 | telegram | أمازون | https://t.me/promoredotme/3739
 2027-01-01 | telegram | كوبون+namshi | https://t.me/promoredotme/3741
+2027-01-01 | telegram | علي+منتج | https://t.me/promoredotme/3742
