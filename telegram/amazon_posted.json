@@ -14334,29 +14334,48 @@
       "url": "https://www.amazon.sa/dp/B0GF9GP9B7?tag=pmme06-21",
       "price": 499.0,
       "was_price": 825.0
+    },
+    {
+      "asin": "B0FYCVC2Q2",
+      "ts": "2027-01-01T21:55:30+00:00",
+      "discount_percent": 24,
+      "name": "كرسي حديث من سيهو للمكتب و الألعاب",
+      "title": "كرسي حديث من سيهو للمكتب و الألعاب و القيلولة إرجونومي بدعم قطني و مسند رأس قابل للتعديل، شبكي و جلد، أبيض",
+      "product_key": [
+        "كرسي",
+        "حديث",
+        "من",
+        "سيهو",
+        "للمكتب",
+        "و",
+        "الالعاب"
+      ],
+      "url": "https://www.amazon.sa/dp/B0FYCVC2Q2?tag=pmme06-21",
+      "price": 1059.98,
+      "was_price": 1399.99
     }
   ],
   "last_draft": {
-    "asin": "B0GF9GP9B7",
-    "template": 5,
+    "asin": "B0FYCVC2Q2",
+    "template": 3,
     "cta": null,
-    "product_type": "MONITOR",
-    "discount_percent": 40,
-    "name": "شاشة تي يو اف للألعاب سلسلة 5 VG279QM5A-J من اسوس",
-    "title": "شاشة تي يو اف للألعاب سلسلة 5 VG279QM5A-J، 27 بوصة FHD (1920 × 1080) IPS سريع، 240 Hz، 0.3 مللي ثانية، AMD فري سينك بريميوم، انفيديا جي سينك، شاشة سوداء - إصدار ارارك من اسوس",
-    "url": "https://www.amazon.sa/dp/B0GF9GP9B7?tag=pmme06-21",
-    "fee_bucket": "electronics_pc_wireless_camera_video_games_giftcard",
-    "fee_rate": 0.02,
-    "estimated_commission": 9.98,
-    "ts": "2027-01-01T21:20:07+00:00",
+    "product_type": "CHAIR",
+    "discount_percent": 24,
+    "name": "كرسي حديث من سيهو للمكتب و الألعاب",
+    "title": "كرسي حديث من سيهو للمكتب و الألعاب و القيلولة إرجونومي بدعم قطني و مسند رأس قابل للتعديل، شبكي و جلد، أبيض",
+    "url": "https://www.amazon.sa/dp/B0FYCVC2Q2?tag=pmme06-21",
+    "fee_bucket": "furniture_music_office_tools",
+    "fee_rate": 0.05,
+    "estimated_commission": 52.999,
+    "ts": "2027-01-01T21:55:29+00:00",
     "promo_codes": [
       "SUPER20"
     ],
     "promo_line": "🎟️ كود إضافي: <b>SUPER20</b> (برايم: 20% حتى 75 ⃁ على المستلزمات اليومية)",
-    "price": 499.0,
-    "was_price": 825.0
+    "price": 1059.98,
+    "was_price": 1399.99
   },
-  "last_template": 5,
-  "last_type": "MONITOR",
-  "last_fee_bucket": "electronics_pc_wireless_camera_video_games_giftcard"
+  "last_template": 3,
+  "last_type": "CHAIR",
+  "last_fee_bucket": "furniture_music_office_tools"
 }
