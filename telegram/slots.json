@@ -19138,6 +19138,18 @@
       "message_id": 3734,
       "event_id": null,
       "ts": "2027-01-01T17:45:05+03:00"
+    },
+    "2027-01-01T18:00": {
+      "kind": "coupon",
+      "role": null,
+      "source": null,
+      "asin": null,
+      "product_id": null,
+      "store_key": "hm",
+      "code": "DWMX",
+      "message_id": 3735,
+      "event_id": null,
+      "ts": "2027-01-01T18:00:05+03:00"
     }
   },
   "campaigns": {
