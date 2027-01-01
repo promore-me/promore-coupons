@@ -13972,29 +13972,51 @@
       ],
       "url": "https://www.amazon.sa/dp/B0DCBB2YTR?tag=pmme06-21",
       "price": 289.0
+    },
+    {
+      "asin": "B0CRKGCSGF",
+      "ts": "2027-01-01T08:20:06+00:00",
+      "discount_percent": 25,
+      "name": "شاشة محمولة 15.6 بوصة FHD 1080P من ارزوبا",
+      "title": "شاشة محمولة 15.6 بوصة FHD 1080P - شاشة لابتوب محمولة رفيعة للغاية مع مسند - شاشة IPS للكمبيوتر الشخصي وماك والجوال واكس بوكس وبلاي ستيشن 5 - اتصال USB C وHDMI - A1 من ارزوبا",
+      "product_key": [
+        "شاشه",
+        "محموله",
+        "15",
+        "6",
+        "بوصه",
+        "fhd",
+        "1080p",
+        "من",
+        "ارزوبا"
+      ],
+      "url": "https://www.amazon.sa/dp/B0CRKGCSGF?tag=pmme06-21",
+      "price": 289.99,
+      "was_price": 384.95
     }
   ],
   "last_draft": {
-    "asin": "B0DCBB2YTR",
-    "template": 2,
+    "asin": "B0CRKGCSGF",
+    "template": 4,
     "cta": null,
-    "product_type": "POWER_BANK",
-    "discount_percent": 15,
-    "name": "انكر باور بانك من سامسونج",
-    "title": "انكر باور بانك، 25,000mAh 165 واط إجمالي الطاقة المخرجة شاحن محمول لاجهزة | 3 منافذ USB-C بقدرة 100 واط كحد أقصى لكل منها، كابلات مدمجة، جاهزة للطيران، لسلسلة ايفون 17/16/15، ماك بوك، سامسونج وما إلى",
-    "url": "https://www.amazon.sa/dp/B0DCBB2YTR?tag=pmme06-21",
+    "product_type": "MONITOR",
+    "discount_percent": 25,
+    "name": "شاشة محمولة 15.6 بوصة FHD 1080P من ارزوبا",
+    "title": "شاشة محمولة 15.6 بوصة FHD 1080P - شاشة لابتوب محمولة رفيعة للغاية مع مسند - شاشة IPS للكمبيوتر الشخصي وماك والجوال واكس بوكس وبلاي ستيشن 5 - اتصال USB C وHDMI - A1 من ارزوبا",
+    "url": "https://www.amazon.sa/dp/B0CRKGCSGF?tag=pmme06-21",
     "fee_bucket": "electronics_pc_wireless_camera_video_games_giftcard",
     "fee_rate": 0.02,
-    "estimated_commission": 5.78,
-    "ts": "2027-01-01T08:00:42+00:00",
+    "estimated_commission": 5.7998,
+    "ts": "2027-01-01T08:20:05+00:00",
     "promo_codes": [
-      "NEW20",
-      "APPX30"
+      "APPX30",
+      "NEW20"
     ],
-    "promo_line": "🎟️ كود إضافي: <b>NEW20</b> (للعملاء الجدد، 20% حتى 30 ⃁) و<b>APPX30</b> (التطبيق، 10% حتى 30 ⃁)",
-    "price": 289.0
+    "promo_line": "🎟️ كود إضافي: <b>APPX30</b> (التطبيق، 10% حتى 30 ⃁) و<b>NEW20</b> (للعملاء الجدد، 20% حتى 30 ⃁)",
+    "price": 289.99,
+    "was_price": 384.95
   },
-  "last_template": 2,
-  "last_type": "POWER_BANK",
+  "last_template": 4,
+  "last_type": "MONITOR",
   "last_fee_bucket": "electronics_pc_wireless_camera_video_games_giftcard"
 }
