@@ -1308,3 +1308,4 @@
 2027-01-01 | telegram | حملة+علي | https://t.me/promoredotme/3707
 2027-01-01 | telegram | كوبون+under-armour | https://t.me/promoredotme/3708
 2027-01-01 | telegram | علي+منتج | https://t.me/promoredotme/3709
+2027-01-01 | telegram | أمازون | https://t.me/promoredotme/3710
