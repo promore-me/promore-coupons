@@ -14039,29 +14039,49 @@
       "asin": "B07P8B4GCL",
       "ts": "2027-01-01T12:30:03+03:00",
       "message_id": 3715
+    },
+    {
+      "asin": "B0FKSY35WJ",
+      "ts": "2027-01-01T12:45:43+00:00",
+      "discount_percent": 25,
+      "name": "ساوند كور سماعات اذن مفتوحة C50i من انكر",
+      "title": "ساوند كور سماعات اذن مفتوحة C50i من انكر، سماعات اذن مشبك، مريحة للغاية، تصميم فليكسي كليب، مشغلات 12 ملم لصوت جهوري قوي، مكالمات واضحة بالذكاء الاصطناعي، وقت تشغيل 28 ساعة، ملاءمة امنة، هاي ريس، IP55",
+      "product_key": [
+        "ساوند",
+        "كور",
+        "سماعات",
+        "اذن",
+        "مفتوحه",
+        "c50i",
+        "من",
+        "انكر"
+      ],
+      "url": "https://www.amazon.sa/dp/B0FKSY35WJ?tag=pmme06-21",
+      "price": 149.0,
+      "was_price": 199.0
     }
   ],
   "last_draft": {
-    "asin": "B07BYXHYLY",
-    "template": 4,
+    "asin": "B0FKSY35WJ",
+    "template": 3,
     "cta": null,
-    "product_type": "BREAD_MAKING_MACHINE",
-    "discount_percent": 16,
-    "name": "ماكينة خبز برو من الفولاذ المقاوم للصدأ من كيه اس",
-    "title": "ماكينة خبز برو من الفولاذ المقاوم للصدأ من كيه بي اس، 17 وظيفة قابلة للبرمجة، موزع للفواكه والمكسرات، مقلاة سيراميك غير لاصقة، لوحة تحكم رقمية باللمس، 3 أحجام للرغيف، 3 ألوان للقشرة، سعة 90 جم | Upgraded Stainless Steel Bread Machine, Ceramic Pan, Automatic Nut Dispenser, Touch Panel, Gluten-Free, Sourdough, 15H Timer",
-    "url": "https://www.amazon.sa/dp/B07BYXHYLY?tag=pmme06-21",
-    "fee_bucket": "home_grocery_outdoor_appliances_pets_toys",
-    "fee_rate": 0.04,
-    "estimated_commission": 23.3988,
-    "ts": "2027-01-01T11:35:05+00:00",
+    "product_type": "HEADPHONES",
+    "discount_percent": 25,
+    "name": "ساوند كور سماعات اذن مفتوحة C50i من انكر",
+    "title": "ساوند كور سماعات اذن مفتوحة C50i من انكر، سماعات اذن مشبك، مريحة للغاية، تصميم فليكسي كليب، مشغلات 12 ملم لصوت جهوري قوي، مكالمات واضحة بالذكاء الاصطناعي، وقت تشغيل 28 ساعة، ملاءمة امنة، هاي ريس، IP55",
+    "url": "https://www.amazon.sa/dp/B0FKSY35WJ?tag=pmme06-21",
+    "fee_bucket": "baby_beauty_health_sports_auto",
+    "fee_rate": 0.07,
+    "estimated_commission": 10.43,
+    "ts": "2027-01-01T12:45:42+00:00",
     "promo_codes": [
       "SUPER20"
     ],
     "promo_line": "🎟️ كود إضافي: <b>SUPER20</b> (برايم: 20% حتى 75 ⃁ على المستلزمات اليومية)",
-    "price": 584.97,
-    "was_price": 699.99
+    "price": 149.0,
+    "was_price": 199.0
   },
-  "last_template": 4,
-  "last_type": "BREAD_MAKING_MACHINE",
-  "last_fee_bucket": "home_grocery_outdoor_appliances_pets_toys"
+  "last_template": 3,
+  "last_type": "HEADPHONES",
+  "last_fee_bucket": "baby_beauty_health_sports_auto"
 }
