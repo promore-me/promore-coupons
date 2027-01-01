@@ -27,6 +27,12 @@
       "source": "aliexpress",
       "ts": "2026-12-20T00:20:23+03:00",
       "message_id": 3010
+    },
+    {
+      "event_id": "aliexpress-new-year-deals-2027-01-01",
+      "source": "aliexpress",
+      "ts": "2027-01-01T10:00:05+03:00",
+      "message_id": 3707
     }
   ]
 }

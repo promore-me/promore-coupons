@@ -18850,6 +18850,18 @@
       "message_id": 3706,
       "event_id": null,
       "ts": "2026-12-31T23:50:04+03:00"
+    },
+    "2027-01-01T10:00": {
+      "kind": "event",
+      "role": "announcement",
+      "source": "aliexpress",
+      "asin": null,
+      "product_id": null,
+      "store_key": null,
+      "code": null,
+      "message_id": 3707,
+      "event_id": "aliexpress-new-year-deals-2027-01-01",
+      "ts": "2027-01-01T10:00:05+03:00"
     }
   },
   "campaigns": {
@@ -18883,6 +18895,17 @@
       "title": "",
       "url": "",
       "updated_at": "2026-12-20T00:20:22+03:00"
+    },
+    "aliexpress-new-year-deals-2027-01-01": {
+      "event_id": "aliexpress-new-year-deals-2027-01-01",
+      "caption": "🔥 <b>عروض رأس السنة من علي إكسبرس</b>\n🗓️ من 1 يناير إلى 7 يناير\n💸 عروض وخصومات على منتجات مختارة\n\n🎟️ الخصومات والكوبونات داخل صفحة العروض\n\n👈 <b><a href=\"https://s.click.aliexpress.com/e/_c4TL5Fwy\">اضغط هنا لصفحة العروض</a></b>\n\n#عروض_السعودية #علي_اكسبرس @promoredotme",
+      "image_url": "",
+      "source": "aliexpress",
+      "starts_at": "2027-01-01T00:00:00+03:00",
+      "ends_at": "2027-01-07T23:59:00+03:00",
+      "title": "",
+      "url": "",
+      "updated_at": "2027-01-01T10:00:05+03:00"
     }
   }
 }
