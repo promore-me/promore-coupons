@@ -1315,3 +1315,4 @@
 2027-01-01 | telegram | علي+منتج | https://t.me/promoredotme/3714
 2027-01-01 | telegram | تذكير+علي | https://t.me/promoredotme/3716
 2027-01-01 | telegram | علي+منتج | https://t.me/promoredotme/3719
+2027-01-01 | telegram | كوبون+toyou | https://t.me/promoredotme/3721
