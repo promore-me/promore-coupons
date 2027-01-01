@@ -19326,6 +19326,18 @@
       "message_id": 3755,
       "event_id": null,
       "ts": "2027-01-01T22:15:05+03:00"
+    },
+    "2027-01-01T22:30": {
+      "kind": "coupon",
+      "role": null,
+      "source": null,
+      "asin": null,
+      "product_id": null,
+      "store_key": "sun-and-sand-sports",
+      "code": "GFD40",
+      "message_id": 3757,
+      "event_id": null,
+      "ts": "2027-01-01T22:35:05+03:00"
     }
   },
   "campaigns": {

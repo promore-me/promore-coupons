@@ -1345,3 +1345,4 @@
 2027-01-01 | telegram | أمازون | https://t.me/promoredotme/3753
 2027-01-01 | telegram | أمازون | https://t.me/promoredotme/3754
 2027-01-01 | telegram | علي+منتج | https://t.me/promoredotme/3755
+2027-01-01 | telegram | كوبون+sun-and-sand-sports | https://t.me/promoredotme/3757
