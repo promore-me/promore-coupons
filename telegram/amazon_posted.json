@@ -14311,29 +14311,52 @@
       "url": "https://www.amazon.sa/dp/B0F38GG8BJ?tag=pmme06-21",
       "price": 185.95,
       "was_price": 279.99
+    },
+    {
+      "asin": "B0GF9GP9B7",
+      "ts": "2027-01-01T21:20:09+00:00",
+      "discount_percent": 40,
+      "name": "شاشة تي يو اف للألعاب سلسلة 5 VG279QM5A-J من اسوس",
+      "title": "شاشة تي يو اف للألعاب سلسلة 5 VG279QM5A-J، 27 بوصة FHD (1920 × 1080) IPS سريع، 240 Hz، 0.3 مللي ثانية، AMD فري سينك بريميوم، انفيديا جي سينك، شاشة سوداء - إصدار ارارك من اسوس",
+      "product_key": [
+        "شاشه",
+        "تي",
+        "يو",
+        "اف",
+        "للالعاب",
+        "سلسله",
+        "5",
+        "vg279qm5a",
+        "j",
+        "من",
+        "اسوس"
+      ],
+      "url": "https://www.amazon.sa/dp/B0GF9GP9B7?tag=pmme06-21",
+      "price": 499.0,
+      "was_price": 825.0
     }
   ],
   "last_draft": {
-    "asin": "B0F38GG8BJ",
-    "template": 2,
+    "asin": "B0GF9GP9B7",
+    "template": 5,
     "cta": null,
-    "product_type": "HAIR_BRUSH",
-    "discount_percent": 34,
-    "name": "فرشاة حرارية من ويف توك",
-    "title": "فرشاة حرارية من ويف توك، فرشاة دائرية ساخنة 1.5 انش للحصول على مظهر انفجار، جهد مزدوج، سيراميك تورمالين، تقنية الايونات السالبة، 5 اعدادات للحرارة لجميع انواع الشعر، اضرار أقل للحرارة، ذهبي وردي",
-    "url": "https://www.amazon.sa/dp/B0F38GG8BJ?tag=pmme06-21",
-    "fee_bucket": "baby_beauty_health_sports_auto",
-    "fee_rate": 0.07,
-    "estimated_commission": 13.0165,
-    "ts": "2027-01-01T21:05:07+00:00",
+    "product_type": "MONITOR",
+    "discount_percent": 40,
+    "name": "شاشة تي يو اف للألعاب سلسلة 5 VG279QM5A-J من اسوس",
+    "title": "شاشة تي يو اف للألعاب سلسلة 5 VG279QM5A-J، 27 بوصة FHD (1920 × 1080) IPS سريع، 240 Hz، 0.3 مللي ثانية، AMD فري سينك بريميوم، انفيديا جي سينك، شاشة سوداء - إصدار ارارك من اسوس",
+    "url": "https://www.amazon.sa/dp/B0GF9GP9B7?tag=pmme06-21",
+    "fee_bucket": "electronics_pc_wireless_camera_video_games_giftcard",
+    "fee_rate": 0.02,
+    "estimated_commission": 9.98,
+    "ts": "2027-01-01T21:20:07+00:00",
     "promo_codes": [
       "SUPER20"
     ],
     "promo_line": "🎟️ كود إضافي: <b>SUPER20</b> (برايم: 20% حتى 75 ⃁ على المستلزمات اليومية)",
-    "price": 185.95,
-    "was_price": 279.99
+    "price": 499.0,
+    "was_price": 825.0
   },
-  "last_template": 2,
-  "last_type": "HAIR_BRUSH",
-  "last_fee_bucket": "baby_beauty_health_sports_auto"
+  "last_template": 5,
+  "last_type": "MONITOR",
+  "last_fee_bucket": "electronics_pc_wireless_camera_video_games_giftcard"
 }
