@@ -19054,6 +19054,18 @@
       "message_id": 3727,
       "event_id": null,
       "ts": "2027-01-01T15:45:05+03:00"
+    },
+    "2027-01-01T16:00": {
+      "kind": "coupon",
+      "role": null,
+      "source": null,
+      "asin": null,
+      "product_id": null,
+      "store_key": "crocs",
+      "code": "S90",
+      "message_id": 3728,
+      "event_id": null,
+      "ts": "2027-01-01T16:00:05+03:00"
     }
   },
   "campaigns": {

@@ -1322,3 +1322,4 @@
 2027-01-01 | telegram | كوبون+squatwolf | https://t.me/promoredotme/3725
 2027-01-01 | telegram | علي+منتج | https://t.me/promoredotme/3726
 2027-01-01 | telegram | أمازون | https://t.me/promoredotme/3727
+2027-01-01 | telegram | كوبون+crocs | https://t.me/promoredotme/3728
