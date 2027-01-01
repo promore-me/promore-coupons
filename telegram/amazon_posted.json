@@ -14098,29 +14098,49 @@
       "url": "https://www.amazon.sa/dp/B0FLDTVH9X?tag=pmme06-21",
       "price": 4199.0,
       "was_price": 5499.0
+    },
+    {
+      "asin": "B0FKN9LH6X",
+      "ts": "2027-01-01T14:45:06+00:00",
+      "discount_percent": 15,
+      "name": "شنطة كارمين بيد علوية من جيه دبليو باي",
+      "title": "شنطة كارمين بيد علوية للنساء من جيه دبليو باي",
+      "product_key": [
+        "شنطه",
+        "كارمين",
+        "بيد",
+        "علويه",
+        "من",
+        "جيه",
+        "دبليو",
+        "باي"
+      ],
+      "url": "https://www.amazon.sa/dp/B0FKN9LH6X?tag=pmme06-21",
+      "price": 430.95,
+      "was_price": 507.0
     }
   ],
   "last_draft": {
-    "asin": "B0FLDTVH9X",
-    "template": 0,
+    "asin": "B0FKN9LH6X",
+    "template": 5,
     "cta": null,
-    "product_type": "ROBOTIC_VACUUM_CLEANER",
-    "discount_percent": 24,
-    "name": "مكنسة كهربائية روبوتية من يوفي بتنظيف ذاتي",
-    "title": "مكنسة كهربائية روبوتية من يوفي بتنظيف ذاتي وتفريغ ذاتي وتعقيم للأرضيات الصلبة والسجاد والبسط تعمل بالبطارية | HydroJet 2.0 Self‑Cleaning Roller Mop, 68-Days Self Emptying, CleanMind AI Navigation, Fragrance Diffuser,99.99% Germ Removal",
-    "url": "https://www.amazon.sa/dp/B0FLDTVH9X?tag=pmme06-21",
-    "fee_bucket": "home_grocery_outdoor_appliances_pets_toys",
-    "fee_rate": 0.04,
-    "estimated_commission": 167.96,
-    "ts": "2027-01-01T14:30:26+00:00",
+    "product_type": "HANDBAG",
+    "discount_percent": 15,
+    "name": "شنطة كارمين بيد علوية من جيه دبليو باي",
+    "title": "شنطة كارمين بيد علوية للنساء من جيه دبليو باي",
+    "url": "https://www.amazon.sa/dp/B0FKN9LH6X?tag=pmme06-21",
+    "fee_bucket": "luggage_apparel_shoes",
+    "fee_rate": 0.09,
+    "estimated_commission": 38.7855,
+    "ts": "2027-01-01T14:45:05+00:00",
     "promo_codes": [
       "SUPER20"
     ],
     "promo_line": "🎟️ كود إضافي: <b>SUPER20</b> (برايم: 20% حتى 75 ⃁ على المستلزمات اليومية)",
-    "price": 4199.0,
-    "was_price": 5499.0
+    "price": 430.95,
+    "was_price": 507.0
   },
-  "last_template": 0,
-  "last_type": "ROBOTIC_VACUUM_CLEANER",
-  "last_fee_bucket": "home_grocery_outdoor_appliances_pets_toys"
+  "last_template": 5,
+  "last_type": "HANDBAG",
+  "last_fee_bucket": "luggage_apparel_shoes"
 }
