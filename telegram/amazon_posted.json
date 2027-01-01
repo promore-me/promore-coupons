@@ -14059,29 +14059,49 @@
       "url": "https://www.amazon.sa/dp/B0FKSY35WJ?tag=pmme06-21",
       "price": 149.0,
       "was_price": 199.0
+    },
+    {
+      "asin": "B09GTRVJQM",
+      "ts": "2027-01-01T13:35:06+00:00",
+      "discount_percent": 34,
+      "name": "منقي الهواء كور ميني من ليفويت لغرفة النوم",
+      "title": "منقي الهواء كور ميني من ليفويت لغرفة النوم مناسب كمنظف غرف صغير مع فلتر هيبا واسفنجة عطرية للحساسية والغبار والرائحة ووبر الحيوانات الاليفة والدخان في المكتب وعلى سطح الطاولة بـ3 سرعات رياح، ابيض",
+      "product_key": [
+        "منقي",
+        "الهواء",
+        "كور",
+        "ميني",
+        "من",
+        "ليفويت",
+        "لغرفه",
+        "النوم"
+      ],
+      "url": "https://www.amazon.sa/dp/B09GTRVJQM?tag=pmme06-21",
+      "price": 198.0,
+      "was_price": 299.0
     }
   ],
   "last_draft": {
-    "asin": "B0FKSY35WJ",
-    "template": 3,
+    "asin": "B09GTRVJQM",
+    "template": 6,
     "cta": null,
-    "product_type": "HEADPHONES",
-    "discount_percent": 25,
-    "name": "ساوند كور سماعات اذن مفتوحة C50i من انكر",
-    "title": "ساوند كور سماعات اذن مفتوحة C50i من انكر، سماعات اذن مشبك، مريحة للغاية، تصميم فليكسي كليب، مشغلات 12 ملم لصوت جهوري قوي، مكالمات واضحة بالذكاء الاصطناعي، وقت تشغيل 28 ساعة، ملاءمة امنة، هاي ريس، IP55",
-    "url": "https://www.amazon.sa/dp/B0FKSY35WJ?tag=pmme06-21",
-    "fee_bucket": "baby_beauty_health_sports_auto",
-    "fee_rate": 0.07,
-    "estimated_commission": 10.43,
-    "ts": "2027-01-01T12:45:42+00:00",
+    "product_type": "AIR_PURIFIER",
+    "discount_percent": 34,
+    "name": "منقي الهواء كور ميني من ليفويت لغرفة النوم",
+    "title": "منقي الهواء كور ميني من ليفويت لغرفة النوم مناسب كمنظف غرف صغير مع فلتر هيبا واسفنجة عطرية للحساسية والغبار والرائحة ووبر الحيوانات الاليفة والدخان في المكتب وعلى سطح الطاولة بـ3 سرعات رياح، ابيض",
+    "url": "https://www.amazon.sa/dp/B09GTRVJQM?tag=pmme06-21",
+    "fee_bucket": "home_grocery_outdoor_appliances_pets_toys",
+    "fee_rate": 0.04,
+    "estimated_commission": 7.92,
+    "ts": "2027-01-01T13:35:05+00:00",
     "promo_codes": [
       "SUPER20"
     ],
     "promo_line": "🎟️ كود إضافي: <b>SUPER20</b> (برايم: 20% حتى 75 ⃁ على المستلزمات اليومية)",
-    "price": 149.0,
-    "was_price": 199.0
+    "price": 198.0,
+    "was_price": 299.0
   },
-  "last_template": 3,
-  "last_type": "HEADPHONES",
-  "last_fee_bucket": "baby_beauty_health_sports_auto"
+  "last_template": 6,
+  "last_type": "AIR_PURIFIER",
+  "last_fee_bucket": "home_grocery_outdoor_appliances_pets_toys"
 }
