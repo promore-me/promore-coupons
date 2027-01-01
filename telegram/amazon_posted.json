@@ -14253,29 +14253,50 @@
       "url": "https://www.amazon.sa/dp/B0BTYCRJSS?tag=pmme06-21",
       "price": 52.0,
       "was_price": 99.0
+    },
+    {
+      "asin": "B0G6ZRMMZT",
+      "ts": "2027-01-01T20:20:28+00:00",
+      "discount_percent": 34,
+      "name": "كرسي مكتب كبير وطويل من القماش للمكتب المنزلي من ايفوماو",
+      "title": "كرسي مكتب كبير وطويل من القماش للمكتب المنزلي من ايفوماو، اسود داكن | وسادة زنبركية مريحة للجيب، مقعد بسمك 5.7 انش، مسند قدم قابل للإمالة لإعداد ألعاب الكمبيوتر",
+      "product_key": [
+        "كرسي",
+        "مكتب",
+        "طويل",
+        "من",
+        "القماش",
+        "للمكتب",
+        "المنزلي",
+        "من",
+        "ايفوماو"
+      ],
+      "url": "https://www.amazon.sa/dp/B0G6ZRMMZT?tag=pmme06-21",
+      "price": 995.0,
+      "was_price": 1499.0
     }
   ],
   "last_draft": {
-    "asin": "B0BTYCRJSS",
-    "template": 1,
+    "asin": "B0G6ZRMMZT",
+    "template": 6,
     "cta": null,
-    "product_type": "HEADPHONES",
-    "discount_percent": 47,
-    "name": "سماعات اذن بلوتوث ساوند كور P20i من انكر",
-    "title": "سماعات اذن بلوتوث ساوند كور P20i من انكر، مشغلات 10 ملم مع سماعات اذن لاسلكية بصوت جهوري كبير، بلوتوث 5.3، وقت تشغيل 30 ساعة، IPX5، 2 ميكروفون لمكالمات واضحة بالذكاء الاصطناعي، 22 معادل صوت مضبوط",
-    "url": "https://www.amazon.sa/dp/B0BTYCRJSS?tag=pmme06-21",
-    "fee_bucket": "baby_beauty_health_sports_auto",
-    "fee_rate": 0.07,
-    "estimated_commission": 3.64,
-    "ts": "2027-01-01T19:00:05+00:00",
+    "product_type": "CHAIR",
+    "discount_percent": 34,
+    "name": "كرسي مكتب كبير وطويل من القماش للمكتب المنزلي من ايفوماو",
+    "title": "كرسي مكتب كبير وطويل من القماش للمكتب المنزلي من ايفوماو، اسود داكن | وسادة زنبركية مريحة للجيب، مقعد بسمك 5.7 انش، مسند قدم قابل للإمالة لإعداد ألعاب الكمبيوتر",
+    "url": "https://www.amazon.sa/dp/B0G6ZRMMZT?tag=pmme06-21",
+    "fee_bucket": "furniture_music_office_tools",
+    "fee_rate": 0.05,
+    "estimated_commission": 49.75,
+    "ts": "2027-01-01T20:20:27+00:00",
     "promo_codes": [
       "SUPER20"
     ],
     "promo_line": "🎟️ كود إضافي: <b>SUPER20</b> (برايم: 20% حتى 75 ⃁ على المستلزمات اليومية)",
-    "price": 52.0,
-    "was_price": 99.0
+    "price": 995.0,
+    "was_price": 1499.0
   },
-  "last_template": 1,
-  "last_type": "HEADPHONES",
-  "last_fee_bucket": "baby_beauty_health_sports_auto"
+  "last_template": 6,
+  "last_type": "CHAIR",
+  "last_fee_bucket": "furniture_music_office_tools"
 }
