@@ -1337,3 +1337,4 @@
 2027-01-01 | telegram | علي+منتج | https://t.me/promoredotme/3742
 2027-01-01 | telegram | أمازون | https://t.me/promoredotme/3744
 2027-01-01 | telegram | أمازون | https://t.me/promoredotme/3745
+2027-01-01 | telegram | كوبون+new-balance | https://t.me/promoredotme/3747

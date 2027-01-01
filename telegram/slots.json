@@ -19238,6 +19238,18 @@
       "message_id": 3745,
       "event_id": null,
       "ts": "2027-01-01T20:00:05+03:00"
+    },
+    "2027-01-01T20:15": {
+      "kind": "coupon",
+      "role": null,
+      "source": null,
+      "asin": null,
+      "product_id": null,
+      "store_key": "new-balance",
+      "code": "D1NV",
+      "message_id": 3747,
+      "event_id": null,
+      "ts": "2027-01-01T20:15:05+03:00"
     }
   },
   "campaigns": {
