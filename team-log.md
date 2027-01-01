@@ -1343,3 +1343,4 @@
 2027-01-01 | telegram | كوبون+vogacloset | https://t.me/promoredotme/3751
 2027-01-01 | telegram | علي+منتج | https://t.me/promoredotme/3752
 2027-01-01 | telegram | أمازون | https://t.me/promoredotme/3753
+2027-01-01 | telegram | أمازون | https://t.me/promoredotme/3754
