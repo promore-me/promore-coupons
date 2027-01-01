@@ -14274,29 +14274,49 @@
       "url": "https://www.amazon.sa/dp/B0G6ZRMMZT?tag=pmme06-21",
       "price": 995.0,
       "was_price": 1499.0
+    },
+    {
+      "asin": "B0C3HCD34R",
+      "ts": "2027-01-01T20:35:09+00:00",
+      "discount_percent": 40,
+      "name": "سماعات رأس انكر Q20i هايبرد من ساوند كور",
+      "title": "سماعات رأس انكر Q20i هايبرد اكتيف بخاصية إلغاء الضوضاء قابلة للطي من ساوند كور، بلوتوث لاسلكي فوق الأذن، وقت تشغيل طويل 40 ساعة، صوت عالي الدقة، صوت جهير كبير، تخصيص عبر تطبيق، وضع الشفافية، أسود",
+      "product_key": [
+        "سماعات",
+        "راس",
+        "انكر",
+        "q20i",
+        "هايبرد",
+        "من",
+        "ساوند",
+        "كور"
+      ],
+      "url": "https://www.amazon.sa/dp/B0C3HCD34R?tag=pmme06-21",
+      "price": 119.0,
+      "was_price": 199.0
     }
   ],
   "last_draft": {
-    "asin": "B0G6ZRMMZT",
-    "template": 6,
+    "asin": "B0C3HCD34R",
+    "template": 1,
     "cta": null,
-    "product_type": "CHAIR",
-    "discount_percent": 34,
-    "name": "كرسي مكتب كبير وطويل من القماش للمكتب المنزلي من ايفوماو",
-    "title": "كرسي مكتب كبير وطويل من القماش للمكتب المنزلي من ايفوماو، اسود داكن | وسادة زنبركية مريحة للجيب، مقعد بسمك 5.7 انش، مسند قدم قابل للإمالة لإعداد ألعاب الكمبيوتر",
-    "url": "https://www.amazon.sa/dp/B0G6ZRMMZT?tag=pmme06-21",
-    "fee_bucket": "furniture_music_office_tools",
-    "fee_rate": 0.05,
-    "estimated_commission": 49.75,
-    "ts": "2027-01-01T20:20:27+00:00",
+    "product_type": "HEADPHONES",
+    "discount_percent": 40,
+    "name": "سماعات رأس انكر Q20i هايبرد من ساوند كور",
+    "title": "سماعات رأس انكر Q20i هايبرد اكتيف بخاصية إلغاء الضوضاء قابلة للطي من ساوند كور، بلوتوث لاسلكي فوق الأذن، وقت تشغيل طويل 40 ساعة، صوت عالي الدقة، صوت جهير كبير، تخصيص عبر تطبيق، وضع الشفافية، أسود",
+    "url": "https://www.amazon.sa/dp/B0C3HCD34R?tag=pmme06-21",
+    "fee_bucket": "baby_beauty_health_sports_auto",
+    "fee_rate": 0.07,
+    "estimated_commission": 8.33,
+    "ts": "2027-01-01T20:35:07+00:00",
     "promo_codes": [
       "SUPER20"
     ],
     "promo_line": "🎟️ كود إضافي: <b>SUPER20</b> (برايم: 20% حتى 75 ⃁ على المستلزمات اليومية)",
-    "price": 995.0,
-    "was_price": 1499.0
+    "price": 119.0,
+    "was_price": 199.0
   },
-  "last_template": 6,
-  "last_type": "CHAIR",
-  "last_fee_bucket": "furniture_music_office_tools"
+  "last_template": 1,
+  "last_type": "HEADPHONES",
+  "last_fee_bucket": "baby_beauty_health_sports_auto"
 }
