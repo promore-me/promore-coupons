@@ -1311,3 +1311,4 @@
 2027-01-01 | telegram | أمازون | https://t.me/promoredotme/3710
 2027-01-01 | telegram | أمازون | https://t.me/promoredotme/3711
 2027-01-01 | telegram | كوبون+noon | https://t.me/promoredotme/3712
+2027-01-01 | telegram | تذكير+أمازون | https://t.me/promoredotme/3713
