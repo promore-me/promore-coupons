@@ -19018,6 +19018,18 @@
       "message_id": 3724,
       "event_id": null,
       "ts": "2027-01-01T14:35:05+03:00"
+    },
+    "2027-01-01T14:45": {
+      "kind": "coupon",
+      "role": null,
+      "source": null,
+      "asin": null,
+      "product_id": null,
+      "store_key": "squatwolf",
+      "code": "kt38",
+      "message_id": 3725,
+      "event_id": null,
+      "ts": "2027-01-01T14:50:05+03:00"
     }
   },
   "campaigns": {
