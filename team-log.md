@@ -1327,3 +1327,4 @@
 2027-01-01 | telegram | أمازون | https://t.me/promoredotme/3730
 2027-01-01 | telegram | كوبون+jeeny | https://t.me/promoredotme/3731
 2027-01-01 | telegram | علي+منتج | https://t.me/promoredotme/3732
+2027-01-01 | telegram | أمازون | https://t.me/promoredotme/3733

@@ -14079,29 +14079,48 @@
       "url": "https://www.amazon.sa/dp/B09GTRVJQM?tag=pmme06-21",
       "price": 198.0,
       "was_price": 299.0
+    },
+    {
+      "asin": "B0FLDTVH9X",
+      "ts": "2027-01-01T14:30:28+00:00",
+      "discount_percent": 24,
+      "name": "مكنسة كهربائية روبوتية من يوفي بتنظيف ذاتي",
+      "title": "مكنسة كهربائية روبوتية من يوفي بتنظيف ذاتي وتفريغ ذاتي وتعقيم للأرضيات الصلبة والسجاد والبسط تعمل بالبطارية | HydroJet 2.0 Self‑Cleaning Roller Mop, 68-Days Self Emptying, CleanMind AI Navigation, Fragrance Diffuser,99.99% Germ Removal",
+      "product_key": [
+        "مكنسه",
+        "كهرباييه",
+        "روبوتيه",
+        "من",
+        "يوفي",
+        "بتنظيف",
+        "ذاتي"
+      ],
+      "url": "https://www.amazon.sa/dp/B0FLDTVH9X?tag=pmme06-21",
+      "price": 4199.0,
+      "was_price": 5499.0
     }
   ],
   "last_draft": {
-    "asin": "B09GTRVJQM",
-    "template": 6,
+    "asin": "B0FLDTVH9X",
+    "template": 0,
     "cta": null,
-    "product_type": "AIR_PURIFIER",
-    "discount_percent": 34,
-    "name": "منقي الهواء كور ميني من ليفويت لغرفة النوم",
-    "title": "منقي الهواء كور ميني من ليفويت لغرفة النوم مناسب كمنظف غرف صغير مع فلتر هيبا واسفنجة عطرية للحساسية والغبار والرائحة ووبر الحيوانات الاليفة والدخان في المكتب وعلى سطح الطاولة بـ3 سرعات رياح، ابيض",
-    "url": "https://www.amazon.sa/dp/B09GTRVJQM?tag=pmme06-21",
+    "product_type": "ROBOTIC_VACUUM_CLEANER",
+    "discount_percent": 24,
+    "name": "مكنسة كهربائية روبوتية من يوفي بتنظيف ذاتي",
+    "title": "مكنسة كهربائية روبوتية من يوفي بتنظيف ذاتي وتفريغ ذاتي وتعقيم للأرضيات الصلبة والسجاد والبسط تعمل بالبطارية | HydroJet 2.0 Self‑Cleaning Roller Mop, 68-Days Self Emptying, CleanMind AI Navigation, Fragrance Diffuser,99.99% Germ Removal",
+    "url": "https://www.amazon.sa/dp/B0FLDTVH9X?tag=pmme06-21",
     "fee_bucket": "home_grocery_outdoor_appliances_pets_toys",
     "fee_rate": 0.04,
-    "estimated_commission": 7.92,
-    "ts": "2027-01-01T13:35:05+00:00",
+    "estimated_commission": 167.96,
+    "ts": "2027-01-01T14:30:26+00:00",
     "promo_codes": [
       "SUPER20"
     ],
     "promo_line": "🎟️ كود إضافي: <b>SUPER20</b> (برايم: 20% حتى 75 ⃁ على المستلزمات اليومية)",
-    "price": 198.0,
-    "was_price": 299.0
+    "price": 4199.0,
+    "was_price": 5499.0
   },
-  "last_template": 6,
-  "last_type": "AIR_PURIFIER",
+  "last_template": 0,
+  "last_type": "ROBOTIC_VACUUM_CLEANER",
   "last_fee_bucket": "home_grocery_outdoor_appliances_pets_toys"
 }
