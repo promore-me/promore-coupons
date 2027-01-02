@@ -1357,3 +1357,4 @@
 2027-01-02 | telegram | علي+منتج | https://t.me/promoredotme/3766
 2027-01-02 | telegram | أمازون | https://t.me/promoredotme/3767
 2027-01-02 | telegram | كوبون+under-armour | https://t.me/promoredotme/3768
+2027-01-02 | telegram | علي+منتج | https://t.me/promoredotme/3769
