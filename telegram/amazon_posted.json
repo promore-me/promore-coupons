@@ -14372,29 +14372,46 @@
       "url": "https://www.amazon.sa/dp/B0HJ4TJJW7?tag=pmme06-21",
       "price": 999.99,
       "was_price": 1599.99
+    },
+    {
+      "asin": "B0CDC6LH5W",
+      "ts": "2027-01-02T08:20:06+00:00",
+      "discount_percent": 25,
+      "name": "سوار حلقة رياضية من غارمين",
+      "title": "سوار حلقة رياضية من غارمين متوافق مع جارمين فينو 3 من السيليكون بلون وايت ستون للرجال مقاس 45مم",
+      "product_key": [
+        "سوار",
+        "حلقه",
+        "رياضيه",
+        "من",
+        "غارمين"
+      ],
+      "url": "https://www.amazon.sa/dp/B0CDC6LH5W?tag=pmme06-21",
+      "price": 1619.0,
+      "was_price": 2158.99
     }
   ],
   "last_draft": {
-    "asin": "B0HJ4TJJW7",
-    "template": 4,
+    "asin": "B0CDC6LH5W",
+    "template": 3,
     "cta": null,
-    "product_type": "TREADMILL",
-    "discount_percent": 38,
-    "name": "جهاز مشي كهربائي 12 كم من كالوول",
-    "title": "جهاز مشي كهربائي 12 كم/ساعة من كالوول للمنزل مع مكبرات صوت مزدوجة، سعة وزن 181.4 kg مع انحدار 10%، محرك عديم المسفرات 3.0 حصان، 12 برنامج HIIT، تطبيق وشاشة LED مع نبض",
-    "url": "https://www.amazon.sa/dp/B0HJ4TJJW7?tag=pmme06-21",
+    "product_type": "WEARABLE_COMPUTER",
+    "discount_percent": 25,
+    "name": "سوار حلقة رياضية من غارمين",
+    "title": "سوار حلقة رياضية من غارمين متوافق مع جارمين فينو 3 من السيليكون بلون وايت ستون للرجال مقاس 45مم",
+    "url": "https://www.amazon.sa/dp/B0CDC6LH5W?tag=pmme06-21",
     "fee_bucket": "baby_beauty_health_sports_auto",
     "fee_rate": 0.07,
-    "estimated_commission": 69.9993,
-    "ts": "2027-01-02T07:20:29+00:00",
+    "estimated_commission": 113.33,
+    "ts": "2027-01-02T08:20:05+00:00",
     "promo_codes": [
       "SUPER20"
     ],
     "promo_line": "🎟️ كود إضافي: <b>SUPER20</b> (برايم: 20% حتى 75 ⃁ على المستلزمات اليومية)",
-    "price": 999.99,
-    "was_price": 1599.99
+    "price": 1619.0,
+    "was_price": 2158.99
   },
-  "last_template": 4,
-  "last_type": "TREADMILL",
+  "last_template": 3,
+  "last_type": "WEARABLE_COMPUTER",
   "last_fee_bucket": "baby_beauty_health_sports_auto"
 }
