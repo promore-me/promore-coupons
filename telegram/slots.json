@@ -19518,6 +19518,18 @@
       "message_id": 3772,
       "event_id": "aliexpress-new-year-deals-2027-01-01",
       "ts": "2027-01-02T12:00:05+03:00"
+    },
+    "2027-01-02T12:20": {
+      "kind": "aliexpress",
+      "role": null,
+      "source": null,
+      "asin": null,
+      "product_id": "1005006436990810",
+      "store_key": null,
+      "code": null,
+      "message_id": 3773,
+      "event_id": null,
+      "ts": "2027-01-02T12:20:05+03:00"
     }
   },
   "campaigns": {
