@@ -14353,29 +14353,48 @@
       "url": "https://www.amazon.sa/dp/B0FYCVC2Q2?tag=pmme06-21",
       "price": 1059.98,
       "was_price": 1399.99
+    },
+    {
+      "asin": "B0HJ4TJJW7",
+      "ts": "2027-01-02T07:20:31+00:00",
+      "discount_percent": 38,
+      "name": "جهاز مشي كهربائي 12 كم من كالوول",
+      "title": "جهاز مشي كهربائي 12 كم/ساعة من كالوول للمنزل مع مكبرات صوت مزدوجة، سعة وزن 181.4 kg مع انحدار 10%، محرك عديم المسفرات 3.0 حصان، 12 برنامج HIIT، تطبيق وشاشة LED مع نبض",
+      "product_key": [
+        "جهاز",
+        "مشي",
+        "كهربايي",
+        "12",
+        "كم",
+        "من",
+        "كالوول"
+      ],
+      "url": "https://www.amazon.sa/dp/B0HJ4TJJW7?tag=pmme06-21",
+      "price": 999.99,
+      "was_price": 1599.99
     }
   ],
   "last_draft": {
-    "asin": "B0FYCVC2Q2",
-    "template": 3,
+    "asin": "B0HJ4TJJW7",
+    "template": 4,
     "cta": null,
-    "product_type": "CHAIR",
-    "discount_percent": 24,
-    "name": "كرسي حديث من سيهو للمكتب و الألعاب",
-    "title": "كرسي حديث من سيهو للمكتب و الألعاب و القيلولة إرجونومي بدعم قطني و مسند رأس قابل للتعديل، شبكي و جلد، أبيض",
-    "url": "https://www.amazon.sa/dp/B0FYCVC2Q2?tag=pmme06-21",
-    "fee_bucket": "furniture_music_office_tools",
-    "fee_rate": 0.05,
-    "estimated_commission": 52.999,
-    "ts": "2027-01-01T21:55:29+00:00",
+    "product_type": "TREADMILL",
+    "discount_percent": 38,
+    "name": "جهاز مشي كهربائي 12 كم من كالوول",
+    "title": "جهاز مشي كهربائي 12 كم/ساعة من كالوول للمنزل مع مكبرات صوت مزدوجة، سعة وزن 181.4 kg مع انحدار 10%، محرك عديم المسفرات 3.0 حصان، 12 برنامج HIIT، تطبيق وشاشة LED مع نبض",
+    "url": "https://www.amazon.sa/dp/B0HJ4TJJW7?tag=pmme06-21",
+    "fee_bucket": "baby_beauty_health_sports_auto",
+    "fee_rate": 0.07,
+    "estimated_commission": 69.9993,
+    "ts": "2027-01-02T07:20:29+00:00",
     "promo_codes": [
       "SUPER20"
     ],
     "promo_line": "🎟️ كود إضافي: <b>SUPER20</b> (برايم: 20% حتى 75 ⃁ على المستلزمات اليومية)",
-    "price": 1059.98,
-    "was_price": 1399.99
+    "price": 999.99,
+    "was_price": 1599.99
   },
-  "last_template": 3,
-  "last_type": "CHAIR",
-  "last_fee_bucket": "furniture_music_office_tools"
+  "last_template": 4,
+  "last_type": "TREADMILL",
+  "last_fee_bucket": "baby_beauty_health_sports_auto"
 }
