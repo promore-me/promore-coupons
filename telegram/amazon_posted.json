@@ -14412,32 +14412,52 @@
       "was_price": 249.0
     },
     {
+      "asin": "B0FR4WWBSB",
+      "ts": "2027-01-02T10:25:08+00:00",
+      "discount_percent": 24,
+      "name": "جيجابايت شاشة العاب MO27Q2A 27 انش QD-OLED",
+      "title": "جيجابايت شاشة العاب MO27Q2A 27 انش QD-OLED، 2K QHD 1440p، 280Hz، 0.03 مللي ثانية، HDR400 ترو بلاك، فري سينك، متوافقة مع جي سينك، تقنية الذكاء الاصطناعي اوليد، شاشة العاب",
+      "product_key": [
+        "جيجابايت",
+        "شاشه",
+        "العاب",
+        "mo27q2a",
+        "27",
+        "انش",
+        "qd",
+        "oled"
+      ],
+      "url": "https://www.amazon.sa/dp/B0FR4WWBSB?tag=pmme06-21",
+      "price": 1749.0,
+      "was_price": 2299.0
+    },
+    {
       "asin": "B092TDSDN3",
       "ts": "2027-01-02T12:30:03+03:00",
       "message_id": 3774
     }
   ],
   "last_draft": {
-    "asin": "B0F4884LN3",
-    "template": 5,
+    "asin": "B0FR4WWBSB",
+    "template": 4,
     "cta": null,
-    "product_type": "HEADPHONES",
-    "discount_percent": 52,
-    "name": "سماعة soundcore by Anker Q20i Hybrid Active Noise Cancelling",
-    "title": "soundcore by Anker Q20i Hybrid Active Noise Cancelling Foldable Headphones, Wireless Over-Ear Bluetooth, 40H Long ANC Playtime, Hi-Res Audio, Big Bass, Customize via an App, Transparency Mode",
-    "url": "https://www.amazon.sa/dp/B0F4884LN3?tag=pmme06-21",
+    "product_type": "MONITOR",
+    "discount_percent": 24,
+    "name": "جيجابايت شاشة العاب MO27Q2A 27 انش QD-OLED",
+    "title": "جيجابايت شاشة العاب MO27Q2A 27 انش QD-OLED، 2K QHD 1440p، 280Hz، 0.03 مللي ثانية، HDR400 ترو بلاك، فري سينك، متوافقة مع جي سينك، تقنية الذكاء الاصطناعي اوليد، شاشة العاب",
+    "url": "https://www.amazon.sa/dp/B0FR4WWBSB?tag=pmme06-21",
     "fee_bucket": "electronics_pc_wireless_camera_video_games_giftcard",
     "fee_rate": 0.02,
-    "estimated_commission": 2.38,
-    "ts": "2027-01-02T09:45:45+00:00",
+    "estimated_commission": 34.98,
+    "ts": "2027-01-02T10:25:07+00:00",
     "promo_codes": [
       "SUPER20"
     ],
     "promo_line": "🎟️ كود إضافي: <b>SUPER20</b> (برايم: 20% حتى 75 ⃁ على المستلزمات اليومية)",
-    "price": 119.0,
-    "was_price": 249.0
+    "price": 1749.0,
+    "was_price": 2299.0
   },
-  "last_template": 5,
-  "last_type": "HEADPHONES",
+  "last_template": 4,
+  "last_type": "MONITOR",
   "last_fee_bucket": "electronics_pc_wireless_camera_video_games_giftcard"
 }
