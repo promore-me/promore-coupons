@@ -19458,6 +19458,18 @@
       "message_id": 3767,
       "event_id": null,
       "ts": "2027-01-02T10:20:05+03:00"
+    },
+    "2027-01-02T10:40": {
+      "kind": "coupon",
+      "role": null,
+      "source": null,
+      "asin": null,
+      "product_id": null,
+      "store_key": "under-armour",
+      "code": "BH54",
+      "message_id": 3768,
+      "event_id": null,
+      "ts": "2027-01-02T10:40:05+03:00"
     }
   },
   "campaigns": {
