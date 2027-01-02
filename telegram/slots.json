@@ -19494,6 +19494,18 @@
       "message_id": 3770,
       "event_id": null,
       "ts": "2027-01-02T11:20:04+03:00"
+    },
+    "2027-01-02T11:40": {
+      "kind": "coupon",
+      "role": null,
+      "source": null,
+      "asin": null,
+      "product_id": null,
+      "store_key": "noon",
+      "code": "NDC50",
+      "message_id": 3771,
+      "event_id": null,
+      "ts": "2027-01-02T11:40:05+03:00"
     }
   },
   "campaigns": {
