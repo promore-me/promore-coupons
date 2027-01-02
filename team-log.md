@@ -1362,3 +1362,4 @@
 2027-01-02 | telegram | كوبون+noon | https://t.me/promoredotme/3771
 2027-01-02 | telegram | تذكير+علي | https://t.me/promoredotme/3772
 2027-01-02 | telegram | علي+منتج | https://t.me/promoredotme/3773
+2027-01-02 | telegram | أمازون | https://t.me/promoredotme/3775
