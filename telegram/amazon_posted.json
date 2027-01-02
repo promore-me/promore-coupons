@@ -14432,32 +14432,51 @@
       "was_price": 2299.0
     },
     {
+      "asin": "B0F9L9MVJN",
+      "ts": "2027-01-02T10:40:10+00:00",
+      "discount_percent": 20,
+      "name": "سماعات SHOKZ OpenSwim Pro الرياضية بالتوصيل العظمي",
+      "title": "سماعات SHOKZ OpenSwim Pro الرياضية بالتوصيل العظمي، تصميم مفتوح بمعيار IP68 مقاوم للماء، بلوتوث 5.4، ذاكرة MP3 سعة 32GB، ميكروفونات لإلغاء الضوضاء، شحن لاسلكي, تشغيل لمدة 9 ساعة للجري والسباحة، رمادي",
+      "product_key": [
+        "سماعات",
+        "shokz",
+        "openswim",
+        "pro",
+        "الرياضيه",
+        "بالتوصيل",
+        "العظمي"
+      ],
+      "url": "https://www.amazon.sa/dp/B0F9L9MVJN?tag=pmme06-21",
+      "price": 679.0,
+      "was_price": 849.0
+    },
+    {
       "asin": "B092TDSDN3",
       "ts": "2027-01-02T12:30:03+03:00",
       "message_id": 3774
     }
   ],
   "last_draft": {
-    "asin": "B0FR4WWBSB",
-    "template": 4,
+    "asin": "B0F9L9MVJN",
+    "template": 2,
     "cta": null,
-    "product_type": "MONITOR",
-    "discount_percent": 24,
-    "name": "جيجابايت شاشة العاب MO27Q2A 27 انش QD-OLED",
-    "title": "جيجابايت شاشة العاب MO27Q2A 27 انش QD-OLED، 2K QHD 1440p، 280Hz، 0.03 مللي ثانية، HDR400 ترو بلاك، فري سينك، متوافقة مع جي سينك، تقنية الذكاء الاصطناعي اوليد، شاشة العاب",
-    "url": "https://www.amazon.sa/dp/B0FR4WWBSB?tag=pmme06-21",
+    "product_type": "HEADPHONES",
+    "discount_percent": 20,
+    "name": "سماعات SHOKZ OpenSwim Pro الرياضية بالتوصيل العظمي",
+    "title": "سماعات SHOKZ OpenSwim Pro الرياضية بالتوصيل العظمي، تصميم مفتوح بمعيار IP68 مقاوم للماء، بلوتوث 5.4، ذاكرة MP3 سعة 32GB، ميكروفونات لإلغاء الضوضاء، شحن لاسلكي, تشغيل لمدة 9 ساعة للجري والسباحة، رمادي",
+    "url": "https://www.amazon.sa/dp/B0F9L9MVJN?tag=pmme06-21",
     "fee_bucket": "electronics_pc_wireless_camera_video_games_giftcard",
     "fee_rate": 0.02,
-    "estimated_commission": 34.98,
-    "ts": "2027-01-02T10:25:07+00:00",
+    "estimated_commission": 13.58,
+    "ts": "2027-01-02T10:40:07+00:00",
     "promo_codes": [
       "SUPER20"
     ],
     "promo_line": "🎟️ كود إضافي: <b>SUPER20</b> (برايم: 20% حتى 75 ⃁ على المستلزمات اليومية)",
-    "price": 1749.0,
-    "was_price": 2299.0
+    "price": 679.0,
+    "was_price": 849.0
   },
-  "last_template": 4,
-  "last_type": "MONITOR",
+  "last_template": 2,
+  "last_type": "HEADPHONES",
   "last_fee_bucket": "electronics_pc_wireless_camera_video_games_giftcard"
 }
