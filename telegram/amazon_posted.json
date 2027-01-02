@@ -14454,29 +14454,50 @@
       "asin": "B092TDSDN3",
       "ts": "2027-01-02T12:30:03+03:00",
       "message_id": 3774
+    },
+    {
+      "asin": "B0FP152SJW",
+      "ts": "2027-01-02T12:45:07+00:00",
+      "discount_percent": 22,
+      "name": "ASUS ROG XG27AQWMG شاشة ألعاب 26.5 بوصة QHD",
+      "title": "ASUS ROG XG27AQWMG شاشة ألعاب 26.5 بوصة QHD 280 هرتز Tandem OLED G-SYNC | لوحة TrueBlack Glossy، مستشعر Neo Proximity، 0.03 مللي ثانية، DisplayHDR 500، FreeSync Premium، لأجهزة PS5 وXbox",
+      "product_key": [
+        "asus",
+        "rog",
+        "xg27aqwmg",
+        "شاشه",
+        "العاب",
+        "26",
+        "5",
+        "بوصه",
+        "qhd"
+      ],
+      "url": "https://www.amazon.sa/dp/B0FP152SJW?tag=pmme06-21",
+      "price": 1949.0,
+      "was_price": 2499.0
     }
   ],
   "last_draft": {
-    "asin": "B0F9L9MVJN",
-    "template": 2,
+    "asin": "B0FP152SJW",
+    "template": 1,
     "cta": null,
-    "product_type": "HEADPHONES",
-    "discount_percent": 20,
-    "name": "سماعات SHOKZ OpenSwim Pro الرياضية بالتوصيل العظمي",
-    "title": "سماعات SHOKZ OpenSwim Pro الرياضية بالتوصيل العظمي، تصميم مفتوح بمعيار IP68 مقاوم للماء، بلوتوث 5.4، ذاكرة MP3 سعة 32GB، ميكروفونات لإلغاء الضوضاء، شحن لاسلكي, تشغيل لمدة 9 ساعة للجري والسباحة، رمادي",
-    "url": "https://www.amazon.sa/dp/B0F9L9MVJN?tag=pmme06-21",
+    "product_type": "MONITOR",
+    "discount_percent": 22,
+    "name": "ASUS ROG XG27AQWMG شاشة ألعاب 26.5 بوصة QHD",
+    "title": "ASUS ROG XG27AQWMG شاشة ألعاب 26.5 بوصة QHD 280 هرتز Tandem OLED G-SYNC | لوحة TrueBlack Glossy، مستشعر Neo Proximity، 0.03 مللي ثانية، DisplayHDR 500، FreeSync Premium، لأجهزة PS5 وXbox",
+    "url": "https://www.amazon.sa/dp/B0FP152SJW?tag=pmme06-21",
     "fee_bucket": "electronics_pc_wireless_camera_video_games_giftcard",
     "fee_rate": 0.02,
-    "estimated_commission": 13.58,
-    "ts": "2027-01-02T10:40:07+00:00",
+    "estimated_commission": 38.98,
+    "ts": "2027-01-02T12:45:05+00:00",
     "promo_codes": [
       "SUPER20"
     ],
     "promo_line": "🎟️ كود إضافي: <b>SUPER20</b> (برايم: 20% حتى 75 ⃁ على المستلزمات اليومية)",
-    "price": 679.0,
-    "was_price": 849.0
+    "price": 1949.0,
+    "was_price": 2499.0
   },
-  "last_template": 2,
-  "last_type": "HEADPHONES",
+  "last_template": 1,
+  "last_type": "MONITOR",
   "last_fee_bucket": "electronics_pc_wireless_camera_video_games_giftcard"
 }
