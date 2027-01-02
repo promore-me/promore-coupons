@@ -19694,6 +19694,18 @@
       "message_id": 3787,
       "event_id": null,
       "ts": "2027-01-02T16:50:05+03:00"
+    },
+    "2027-01-02T17:00": {
+      "kind": "coupon",
+      "role": null,
+      "source": null,
+      "asin": null,
+      "product_id": null,
+      "store_key": "jeeny",
+      "code": "AAK5",
+      "message_id": 3788,
+      "event_id": null,
+      "ts": "2027-01-02T17:05:05+03:00"
     }
   },
   "campaigns": {
